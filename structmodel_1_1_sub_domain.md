@@ -1,0 +1,40 @@
+---
+title: model::SubDomain
+
+---
+
+# model::SubDomain
+
+
+
+ [More...](#detailed-description)
+
+
+`#include <SubDomain.h>`
+
+## Public Functions
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[SubDomain](Classes/structmodel_1_1_sub_domain.md#function-subdomain)**() |
+
+## Detailed Description
+
+```cpp
+template <typename FiniteElementType ,
+int dimMinusDomainDim>
+struct model::SubDomain;
+```
+
+## Public Functions Documentation
+
+### function SubDomain
+
+```cpp
+inline SubDomain()
+```
+
+
+-------------------------------
+
+Updated on 2026-07-19 at 19:11:57 +0000

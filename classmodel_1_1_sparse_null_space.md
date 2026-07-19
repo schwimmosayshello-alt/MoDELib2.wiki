@@ -1,0 +1,66 @@
+---
+title: model::SparseNullSpace
+
+---
+
+# model::SparseNullSpace
+
+
+
+ [More...](#detailed-description)
+
+
+`#include <SparseNullSpace.h>`
+
+## Public Functions
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[SparseNullSpace](Classes/classmodel_1_1_sparse_null_space.md#function-sparsenullspace)**(const SparseMatrixType & C, const Scalar & tol =Eigen::NumTraits< Scalar >::dummy_precision()) |
+| const SparseMatrixType & | **[matrixZ](Classes/classmodel_1_1_sparse_null_space.md#function-matrixz)**() const |
+| const SparseMatrixType & | **[matrixY](Classes/classmodel_1_1_sparse_null_space.md#function-matrixy)**() const |
+
+## Detailed Description
+
+```cpp
+template <typename SparseMatrixType >
+class model::SparseNullSpace;
+```
+
+
+Class template for the calculation of the null space of a sparse matrix based on the sparse QR decomposition. The input matrix [C](Classes/class_c.md) is decomposed as [C](Classes/class_c.md)=[Y Z], where Y is a full-rank matrix and Z is a ba
+
+The solution strategy for this 
+
+## Public Functions Documentation
+
+### function SparseNullSpace
+
+```cpp
+inline SparseNullSpace(
+    const SparseMatrixType & C,
+    const Scalar & tol =Eigen::NumTraits< Scalar >::dummy_precision()
+)
+```
+
+
+Example usage for solving the constrained minimization problem x=argmin{1/2*x^T*A*x-b*x} subject to C*x=d
+
+
+### function matrixZ
+
+```cpp
+inline const SparseMatrixType & matrixZ() const
+```
+
+
+### function matrixY
+
+```cpp
+inline const SparseMatrixType & matrixY() const
+```
+
+
+-------------------------------
+
+Updated on 2026-07-19 at 19:11:58 +0000

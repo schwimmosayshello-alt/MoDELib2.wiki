@@ -1,1 +1,4 @@
-Welcome to the MoDELib2 wiki!
+# Welcome to the Wiki
+
+- [Classes](Classes)
+- [Files](Files)

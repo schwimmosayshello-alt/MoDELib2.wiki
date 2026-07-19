@@ -1,0 +1,55 @@
+---
+title: DislocationDynamics/DislocationVelocitySolverBase.cpp
+
+---
+
+# DislocationDynamics/DislocationVelocitySolverBase.cpp
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[model](Namespaces/namespacemodel.md)**  |
+
+
+
+
+## Source code
+
+```cpp
+/* This file is part of MoDELib, the Mechanics Of Defects Evolution Library.
+ *
+ *
+ * MoDELib is distributed without any warranty under the
+ * GNU General Public License (GPL) v2 <http://www.gnu.org/licenses/>.
+ */
+
+#ifndef model_DislocationVelocitySolverBase_cpp_
+#define model_DislocationVelocitySolverBase_cpp_
+
+//#include <PlanarDislocationNode.h>
+
+#include <DislocationVelocitySolverBase.h>
+
+namespace model
+{
+    
+    template <typename DislocationNetworkType>
+    DislocationVelocitySolverBase<DislocationNetworkType>::DislocationVelocitySolverBase(const DislocationNetworkType& DN_in) :
+    /* init */ DN(DN_in)
+    {
+        
+    }
+    
+    template struct DislocationVelocitySolverBase<DislocationNetwork<3>>;
+
+}
+#endif
+```
+
+
+-------------------------------
+
+Updated on 2026-07-19 at 19:11:58 +0000

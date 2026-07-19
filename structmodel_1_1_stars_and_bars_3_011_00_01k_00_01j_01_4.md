@@ -1,0 +1,55 @@
+---
+title: model::StarsAndBars< 1, k, j >
+
+---
+
+# model::StarsAndBars< 1, k, j >
+
+
+
+ [More...](#detailed-description)
+
+
+`#include <StarsAndBars.h>`
+
+## Public Functions
+
+|                | Name           |
+| -------------- | -------------- |
+| Eigen::Matrix< int, [r](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4.md#variable-r), 1 > | **[sAb](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4.md#function-sab)**() |
+
+## Public Attributes
+
+|                | Name           |
+| -------------- | -------------- |
+| constexpr int | **[r](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4.md#variable-r)**  |
+
+## Detailed Description
+
+```cpp
+template <int k,
+int j>
+struct model::StarsAndBars< 1, k, j >;
+```
+
+## Public Functions Documentation
+
+### function sAb
+
+```cpp
+static inline Eigen::Matrix< int, r, 1 > sAb()
+```
+
+
+## Public Attributes Documentation
+
+### variable r
+
+```cpp
+static constexpr int r =CombinationWithRepetition<1,k-j>::value;
+```
+
+
+-------------------------------
+
+Updated on 2026-07-19 at 19:11:58 +0000

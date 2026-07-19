@@ -1,0 +1,17 @@
+---
+title: C4
+summary: class C4 in group 2 
+
+---
+
+# C4
+
+**Module:** **[The Second Group](Modules/group__group2.md)**
+
+
+
+class [C4]() in group 2 
+
+-------------------------------
+
+Updated on 2026-07-19 at 19:11:58 +0000
