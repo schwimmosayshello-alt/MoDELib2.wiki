@@ -31,4 +31,4 @@ sourceID sinkID Bx By Bz Nx Ny Nz sourceTfactor sinkTfactor ncID
 
 -------------------------------
 
-Updated on 2026-07-21 at 19:07:56 +0000
+Updated on 2026-07-21 at 19:11:22 +0000
