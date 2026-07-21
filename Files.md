@@ -1,690 +1,783 @@
 # Files
 
-- [GlidePlanes/AnalyticalSolidSolutionNoise.cpp](_analytical_solid_solution_noise_8cpp)
-- [GlidePlanes/AnalyticalSolidSolutionNoise.h](_analytical_solid_solution_noise_8h)
-- [FEM/AtPoint.h](_at_point_8h)
-- [FEM/AtXmax.h](_at_xmax_8h)
-- [FEM/AtXmin.h](_at_xmin_8h)
-- [FEM/AxisRotation.h](_axis_rotation_8h)
-- [PolycrystallineMaterials/BCClattice.cpp](_b_c_clattice_8cpp)
-- [PolycrystallineMaterials/BCClattice.h](_b_c_clattice_8h)
-- [Mesh/BarycentricTraits.cpp](_barycentric_traits_8cpp)
-- [Mesh/BarycentricTraits.h](_barycentric_traits_8h)
-- [Math/BestRationalApproximation.h](_best_rational_approximation_8h)
-- [Lattices_NEW/BiCrystal.cpp](_bi_crystal_8cpp)
-- [Lattices_NEW/BiCrystal.h](_bi_crystal_8h)
-- [FEM/BilinearForm.h](_bilinear_form_8h)
-- [FEM/BilinearWeakExpression.h](_bilinear_weak_expression_8h)
-- [FEM/BilinearWeakForm.h](_bilinear_weak_form_8h)
-- [FEM/BilinearWeakSum.h](_bilinear_weak_sum_8h)
-- [IO/BinaryFileReader.h](_binary_file_reader_8h)
-- [FEM/BoundaryIntersection.h](_boundary_intersection_8h)
-- [Mesh/BoundarySimplex.h](_boundary_simplex_8h)
-- [Utilities/CRTP.h](_c_r_t_p_8h)
-- [Lattices/CSL.cpp](_c_s_l_8cpp)
-- [Lattices/CSL.h](_c_s_l_8h)
-- [Math/CTM.h](_c_t_m_8h)
-- [Geometry/CatmullRom.h](_catmull_rom_8h)
-- [Geometry/CatmullRomSplineSegment.h](_catmull_rom_spline_segment_8h)
-- [src/ChartActor.cpp](_chart_actor_8cpp)
-- [include/ChartActor.h](_chart_actor_8h)
-- [MicrostructureGeneration/CircularCrackGenerator.cpp](_circular_crack_generator_8cpp)
-- [MicrostructureGeneration/CircularCrackGenerator.h](_circular_crack_generator_8h)
-- [MicrostructureGeneration/CircularCrackIndividualSpecification.cpp](_circular_crack_individual_specification_8cpp)
-- [MicrostructureGeneration/CircularCrackIndividualSpecification.h](_circular_crack_individual_specification_8h)
-- [ClusterDynamics/ClusterDynamics.cpp](_cluster_dynamics_8cpp)
-- [ClusterDynamics/ClusterDynamics.h](_cluster_dynamics_8h)
-- [ClusterDynamics/ClusterDynamicsFEM.cpp](_cluster_dynamics_f_e_m_8cpp)
-- [ClusterDynamics/ClusterDynamicsFEM.h](_cluster_dynamics_f_e_m_8h)
-- [DislocationDynamicsBase/ClusterDynamicsParameters.cpp](_cluster_dynamics_parameters_8cpp)
-- [DislocationDynamicsBase/ClusterDynamicsParameters.h](_cluster_dynamics_parameters_8h)
-- [Geometry/Coeff2Hermite.h](_coeff2_hermite_8h)
-- [Math/CombinationWithRepetition.h](_combination_with_repetition_8h)
-- [Math/CombinationWithoutRepetition.h](_combination_without_repetition_8h)
-- [Utilities/CompareVectorsByComponent.h](_compare_vectors_by_component_8h)
-- [Doxybook/Config.hpp](_config_8hpp)
-- [FEM/Constant.h](_constant_8h)
-- [Geometry/ConvexHull.h](_convex_hull_8h)
-- [MicrostructureGeneration/CrackMeshGenerator.cpp](_crack_mesh_generator_8cpp)
-- [MicrostructureGeneration/CrackMeshGenerator.h](_crack_mesh_generator_8h)
-- [MicrostructureGeneration/CrackMeshIndividualSpecification.cpp](_crack_mesh_individual_specification_8cpp)
-- [MicrostructureGeneration/CrackMeshIndividualSpecification.h](_crack_mesh_individual_specification_8h)
-- [DiscreteCrackMechanics/CrackSystem.h](_crack_system_8h)
-- [DislocationDynamics/CrossSlipModels.cpp](_cross_slip_models_8cpp)
-- [DislocationDynamics/CrossSlipModels.h](_cross_slip_models_8h)
-- [PolycrystallineMaterials/CubicFluoriteCrystal.cpp](_cubic_fluorite_crystal_8cpp)
-- [PolycrystallineMaterials/CubicFluoriteCrystal.h](_cubic_fluorite_crystal_8h)
-- [DD_converter.dox](_d_d__converter_8dox)
-- [DD_dipoleGenerator.dox](_d_d__dipole_generator_8dox)
-- [DD_edge.dox](_d_d__edge_8dox)
-- [DD_input.dox](_d_d__input_8dox)
-- [DD_intro.dox](_d_d__intro_8dox)
-- [DD_vertex.dox](_d_d__vertex_8dox)
-- [DD_visualization.dox](_d_d__visualization_8dox)
-- [src/DDFieldWidget.cpp](_d_d_field_widget_8cpp)
-- [include/DDFieldWidget.h](_d_d_field_widget_8h)
-- [python/DDMobilityPy.py](_d_d_mobility_py_8py)
-- [DislocationDynamicsIO/DDauxIO.cpp](_d_daux_i_o_8cpp)
-- [DislocationDynamicsIO/DDauxIO.h](_d_daux_i_o_8h)
-- [DislocationDynamicsIO/DDbaseIO.cpp](_d_dbase_i_o_8cpp)
-- [DislocationDynamicsIO/DDbaseIO.h](_d_dbase_i_o_8h)
-- [DislocationDynamicsIO/DDconfigIO.cpp](_d_dconfig_i_o_8cpp)
-- [DislocationDynamicsIO/DDconfigIO.h](_d_dconfig_i_o_8h)
-- [DDconverter/DDconverter.cpp](_d_dconverter_8cpp)
-- [DDomp/DDomp.cpp](_d_domp_8cpp)
-- [DDqt/DDqt.cxx](_d_dqt_8cxx)
-- [src/DDqtMainWindow.cpp](_d_dqt_main_window_8cpp)
-- [include/DDqtMainWindow.h](_d_dqt_main_window_8h)
-- [src/DDqtVTKwidget.cpp](_d_dqt_v_t_kwidget_8cpp)
-- [include/DDqtVTKwidget.h](_d_dqt_v_t_kwidget_8h)
-- [DDsegments/DDsegments.cpp](_d_dsegments_8cpp)
-- [DislocationDynamics/DDtimeStepper.cpp](_d_dtime_stepper_8cpp)
-- [DislocationDynamics/DDtimeStepper.h](_d_dtime_stepper_8h)
-- [DislocationDynamicsIO/DDtraitsIO.cpp](_d_dtraits_i_o_8cpp)
-- [DislocationDynamicsIO/DDtraitsIO.h](_d_dtraits_i_o_8h)
-- [Lattices/DSCL.cpp](_d_s_c_l_8cpp)
-- [Lattices/DSCL.h](_d_s_c_l_8h)
-- [Doxybook/DefaultTemplates.hpp](_default_templates_8hpp)
-- [DislocationDynamics/DefectiveCrystal.cpp](_defective_crystal_8cpp)
-- [DislocationDynamics/DefectiveCrystal.h](_defective_crystal_8h)
-- [src/DefectiveCrystalActor.cpp](_defective_crystal_actor_8cpp)
-- [include/DefectiveCrystalActor.h](_defective_crystal_actor_8h)
-- [DislocationDynamicsIO/DefectiveCrystalParameters.cpp](_defective_crystal_parameters_8cpp)
-- [DislocationDynamicsIO/DefectiveCrystalParameters.h](_defective_crystal_parameters_8h)
-- [Math/DiophantineSolver.h](_diophantine_solver_8h)
-- [FEM/DirichletCondition.h](_dirichlet_condition_8h)
-- [FEM/DiscontinuousLagrangeElement.h](_discontinuous_lagrange_element_8h)
-- [DislocationDynamics/DislocationClimbSolverFactory.cpp](_dislocation_climb_solver_factory_8cpp)
-- [DislocationDynamics/DislocationClimbSolverFactory.h](_dislocation_climb_solver_factory_8h)
-- [DislocationDynamics/DislocationCrossSlip.cpp](_dislocation_cross_slip_8cpp)
-- [DislocationDynamics/DislocationCrossSlip.h](_dislocation_cross_slip_8h)
-- [DislocationDynamicsBase/DislocationDynamicsBase.cpp](_dislocation_dynamics_base_8cpp)
-- [DislocationDynamicsBase/DislocationDynamicsBase.h](_dislocation_dynamics_base_8h)
-- [DislocationDynamics/DislocationDynamicsModule.h](_dislocation_dynamics_module_8h)
-- [DislocationDynamicsBase/DislocationFieldBase.cpp](_dislocation_field_base_8cpp)
-- [DislocationDynamicsBase/DislocationFieldBase.h](_dislocation_field_base_8h)
-- [DislocationDynamics/DislocationGlideSolverFactory.cpp](_dislocation_glide_solver_factory_8cpp)
-- [DislocationDynamics/DislocationGlideSolverFactory.h](_dislocation_glide_solver_factory_8h)
-- [DislocationDynamicsIO/DislocationInjector.h](_dislocation_injector_8h)
-- [DislocationDynamics/DislocationJunctionFormation.cpp](_dislocation_junction_formation_8cpp)
-- [DislocationDynamics/DislocationJunctionFormation.h](_dislocation_junction_formation_8h)
-- [DislocationDynamicsIO/DislocationLinkingNumber.h](_dislocation_linking_number_8h)
-- [DislocationDynamics/DislocationLoop.cpp](_dislocation_loop_8cpp)
-- [DislocationDynamics/DislocationLoop.h](_dislocation_loop_8h)
-- [DislocationDynamicsIO/DislocationLoopIO.h](_dislocation_loop_i_o_8h)
-- [DislocationDynamics/DislocationLoopLink.cpp](_dislocation_loop_link_8cpp)
-- [DislocationDynamics/DislocationLoopLink.h](_dislocation_loop_link_8h)
-- [DislocationDynamicsIO/DislocationLoopLinkIO.h](_dislocation_loop_link_i_o_8h)
-- [DislocationDynamics/DislocationLoopNode.cpp](_dislocation_loop_node_8cpp)
-- [DislocationDynamics/DislocationLoopNode.h](_dislocation_loop_node_8h)
-- [DislocationDynamicsIO/DislocationLoopNodeIO.h](_dislocation_loop_node_i_o_8h)
-- [DislocationDynamicsBase/DislocationLoopPatches.cpp](_dislocation_loop_patches_8cpp)
-- [DislocationDynamicsBase/DislocationLoopPatches.h](_dislocation_loop_patches_8h)
-- [DislocationMobilities/DislocationMobility.cpp](_dislocation_mobility_8cpp)
-- [DislocationMobilities/DislocationMobility.h](_dislocation_mobility_8h)
-- [DislocationMobilities/DislocationMobilityBase.cpp](_dislocation_mobility_base_8cpp)
-- [DislocationMobilities/DislocationMobilityBase.h](_dislocation_mobility_base_8h)
-- [DislocationMobilities/DislocationMobilityEdgeScrew.cpp](_dislocation_mobility_edge_screw_8cpp)
-- [DislocationMobilities/DislocationMobilityEdgeScrew.h](_dislocation_mobility_edge_screw_8h)
-- [DislocationMobilities/DislocationMobilityInterpolated.cpp](_dislocation_mobility_interpolated_8cpp)
-- [DislocationMobilities/DislocationMobilityInterpolated.h](_dislocation_mobility_interpolated_8h)
-- [DislocationMobilities/DislocationMobilityKinkPair.cpp](_dislocation_mobility_kink_pair_8cpp)
-- [DislocationMobilities/DislocationMobilityKinkPair.h](_dislocation_mobility_kink_pair_8h)
-- [DislocationMobilities/DislocationMobilityPy.cpp](_dislocation_mobility_py_8cpp)
-- [DislocationMobilities/DislocationMobilityPy.h](_dislocation_mobility_py_8h)
-- [DislocationMobilities/DislocationMobilitySelector.cpp](_dislocation_mobility_selector_8cpp)
-- [DislocationMobilities/DislocationMobilitySelector.h](_dislocation_mobility_selector_8h)
-- [DislocationMobilities/DislocationMobilityViscousDrag.cpp](_dislocation_mobility_viscous_drag_8cpp)
-- [DislocationMobilities/DislocationMobilityViscousDrag.h](_dislocation_mobility_viscous_drag_8h)
-- [DislocationDynamics/DislocationNetwork.cpp](_dislocation_network_8cpp)
-- [DislocationDynamics/DislocationNetwork.h](_dislocation_network_8h)
-- [DislocationDynamics/DislocationNetworkRemesh.cpp](_dislocation_network_remesh_8cpp)
-- [DislocationDynamics/DislocationNetworkRemesh.h](_dislocation_network_remesh_8h)
-- [DislocationDynamics/DislocationNetworkTraits.h](_dislocation_network_traits_8h)
-- [DislocationDynamics/DislocationNode.cpp](_dislocation_node_8cpp)
-- [DislocationDynamics/DislocationNode.h](_dislocation_node_8h)
-- [DislocationDynamics/DislocationNodeContraction.cpp](_dislocation_node_contraction_8cpp)
-- [DislocationDynamics/DislocationNodeContraction.h](_dislocation_node_contraction_8h)
-- [DislocationDynamicsIO/DislocationNodeIO.h](_dislocation_node_i_o_8h)
-- [DislocationDynamics/DislocationNucleation.cpp](_dislocation_nucleation_8cpp)
-- [DislocationDynamics/DislocationNucleation.h](_dislocation_nucleation_8h)
-- [DislocationDynamics/DislocationQuadraturePoint.cpp](_dislocation_quadrature_point_8cpp)
-- [DislocationDynamics/DislocationQuadraturePoint.h](_dislocation_quadrature_point_8h)
-- [DislocationDynamicsIO/DislocationQuadraturePointIO.h](_dislocation_quadrature_point_i_o_8h)
-- [DislocationDynamics/DislocationSegment.cpp](_dislocation_segment_8cpp)
-- [DislocationDynamics/DislocationSegment.h](_dislocation_segment_8h)
-- [DislocationDynamicsIO/DislocationSegmentIO.h](_dislocation_segment_i_o_8h)
-- [DislocationDynamics/DislocationVelocitySolverBase.cpp](_dislocation_velocity_solver_base_8cpp)
-- [DislocationDynamics/DislocationVelocitySolverBase.h](_dislocation_velocity_solver_base_8h)
-- [Polycrystals/DissociateSegment.h](_dissociate_segment_8h)
-- [Doxybook/Doxygen.hpp](_doxygen_8hpp)
-- [ElasticDeformation/ElasticDeformation.cpp](_elastic_deformation_8cpp)
-- [ElasticDeformation/ElasticDeformation.h](_elastic_deformation_8h)
-- [DislocationDynamicsBase/ElasticDeformationFEM.cpp](_elastic_deformation_f_e_m_8cpp)
-- [DislocationDynamicsBase/ElasticDeformationFEM.h](_elastic_deformation_f_e_m_8h)
-- [FEM/EntireDomain.h](_entire_domain_8h)
-- [Doxybook/Enums.hpp](_enums_8hpp)
-- [Utilities/EnvVariable.h](_env_variable_8h)
-- [Utilities/EqualIteratorRange.h](_equal_iterator_range_8h)
-- [DislocationDynamicsBase/EshelbyInclusionBase.cpp](_eshelby_inclusion_base_8cpp)
-- [DislocationDynamicsBase/EshelbyInclusionBase.h](_eshelby_inclusion_base_8h)
-- [FEM/EvalExpression.h](_eval_expression_8h)
-- [FEM/EvalFunction.h](_eval_function_8h)
-- [Doxybook/Exception.hpp](_exception_8hpp)
-- [FEM/ExpressionRef.h](_expression_ref_8h)
-- [FEM/ExternalAndInternalBoundary.h](_external_and_internal_boundary_8h)
-- [FEM/ExternalBoundary.h](_external_boundary_8h)
-- [PolycrystallineMaterials/FCClattice.cpp](_f_c_clattice_8cpp)
-- [PolycrystallineMaterials/FCClattice.h](_f_c_clattice_8h)
-- [FEM_intro.dox](_f_e_m__intro_8dox)
-- [FEM/FEMbaseEvaluation.h](_f_e_mbase_evaluation_8h)
-- [FEM/FEMdomainEvaluation.h](_f_e_mdomain_evaluation_8h)
-- [FEM/FEMfaceEvaluation.h](_f_e_mface_evaluation_8h)
-- [FEM/FEMnodeEvaluation.h](_f_e_mnode_evaluation_8h)
-- [ParticleInteraction/FieldBase.h](_field_base_8h)
-- [ParticleInteraction/FieldPoint.h](_field_point_8h)
-- [ParticleInteraction/FieldPointBase.h](_field_point_base_8h)
-- [FEM/FiniteElement.h](_finite_element_8h)
-- [Geometry/FiniteLineSegment.cpp](_finite_line_segment_8cpp)
-- [Geometry/FiniteLineSegment.h](_finite_line_segment_8h)
-- [FEM/Fix.h](_fix_8h)
-- [ClusterDynamics/FixedDirichletSolver.h](_fixed_dirichlet_solver_8h)
-- [Math/FourierInterpolant.h](_fourier_interpolant_8h)
-- [MicrostructureGeneration/FrankLoopsDensitySpecification.cpp](_frank_loops_density_specification_8cpp)
-- [MicrostructureGeneration/FrankLoopsDensitySpecification.h](_frank_loops_density_specification_8h)
-- [MicrostructureGeneration/FrankLoopsGenerator.cpp](_frank_loops_generator_8cpp)
-- [MicrostructureGeneration/FrankLoopsGenerator.h](_frank_loops_generator_8h)
-- [MicrostructureGeneration/FrankLoopsIndividualSpecification.cpp](_frank_loops_individual_specification_8cpp)
-- [MicrostructureGeneration/FrankLoopsIndividualSpecification.h](_frank_loops_individual_specification_8h)
-- [DislocationDynamics/GalerkinClimbSolver.cpp](_galerkin_climb_solver_8cpp)
-- [DislocationDynamics/GalerkinClimbSolver.h](_galerkin_climb_solver_8h)
-- [DislocationDynamics/GalerkinGlideSolver.cpp](_galerkin_glide_solver_8cpp)
-- [DislocationDynamics/GalerkinGlideSolver.h](_galerkin_glide_solver_8h)
-- [DislocationDynamics/GalerkinGlideSolver_lumped.cpp](_galerkin_glide_solver__lumped_8cpp)
-- [PolycrystallineMaterials/GammaSurface.cpp](_gamma_surface_8cpp)
-- [PolycrystallineMaterials/GammaSurface.h](_gamma_surface_8h)
-- [Quadrature/GaussLegendre.h](_gauss_legendre_8h)
-- [Quadrature/GaussLegendre_1_1024.h](_gauss_legendre__1__1024_8h)
-- [Quadrature/GaussLegendre_1_10.h](_gauss_legendre__1__10_8h)
-- [Quadrature/GaussLegendre_1_112.h](_gauss_legendre__1__112_8h)
-- [Quadrature/GaussLegendre_1_1280.h](_gauss_legendre__1__1280_8h)
-- [Quadrature/GaussLegendre_1_128.h](_gauss_legendre__1__128_8h)
-- [Quadrature/GaussLegendre_1_12.h](_gauss_legendre__1__12_8h)
-- [Quadrature/GaussLegendre_1_14.h](_gauss_legendre__1__14_8h)
-- [Quadrature/GaussLegendre_1_1536.h](_gauss_legendre__1__1536_8h)
-- [Quadrature/GaussLegendre_1_160.h](_gauss_legendre__1__160_8h)
-- [Quadrature/GaussLegendre_1_16.h](_gauss_legendre__1__16_8h)
-- [Quadrature/GaussLegendre_1_1792.h](_gauss_legendre__1__1792_8h)
-- [Quadrature/GaussLegendre_1_192.h](_gauss_legendre__1__192_8h)
-- [Quadrature/GaussLegendre_1_1.h](_gauss_legendre__1__1_8h)
-- [Quadrature/GaussLegendre_1_2048.h](_gauss_legendre__1__2048_8h)
-- [Quadrature/GaussLegendre_1_20.h](_gauss_legendre__1__20_8h)
-- [Quadrature/GaussLegendre_1_224.h](_gauss_legendre__1__224_8h)
-- [Quadrature/GaussLegendre_1_24.h](_gauss_legendre__1__24_8h)
-- [Quadrature/GaussLegendre_1_256.h](_gauss_legendre__1__256_8h)
-- [Quadrature/GaussLegendre_1_28.h](_gauss_legendre__1__28_8h)
-- [Quadrature/GaussLegendre_1_2.h](_gauss_legendre__1__2_8h)
-- [Quadrature/GaussLegendre_1_320.h](_gauss_legendre__1__320_8h)
-- [Quadrature/GaussLegendre_1_32.h](_gauss_legendre__1__32_8h)
-- [Quadrature/GaussLegendre_1_384.h](_gauss_legendre__1__384_8h)
-- [Quadrature/GaussLegendre_1_3.h](_gauss_legendre__1__3_8h)
-- [Quadrature/GaussLegendre_1_40.h](_gauss_legendre__1__40_8h)
-- [Quadrature/GaussLegendre_1_448.h](_gauss_legendre__1__448_8h)
-- [Quadrature/GaussLegendre_1_48.h](_gauss_legendre__1__48_8h)
-- [Quadrature/GaussLegendre_1_4.h](_gauss_legendre__1__4_8h)
-- [Quadrature/GaussLegendre_1_512.h](_gauss_legendre__1__512_8h)
-- [Quadrature/GaussLegendre_1_56.h](_gauss_legendre__1__56_8h)
-- [Quadrature/GaussLegendre_1_5.h](_gauss_legendre__1__5_8h)
-- [Quadrature/GaussLegendre_1_640.h](_gauss_legendre__1__640_8h)
-- [Quadrature/GaussLegendre_1_64.h](_gauss_legendre__1__64_8h)
-- [Quadrature/GaussLegendre_1_6.h](_gauss_legendre__1__6_8h)
-- [Quadrature/GaussLegendre_1_768.h](_gauss_legendre__1__768_8h)
-- [Quadrature/GaussLegendre_1_7.h](_gauss_legendre__1__7_8h)
-- [Quadrature/GaussLegendre_1_80.h](_gauss_legendre__1__80_8h)
-- [Quadrature/GaussLegendre_1_896.h](_gauss_legendre__1__896_8h)
-- [Quadrature/GaussLegendre_1_8.h](_gauss_legendre__1__8_8h)
-- [Quadrature/GaussLegendre_1_96.h](_gauss_legendre__1__96_8h)
-- [Quadrature/GaussLegendre_2_12.h](_gauss_legendre__2__12_8h)
-- [Quadrature/GaussLegendre_2_13.h](_gauss_legendre__2__13_8h)
-- [Quadrature/GaussLegendre_2_16.h](_gauss_legendre__2__16_8h)
-- [Quadrature/GaussLegendre_2_19.h](_gauss_legendre__2__19_8h)
-- [Quadrature/GaussLegendre_2_1.h](_gauss_legendre__2__1_8h)
-- [Quadrature/GaussLegendre_2_37.h](_gauss_legendre__2__37_8h)
-- [Quadrature/GaussLegendre_2_3.h](_gauss_legendre__2__3_8h)
-- [Quadrature/GaussLegendre_2_4.h](_gauss_legendre__2__4_8h)
-- [Quadrature/GaussLegendre_3_1.h](_gauss_legendre__3__1_8h)
-- [Quadrature/GaussLegendre_3_4.h](_gauss_legendre__3__4_8h)
-- [Quadrature/GaussLegendre_3_5.h](_gauss_legendre__3__5_8h)
-- [Quadrature/GaussLegendreRecursiveRelation.h](_gauss_legendre_recursive_relation_8h)
-- [Doxybook/Generator.hpp](_generator_8hpp)
-- [GlidePlanes/GlidePlane.cpp](_glide_plane_8cpp)
-- [GlidePlanes/GlidePlane.h](_glide_plane_8h)
-- [src/GlidePlaneActor.cpp](_glide_plane_actor_8cpp)
-- [include/GlidePlaneActor.h](_glide_plane_actor_8h)
-- [GlidePlanes/GlidePlaneBase.cpp](_glide_plane_base_8cpp)
-- [GlidePlanes/GlidePlaneBase.h](_glide_plane_base_8h)
-- [GlidePlanes/GlidePlaneFactory.cpp](_glide_plane_factory_8cpp)
-- [GlidePlanes/GlidePlaneFactory.h](_glide_plane_factory_8h)
-- [GlidePlanes/GlidePlaneKey.h](_glide_plane_key_8h)
-- [GlidePlanes/GlidePlaneModule.h](_glide_plane_module_8h)
-- [GlidePlanes/GlidePlaneNoise.cpp](_glide_plane_noise_8cpp)
-- [GlidePlanes/GlidePlaneNoise.h](_glide_plane_noise_8h)
-- [GlidePlanes/GlidePlaneNoiseBase.cpp](_glide_plane_noise_base_8cpp)
-- [GlidePlanes/GlidePlaneNoiseBase.h](_glide_plane_noise_base_8h)
-- [Mesh/GmshReader.cpp](_gmsh_reader_8cpp)
-- [Mesh/GmshReader.h](_gmsh_reader_8h)
-- [PolycrystallineMaterials/Grain.cpp](_grain_8cpp)
-- [PolycrystallineMaterials/Grain.h](_grain_8h)
-- [PolycrystallineMaterials/GrainBoundary.cpp](_grain_boundary_8cpp)
-- [PolycrystallineMaterials/GrainBoundary.h](_grain_boundary_8h)
-- [Polycrystals/GrainBoundaryDissociation.h](_grain_boundary_dissociation_8h)
-- [DislocationMobilities/GrainBoundaryMobility.h](_grain_boundary_mobility_8h)
-- [Polycrystals/GrainBoundaryTransmission.h](_grain_boundary_transmission_8h)
-- [Math/GramMatrix.h](_gram_matrix_8h)
-- [Math/GramSchmidt.h](_gram_schmidt_8h)
-- [PolycrystallineMaterials/HEXlattice.cpp](_h_e_xlattice_8cpp)
-- [PolycrystallineMaterials/HEXlattice.h](_h_e_xlattice_8h)
-- [Geometry/Hermite.h](_hermite_8h)
-- [IO/IDreader.h](_i_dreader_8h)
-- [src/InclusionActor.cpp](_inclusion_actor_8cpp)
-- [include/InclusionActor.h](_inclusion_actor_8h)
-- [InclusionMicrostructure/InclusionMicrostructure.cpp](_inclusion_microstructure_8cpp)
-- [InclusionMicrostructure/InclusionMicrostructure.h](_inclusion_microstructure_8h)
-- [DislocationDynamicsBase/InclusionMicrostructureBase.cpp](_inclusion_microstructure_base_8cpp)
-- [DislocationDynamicsBase/InclusionMicrostructureBase.h](_inclusion_microstructure_base_8h)
-- [Utilities/InstanceCount.h](_instance_count_8h)
-- [Math/IntegerMath.h](_integer_math_8h)
-- [FEM/IntegrationDomain.h](_integration_domain_8h)
-- [FEM/IntegrationList.h](_integration_list_8h)
-- [Math/InterpolantBase.cpp](_interpolant_base_8cpp)
-- [Math/InterpolantBase.h](_interpolant_base_8h)
-- [FEM/IsoparametricMapping.h](_isoparametric_mapping_8h)
-- [FEM/JGNselector.h](_j_g_nselector_8h)
-- [Doxybook/JsonConverter.hpp](_json_converter_8hpp)
-- [MPI/LPTpartitioner.h](_l_p_tpartitioner_8h)
-- [FEM/LagrangeElement.h](_lagrange_element_8h)
-- [Math/LagrangeInterpolant.cpp](_lagrange_interpolant_8cpp)
-- [Math/LagrangeInterpolant.h](_lagrange_interpolant_8h)
-- [FEM/LagrangeNode.h](_lagrange_node_8h)
-- [Lattices_NEW/LatticeCore.cpp](_lattice_core_8cpp)
-- [Lattices_NEW/LatticeCore.h](_lattice_core_8h)
-- [Lattices/LatticeGCD.cpp](_lattice_g_c_d_8cpp)
-- [Lattices/LatticeGCD.h](_lattice_g_c_d_8h)
-- [Lattices/LatticeLine.cpp](_lattice_line_8cpp)
-- [Lattices/LatticeLine.h](_lattice_line_8h)
-- [Lattices_NEW/LatticePlaneBase.cpp](_lattice_plane_base_8cpp)
-- [Lattices_NEW/LatticePlaneBase.h](_lattice_plane_base_8h)
-- [Lattices/LatticeTransitionMatrix.cpp](_lattice_transition_matrix_8cpp)
-- [Lattices/LatticeTransitionMatrix.h](_lattice_transition_matrix_8h)
-- [Lattices/Lattices/LLL.cpp](_lattices_2_l_l_l_8cpp)
-- [Lattices/Lattices/LLL.h](_lattices_2_l_l_l_8h)
-- [Lattices/Lattices/Lattice.cpp](_lattices_2_lattice_8cpp)
-- [Lattices/Lattices/Lattice.h](_lattices_2_lattice_8h)
-- [Lattices/Lattices/LatticeDirection.cpp](_lattices_2_lattice_direction_8cpp)
-- [Lattices/Lattices/LatticeDirection.h](_lattices_2_lattice_direction_8h)
-- [Lattices/Lattices/LatticeModule.h](_lattices_2_lattice_module_8h)
-- [Lattices/Lattices/LatticePlane.cpp](_lattices_2_lattice_plane_8cpp)
-- [Lattices/Lattices/LatticePlane.h](_lattices_2_lattice_plane_8h)
-- [Lattices/Lattices/LatticeVector.cpp](_lattices_2_lattice_vector_8cpp)
-- [Lattices/Lattices/LatticeVector.h](_lattices_2_lattice_vector_8h)
-- [Lattices/Lattices/PeriodicLatticeInterpolant.cpp](_lattices_2_periodic_lattice_interpolant_8cpp)
-- [Lattices/Lattices/PeriodicLatticeInterpolant.h](_lattices_2_periodic_lattice_interpolant_8h)
-- [Lattices/Lattices/RLLL.cpp](_lattices_2_r_l_l_l_8cpp)
-- [Lattices/Lattices/RLLL.h](_lattices_2_r_l_l_l_8h)
-- [Lattices/Lattices/RationalLatticeDirection.cpp](_lattices_2_rational_lattice_direction_8cpp)
-- [Lattices/Lattices/RationalLatticeDirection.h](_lattices_2_rational_lattice_direction_8h)
-- [Lattices/Lattices/RationalMatrix.cpp](_lattices_2_rational_matrix_8cpp)
-- [Lattices/Lattices/RationalMatrix.h](_lattices_2_rational_matrix_8h)
-- [Lattices/Lattices/ReciprocalLatticeDirection.cpp](_lattices_2_reciprocal_lattice_direction_8cpp)
-- [Lattices/Lattices/ReciprocalLatticeDirection.h](_lattices_2_reciprocal_lattice_direction_8h)
-- [Lattices/Lattices/ReciprocalLatticeVector.cpp](_lattices_2_reciprocal_lattice_vector_8cpp)
-- [Lattices/Lattices/ReciprocalLatticeVector.h](_lattices_2_reciprocal_lattice_vector_8h)
-- [Lattices_NEW/Lattices_NEW/LLL.cpp](_lattices___n_e_w_2_l_l_l_8cpp)
-- [Lattices_NEW/Lattices_NEW/LLL.h](_lattices___n_e_w_2_l_l_l_8h)
-- [Lattices_NEW/Lattices_NEW/Lattice.cpp](_lattices___n_e_w_2_lattice_8cpp)
-- [Lattices_NEW/Lattices_NEW/Lattice.h](_lattices___n_e_w_2_lattice_8h)
-- [Lattices_NEW/Lattices_NEW/LatticeDirection.cpp](_lattices___n_e_w_2_lattice_direction_8cpp)
-- [Lattices_NEW/Lattices_NEW/LatticeDirection.h](_lattices___n_e_w_2_lattice_direction_8h)
-- [Lattices_NEW/Lattices_NEW/LatticeModule.h](_lattices___n_e_w_2_lattice_module_8h)
-- [Lattices_NEW/Lattices_NEW/LatticePlane.cpp](_lattices___n_e_w_2_lattice_plane_8cpp)
-- [Lattices_NEW/Lattices_NEW/LatticePlane.h](_lattices___n_e_w_2_lattice_plane_8h)
-- [Lattices_NEW/Lattices_NEW/LatticeVector.cpp](_lattices___n_e_w_2_lattice_vector_8cpp)
-- [Lattices_NEW/Lattices_NEW/LatticeVector.h](_lattices___n_e_w_2_lattice_vector_8h)
-- [Lattices_NEW/Lattices_NEW/PeriodicLatticeInterpolant.cpp](_lattices___n_e_w_2_periodic_lattice_interpolant_8cpp)
-- [Lattices_NEW/Lattices_NEW/PeriodicLatticeInterpolant.h](_lattices___n_e_w_2_periodic_lattice_interpolant_8h)
-- [Lattices_NEW/Lattices_NEW/RLLL.cpp](_lattices___n_e_w_2_r_l_l_l_8cpp)
-- [Lattices_NEW/Lattices_NEW/RLLL.h](_lattices___n_e_w_2_r_l_l_l_8h)
-- [Lattices_NEW/Lattices_NEW/RationalLatticeDirection.cpp](_lattices___n_e_w_2_rational_lattice_direction_8cpp)
-- [Lattices_NEW/Lattices_NEW/RationalLatticeDirection.h](_lattices___n_e_w_2_rational_lattice_direction_8h)
-- [Lattices_NEW/Lattices_NEW/RationalMatrix.cpp](_lattices___n_e_w_2_rational_matrix_8cpp)
-- [Lattices_NEW/Lattices_NEW/RationalMatrix.h](_lattices___n_e_w_2_rational_matrix_8h)
-- [Lattices_NEW/Lattices_NEW/ReciprocalLatticeDirection.cpp](_lattices___n_e_w_2_reciprocal_lattice_direction_8cpp)
-- [Lattices_NEW/Lattices_NEW/ReciprocalLatticeDirection.h](_lattices___n_e_w_2_reciprocal_lattice_direction_8h)
-- [Lattices_NEW/Lattices_NEW/ReciprocalLatticeVector.cpp](_lattices___n_e_w_2_reciprocal_lattice_vector_8cpp)
-- [Lattices_NEW/Lattices_NEW/ReciprocalLatticeVector.h](_lattices___n_e_w_2_reciprocal_lattice_vector_8h)
-- [Geometry/Line.cpp](_line_8cpp)
-- [Geometry/Line.h](_line_8h)
-- [Geometry/LineLineIntersection.cpp](_line_line_intersection_8cpp)
-- [Geometry/LineLineIntersection.h](_line_line_intersection_8h)
-- [Geometry/LineSegmentIntersection.cpp](_line_segment_intersection_8cpp)
-- [Geometry/LineSegmentIntersection.h](_line_segment_intersection_8h)
-- [Geometry/LineSimplexIntersection.cpp](_line_simplex_intersection_8cpp)
-- [Geometry/LineSimplexIntersection.h](_line_simplex_intersection_8h)
-- [FEM/LinearConstraint_FIXME.h](_linear_constraint___f_i_x_m_e_8h)
-- [FEM/LinearForm.h](_linear_form_8h)
-- [Math/LinearInterpolant.cpp](_linear_interpolant_8cpp)
-- [Math/LinearInterpolant.h](_linear_interpolant_8h)
-- [FEM/LinearWeakAssembler.h](_linear_weak_assembler_8h)
-- [FEM/LinearWeakDiff.h](_linear_weak_diff_8h)
-- [FEM/LinearWeakExpression.h](_linear_weak_expression_8h)
-- [FEM/LinearWeakForm.h](_linear_weak_form_8h)
-- [FEM/LinearWeakList.h](_linear_weak_list_8h)
-- [FEM/LinearWeakSum.h](_linear_weak_sum_8h)
-- [LoopNetwork/Loop.h](_loop_8h)
-- [LoopNetwork/LoopLink.h](_loop_link_8h)
-- [LoopNetwork/LoopNetwork.h](_loop_network_8h)
-- [LoopNetwork/LoopNode.h](_loop_node_8h)
-- [FEM/LowerCorner.h](_lower_corner_8h)
-- [GlidePlanes/MDSolidSolutionNoise.cpp](_m_d_solid_solution_noise_8cpp)
-- [GlidePlanes/MDSolidSolutionNoise.h](_m_d_solid_solution_noise_8h)
-- [GlidePlanes/MDStackingFaultNoise.cpp](_m_d_stacking_fault_noise_8cpp)
-- [GlidePlanes/MDStackingFaultNoise.h](_m_d_stacking_fault_noise_8h)
-- [python/MLglideSolver.py](_m_lglide_solver_8py)
-- [MPI/MPIcout.h](_m_p_icout_8h)
-- [PolycrystallineMaterials/MaterialSymmetry.h](_material_symmetry_8h)
-- [Math/MatrixCompanion.h](_matrix_companion_8h)
-- [Mesh_intro.dox](_mesh__intro_8dox)
-- [Mesh/MeshBoundarySegment.cpp](_mesh_boundary_segment_8cpp)
-- [Mesh/MeshBoundarySegment.h](_mesh_boundary_segment_8h)
-- [Mesh/MeshLine.cpp](_mesh_line_8cpp)
-- [Mesh/MeshLine.h](_mesh_line_8h)
-- [Mesh/MeshModule.h](_mesh_module_8h)
-- [DislocationDynamicsIO/MeshNodeIO.h](_mesh_node_i_o_8h)
-- [Mesh/MeshPlane.cpp](_mesh_plane_8cpp)
-- [Mesh/MeshPlane.h](_mesh_plane_8h)
-- [Mesh/MeshRegion.cpp](_mesh_region_8cpp)
-- [Mesh/MeshRegion.h](_mesh_region_8h)
-- [Mesh/MeshRegionBoundary.cpp](_mesh_region_boundary_8cpp)
-- [Mesh/MeshRegionBoundary.h](_mesh_region_boundary_8h)
-- [Mesh/MeshRegionObserver.h](_mesh_region_observer_8h)
-- [DislocationDynamics/MeshedDislocationLoop.cpp](_meshed_dislocation_loop_8cpp)
-- [DislocationDynamics/MeshedDislocationLoop.h](_meshed_dislocation_loop_8h)
-- [DislocationDynamicsBase/MicrostructureBase.cpp](_microstructure_base_8cpp)
-- [DislocationDynamicsBase/MicrostructureBase.h](_microstructure_base_8h)
-- [DislocationDynamicsBase/MicrostructureContainer.cpp](_microstructure_container_8cpp)
-- [DislocationDynamicsBase/MicrostructureContainer.h](_microstructure_container_8h)
-- [MicrostructureGeneration/MicrostructureGenerator.h](_microstructure_generator_8h)
-- [MicrostructureGeneration/MicrostructureSpecificationBase.cpp](_microstructure_specification_base_8cpp)
-- [MicrostructureGeneration/MicrostructureSpecificationBase.h](_microstructure_specification_base_8h)
-- [FEM/MidPlane.h](_mid_plane_8h)
-- [MPI/ModelMPIbase.h](_model_m_p_ibase_8h)
-- [FEM/MulticomponentExpander.h](_multicomponent_expander_8h)
-- [LoopNetwork/NetworkBase.h](_network_base_8h)
-- [LoopNetwork/NetworkLink.h](_network_link_8h)
-- [src/NetworkLinkActor.cpp](_network_link_actor_8cpp)
-- [include/NetworkLinkActor.h](_network_link_actor_8h)
-- [src/NetworkLoopActor.cpp](_network_loop_actor_8cpp)
-- [include/NetworkLoopActor.h](_network_loop_actor_8h)
-- [LoopNetwork/NetworkNode.h](_network_node_8h)
-- [src/NetworkNodeActor.cpp](_network_node_actor_8cpp)
-- [include/NetworkNodeActor.h](_network_node_actor_8h)
-- [Doxybook/Node.hpp](_node_8hpp)
-- [GlidePlanes/NoiseTraits.cpp](_noise_traits_8cpp)
-- [GlidePlanes/NoiseTraits.h](_noise_traits_8h)
-- [Quadrature/NonUniformOpen.h](_non_uniform_open_8h)
-- [Math/NullSpaceSolver.h](_null_space_solver_8h)
-- [Utilities/NumericPrecision.h](_numeric_precision_8h)
-- [FEM/OnMaxAxis.h](_on_max_axis_8h)
-- [PIL.dox](_p_i_l_8dox)
-- [Geometry/ParametricCurve.h](_parametric_curve_8h)
-- [ParticleInteraction/ParticleSystem.h](_particle_system_8h)
-- [ParticleInteraction/ParticleSystemBase.h](_particle_system_base_8h)
-- [ParticleInteraction/ParticleSystemParallel.h](_particle_system_parallel_8h)
-- [ParticleInteraction/ParticleSystemSerial.h](_particle_system_serial_8h)
-- [Doxybook/Path.hpp](_path_8hpp)
-- [MicrostructureGeneration/PeriodicDipoleDensitySpecification.cpp](_periodic_dipole_density_specification_8cpp)
-- [MicrostructureGeneration/PeriodicDipoleDensitySpecification.h](_periodic_dipole_density_specification_8h)
-- [MicrostructureGeneration/PeriodicDipoleGenerator.cpp](_periodic_dipole_generator_8cpp)
-- [MicrostructureGeneration/PeriodicDipoleGenerator.h](_periodic_dipole_generator_8h)
-- [MicrostructureGeneration/PeriodicDipoleIndividualSpecification.cpp](_periodic_dipole_individual_specification_8cpp)
-- [MicrostructureGeneration/PeriodicDipoleIndividualSpecification.h](_periodic_dipole_individual_specification_8h)
-- [GlidePlanes/PeriodicGlidePlane.cpp](_periodic_glide_plane_8cpp)
-- [GlidePlanes/PeriodicGlidePlane.h](_periodic_glide_plane_8h)
-- [GlidePlanes/PeriodicGlidePlane_NEW.cpp](_periodic_glide_plane___n_e_w_8cpp)
-- [GlidePlanes/PeriodicGlidePlane_NEW.h](_periodic_glide_plane___n_e_w_8h)
-- [GlidePlanes/PeriodicGlidePlaneFactory.cpp](_periodic_glide_plane_factory_8cpp)
-- [GlidePlanes/PeriodicGlidePlaneFactory.h](_periodic_glide_plane_factory_8h)
-- [Math/PermutationWithRepetition.h](_permutation_with_repetition_8h)
-- [Math/PermutationWithoutRepetition.h](_permutation_without_repetition_8h)
-- [MicrostructureGeneration/PlanarLoopGenerator.cpp](_planar_loop_generator_8cpp)
-- [MicrostructureGeneration/PlanarLoopGenerator.h](_planar_loop_generator_8h)
-- [MicrostructureGeneration/PlanarLoopIndividualSpecification.cpp](_planar_loop_individual_specification_8cpp)
-- [MicrostructureGeneration/PlanarLoopIndividualSpecification.h](_planar_loop_individual_specification_8h)
-- [Mesh/PlanarMeshFace.cpp](_planar_mesh_face_8cpp)
-- [Mesh/PlanarMeshFace.h](_planar_mesh_face_8h)
-- [Geometry/PlanarSplineImplicitization.h](_planar_spline_implicitization_8h)
-- [Geometry/Plane.cpp](_plane_8cpp)
-- [Geometry/Plane.h](_plane_8h)
-- [Geometry/PlaneLineIntersection.cpp](_plane_line_intersection_8cpp)
-- [Geometry/PlaneLineIntersection.h](_plane_line_intersection_8h)
-- [Geometry/PlanePlaneIntersection.cpp](_plane_plane_intersection_8cpp)
-- [Geometry/PlanePlaneIntersection.h](_plane_plane_intersection_8h)
-- [Geometry/PlaneSegmentIntersection.cpp](_plane_segment_intersection_8cpp)
-- [Geometry/PlaneSegmentIntersection.h](_plane_segment_intersection_8h)
-- [Geometry/PlanesIntersection.cpp](_planes_intersection_8cpp)
-- [Geometry/PlanesIntersection.h](_planes_intersection_8h)
-- [ParticleInteraction/PointSource.h](_point_source_8h)
-- [PolycrystallineMaterials/Polycrystal.cpp](_polycrystal_8cpp)
-- [PolycrystallineMaterials/Polycrystal.h](_polycrystal_8h)
-- [PolycrystallineMaterials/PolycrystallineMaterialBase.cpp](_polycrystalline_material_base_8cpp)
-- [PolycrystallineMaterials/PolycrystallineMaterialBase.h](_polycrystalline_material_base_8h)
-- [Geometry/Polygon2D.h](_polygon2_d_8h)
-- [DislocationDynamicsBase/PolyhedronInclusion.cpp](_polyhedron_inclusion_8cpp)
-- [DislocationDynamicsBase/PolyhedronInclusion.h](_polyhedron_inclusion_8h)
-- [DislocationDynamicsBase/PolyhedronInclusion_yang.cpp](_polyhedron_inclusion__yang_8cpp)
-- [DislocationDynamicsBase/PolyhedronInclusion_yang.h](_polyhedron_inclusion__yang_8h)
-- [DislocationDynamicsIO/PolyhedronInclusionEdgeIO.h](_polyhedron_inclusion_edge_i_o_8h)
-- [DislocationDynamicsIO/PolyhedronInclusionIO.h](_polyhedron_inclusion_i_o_8h)
-- [MicrostructureGeneration/PolyhedronInclusionIndividualSpecification.cpp](_polyhedron_inclusion_individual_specification_8cpp)
-- [MicrostructureGeneration/PolyhedronInclusionIndividualSpecification.h](_polyhedron_inclusion_individual_specification_8h)
-- [DislocationDynamicsIO/PolyhedronInclusionNodeIO.h](_polyhedron_inclusion_node_i_o_8h)
-- [MicrostructureGeneration/PolyhedronInclusionsGenerator.cpp](_polyhedron_inclusions_generator_8cpp)
-- [MicrostructureGeneration/PolyhedronInclusionsGenerator.h](_polyhedron_inclusions_generator_8h)
-- [MicrostructureGeneration/PrismaticLoopDensitySpecification.cpp](_prismatic_loop_density_specification_8cpp)
-- [MicrostructureGeneration/PrismaticLoopDensitySpecification.h](_prismatic_loop_density_specification_8h)
-- [MicrostructureGeneration/PrismaticLoopGenerator.cpp](_prismatic_loop_generator_8cpp)
-- [MicrostructureGeneration/PrismaticLoopGenerator.h](_prismatic_loop_generator_8h)
-- [MicrostructureGeneration/PrismaticLoopIndividualSpecification.cpp](_prismatic_loop_individual_specification_8cpp)
-- [MicrostructureGeneration/PrismaticLoopIndividualSpecification.h](_prismatic_loop_individual_specification_8h)
-- [DislocationDynamics/PyGlideSolver.cpp](_py_glide_solver_8cpp)
-- [DislocationDynamics/PyGlideSolver.h](_py_glide_solver_8h)
-- [Quadrature/QuadPow.h](_quad_pow_8h)
-- [Quadrature/QuadPowDynamic.h](_quad_pow_dynamic_8h)
-- [Quadrature/Quadrature.h](_quadrature_8h)
-- [Quadrature_intro.dox](_quadrature__intro_8dox)
-- [src/QuadratureActor.cpp](_quadrature_actor_8cpp)
-- [include/QuadratureActor.h](_quadrature_actor_8h)
-- [Quadrature/QuadratureDynamic.h](_quadrature_dynamic_8h)
-- [Quadrature/QuadratureRecursiveRelation.h](_quadrature_recursive_relation_8h)
-- [Math/Rational.h](_rational_8h)
-- [Math/Rational_NEW.h](_rational___n_e_w_8h)
-- [Lattices/RationalOrthogonalApproximation.cpp](_rational_orthogonal_approximation_8cpp)
-- [Lattices/RationalOrthogonalApproximation.h](_rational_orthogonal_approximation_8h)
-- [Doxybook/Renderer.hpp](_renderer_8hpp)
-- [Math/SchurComplementSolver.h](_schur_complement_solver_8h)
-- [ClusterDynamics/SecondOrderReaction.h](_second_order_reaction_8h)
-- [PolycrystallineMaterials/SecondPhase.cpp](_second_phase_8cpp)
-- [PolycrystallineMaterials/SecondPhase.h](_second_phase_8h)
-- [Geometry/SegmentSegmentDistance.cpp](_segment_segment_distance_8cpp)
-- [Geometry/SegmentSegmentDistance.h](_segment_segment_distance_8h)
-- [Utilities/SharedPtrFactories.h](_shared_ptr_factories_8h)
-- [MicrostructureGeneration/ShearLoopDensitySpecification.cpp](_shear_loop_density_specification_8cpp)
-- [MicrostructureGeneration/ShearLoopDensitySpecification.h](_shear_loop_density_specification_8h)
-- [MicrostructureGeneration/ShearLoopGenerator.cpp](_shear_loop_generator_8cpp)
-- [MicrostructureGeneration/ShearLoopGenerator.h](_shear_loop_generator_8h)
-- [MicrostructureGeneration/ShearLoopIndividualSpecification.cpp](_shear_loop_individual_specification_8cpp)
-- [MicrostructureGeneration/ShearLoopIndividualSpecification.h](_shear_loop_individual_specification_8h)
-- [Mesh/Simplex.cpp](_simplex_8cpp)
-- [Mesh/Simplex.h](_simplex_8h)
-- [Mesh/SimplexBase.h](_simplex_base_8h)
-- [DislocationDynamics/SimplexBndNormal.cpp](_simplex_bnd_normal_8cpp)
-- [DislocationDynamics/SimplexBndNormal.h](_simplex_bnd_normal_8h)
-- [Mesh/SimplexChild.h](_simplex_child_8h)
-- [Mesh/SimplexObserver.h](_simplex_observer_8h)
-- [Mesh/SimplexParent.h](_simplex_parent_8h)
-- [Mesh/SimplexReader.h](_simplex_reader_8h)
-- [Mesh/SimplexTraits.h](_simplex_traits_8h)
-- [Mesh/SimplexVolume.h](_simplex_volume_8h)
-- [Mesh/SimplicialMesh.cpp](_simplicial_mesh_8cpp)
-- [Mesh/SimplicialMesh.h](_simplicial_mesh_8h)
-- [src/SimplicialMeshActor.cpp](_simplicial_mesh_actor_8cpp)
-- [include/SimplicialMeshActor.h](_simplicial_mesh_actor_8h)
-- [PolycrystallineMaterials/SingleCrystalBase.cpp](_single_crystal_base_8cpp)
-- [PolycrystallineMaterials/SingleCrystalBase.h](_single_crystal_base_8h)
-- [PolycrystallineMaterials/SingleCrystalTraits.h](_single_crystal_traits_8h)
-- [ParticleInteraction/SingleFieldPoint.h](_single_field_point_8h)
-- [ParticleInteraction/SingleSourcePoint.h](_single_source_point_8h)
-- [PolycrystallineMaterials/SlipSystem.cpp](_slip_system_8cpp)
-- [PolycrystallineMaterials/SlipSystem.h](_slip_system_8h)
-- [src/SlipSystemTab.cpp](_slip_system_tab_8cpp)
-- [include/SlipSystemTab.h](_slip_system_tab_8h)
-- [Math/SmithDecomposition.h](_smith_decomposition_8h)
-- [Math/SparseNullSpace.h](_sparse_null_space_8h)
-- [DislocationDynamicsBase/SphericalInclusion.cpp](_spherical_inclusion_8cpp)
-- [DislocationDynamicsBase/SphericalInclusion.h](_spherical_inclusion_8h)
-- [MicrostructureGeneration/SphericalInclusionDensitySpecification.cpp](_spherical_inclusion_density_specification_8cpp)
-- [MicrostructureGeneration/SphericalInclusionDensitySpecification.h](_spherical_inclusion_density_specification_8h)
-- [DislocationDynamicsIO/SphericalInclusionIO.h](_spherical_inclusion_i_o_8h)
-- [MicrostructureGeneration/SphericalInclusionIndividualSpecification.cpp](_spherical_inclusion_individual_specification_8cpp)
-- [MicrostructureGeneration/SphericalInclusionIndividualSpecification.h](_spherical_inclusion_individual_specification_8h)
-- [MicrostructureGeneration/SphericalInclusionsGenerator.cpp](_spherical_inclusions_generator_8cpp)
-- [MicrostructureGeneration/SphericalInclusionsGenerator.h](_spherical_inclusions_generator_8h)
-- [Geometry/SplineBase.h](_spline_base_8h)
-- [Geometry/SplineNode.h](_spline_node_8h)
-- [Geometry/SplineSegment.h](_spline_segment_8h)
-- [Geometry/SplineSegmentBase.h](_spline_segment_base_8h)
-- [MicrostructureGeneration/StackingFaultTetrahedraDensitySpecification.cpp](_stacking_fault_tetrahedra_density_specification_8cpp)
-- [MicrostructureGeneration/StackingFaultTetrahedraDensitySpecification.h](_stacking_fault_tetrahedra_density_specification_8h)
-- [MicrostructureGeneration/StackingFaultTetrahedraGenerator.cpp](_stacking_fault_tetrahedra_generator_8cpp)
-- [MicrostructureGeneration/StackingFaultTetrahedraGenerator.h](_stacking_fault_tetrahedra_generator_8h)
-- [MicrostructureGeneration/StackingFaultTetrahedraIndividualSpecification.cpp](_stacking_fault_tetrahedra_individual_specification_8cpp)
-- [MicrostructureGeneration/StackingFaultTetrahedraIndividualSpecification.h](_stacking_fault_tetrahedra_individual_specification_8h)
-- [Math/StarsAndBars.h](_stars_and_bars_8h)
-- [Utilities/StaticID.h](_static_i_d_8h)
-- [IO/StrUtilities.h](_str_utilities_8h)
-- [DislocationDynamicsBase/StraightDislocationSegment.cpp](_straight_dislocation_segment_8cpp)
-- [DislocationDynamicsBase/StraightDislocationSegment.h](_straight_dislocation_segment_8h)
-- [DislocationDynamicsBase/StressStraight.cpp](_stress_straight_8cpp)
-- [DislocationDynamicsBase/StressStraight.h](_stress_straight_8h)
-- [FEM/SubDomain.h](_sub_domain_8h)
-- [Geometry/SutherlandHodgman.h](_sutherland_hodgman_8h)
-- [Geometry/SweepPlane.h](_sweep_plane_8h)
-- [FEM/SymTensorToVoigt.h](_sym_tensor_to_voigt_8h)
-- [FEM/TensorToVoigt.h](_tensor_to_voigt_8h)
-- [Utilities/TerminalColors.h](_terminal_colors_8h)
-- [FEM/TestExpression.h](_test_expression_8h)
-- [IO/TextFileParser.h](_text_file_parser_8h)
-- [Doxybook/TextMarkdownPrinter.hpp](_text_markdown_printer_8hpp)
-- [Doxybook/TextPlainPrinter.hpp](_text_plain_printer_8hpp)
-- [Doxybook/TextPrinter.hpp](_text_printer_8hpp)
-- [Polycrystals/TransmitSegment.h](_transmit_segment_8h)
-- [FEM/TrialBase.h](_trial_base_8h)
-- [FEM/TrialDef.h](_trial_def_8h)
-- [FEM/TrialDomainView.h](_trial_domain_view_8h)
-- [FEM/TrialExpressionBase.h](_trial_expression_base_8h)
-- [FEM/TrialFunction.h](_trial_function_8h)
-- [FEM/TrialFunctionTraits.h](_trial_function_traits_8h)
-- [FEM/TrialGrad.h](_trial_grad_8h)
-- [FEM/TrialProd.h](_trial_prod_8h)
-- [FEM/TrialSum.h](_trial_sum_8h)
-- [Mesh/TriangularMesh.cpp](_triangular_mesh_8cpp)
-- [Mesh/TriangularMesh.h](_triangular_mesh_8h)
-- [Utilities/TypeTraits.h](_type_traits_8h)
-- [DislocationDynamicsBase/UniformController.h](_uniform_controller_8h)
-- [Quadrature/UniformOpen.h](_uniform_open_8h)
-- [Math/UniformPeriodicGrid.cpp](_uniform_periodic_grid_8cpp)
-- [Math/UniformPeriodicGrid.h](_uniform_periodic_grid_8h)
-- [Doxybook/Utils.hpp](_utils_8hpp)
-- [MicrostructureGeneration/VTKGenerator.cpp](_v_t_k_generator_8cpp)
-- [MicrostructureGeneration/VTKGenerator.h](_v_t_k_generator_8h)
-- [DDvtk/VTKsegments.cpp](_v_t_ksegments_8cpp)
-- [DDvtk/VTKsegments.h](_v_t_ksegments_8h)
-- [include/Vector2Color.h](_vector2_color_8h)
-- [DislocationDynamicsBase/VoigtTraits.cpp](_voigt_traits_8cpp)
-- [DislocationDynamicsBase/VoigtTraits.h](_voigt_traits_8h)
-- [FEM/WeakProblem.h](_weak_problem_8h)
-- [Utilities/WeakPtrFactories.h](_weak_ptr_factories_8h)
-- [Doxybook/Xml.hpp](_xml_8hpp)
-- [Doxybook/XmlTextParser.hpp](_xml_text_parser_8hpp)
-- [examples/afterdoc.h](afterdoc_8h)
-- [analyticalSolidSolutionCorrelations/analyticalSolidSolutionCorrelations/main.py](analytical_solid_solution_correlations_2main_8py)
-- [examples/author.cpp](author_8cpp)
-- [examples/autolink.cpp](autolink_8cpp)
-- [examples/class.h](class_8h)
-- [python/defectFields.py](defect_fields_8py)
-- [examples/define.h](define_8h)
-- [examples/diagrams_a.h](diagrams__a_8h)
-- [examples/diagrams_b.h](diagrams__b_8h)
-- [examples/diagrams_c.h](diagrams__c_8h)
-- [examples/diagrams_d.h](diagrams__d_8h)
-- [examples/diagrams_e.h](diagrams__e_8h)
-- [dislocationMobility/dislocationMobility/test.py](dislocation_mobility_2test_8py)
-- [examples/docstring.py](docstring_8py)
-- [examples/enum.h](enum_8h)
-- [examples/example.cpp](example_8cpp)
-- [examples/example_test.cpp](example__test_8cpp)
-- [examples/file.h](file_8h)
-- [examples/func.h](func_8h)
-- [gammaSurface/gammaSurface/test.py](gamma_surface_2test_8py)
-- [QuadratureGeneration/generateGaussLegendre.cpp](generate_gauss_legendre_8cpp)
-- [examples/group.cpp](group_8cpp)
-- [hoffman2.dox](hoffman2_8dox)
-- [examples/include.cpp](include_8cpp)
-- [examples/include_test.cpp](include__test_8cpp)
-- [Quadrature/includeGaussLegendre1D.h](include_gauss_legendre1_d_8h)
-- [Quadrature/includeGaussLegendre2D.h](include_gauss_legendre2_d_8h)
-- [Quadrature/includeGaussLegendre3D.h](include_gauss_legendre3_d_8h)
-- [manual_beta/infiniteDisplacement.m](infinite_displacement_8m)
-- [manual_beta/int_R.m](int___r_8m)
-- [interpolation1D/interpolation1D/test.py](interpolation1_d_2test_8py)
-- [examples/javadoc-banner.h](javadoc-banner_8h)
-- [examples/jdstyle.cpp](jdstyle_8cpp)
-- [macosx.dox](macosx_8dox)
-- [mainPage.dox](main_page_8dox)
-- [examples/manual.c](manual_8c)
-- [mdSolidSolutionCorrelations/mdSolidSolutionCorrelations/main.py](md_solid_solution_correlations_2main_8py)
-- [mdSolidSolutionNoiseSample/mdSolidSolutionNoiseSample/main.py](md_solid_solution_noise_sample_2main_8py)
-- [mdStackingFaultCorrelations/mdStackingFaultCorrelations/main.py](md_stacking_fault_correlations_2main_8py)
-- [mdStackingFaultNoiseSample/mdStackingFaultNoiseSample/main.py](md_stacking_fault_noise_sample_2main_8py)
-- [examples/memgrp.cpp](memgrp_8cpp)
-- [metis.dox](metis_8dox)
-- [python/modelibPy11.py](modelib_py11_8py)
-- [python/modlibUtils.py](modlib_utils_8py)
-- [examples/mux.vhdl](mux_8vhdl)
-- [openmpi.dox](openmpi_8dox)
-- [examples/overload.cpp](overload_8cpp)
-- [examples/par.cpp](par_8cpp)
-- [periodicEnergy/periodicEnergy/test.py](periodic_energy_2test_8py)
-- [periodicFields/periodicFields/test.py](periodic_fields_2test_8py)
-- [annealing/plotLoops.py](plot_loops_8py)
-- [pyMoDELib/pyMoDELib.cxx](py_mo_d_e_lib_8cxx)
-- [examples/pyexample.py](pyexample_8py)
-- [examples/qtstyle.cpp](qtstyle_8cpp)
-- [examples/relates.cpp](relates_8cpp)
-- [examples/restypedef.cpp](restypedef_8cpp)
-- [MicrostructureGeneration/src/MicrostructureGeneration/MicrostructureGenerator.cpp](src_2_microstructure_generation_2_microstructure_generator_8cpp)
-- [stressStraight/stressStraight/test.py](stress_straight_2test_8py)
-- [examples/strip_example.py](strip__example_8py)
-- [examples/structcmd.h](structcmd_8h)
-- [examples/tag.cpp](tag_8cpp)
-- [examples/templ.cpp](templ_8cpp)
-- [manual_beta/testStraightExp.m](test_straight_exp_8m)
-- [periodicEnergy/testsPy/periodicEnergy/generateInputFiles.py](tests_py_2periodic_energy_2generate_input_files_8py)
-- [tetgen.dox](tetgen_8dox)
-- [MicrostructureGenerator/tools/MicrostructureGenerator/MicrostructureGenerator.cpp](tools_2_microstructure_generator_2_microstructure_generator_8cpp)
-- [Mesh/triangle.cpp](triangle_8cpp)
-- [Mesh/triangle.h](triangle_8h)
-- [annealing/tutorials/annealing/generateInputFiles.py](tutorials_2annealing_2generate_input_files_8py)
-- [dipoleNoise/tutorials/dipoleNoise/generateInputFiles.py](tutorials_2dipole_noise_2generate_input_files_8py)
-- [dipoles/tutorials/dipoles/generateInputFiles.py](tutorials_2dipoles_2generate_input_files_8py)
-- [uniformLoadController/tutorials/uniformLoadController/generateInputFiles.py](tutorials_2uniform_load_controller_2generate_input_files_8py)
+
+
+
+* **file [DD_converter.dox](_d_d__converter_8dox#file-dd-converter.dox)** 
+* **file [DD_dipoleGenerator.dox](_d_d__dipole_generator_8dox#file-dd-dipolegenerator.dox)** 
+* **file [DD_edge.dox](_d_d__edge_8dox#file-dd-edge.dox)** 
+* **file [DD_input.dox](_d_d__input_8dox#file-dd-input.dox)** 
+* **file [DD_intro.dox](_d_d__intro_8dox#file-dd-intro.dox)** 
+* **file [DD_vertex.dox](_d_d__vertex_8dox#file-dd-vertex.dox)** 
+* **file [DD_visualization.dox](_d_d__visualization_8dox#file-dd-visualization.dox)** 
+* **file [FEM_intro.dox](_f_e_m__intro_8dox#file-fem-intro.dox)** 
+* **file [Mesh_intro.dox](_mesh__intro_8dox#file-mesh-intro.dox)** 
+* **file [PIL.dox](_p_i_l_8dox#file-pil.dox)** 
+* **file [Quadrature_intro.dox](_quadrature__intro_8dox#file-quadrature-intro.dox)** 
+* **dir [dox](dir_e9a19c5726ee244f0e94a5a6566e63c3#dir-dox)** 
+    * **dir [DD](dir_aff3464de579804a29578d6208532997#dir-dd)** 
+    * **dir [FEM](dir_9979b4129249ce11fc2c99b83354e4cd#dir-fem)** 
+    * **dir [Mesh](dir_ec87cf412d8ccea1eeb3627eb4fa01c6#dir-mesh)** 
+    * **dir [PIL](dir_f9a0c3f01fe9851b37159c14231554d6#dir-pil)** 
+    * **dir [Quadrature](dir_b634d0fe501cae15bdcb744b638085a9#dir-quadrature)** 
+    * **dir [external](dir_9f4cddc909819601728af6cdccdeb177#dir-external)** 
+* **dir [doxybook2](dir_2e48ef47d4032b722dcfcc75c6aa310a#dir-doxybook2)** 
+    * **dir [include](dir_47d54e52c37f6418ca30f5c08b75d05e#dir-include)** 
+        * **dir [Doxybook](dir_369d85fde9dfd93fe9a0a8ef3208cf08#dir-doxybook)** 
+            * **file [hpp](_config_8hpp#file-config.hpp)** 
+            * **file [hpp](_default_templates_8hpp#file-defaulttemplates.hpp)** 
+            * **file [hpp](_doxygen_8hpp#file-doxygen.hpp)** 
+            * **file [hpp](_enums_8hpp#file-enums.hpp)** 
+            * **file [hpp](_exception_8hpp#file-exception.hpp)** 
+            * **file [hpp](_generator_8hpp#file-generator.hpp)** 
+            * **file [hpp](_json_converter_8hpp#file-jsonconverter.hpp)** 
+            * **file [hpp](_node_8hpp#file-node.hpp)** 
+            * **file [hpp](_path_8hpp#file-path.hpp)** 
+            * **file [hpp](_renderer_8hpp#file-renderer.hpp)** 
+            * **file [hpp](_text_markdown_printer_8hpp#file-textmarkdownprinter.hpp)** 
+            * **file [hpp](_text_plain_printer_8hpp#file-textplainprinter.hpp)** 
+            * **file [hpp](_text_printer_8hpp#file-textprinter.hpp)** 
+            * **file [hpp](_utils_8hpp#file-utils.hpp)** 
+            * **file [hpp](_xml_8hpp#file-xml.hpp)** 
+            * **file [hpp](_xml_text_parser_8hpp#file-xmltextparser.hpp)** 
+* **dir [doxygen-1.9.1](dir_2e1cc60b2a2ca6c30a5df4ccf86013f8#dir-doxygen-1.9.1)** 
+    * **dir [examples](dir_cccaba234b6a985be535bcf29761b50a#dir-examples)** 
+        * **file [h](afterdoc_8h#file-afterdoc.h)** 
+        * **file [cpp](author_8cpp#file-author.cpp)** 
+        * **file [cpp](autolink_8cpp#file-autolink.cpp)** 
+        * **file [h](class_8h#file-class.h)** 
+        * **file [h](define_8h#file-define.h)** <br>testing defines 
+        * **file [h](diagrams__a_8h#file-diagrams-a.h)** 
+        * **file [h](diagrams__b_8h#file-diagrams-b.h)** 
+        * **file [h](diagrams__c_8h#file-diagrams-c.h)** 
+        * **file [h](diagrams__d_8h#file-diagrams-d.h)** 
+        * **file [h](diagrams__e_8h#file-diagrams-e.h)** 
+        * **file [py](docstring_8py#file-docstring.py)** 
+        * **file [h](enum_8h#file-enum.h)** 
+        * **file [cpp](example_8cpp#file-example.cpp)** 
+        * **file [cpp](example__test_8cpp#file-example-test.cpp)** 
+        * **file [h](file_8h#file-file.h)** 
+        * **file [h](func_8h#file-func.h)** 
+        * **file [cpp](group_8cpp#file-group.cpp)** <br>this file in group 3 
+        * **file [cpp](include_8cpp#file-include.cpp)** 
+        * **file [cpp](include__test_8cpp#file-include-test.cpp)** 
+        * **file [h](javadoc-banner_8h#file-javadoc-banner.h)** 
+        * **file [cpp](jdstyle_8cpp#file-jdstyle.cpp)** 
+        * **file [c](manual_8c#file-manual.c)** 
+        * **file [cpp](memgrp_8cpp#file-memgrp.cpp)** 
+        * **file [vhdl](mux_8vhdl#file-mux.vhdl)** <br>2:1 Mux using with-select 
+        * **file [cpp](overload_8cpp#file-overload.cpp)** 
+        * **file [cpp](par_8cpp#file-par.cpp)** 
+        * **file [py](pyexample_8py#file-pyexample.py)** 
+        * **file [cpp](qtstyle_8cpp#file-qtstyle.cpp)** 
+        * **file [cpp](relates_8cpp#file-relates.cpp)** 
+        * **file [cpp](restypedef_8cpp#file-restypedef.cpp)** 
+        * **file [py](strip__example_8py#file-strip-example.py)** 
+        * **file [h](structcmd_8h#file-structcmd.h)** <br>[A](Classes/class_a.md) Documented file. 
+        * **file [cpp](tag_8cpp#file-tag.cpp)** 
+        * **file [cpp](templ_8cpp#file-templ.cpp)** 
+* **file [hoffman2.dox](hoffman2_8dox#file-hoffman2.dox)** 
+* **dir [include](dir_d44c64559bbebec7f509842c48db8b23#dir-include)** 
+    * **dir [ClusterDynamics](dir_f9e6aa92fd828bd2581511d30f52999c#dir-clusterdynamics)** 
+        * **file [h](_cluster_dynamics_8h#file-clusterdynamics.h)** 
+        * **file [h](_cluster_dynamics_f_e_m_8h#file-clusterdynamicsfem.h)** 
+        * **file [h](_fixed_dirichlet_solver_8h#file-fixeddirichletsolver.h)** 
+        * **file [h](_second_order_reaction_8h#file-secondorderreaction.h)** 
+    * **dir [DDvtk](dir_4e101f5f163a381dec802d46d34f4054#dir-ddvtk)** 
+        * **file [h](_v_t_ksegments_8h#file-vtksegments.h)** 
+    * **dir [DiscreteCrackMechanics](dir_137ffa05d8fe041c0e71a4ff53351e77#dir-discretecrackmechanics)** 
+        * **file [h](_crack_system_8h#file-cracksystem.h)** 
+    * **dir [DislocationDynamics](dir_f066f4a74ef0e57ccfdc9164ec62e237#dir-dislocationdynamics)** 
+        * **file [h](_cross_slip_models_8h#file-crossslipmodels.h)** 
+        * **file [h](_d_dtime_stepper_8h#file-ddtimestepper.h)** 
+        * **file [h](_defective_crystal_8h#file-defectivecrystal.h)** 
+        * **file [h](_dislocation_climb_solver_factory_8h#file-dislocationclimbsolverfactory.h)** 
+        * **file [h](_dislocation_cross_slip_8h#file-dislocationcrossslip.h)** 
+        * **file [h](_dislocation_dynamics_module_8h#file-dislocationdynamicsmodule.h)** 
+        * **file [h](_dislocation_glide_solver_factory_8h#file-dislocationglidesolverfactory.h)** 
+        * **file [h](_dislocation_junction_formation_8h#file-dislocationjunctionformation.h)** 
+        * **file [h](_dislocation_loop_8h#file-dislocationloop.h)** 
+        * **file [h](_dislocation_loop_link_8h#file-dislocationlooplink.h)** 
+        * **file [h](_dislocation_loop_node_8h#file-dislocationloopnode.h)** 
+        * **file [h](_dislocation_network_8h#file-dislocationnetwork.h)** 
+        * **file [h](_dislocation_network_remesh_8h#file-dislocationnetworkremesh.h)** 
+        * **file [h](_dislocation_network_traits_8h#file-dislocationnetworktraits.h)** 
+        * **file [h](_dislocation_node_8h#file-dislocationnode.h)** 
+        * **file [h](_dislocation_node_contraction_8h#file-dislocationnodecontraction.h)** 
+        * **file [h](_dislocation_nucleation_8h#file-dislocationnucleation.h)** 
+        * **file [h](_dislocation_quadrature_point_8h#file-dislocationquadraturepoint.h)** 
+        * **file [h](_dislocation_segment_8h#file-dislocationsegment.h)** 
+        * **file [h](_dislocation_velocity_solver_base_8h#file-dislocationvelocitysolverbase.h)** 
+        * **file [h](_galerkin_climb_solver_8h#file-galerkinclimbsolver.h)** 
+        * **file [h](_galerkin_glide_solver_8h#file-galerkinglidesolver.h)** 
+        * **file [h](_meshed_dislocation_loop_8h#file-mesheddislocationloop.h)** 
+        * **dir [Polycrystals](dir_03e11bc750b2a71cffbebce4111868ea#dir-polycrystals)** 
+            * **file [h](_dissociate_segment_8h#file-dissociatesegment.h)** 
+            * **file [h](_grain_boundary_dissociation_8h#file-grainboundarydissociation.h)** 
+            * **file [h](_grain_boundary_transmission_8h#file-grainboundarytransmission.h)** 
+            * **file [h](_transmit_segment_8h#file-transmitsegment.h)** 
+        * **file [h](_py_glide_solver_8h#file-pyglidesolver.h)** 
+        * **file [h](_simplex_bnd_normal_8h#file-simplexbndnormal.h)** 
+    * **dir [DislocationDynamicsBase](dir_91ee6c111b71d95cdac4528cef19ccbc#dir-dislocationdynamicsbase)** 
+        * **file [h](_cluster_dynamics_parameters_8h#file-clusterdynamicsparameters.h)** 
+        * **file [h](_dislocation_dynamics_base_8h#file-dislocationdynamicsbase.h)** 
+        * **file [h](_dislocation_field_base_8h#file-dislocationfieldbase.h)** 
+        * **file [h](_dislocation_loop_patches_8h#file-dislocationlooppatches.h)** 
+        * **file [h](_elastic_deformation_f_e_m_8h#file-elasticdeformationfem.h)** 
+        * **file [h](_eshelby_inclusion_base_8h#file-eshelbyinclusionbase.h)** 
+        * **file [h](_inclusion_microstructure_base_8h#file-inclusionmicrostructurebase.h)** 
+        * **file [h](_microstructure_base_8h#file-microstructurebase.h)** 
+        * **file [h](_microstructure_container_8h#file-microstructurecontainer.h)** 
+        * **file [h](_polyhedron_inclusion_8h#file-polyhedroninclusion.h)** 
+        * **file [h](_polyhedron_inclusion__yang_8h#file-polyhedroninclusion-yang.h)** 
+        * **file [h](_spherical_inclusion_8h#file-sphericalinclusion.h)** 
+        * **file [h](_straight_dislocation_segment_8h#file-straightdislocationsegment.h)** 
+        * **file [h](_stress_straight_8h#file-stressstraight.h)** 
+        * **file [h](_uniform_controller_8h#file-uniformcontroller.h)** 
+        * **file [h](_voigt_traits_8h#file-voigttraits.h)** 
+    * **dir [DislocationDynamicsIO](dir_9e0a4b592f3bef3c82410b93b48d4eed#dir-dislocationdynamicsio)** 
+        * **file [h](_d_daux_i_o_8h#file-ddauxio.h)** 
+        * **file [h](_d_dbase_i_o_8h#file-ddbaseio.h)** 
+        * **file [h](_d_dconfig_i_o_8h#file-ddconfigio.h)** 
+        * **file [h](_d_dtraits_i_o_8h#file-ddtraitsio.h)** 
+        * **file [h](_defective_crystal_parameters_8h#file-defectivecrystalparameters.h)** 
+        * **file [h](_dislocation_injector_8h#file-dislocationinjector.h)** 
+        * **file [h](_dislocation_linking_number_8h#file-dislocationlinkingnumber.h)** 
+        * **file [h](_dislocation_loop_i_o_8h#file-dislocationloopio.h)** 
+        * **file [h](_dislocation_loop_link_i_o_8h#file-dislocationlooplinkio.h)** 
+        * **file [h](_dislocation_loop_node_i_o_8h#file-dislocationloopnodeio.h)** 
+        * **file [h](_dislocation_node_i_o_8h#file-dislocationnodeio.h)** 
+        * **file [h](_dislocation_quadrature_point_i_o_8h#file-dislocationquadraturepointio.h)** 
+        * **file [h](_dislocation_segment_i_o_8h#file-dislocationsegmentio.h)** 
+        * **file [h](_mesh_node_i_o_8h#file-meshnodeio.h)** 
+        * **file [h](_polyhedron_inclusion_edge_i_o_8h#file-polyhedroninclusionedgeio.h)** 
+        * **file [h](_polyhedron_inclusion_i_o_8h#file-polyhedroninclusionio.h)** 
+        * **file [h](_polyhedron_inclusion_node_i_o_8h#file-polyhedroninclusionnodeio.h)** 
+        * **file [h](_spherical_inclusion_i_o_8h#file-sphericalinclusionio.h)** 
+    * **dir [DislocationMobilities](dir_1d015dfad8db7448511f9ffd36c8488c#dir-dislocationmobilities)** 
+        * **file [h](_dislocation_mobility_8h#file-dislocationmobility.h)** 
+        * **file [h](_dislocation_mobility_base_8h#file-dislocationmobilitybase.h)** 
+        * **file [h](_dislocation_mobility_edge_screw_8h#file-dislocationmobilityedgescrew.h)** 
+        * **file [h](_dislocation_mobility_interpolated_8h#file-dislocationmobilityinterpolated.h)** 
+        * **file [h](_dislocation_mobility_kink_pair_8h#file-dislocationmobilitykinkpair.h)** 
+        * **file [h](_dislocation_mobility_py_8h#file-dislocationmobilitypy.h)** 
+        * **file [h](_dislocation_mobility_selector_8h#file-dislocationmobilityselector.h)** 
+        * **file [h](_dislocation_mobility_viscous_drag_8h#file-dislocationmobilityviscousdrag.h)** 
+        * **file [h](_grain_boundary_mobility_8h#file-grainboundarymobility.h)** 
+    * **dir [ElasticDeformation](dir_dd23265911aca03ceb776e5b4611a87b#dir-elasticdeformation)** 
+        * **file [h](_elastic_deformation_8h#file-elasticdeformation.h)** 
+    * **dir [FEM](dir_7eb4ac807cc754d18b1586ab73c0097d#dir-fem)** 
+        * **file [h](_at_point_8h#file-atpoint.h)** 
+        * **file [h](_at_xmax_8h#file-atxmax.h)** 
+        * **file [h](_at_xmin_8h#file-atxmin.h)** 
+        * **file [h](_axis_rotation_8h#file-axisrotation.h)** 
+        * **file [h](_bilinear_form_8h#file-bilinearform.h)** 
+        * **file [h](_bilinear_weak_expression_8h#file-bilinearweakexpression.h)** 
+        * **file [h](_bilinear_weak_form_8h#file-bilinearweakform.h)** 
+        * **file [h](_bilinear_weak_sum_8h#file-bilinearweaksum.h)** 
+        * **file [h](_boundary_intersection_8h#file-boundaryintersection.h)** 
+        * **file [h](_constant_8h#file-constant.h)** 
+        * **file [h](_dirichlet_condition_8h#file-dirichletcondition.h)** 
+        * **file [h](_discontinuous_lagrange_element_8h#file-discontinuouslagrangeelement.h)** 
+        * **file [h](_entire_domain_8h#file-entiredomain.h)** 
+        * **file [h](_eval_expression_8h#file-evalexpression.h)** 
+        * **file [h](_eval_function_8h#file-evalfunction.h)** 
+        * **file [h](_expression_ref_8h#file-expressionref.h)** 
+        * **file [h](_external_and_internal_boundary_8h#file-externalandinternalboundary.h)** 
+        * **file [h](_external_boundary_8h#file-externalboundary.h)** 
+        * **file [h](_f_e_mbase_evaluation_8h#file-fembaseevaluation.h)** 
+        * **file [h](_f_e_mdomain_evaluation_8h#file-femdomainevaluation.h)** 
+        * **file [h](_f_e_mface_evaluation_8h#file-femfaceevaluation.h)** 
+        * **file [h](_f_e_mnode_evaluation_8h#file-femnodeevaluation.h)** 
+        * **file [h](_finite_element_8h#file-finiteelement.h)** 
+        * **file [h](_fix_8h#file-fix.h)** 
+        * **file [h](_integration_domain_8h#file-integrationdomain.h)** 
+        * **file [h](_integration_list_8h#file-integrationlist.h)** 
+        * **file [h](_isoparametric_mapping_8h#file-isoparametricmapping.h)** 
+        * **file [h](_j_g_nselector_8h#file-jgnselector.h)** 
+        * **file [h](_lagrange_element_8h#file-lagrangeelement.h)** 
+        * **file [h](_lagrange_node_8h#file-lagrangenode.h)** 
+        * **file [h](_linear_constraint___f_i_x_m_e_8h#file-linearconstraint-fixme.h)** 
+        * **file [h](_linear_form_8h#file-linearform.h)** 
+        * **file [h](_linear_weak_assembler_8h#file-linearweakassembler.h)** 
+        * **file [h](_linear_weak_diff_8h#file-linearweakdiff.h)** 
+        * **file [h](_linear_weak_expression_8h#file-linearweakexpression.h)** 
+        * **file [h](_linear_weak_form_8h#file-linearweakform.h)** 
+        * **file [h](_linear_weak_list_8h#file-linearweaklist.h)** 
+        * **file [h](_linear_weak_sum_8h#file-linearweaksum.h)** 
+        * **file [h](_lower_corner_8h#file-lowercorner.h)** 
+        * **file [h](_mid_plane_8h#file-midplane.h)** 
+        * **file [h](_multicomponent_expander_8h#file-multicomponentexpander.h)** 
+        * **file [h](_on_max_axis_8h#file-onmaxaxis.h)** 
+        * **file [h](_sub_domain_8h#file-subdomain.h)** 
+        * **file [h](_sym_tensor_to_voigt_8h#file-symtensortovoigt.h)** 
+        * **file [h](_tensor_to_voigt_8h#file-tensortovoigt.h)** 
+        * **file [h](_test_expression_8h#file-testexpression.h)** 
+        * **file [h](_trial_base_8h#file-trialbase.h)** 
+        * **file [h](_trial_def_8h#file-trialdef.h)** 
+        * **file [h](_trial_domain_view_8h#file-trialdomainview.h)** 
+        * **file [h](_trial_expression_base_8h#file-trialexpressionbase.h)** 
+        * **file [h](_trial_function_8h#file-trialfunction.h)** 
+        * **file [h](_trial_function_traits_8h#file-trialfunctiontraits.h)** 
+        * **file [h](_trial_grad_8h#file-trialgrad.h)** 
+        * **file [h](_trial_prod_8h#file-trialprod.h)** 
+        * **file [h](_trial_sum_8h#file-trialsum.h)** 
+        * **file [h](_weak_problem_8h#file-weakproblem.h)** 
+    * **dir [Geometry](dir_e5d471f994553c4d62f75de3eec3a008#dir-geometry)** 
+        * **file [h](_catmull_rom_8h#file-catmullrom.h)** 
+        * **file [h](_catmull_rom_spline_segment_8h#file-catmullromsplinesegment.h)** 
+        * **file [h](_coeff2_hermite_8h#file-coeff2hermite.h)** 
+        * **file [h](_convex_hull_8h#file-convexhull.h)** 
+        * **file [h](_finite_line_segment_8h#file-finitelinesegment.h)** 
+        * **file [h](_hermite_8h#file-hermite.h)** 
+        * **file [h](_line_8h#file-line.h)** 
+        * **file [h](_line_line_intersection_8h#file-linelineintersection.h)** 
+        * **file [h](_line_segment_intersection_8h#file-linesegmentintersection.h)** 
+        * **file [h](_line_simplex_intersection_8h#file-linesimplexintersection.h)** 
+        * **file [h](_parametric_curve_8h#file-parametriccurve.h)** 
+        * **file [h](_planar_spline_implicitization_8h#file-planarsplineimplicitization.h)** 
+        * **file [h](_plane_8h#file-plane.h)** 
+        * **file [h](_plane_line_intersection_8h#file-planelineintersection.h)** 
+        * **file [h](_plane_plane_intersection_8h#file-planeplaneintersection.h)** 
+        * **file [h](_plane_segment_intersection_8h#file-planesegmentintersection.h)** 
+        * **file [h](_planes_intersection_8h#file-planesintersection.h)** 
+        * **file [h](_polygon2_d_8h#file-polygon2d.h)** 
+        * **file [h](_segment_segment_distance_8h#file-segmentsegmentdistance.h)** 
+        * **file [h](_spline_base_8h#file-splinebase.h)** 
+        * **file [h](_spline_node_8h#file-splinenode.h)** 
+        * **file [h](_spline_segment_8h#file-splinesegment.h)** 
+        * **file [h](_spline_segment_base_8h#file-splinesegmentbase.h)** 
+        * **file [h](_sutherland_hodgman_8h#file-sutherlandhodgman.h)** 
+        * **file [h](_sweep_plane_8h#file-sweepplane.h)** 
+    * **dir [GlidePlanes](dir_7f2d424a0be9ec7b7f8c1b862e8bad4e#dir-glideplanes)** 
+        * **file [h](_analytical_solid_solution_noise_8h#file-analyticalsolidsolutionnoise.h)** 
+        * **file [h](_glide_plane_8h#file-glideplane.h)** 
+        * **file [h](_glide_plane_base_8h#file-glideplanebase.h)** 
+        * **file [h](_glide_plane_factory_8h#file-glideplanefactory.h)** 
+        * **file [h](_glide_plane_key_8h#file-glideplanekey.h)** 
+        * **file [h](_glide_plane_module_8h#file-glideplanemodule.h)** 
+        * **file [h](_glide_plane_noise_8h#file-glideplanenoise.h)** 
+        * **file [h](_glide_plane_noise_base_8h#file-glideplanenoisebase.h)** 
+        * **file [h](_m_d_solid_solution_noise_8h#file-mdsolidsolutionnoise.h)** 
+        * **file [h](_m_d_stacking_fault_noise_8h#file-mdstackingfaultnoise.h)** 
+        * **file [h](_noise_traits_8h#file-noisetraits.h)** 
+        * **file [h](_periodic_glide_plane_8h#file-periodicglideplane.h)** 
+        * **file [h](_periodic_glide_plane_factory_8h#file-periodicglideplanefactory.h)** 
+        * **file [h](_periodic_glide_plane___n_e_w_8h#file-periodicglideplane-new.h)** 
+    * **dir [IO](dir_cab52edb0a880aba27eada31817ee90d#dir-io)** 
+        * **file [h](_binary_file_reader_8h#file-binaryfilereader.h)** 
+        * **file [h](_i_dreader_8h#file-idreader.h)** 
+        * **file [h](_str_utilities_8h#file-strutilities.h)** 
+        * **file [h](_text_file_parser_8h#file-textfileparser.h)** 
+    * **dir [InclusionMicrostructure](dir_92c9d2f182d0690d72e5d40acc252c1a#dir-inclusionmicrostructure)** 
+        * **file [h](_inclusion_microstructure_8h#file-inclusionmicrostructure.h)** 
+    * **dir [Lattices](dir_89e5397bdce17fdc5442f582c343c5dc#dir-lattices)** 
+        * **file [h](_c_s_l_8h#file-csl.h)** 
+        * **file [h](_d_s_c_l_8h#file-dscl.h)** 
+        * **file [h](_lattice_g_c_d_8h#file-latticegcd.h)** 
+        * **file [h](_lattice_line_8h#file-latticeline.h)** 
+        * **file [h](_lattice_transition_matrix_8h#file-latticetransitionmatrix.h)** 
+        * **file [h](_lattices_2_l_l_l_8h#file-lattices/lll.h)** 
+        * **file [h](_lattices_2_lattice_8h#file-lattices/lattice.h)** 
+        * **file [h](_lattices_2_lattice_direction_8h#file-lattices/latticedirection.h)** 
+        * **file [h](_lattices_2_lattice_module_8h#file-lattices/latticemodule.h)** 
+        * **file [h](_lattices_2_lattice_plane_8h#file-lattices/latticeplane.h)** 
+        * **file [h](_lattices_2_lattice_vector_8h#file-lattices/latticevector.h)** 
+        * **file [h](_lattices_2_periodic_lattice_interpolant_8h#file-lattices/periodiclatticeinterpolant.h)** 
+        * **file [h](_lattices_2_r_l_l_l_8h#file-lattices/rlll.h)** 
+        * **file [h](_lattices_2_rational_lattice_direction_8h#file-lattices/rationallatticedirection.h)** 
+        * **file [h](_lattices_2_rational_matrix_8h#file-lattices/rationalmatrix.h)** 
+        * **file [h](_lattices_2_reciprocal_lattice_direction_8h#file-lattices/reciprocallatticedirection.h)** 
+        * **file [h](_lattices_2_reciprocal_lattice_vector_8h#file-lattices/reciprocallatticevector.h)** 
+        * **file [h](_rational_orthogonal_approximation_8h#file-rationalorthogonalapproximation.h)** 
+    * **dir [Lattices_NEW](dir_8826a0873beb7f34dea89e61cd92addf#dir-lattices-new)** 
+        * **file [h](_bi_crystal_8h#file-bicrystal.h)** 
+        * **file [h](_lattice_core_8h#file-latticecore.h)** 
+        * **file [h](_lattice_plane_base_8h#file-latticeplanebase.h)** 
+        * **file [h](_lattices___n_e_w_2_l_l_l_8h#file-lattices-new/lll.h)** 
+        * **file [h](_lattices___n_e_w_2_lattice_8h#file-lattices-new/lattice.h)** 
+        * **file [h](_lattices___n_e_w_2_lattice_direction_8h#file-lattices-new/latticedirection.h)** 
+        * **file [h](_lattices___n_e_w_2_lattice_module_8h#file-lattices-new/latticemodule.h)** 
+        * **file [h](_lattices___n_e_w_2_lattice_plane_8h#file-lattices-new/latticeplane.h)** 
+        * **file [h](_lattices___n_e_w_2_lattice_vector_8h#file-lattices-new/latticevector.h)** 
+        * **file [h](_lattices___n_e_w_2_periodic_lattice_interpolant_8h#file-lattices-new/periodiclatticeinterpolant.h)** 
+        * **file [h](_lattices___n_e_w_2_r_l_l_l_8h#file-lattices-new/rlll.h)** 
+        * **file [h](_lattices___n_e_w_2_rational_lattice_direction_8h#file-lattices-new/rationallatticedirection.h)** 
+        * **file [h](_lattices___n_e_w_2_rational_matrix_8h#file-lattices-new/rationalmatrix.h)** 
+        * **file [h](_lattices___n_e_w_2_reciprocal_lattice_direction_8h#file-lattices-new/reciprocallatticedirection.h)** 
+        * **file [h](_lattices___n_e_w_2_reciprocal_lattice_vector_8h#file-lattices-new/reciprocallatticevector.h)** 
+    * **dir [LoopNetwork](dir_13e572dcb7c96e523af1c6c1c278e76f#dir-loopnetwork)** 
+        * **file [h](_loop_8h#file-loop.h)** 
+        * **file [h](_loop_link_8h#file-looplink.h)** 
+        * **file [h](_loop_network_8h#file-loopnetwork.h)** 
+        * **file [h](_loop_node_8h#file-loopnode.h)** 
+        * **file [h](_network_base_8h#file-networkbase.h)** 
+        * **file [h](_network_link_8h#file-networklink.h)** 
+        * **file [h](_network_node_8h#file-networknode.h)** 
+    * **dir [MPI](dir_d922a0326d36da6f7bdf838ef7740658#dir-mpi)** 
+        * **file [h](_l_p_tpartitioner_8h#file-lptpartitioner.h)** 
+        * **file [h](_m_p_icout_8h#file-mpicout.h)** 
+        * **file [h](_model_m_p_ibase_8h#file-modelmpibase.h)** 
+    * **dir [Math](dir_6169d17290d9404be5262c21e04fa2c7#dir-math)** 
+        * **file [h](_best_rational_approximation_8h#file-bestrationalapproximation.h)** 
+        * **file [h](_c_t_m_8h#file-ctm.h)** 
+        * **file [h](_combination_with_repetition_8h#file-combinationwithrepetition.h)** 
+        * **file [h](_combination_without_repetition_8h#file-combinationwithoutrepetition.h)** 
+        * **file [h](_diophantine_solver_8h#file-diophantinesolver.h)** 
+        * **file [h](_fourier_interpolant_8h#file-fourierinterpolant.h)** 
+        * **file [h](_gram_matrix_8h#file-grammatrix.h)** 
+        * **file [h](_gram_schmidt_8h#file-gramschmidt.h)** 
+        * **file [h](_integer_math_8h#file-integermath.h)** 
+        * **file [h](_interpolant_base_8h#file-interpolantbase.h)** 
+        * **file [h](_lagrange_interpolant_8h#file-lagrangeinterpolant.h)** 
+        * **file [h](_linear_interpolant_8h#file-linearinterpolant.h)** 
+        * **file [h](_matrix_companion_8h#file-matrixcompanion.h)** 
+        * **file [h](_null_space_solver_8h#file-nullspacesolver.h)** 
+        * **file [h](_permutation_with_repetition_8h#file-permutationwithrepetition.h)** 
+        * **file [h](_permutation_without_repetition_8h#file-permutationwithoutrepetition.h)** 
+        * **file [h](_rational_8h#file-rational.h)** 
+        * **file [h](_rational___n_e_w_8h#file-rational-new.h)** 
+        * **file [h](_schur_complement_solver_8h#file-schurcomplementsolver.h)** 
+        * **file [h](_smith_decomposition_8h#file-smithdecomposition.h)** 
+        * **file [h](_sparse_null_space_8h#file-sparsenullspace.h)** 
+        * **file [h](_stars_and_bars_8h#file-starsandbars.h)** 
+        * **file [h](_uniform_periodic_grid_8h#file-uniformperiodicgrid.h)** 
+    * **dir [Mesh](dir_ef2efa1e01876b45d04ebcf83b12b00e#dir-mesh)** 
+        * **file [h](_barycentric_traits_8h#file-barycentrictraits.h)** 
+        * **file [h](_boundary_simplex_8h#file-boundarysimplex.h)** 
+        * **file [h](_gmsh_reader_8h#file-gmshreader.h)** 
+        * **file [h](_mesh_boundary_segment_8h#file-meshboundarysegment.h)** 
+        * **file [h](_mesh_line_8h#file-meshline.h)** 
+        * **file [h](_mesh_module_8h#file-meshmodule.h)** 
+        * **file [h](_mesh_plane_8h#file-meshplane.h)** 
+        * **file [h](_mesh_region_8h#file-meshregion.h)** 
+        * **file [h](_mesh_region_boundary_8h#file-meshregionboundary.h)** 
+        * **file [h](_mesh_region_observer_8h#file-meshregionobserver.h)** 
+        * **file [h](_planar_mesh_face_8h#file-planarmeshface.h)** 
+        * **file [h](_simplex_8h#file-simplex.h)** 
+        * **file [h](_simplex_base_8h#file-simplexbase.h)** 
+        * **file [h](_simplex_child_8h#file-simplexchild.h)** 
+        * **file [h](_simplex_observer_8h#file-simplexobserver.h)** 
+        * **file [h](_simplex_parent_8h#file-simplexparent.h)** 
+        * **file [h](_simplex_reader_8h#file-simplexreader.h)** 
+        * **file [h](_simplex_traits_8h#file-simplextraits.h)** 
+        * **file [h](_simplex_volume_8h#file-simplexvolume.h)** 
+        * **file [h](_simplicial_mesh_8h#file-simplicialmesh.h)** 
+        * **file [h](_triangular_mesh_8h#file-triangularmesh.h)** 
+        * **file [h](triangle_8h#file-triangle.h)** 
+    * **dir [MicrostructureGeneration](dir_5111a85f9106ed7d8c1a64b0d9e87b4f#dir-microstructuregeneration)** 
+        * **file [h](_circular_crack_generator_8h#file-circularcrackgenerator.h)** 
+        * **file [h](_circular_crack_individual_specification_8h#file-circularcrackindividualspecification.h)** 
+        * **file [h](_crack_mesh_generator_8h#file-crackmeshgenerator.h)** 
+        * **file [h](_crack_mesh_individual_specification_8h#file-crackmeshindividualspecification.h)** 
+        * **file [h](_frank_loops_density_specification_8h#file-frankloopsdensityspecification.h)** 
+        * **file [h](_frank_loops_generator_8h#file-frankloopsgenerator.h)** 
+        * **file [h](_frank_loops_individual_specification_8h#file-frankloopsindividualspecification.h)** 
+        * **file [h](_microstructure_generator_8h#file-microstructuregenerator.h)** 
+        * **file [h](_microstructure_specification_base_8h#file-microstructurespecificationbase.h)** 
+        * **file [h](_periodic_dipole_density_specification_8h#file-periodicdipoledensityspecification.h)** 
+        * **file [h](_periodic_dipole_generator_8h#file-periodicdipolegenerator.h)** 
+        * **file [h](_periodic_dipole_individual_specification_8h#file-periodicdipoleindividualspecification.h)** 
+        * **file [h](_planar_loop_generator_8h#file-planarloopgenerator.h)** 
+        * **file [h](_planar_loop_individual_specification_8h#file-planarloopindividualspecification.h)** 
+        * **file [h](_polyhedron_inclusion_individual_specification_8h#file-polyhedroninclusionindividualspecification.h)** 
+        * **file [h](_polyhedron_inclusions_generator_8h#file-polyhedroninclusionsgenerator.h)** 
+        * **file [h](_prismatic_loop_density_specification_8h#file-prismaticloopdensityspecification.h)** 
+        * **file [h](_prismatic_loop_generator_8h#file-prismaticloopgenerator.h)** 
+        * **file [h](_prismatic_loop_individual_specification_8h#file-prismaticloopindividualspecification.h)** 
+        * **file [h](_shear_loop_density_specification_8h#file-shearloopdensityspecification.h)** 
+        * **file [h](_shear_loop_generator_8h#file-shearloopgenerator.h)** 
+        * **file [h](_shear_loop_individual_specification_8h#file-shearloopindividualspecification.h)** 
+        * **file [h](_spherical_inclusion_density_specification_8h#file-sphericalinclusiondensityspecification.h)** 
+        * **file [h](_spherical_inclusion_individual_specification_8h#file-sphericalinclusionindividualspecification.h)** 
+        * **file [h](_spherical_inclusions_generator_8h#file-sphericalinclusionsgenerator.h)** 
+        * **file [h](_stacking_fault_tetrahedra_density_specification_8h#file-stackingfaulttetrahedradensityspecification.h)** 
+        * **file [h](_stacking_fault_tetrahedra_generator_8h#file-stackingfaulttetrahedragenerator.h)** 
+        * **file [h](_stacking_fault_tetrahedra_individual_specification_8h#file-stackingfaulttetrahedraindividualspecification.h)** 
+        * **file [h](_v_t_k_generator_8h#file-vtkgenerator.h)** 
+    * **dir [ParticleInteraction](dir_1f1bf77067deae649d6486d025ff88b0#dir-particleinteraction)** 
+        * **file [h](_field_base_8h#file-fieldbase.h)** 
+        * **file [h](_field_point_8h#file-fieldpoint.h)** 
+        * **file [h](_field_point_base_8h#file-fieldpointbase.h)** 
+        * **file [h](_particle_system_8h#file-particlesystem.h)** 
+        * **file [h](_particle_system_base_8h#file-particlesystembase.h)** 
+        * **file [h](_particle_system_parallel_8h#file-particlesystemparallel.h)** 
+        * **file [h](_particle_system_serial_8h#file-particlesystemserial.h)** 
+        * **file [h](_point_source_8h#file-pointsource.h)** 
+        * **file [h](_single_field_point_8h#file-singlefieldpoint.h)** 
+        * **file [h](_single_source_point_8h#file-singlesourcepoint.h)** 
+    * **dir [PolycrystallineMaterials](dir_0328bd47ac5468b1ca7bb7d086440048#dir-polycrystallinematerials)** 
+        * **file [h](_b_c_clattice_8h#file-bcclattice.h)** 
+        * **file [h](_cubic_fluorite_crystal_8h#file-cubicfluoritecrystal.h)** 
+        * **file [h](_f_c_clattice_8h#file-fcclattice.h)** 
+        * **file [h](_gamma_surface_8h#file-gammasurface.h)** 
+        * **file [h](_grain_8h#file-grain.h)** 
+        * **file [h](_grain_boundary_8h#file-grainboundary.h)** 
+        * **file [h](_h_e_xlattice_8h#file-hexlattice.h)** 
+        * **file [h](_material_symmetry_8h#file-materialsymmetry.h)** 
+        * **file [h](_polycrystal_8h#file-polycrystal.h)** 
+        * **file [h](_polycrystalline_material_base_8h#file-polycrystallinematerialbase.h)** 
+        * **file [h](_second_phase_8h#file-secondphase.h)** 
+        * **file [h](_single_crystal_base_8h#file-singlecrystalbase.h)** 
+        * **file [h](_single_crystal_traits_8h#file-singlecrystaltraits.h)** 
+        * **file [h](_slip_system_8h#file-slipsystem.h)** 
+    * **dir [Quadrature](dir_ce2341c84c7724826b3fdc2aa08cd2fe#dir-quadrature)** 
+        * **file [h](_gauss_legendre_8h#file-gausslegendre.h)** 
+        * **file [h](_gauss_legendre_recursive_relation_8h#file-gausslegendrerecursiverelation.h)** 
+        * **file [h](_gauss_legendre__1__1_8h#file-gausslegendre-1-1.h)** 
+        * **file [h](_gauss_legendre__1__10_8h#file-gausslegendre-1-10.h)** 
+        * **file [h](_gauss_legendre__1__1024_8h#file-gausslegendre-1-1024.h)** 
+        * **file [h](_gauss_legendre__1__112_8h#file-gausslegendre-1-112.h)** 
+        * **file [h](_gauss_legendre__1__12_8h#file-gausslegendre-1-12.h)** 
+        * **file [h](_gauss_legendre__1__128_8h#file-gausslegendre-1-128.h)** 
+        * **file [h](_gauss_legendre__1__1280_8h#file-gausslegendre-1-1280.h)** 
+        * **file [h](_gauss_legendre__1__14_8h#file-gausslegendre-1-14.h)** 
+        * **file [h](_gauss_legendre__1__1536_8h#file-gausslegendre-1-1536.h)** 
+        * **file [h](_gauss_legendre__1__16_8h#file-gausslegendre-1-16.h)** 
+        * **file [h](_gauss_legendre__1__160_8h#file-gausslegendre-1-160.h)** 
+        * **file [h](_gauss_legendre__1__1792_8h#file-gausslegendre-1-1792.h)** 
+        * **file [h](_gauss_legendre__1__192_8h#file-gausslegendre-1-192.h)** 
+        * **file [h](_gauss_legendre__1__2_8h#file-gausslegendre-1-2.h)** 
+        * **file [h](_gauss_legendre__1__20_8h#file-gausslegendre-1-20.h)** 
+        * **file [h](_gauss_legendre__1__2048_8h#file-gausslegendre-1-2048.h)** 
+        * **file [h](_gauss_legendre__1__224_8h#file-gausslegendre-1-224.h)** 
+        * **file [h](_gauss_legendre__1__24_8h#file-gausslegendre-1-24.h)** 
+        * **file [h](_gauss_legendre__1__256_8h#file-gausslegendre-1-256.h)** 
+        * **file [h](_gauss_legendre__1__28_8h#file-gausslegendre-1-28.h)** 
+        * **file [h](_gauss_legendre__1__3_8h#file-gausslegendre-1-3.h)** 
+        * **file [h](_gauss_legendre__1__32_8h#file-gausslegendre-1-32.h)** 
+        * **file [h](_gauss_legendre__1__320_8h#file-gausslegendre-1-320.h)** 
+        * **file [h](_gauss_legendre__1__384_8h#file-gausslegendre-1-384.h)** 
+        * **file [h](_gauss_legendre__1__4_8h#file-gausslegendre-1-4.h)** 
+        * **file [h](_gauss_legendre__1__40_8h#file-gausslegendre-1-40.h)** 
+        * **file [h](_gauss_legendre__1__448_8h#file-gausslegendre-1-448.h)** 
+        * **file [h](_gauss_legendre__1__48_8h#file-gausslegendre-1-48.h)** 
+        * **file [h](_gauss_legendre__1__5_8h#file-gausslegendre-1-5.h)** 
+        * **file [h](_gauss_legendre__1__512_8h#file-gausslegendre-1-512.h)** 
+        * **file [h](_gauss_legendre__1__56_8h#file-gausslegendre-1-56.h)** 
+        * **file [h](_gauss_legendre__1__6_8h#file-gausslegendre-1-6.h)** 
+        * **file [h](_gauss_legendre__1__64_8h#file-gausslegendre-1-64.h)** 
+        * **file [h](_gauss_legendre__1__640_8h#file-gausslegendre-1-640.h)** 
+        * **file [h](_gauss_legendre__1__7_8h#file-gausslegendre-1-7.h)** 
+        * **file [h](_gauss_legendre__1__768_8h#file-gausslegendre-1-768.h)** 
+        * **file [h](_gauss_legendre__1__8_8h#file-gausslegendre-1-8.h)** 
+        * **file [h](_gauss_legendre__1__80_8h#file-gausslegendre-1-80.h)** 
+        * **file [h](_gauss_legendre__1__896_8h#file-gausslegendre-1-896.h)** 
+        * **file [h](_gauss_legendre__1__96_8h#file-gausslegendre-1-96.h)** 
+        * **file [h](_gauss_legendre__2__1_8h#file-gausslegendre-2-1.h)** 
+        * **file [h](_gauss_legendre__2__12_8h#file-gausslegendre-2-12.h)** 
+        * **file [h](_gauss_legendre__2__13_8h#file-gausslegendre-2-13.h)** 
+        * **file [h](_gauss_legendre__2__16_8h#file-gausslegendre-2-16.h)** 
+        * **file [h](_gauss_legendre__2__19_8h#file-gausslegendre-2-19.h)** 
+        * **file [h](_gauss_legendre__2__3_8h#file-gausslegendre-2-3.h)** 
+        * **file [h](_gauss_legendre__2__37_8h#file-gausslegendre-2-37.h)** 
+        * **file [h](_gauss_legendre__2__4_8h#file-gausslegendre-2-4.h)** 
+        * **file [h](_gauss_legendre__3__1_8h#file-gausslegendre-3-1.h)** 
+        * **file [h](_gauss_legendre__3__4_8h#file-gausslegendre-3-4.h)** 
+        * **file [h](_gauss_legendre__3__5_8h#file-gausslegendre-3-5.h)** 
+        * **file [h](_non_uniform_open_8h#file-nonuniformopen.h)** 
+        * **file [h](_quad_pow_8h#file-quadpow.h)** 
+        * **file [h](_quad_pow_dynamic_8h#file-quadpowdynamic.h)** 
+        * **file [h](_quadrature_8h#file-quadrature.h)** 
+        * **file [h](_quadrature_dynamic_8h#file-quadraturedynamic.h)** 
+        * **file [h](_quadrature_recursive_relation_8h#file-quadraturerecursiverelation.h)** 
+        * **file [h](_uniform_open_8h#file-uniformopen.h)** 
+        * **file [h](include_gauss_legendre1_d_8h#file-includegausslegendre1d.h)** 
+        * **file [h](include_gauss_legendre2_d_8h#file-includegausslegendre2d.h)** 
+        * **file [h](include_gauss_legendre3_d_8h#file-includegausslegendre3d.h)** 
+    * **dir [Utilities](dir_cc3f469176eff71c86d2985cf9e9c60c#dir-utilities)** 
+        * **file [h](_c_r_t_p_8h#file-crtp.h)** 
+        * **file [h](_compare_vectors_by_component_8h#file-comparevectorsbycomponent.h)** 
+        * **file [h](_env_variable_8h#file-envvariable.h)** 
+        * **file [h](_equal_iterator_range_8h#file-equaliteratorrange.h)** 
+        * **file [h](_instance_count_8h#file-instancecount.h)** 
+        * **file [h](_numeric_precision_8h#file-numericprecision.h)** 
+        * **file [h](_shared_ptr_factories_8h#file-sharedptrfactories.h)** 
+        * **file [h](_static_i_d_8h#file-staticid.h)** 
+        * **file [h](_terminal_colors_8h#file-terminalcolors.h)** 
+        * **file [h](_type_traits_8h#file-typetraits.h)** 
+        * **file [h](_weak_ptr_factories_8h#file-weakptrfactories.h)** 
+* **file [macosx.dox](macosx_8dox#file-macosx.dox)** 
+* **file [mainPage.dox](main_page_8dox#file-mainpage.dox)** 
+* **dir [manual_beta](dir_e62bd160e04e1c5dd49b96b88f8bdcbd#dir-manual-beta)** 
+    * **file [m](infinite_displacement_8m#file-infinitedisplacement.m)** 
+    * **file [m](int___r_8m#file-int-r.m)** 
+    * **file [m](test_straight_exp_8m#file-teststraightexp.m)** 
+* **file [metis.dox](metis_8dox#file-metis.dox)** 
+* **file [openmpi.dox](openmpi_8dox#file-openmpi.dox)** 
+* **dir [python](dir_7837fde3ab9c1fb2fc5be7b717af8d79#dir-python)** 
+    * **file [py](_d_d_mobility_py_8py#file-ddmobilitypy.py)** 
+    * **file [py](_m_lglide_solver_8py#file-mlglidesolver.py)** 
+    * **file [py](defect_fields_8py#file-defectfields.py)** 
+    * **file [py](modelib_py11_8py#file-modelibpy11.py)** 
+    * **file [py](modlib_utils_8py#file-modlibutils.py)** 
+* **dir [src](dir_68267d1309a1af8e8297ef4c3efbcdba#dir-src)** 
+    * **dir [ClusterDynamics](dir_6360800bf64f90c737216a10ce8c92aa#dir-clusterdynamics)** 
+        * **file [cpp](_cluster_dynamics_8cpp#file-clusterdynamics.cpp)** 
+        * **file [cpp](_cluster_dynamics_f_e_m_8cpp#file-clusterdynamicsfem.cpp)** 
+    * **dir [DDvtk](dir_f9f357d4f58a9e01462ee934f37ec11b#dir-ddvtk)** 
+        * **file [cpp](_v_t_ksegments_8cpp#file-vtksegments.cpp)** 
+    * **dir [DislocationDynamics](dir_95c6ecc9e94adeb9891c344ad23bc5a1#dir-dislocationdynamics)** 
+        * **file [cpp](_cross_slip_models_8cpp#file-crossslipmodels.cpp)** 
+        * **file [cpp](_d_dtime_stepper_8cpp#file-ddtimestepper.cpp)** 
+        * **file [cpp](_defective_crystal_8cpp#file-defectivecrystal.cpp)** 
+        * **file [cpp](_dislocation_climb_solver_factory_8cpp#file-dislocationclimbsolverfactory.cpp)** 
+        * **file [cpp](_dislocation_cross_slip_8cpp#file-dislocationcrossslip.cpp)** 
+        * **file [cpp](_dislocation_glide_solver_factory_8cpp#file-dislocationglidesolverfactory.cpp)** 
+        * **file [cpp](_dislocation_junction_formation_8cpp#file-dislocationjunctionformation.cpp)** 
+        * **file [cpp](_dislocation_loop_8cpp#file-dislocationloop.cpp)** 
+        * **file [cpp](_dislocation_loop_link_8cpp#file-dislocationlooplink.cpp)** 
+        * **file [cpp](_dislocation_loop_node_8cpp#file-dislocationloopnode.cpp)** 
+        * **file [cpp](_dislocation_network_8cpp#file-dislocationnetwork.cpp)** 
+        * **file [cpp](_dislocation_network_remesh_8cpp#file-dislocationnetworkremesh.cpp)** 
+        * **file [cpp](_dislocation_node_8cpp#file-dislocationnode.cpp)** 
+        * **file [cpp](_dislocation_node_contraction_8cpp#file-dislocationnodecontraction.cpp)** 
+        * **file [cpp](_dislocation_nucleation_8cpp#file-dislocationnucleation.cpp)** 
+        * **file [cpp](_dislocation_quadrature_point_8cpp#file-dislocationquadraturepoint.cpp)** 
+        * **file [cpp](_dislocation_segment_8cpp#file-dislocationsegment.cpp)** 
+        * **file [cpp](_dislocation_velocity_solver_base_8cpp#file-dislocationvelocitysolverbase.cpp)** 
+        * **file [cpp](_galerkin_climb_solver_8cpp#file-galerkinclimbsolver.cpp)** 
+        * **file [cpp](_galerkin_glide_solver_8cpp#file-galerkinglidesolver.cpp)** 
+        * **file [cpp](_galerkin_glide_solver__lumped_8cpp#file-galerkinglidesolver-lumped.cpp)** 
+        * **file [cpp](_meshed_dislocation_loop_8cpp#file-mesheddislocationloop.cpp)** 
+        * **file [cpp](_py_glide_solver_8cpp#file-pyglidesolver.cpp)** 
+        * **file [cpp](_simplex_bnd_normal_8cpp#file-simplexbndnormal.cpp)** 
+    * **dir [DislocationDynamicsBase](dir_d0bd6ee8efba05fa640cf581af4cf1ce#dir-dislocationdynamicsbase)** 
+        * **file [cpp](_cluster_dynamics_parameters_8cpp#file-clusterdynamicsparameters.cpp)** 
+        * **file [cpp](_dislocation_dynamics_base_8cpp#file-dislocationdynamicsbase.cpp)** 
+        * **file [cpp](_dislocation_field_base_8cpp#file-dislocationfieldbase.cpp)** 
+        * **file [cpp](_dislocation_loop_patches_8cpp#file-dislocationlooppatches.cpp)** 
+        * **file [cpp](_elastic_deformation_f_e_m_8cpp#file-elasticdeformationfem.cpp)** 
+        * **file [cpp](_eshelby_inclusion_base_8cpp#file-eshelbyinclusionbase.cpp)** 
+        * **file [cpp](_inclusion_microstructure_base_8cpp#file-inclusionmicrostructurebase.cpp)** 
+        * **file [cpp](_microstructure_base_8cpp#file-microstructurebase.cpp)** 
+        * **file [cpp](_microstructure_container_8cpp#file-microstructurecontainer.cpp)** 
+        * **file [cpp](_polyhedron_inclusion_8cpp#file-polyhedroninclusion.cpp)** 
+        * **file [cpp](_polyhedron_inclusion__yang_8cpp#file-polyhedroninclusion-yang.cpp)** 
+        * **file [cpp](_spherical_inclusion_8cpp#file-sphericalinclusion.cpp)** 
+        * **file [cpp](_straight_dislocation_segment_8cpp#file-straightdislocationsegment.cpp)** 
+        * **file [cpp](_stress_straight_8cpp#file-stressstraight.cpp)** 
+        * **file [cpp](_voigt_traits_8cpp#file-voigttraits.cpp)** 
+    * **dir [DislocationDynamicsIO](dir_6197e07f496ad5d6f6d064f9165f9dae#dir-dislocationdynamicsio)** 
+        * **file [cpp](_d_daux_i_o_8cpp#file-ddauxio.cpp)** 
+        * **file [cpp](_d_dbase_i_o_8cpp#file-ddbaseio.cpp)** 
+        * **file [cpp](_d_dconfig_i_o_8cpp#file-ddconfigio.cpp)** 
+        * **file [cpp](_d_dtraits_i_o_8cpp#file-ddtraitsio.cpp)** 
+        * **file [cpp](_defective_crystal_parameters_8cpp#file-defectivecrystalparameters.cpp)** 
+    * **dir [DislocationMobilities](dir_7e159bcbe7e466d5872ff1afcfe36f1a#dir-dislocationmobilities)** 
+        * **file [cpp](_dislocation_mobility_8cpp#file-dislocationmobility.cpp)** 
+        * **file [cpp](_dislocation_mobility_base_8cpp#file-dislocationmobilitybase.cpp)** 
+        * **file [cpp](_dislocation_mobility_edge_screw_8cpp#file-dislocationmobilityedgescrew.cpp)** 
+        * **file [cpp](_dislocation_mobility_interpolated_8cpp#file-dislocationmobilityinterpolated.cpp)** 
+        * **file [cpp](_dislocation_mobility_kink_pair_8cpp#file-dislocationmobilitykinkpair.cpp)** 
+        * **file [cpp](_dislocation_mobility_py_8cpp#file-dislocationmobilitypy.cpp)** 
+        * **file [cpp](_dislocation_mobility_selector_8cpp#file-dislocationmobilityselector.cpp)** 
+        * **file [cpp](_dislocation_mobility_viscous_drag_8cpp#file-dislocationmobilityviscousdrag.cpp)** 
+    * **dir [ElasticDeformation](dir_140ee0e8c1556aa94cdf924eec8db643#dir-elasticdeformation)** 
+        * **file [cpp](_elastic_deformation_8cpp#file-elasticdeformation.cpp)** 
+    * **dir [Geometry](dir_cae27912e177176a90175eee3a6288a5#dir-geometry)** 
+        * **file [cpp](_finite_line_segment_8cpp#file-finitelinesegment.cpp)** 
+        * **file [cpp](_line_8cpp#file-line.cpp)** 
+        * **file [cpp](_line_line_intersection_8cpp#file-linelineintersection.cpp)** 
+        * **file [cpp](_line_segment_intersection_8cpp#file-linesegmentintersection.cpp)** 
+        * **file [cpp](_line_simplex_intersection_8cpp#file-linesimplexintersection.cpp)** 
+        * **file [cpp](_plane_8cpp#file-plane.cpp)** 
+        * **file [cpp](_plane_line_intersection_8cpp#file-planelineintersection.cpp)** 
+        * **file [cpp](_plane_plane_intersection_8cpp#file-planeplaneintersection.cpp)** 
+        * **file [cpp](_plane_segment_intersection_8cpp#file-planesegmentintersection.cpp)** 
+        * **file [cpp](_planes_intersection_8cpp#file-planesintersection.cpp)** 
+        * **file [cpp](_segment_segment_distance_8cpp#file-segmentsegmentdistance.cpp)** 
+    * **dir [GlidePlanes](dir_7df22bfa1d41845351157eae5e9ec28b#dir-glideplanes)** 
+        * **file [cpp](_analytical_solid_solution_noise_8cpp#file-analyticalsolidsolutionnoise.cpp)** 
+        * **file [cpp](_glide_plane_8cpp#file-glideplane.cpp)** 
+        * **file [cpp](_glide_plane_base_8cpp#file-glideplanebase.cpp)** 
+        * **file [cpp](_glide_plane_factory_8cpp#file-glideplanefactory.cpp)** 
+        * **file [cpp](_glide_plane_noise_8cpp#file-glideplanenoise.cpp)** 
+        * **file [cpp](_glide_plane_noise_base_8cpp#file-glideplanenoisebase.cpp)** 
+        * **file [cpp](_m_d_solid_solution_noise_8cpp#file-mdsolidsolutionnoise.cpp)** 
+        * **file [cpp](_m_d_stacking_fault_noise_8cpp#file-mdstackingfaultnoise.cpp)** 
+        * **file [cpp](_noise_traits_8cpp#file-noisetraits.cpp)** 
+        * **file [cpp](_periodic_glide_plane_8cpp#file-periodicglideplane.cpp)** 
+        * **file [cpp](_periodic_glide_plane_factory_8cpp#file-periodicglideplanefactory.cpp)** 
+        * **file [cpp](_periodic_glide_plane___n_e_w_8cpp#file-periodicglideplane-new.cpp)** 
+    * **dir [InclusionMicrostructure](dir_df3ed219a4e0c0bb56c49b9054c3925c#dir-inclusionmicrostructure)** 
+        * **file [cpp](_inclusion_microstructure_8cpp#file-inclusionmicrostructure.cpp)** 
+    * **dir [Lattices](dir_e21595181eff28c1274d843115a885f7#dir-lattices)** 
+        * **file [cpp](_c_s_l_8cpp#file-csl.cpp)** 
+        * **file [cpp](_d_s_c_l_8cpp#file-dscl.cpp)** 
+        * **file [cpp](_lattice_g_c_d_8cpp#file-latticegcd.cpp)** 
+        * **file [cpp](_lattice_line_8cpp#file-latticeline.cpp)** 
+        * **file [cpp](_lattice_transition_matrix_8cpp#file-latticetransitionmatrix.cpp)** 
+        * **file [cpp](_lattices_2_l_l_l_8cpp#file-lattices/lll.cpp)** 
+        * **file [cpp](_lattices_2_lattice_8cpp#file-lattices/lattice.cpp)** 
+        * **file [cpp](_lattices_2_lattice_direction_8cpp#file-lattices/latticedirection.cpp)** 
+        * **file [cpp](_lattices_2_lattice_plane_8cpp#file-lattices/latticeplane.cpp)** 
+        * **file [cpp](_lattices_2_lattice_vector_8cpp#file-lattices/latticevector.cpp)** 
+        * **file [cpp](_lattices_2_periodic_lattice_interpolant_8cpp#file-lattices/periodiclatticeinterpolant.cpp)** 
+        * **file [cpp](_lattices_2_r_l_l_l_8cpp#file-lattices/rlll.cpp)** 
+        * **file [cpp](_lattices_2_rational_lattice_direction_8cpp#file-lattices/rationallatticedirection.cpp)** 
+        * **file [cpp](_lattices_2_rational_matrix_8cpp#file-lattices/rationalmatrix.cpp)** 
+        * **file [cpp](_lattices_2_reciprocal_lattice_direction_8cpp#file-lattices/reciprocallatticedirection.cpp)** 
+        * **file [cpp](_lattices_2_reciprocal_lattice_vector_8cpp#file-lattices/reciprocallatticevector.cpp)** 
+        * **file [cpp](_rational_orthogonal_approximation_8cpp#file-rationalorthogonalapproximation.cpp)** 
+    * **dir [Lattices_NEW](dir_9b093b71519034be2b611e4fa4afb4dc#dir-lattices-new)** 
+        * **file [cpp](_bi_crystal_8cpp#file-bicrystal.cpp)** 
+        * **file [cpp](_lattice_core_8cpp#file-latticecore.cpp)** 
+        * **file [cpp](_lattice_plane_base_8cpp#file-latticeplanebase.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_l_l_l_8cpp#file-lattices-new/lll.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_lattice_8cpp#file-lattices-new/lattice.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_lattice_direction_8cpp#file-lattices-new/latticedirection.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_lattice_plane_8cpp#file-lattices-new/latticeplane.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_lattice_vector_8cpp#file-lattices-new/latticevector.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_periodic_lattice_interpolant_8cpp#file-lattices-new/periodiclatticeinterpolant.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_r_l_l_l_8cpp#file-lattices-new/rlll.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_rational_lattice_direction_8cpp#file-lattices-new/rationallatticedirection.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_rational_matrix_8cpp#file-lattices-new/rationalmatrix.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_reciprocal_lattice_direction_8cpp#file-lattices-new/reciprocallatticedirection.cpp)** 
+        * **file [cpp](_lattices___n_e_w_2_reciprocal_lattice_vector_8cpp#file-lattices-new/reciprocallatticevector.cpp)** 
+    * **dir [Math](dir_3813464283bee2267f39dcf080a84d74#dir-math)** 
+        * **file [cpp](_interpolant_base_8cpp#file-interpolantbase.cpp)** 
+        * **file [cpp](_lagrange_interpolant_8cpp#file-lagrangeinterpolant.cpp)** 
+        * **file [cpp](_linear_interpolant_8cpp#file-linearinterpolant.cpp)** 
+        * **file [cpp](_uniform_periodic_grid_8cpp#file-uniformperiodicgrid.cpp)** 
+    * **dir [Mesh](dir_3e32a96ce5cfcb0c73109361e7fa459f#dir-mesh)** 
+        * **file [cpp](_barycentric_traits_8cpp#file-barycentrictraits.cpp)** 
+        * **file [cpp](_gmsh_reader_8cpp#file-gmshreader.cpp)** 
+        * **file [cpp](_mesh_boundary_segment_8cpp#file-meshboundarysegment.cpp)** 
+        * **file [cpp](_mesh_line_8cpp#file-meshline.cpp)** 
+        * **file [cpp](_mesh_plane_8cpp#file-meshplane.cpp)** 
+        * **file [cpp](_mesh_region_8cpp#file-meshregion.cpp)** 
+        * **file [cpp](_mesh_region_boundary_8cpp#file-meshregionboundary.cpp)** 
+        * **file [cpp](_planar_mesh_face_8cpp#file-planarmeshface.cpp)** 
+        * **file [cpp](_simplex_8cpp#file-simplex.cpp)** 
+        * **file [cpp](_simplicial_mesh_8cpp#file-simplicialmesh.cpp)** 
+        * **file [cpp](_triangular_mesh_8cpp#file-triangularmesh.cpp)** 
+        * **file [cpp](triangle_8cpp#file-triangle.cpp)** 
+    * **dir [MicrostructureGeneration](dir_cb11682627b8b6ab27a396734e43248c#dir-microstructuregeneration)** 
+        * **file [cpp](_circular_crack_generator_8cpp#file-circularcrackgenerator.cpp)** 
+        * **file [cpp](_circular_crack_individual_specification_8cpp#file-circularcrackindividualspecification.cpp)** 
+        * **file [cpp](_crack_mesh_generator_8cpp#file-crackmeshgenerator.cpp)** 
+        * **file [cpp](_crack_mesh_individual_specification_8cpp#file-crackmeshindividualspecification.cpp)** 
+        * **file [cpp](_frank_loops_density_specification_8cpp#file-frankloopsdensityspecification.cpp)** 
+        * **file [cpp](_frank_loops_generator_8cpp#file-frankloopsgenerator.cpp)** 
+        * **file [cpp](_frank_loops_individual_specification_8cpp#file-frankloopsindividualspecification.cpp)** 
+        * **file [cpp](_microstructure_specification_base_8cpp#file-microstructurespecificationbase.cpp)** 
+        * **file [cpp](_periodic_dipole_density_specification_8cpp#file-periodicdipoledensityspecification.cpp)** 
+        * **file [cpp](_periodic_dipole_generator_8cpp#file-periodicdipolegenerator.cpp)** 
+        * **file [cpp](_periodic_dipole_individual_specification_8cpp#file-periodicdipoleindividualspecification.cpp)** 
+        * **file [cpp](_planar_loop_generator_8cpp#file-planarloopgenerator.cpp)** 
+        * **file [cpp](_planar_loop_individual_specification_8cpp#file-planarloopindividualspecification.cpp)** 
+        * **file [cpp](_polyhedron_inclusion_individual_specification_8cpp#file-polyhedroninclusionindividualspecification.cpp)** 
+        * **file [cpp](_polyhedron_inclusions_generator_8cpp#file-polyhedroninclusionsgenerator.cpp)** 
+        * **file [cpp](_prismatic_loop_density_specification_8cpp#file-prismaticloopdensityspecification.cpp)** 
+        * **file [cpp](_prismatic_loop_generator_8cpp#file-prismaticloopgenerator.cpp)** 
+        * **file [cpp](_prismatic_loop_individual_specification_8cpp#file-prismaticloopindividualspecification.cpp)** 
+        * **file [cpp](_shear_loop_density_specification_8cpp#file-shearloopdensityspecification.cpp)** 
+        * **file [cpp](_shear_loop_generator_8cpp#file-shearloopgenerator.cpp)** 
+        * **file [cpp](_shear_loop_individual_specification_8cpp#file-shearloopindividualspecification.cpp)** 
+        * **file [cpp](_spherical_inclusion_density_specification_8cpp#file-sphericalinclusiondensityspecification.cpp)** 
+        * **file [cpp](_spherical_inclusion_individual_specification_8cpp#file-sphericalinclusionindividualspecification.cpp)** 
+        * **file [cpp](_spherical_inclusions_generator_8cpp#file-sphericalinclusionsgenerator.cpp)** 
+        * **file [cpp](_stacking_fault_tetrahedra_density_specification_8cpp#file-stackingfaulttetrahedradensityspecification.cpp)** 
+        * **file [cpp](_stacking_fault_tetrahedra_generator_8cpp#file-stackingfaulttetrahedragenerator.cpp)** 
+        * **file [cpp](_stacking_fault_tetrahedra_individual_specification_8cpp#file-stackingfaulttetrahedraindividualspecification.cpp)** 
+        * **file [cpp](_v_t_k_generator_8cpp#file-vtkgenerator.cpp)** 
+        * **file [cpp](src_2_microstructure_generation_2_microstructure_generator_8cpp#file-src/microstructuregeneration/microstructuregenerator.cpp)** 
+    * **dir [PolycrystallineMaterials](dir_1f4283eb8cdeb18c9a0db461575b9993#dir-polycrystallinematerials)** 
+        * **file [cpp](_b_c_clattice_8cpp#file-bcclattice.cpp)** 
+        * **file [cpp](_cubic_fluorite_crystal_8cpp#file-cubicfluoritecrystal.cpp)** 
+        * **file [cpp](_f_c_clattice_8cpp#file-fcclattice.cpp)** 
+        * **file [cpp](_gamma_surface_8cpp#file-gammasurface.cpp)** 
+        * **file [cpp](_grain_8cpp#file-grain.cpp)** 
+        * **file [cpp](_grain_boundary_8cpp#file-grainboundary.cpp)** 
+        * **file [cpp](_h_e_xlattice_8cpp#file-hexlattice.cpp)** 
+        * **file [cpp](_polycrystal_8cpp#file-polycrystal.cpp)** 
+        * **file [cpp](_polycrystalline_material_base_8cpp#file-polycrystallinematerialbase.cpp)** 
+        * **file [cpp](_second_phase_8cpp#file-secondphase.cpp)** 
+        * **file [cpp](_single_crystal_base_8cpp#file-singlecrystalbase.cpp)** 
+        * **file [cpp](_slip_system_8cpp#file-slipsystem.cpp)** 
+* **dir [testsPy](dir_3c451fb21bc0c6fbb8211b1f02760cd5#dir-testspy)** 
+    * **dir [analyticalSolidSolutionCorrelations](dir_901fa3f81390e5c51d1a8e7fb6b9a138#dir-analyticalsolidsolutioncorrelations)** 
+        * **file [py](analytical_solid_solution_correlations_2main_8py#file-analyticalsolidsolutioncorrelations/main.py)** 
+    * **dir [dislocationMobility](dir_437ced80af9cc49cf25ac3e0b2cdffc9#dir-dislocationmobility)** 
+        * **file [py](dislocation_mobility_2test_8py#file-dislocationmobility/test.py)** 
+    * **dir [gammaSurface](dir_58529d39f8749e31e59f067013787bae#dir-gammasurface)** 
+        * **file [py](gamma_surface_2test_8py#file-gammasurface/test.py)** 
+    * **dir [interpolation1D](dir_bb57d2d5ce8d6b9bae43a1ef88bba0ef#dir-interpolation1d)** 
+        * **file [py](interpolation1_d_2test_8py#file-interpolation1d/test.py)** 
+    * **dir [mdSolidSolutionCorrelations](dir_82de6e81ce325337b3825022248eb31b#dir-mdsolidsolutioncorrelations)** 
+        * **file [py](md_solid_solution_correlations_2main_8py#file-mdsolidsolutioncorrelations/main.py)** 
+    * **dir [mdSolidSolutionNoiseSample](dir_a31c1b793f4e27f04adadb6966decfa5#dir-mdsolidsolutionnoisesample)** 
+        * **file [py](md_solid_solution_noise_sample_2main_8py#file-mdsolidsolutionnoisesample/main.py)** 
+    * **dir [mdStackingFaultCorrelations](dir_5400c3080ec5e7e8ed51e199f579f2d8#dir-mdstackingfaultcorrelations)** 
+        * **file [py](md_stacking_fault_correlations_2main_8py#file-mdstackingfaultcorrelations/main.py)** 
+    * **dir [mdStackingFaultNoiseSample](dir_aeb36d62f65ff6f20d7f1d9ba32e3dd6#dir-mdstackingfaultnoisesample)** 
+        * **file [py](md_stacking_fault_noise_sample_2main_8py#file-mdstackingfaultnoisesample/main.py)** 
+    * **dir [periodicEnergy](dir_475b2621c7f39913894b0d50093e4f91#dir-periodicenergy)** 
+        * **file [py](periodic_energy_2test_8py#file-periodicenergy/test.py)** 
+        * **file [py](tests_py_2periodic_energy_2generate_input_files_8py#file-testspy/periodicenergy/generateinputfiles.py)** 
+    * **dir [periodicFields](dir_4a56c2da7d50435fb40e847b8518fcd4#dir-periodicfields)** 
+        * **file [py](periodic_fields_2test_8py#file-periodicfields/test.py)** 
+    * **dir [stressStraight](dir_d847bf567d749606e84b31060115866f#dir-stressstraight)** 
+        * **file [py](stress_straight_2test_8py#file-stressstraight/test.py)** 
+* **file [tetgen.dox](tetgen_8dox#file-tetgen.dox)** 
+* **dir [tools](dir_4eeb864c4eec08c7d6b9d3b0352cfdde#dir-tools)** 
+    * **dir [DDconverter](dir_1d92911f733ee79f4c64f4269e90f05f#dir-ddconverter)** 
+        * **file [cpp](_d_dconverter_8cpp#file-ddconverter.cpp)** 
+    * **dir [DDomp](dir_95dfc629b1cd4359c7c5b9ae0717a050#dir-ddomp)** 
+        * **file [cpp](_d_domp_8cpp#file-ddomp.cpp)** 
+    * **dir [DDqt](dir_ae424c126970a8be9c3f466be9f8c904#dir-ddqt)** 
+        * **file [cxx](_d_dqt_8cxx#file-ddqt.cxx)** 
+        * **dir [include](dir_e3d1a5d22d12a6f7d4b9343543bd1e45#dir-include)** 
+            * **file [h](_chart_actor_8h#file-chartactor.h)** 
+            * **file [h](_d_d_field_widget_8h#file-ddfieldwidget.h)** 
+            * **file [h](_d_dqt_main_window_8h#file-ddqtmainwindow.h)** 
+            * **file [h](_d_dqt_v_t_kwidget_8h#file-ddqtvtkwidget.h)** 
+            * **file [h](_defective_crystal_actor_8h#file-defectivecrystalactor.h)** 
+            * **file [h](_glide_plane_actor_8h#file-glideplaneactor.h)** 
+            * **file [h](_inclusion_actor_8h#file-inclusionactor.h)** 
+            * **file [h](_network_link_actor_8h#file-networklinkactor.h)** 
+            * **file [h](_network_loop_actor_8h#file-networkloopactor.h)** 
+            * **file [h](_network_node_actor_8h#file-networknodeactor.h)** 
+            * **file [h](_quadrature_actor_8h#file-quadratureactor.h)** 
+            * **file [h](_simplicial_mesh_actor_8h#file-simplicialmeshactor.h)** 
+            * **file [h](_slip_system_tab_8h#file-slipsystemtab.h)** 
+            * **file [h](_vector2_color_8h#file-vector2color.h)** 
+        * **dir [src](dir_f1875862bf7f9136932776be324bb0ea#dir-src)** 
+            * **file [cpp](_chart_actor_8cpp#file-chartactor.cpp)** 
+            * **file [cpp](_d_d_field_widget_8cpp#file-ddfieldwidget.cpp)** 
+            * **file [cpp](_d_dqt_main_window_8cpp#file-ddqtmainwindow.cpp)** 
+            * **file [cpp](_d_dqt_v_t_kwidget_8cpp#file-ddqtvtkwidget.cpp)** 
+            * **file [cpp](_defective_crystal_actor_8cpp#file-defectivecrystalactor.cpp)** 
+            * **file [cpp](_glide_plane_actor_8cpp#file-glideplaneactor.cpp)** 
+            * **file [cpp](_inclusion_actor_8cpp#file-inclusionactor.cpp)** 
+            * **file [cpp](_network_link_actor_8cpp#file-networklinkactor.cpp)** 
+            * **file [cpp](_network_loop_actor_8cpp#file-networkloopactor.cpp)** 
+            * **file [cpp](_network_node_actor_8cpp#file-networknodeactor.cpp)** 
+            * **file [cpp](_quadrature_actor_8cpp#file-quadratureactor.cpp)** 
+            * **file [cpp](_simplicial_mesh_actor_8cpp#file-simplicialmeshactor.cpp)** 
+            * **file [cpp](_slip_system_tab_8cpp#file-slipsystemtab.cpp)** 
+    * **dir [DDsegments](dir_d72b4a9de6a278f59b96bc0b4b88286c#dir-ddsegments)** 
+        * **file [cpp](_d_dsegments_8cpp#file-ddsegments.cpp)** 
+    * **dir [MicrostructureGenerator](dir_d6b99a7bc8997095578b71d178cf98b5#dir-microstructuregenerator)** 
+        * **file [cpp](tools_2_microstructure_generator_2_microstructure_generator_8cpp#file-tools/microstructuregenerator/microstructuregenerator.cpp)** 
+    * **dir [QuadratureGeneration](dir_71338ddea12528d671563eb21244faf0#dir-quadraturegeneration)** 
+        * **file [cpp](generate_gauss_legendre_8cpp#file-generategausslegendre.cpp)** 
+    * **dir [pyMoDELib](dir_4532fc95d684a48a831eb633fbc3fd86#dir-pymodelib)** 
+        * **file [cxx](py_mo_d_e_lib_8cxx#file-pymodelib.cxx)** 
+* **dir [tutorials](dir_0d353d24d0afa59909efab6593124f6d#dir-tutorials)** 
+    * **dir [annealing](dir_e06a26c203ac0fc2e984752eede203a9#dir-annealing)** 
+        * **file [py](plot_loops_8py#file-plotloops.py)** 
+        * **file [py](tutorials_2annealing_2generate_input_files_8py#file-tutorials/annealing/generateinputfiles.py)** 
+    * **dir [dipoleNoise](dir_3b30ba4fbf0efe19f2d8c3ee73b15570#dir-dipolenoise)** 
+        * **file [py](tutorials_2dipole_noise_2generate_input_files_8py#file-tutorials/dipolenoise/generateinputfiles.py)** 
+    * **dir [dipoles](dir_a36b971ff5e6fa4e86833a139eaba797#dir-dipoles)** 
+        * **file [py](tutorials_2dipoles_2generate_input_files_8py#file-tutorials/dipoles/generateinputfiles.py)** 
+    * **dir [uniformLoadController](dir_f56e62439c3518467a783f960dffb0c8#dir-uniformloadcontroller)** 
+        * **file [py](tutorials_2uniform_load_controller_2generate_input_files_8py#file-tutorials/uniformloadcontroller/generateinputfiles.py)** 
+
+
+
+-------------------------------
+
+Updated on 2026-07-21 at 18:47:53 +0000
