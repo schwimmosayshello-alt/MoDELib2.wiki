@@ -117,4 +117,4 @@ bool CircularCrackGenerator::generateSingle(MicrostructureGenerator& mg,const do
 
 -------------------------------
 
-Updated on 2026-07-19 at 19:11:59 +0000
+Updated on 2026-07-21 at 18:38:12 +0000

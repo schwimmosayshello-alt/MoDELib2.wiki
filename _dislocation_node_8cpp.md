@@ -597,4 +597,4 @@ typename DislocationNode<dim>::VectorDim DislocationNode<dim>::climbDirection() 
 
 -------------------------------
 
-Updated on 2026-07-19 at 19:11:58 +0000
+Updated on 2026-07-21 at 18:38:11 +0000
