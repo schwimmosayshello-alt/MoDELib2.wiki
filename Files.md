@@ -11,15 +11,22 @@
 * **file [DD_vertex.dox](_d_d__vertex_8dox#file-dd-vertex.dox)** 
 * **file [DD_visualization.dox](_d_d__visualization_8dox#file-dd-visualization.dox)** 
 * **file [FEM_intro.dox](_f_e_m__intro_8dox#file-fem-intro.dox)** 
+* **file [Home.dox](_home_8dox#file-home.dox)** 
+* **file [Installation.dox](_installation_8dox#file-installation.dox)** 
 * **file [Mesh_intro.dox](_mesh__intro_8dox#file-mesh-intro.dox)** 
 * **file [PIL.dox](_p_i_l_8dox#file-pil.dox)** 
 * **file [Quadrature_intro.dox](_quadrature__intro_8dox#file-quadrature-intro.dox)** 
+* **file [Tools.dox](_tools_8dox#file-tools.dox)** 
+* **file [analyticalSolidSolutionCorrelations.dox](analytical_solid_solution_correlations_8dox#file-analyticalsolidsolutioncorrelations.dox)** 
+* **file [dislocationMobility.dox](dislocation_mobility_8dox#file-dislocationmobility.dox)** 
 * **dir [dir_e9a19c5726ee244f0e94a5a6566e63c3](dir_e9a19c5726ee244f0e94a5a6566e63c3#dir-dox)** 
     * **dir [DD](dir_aff3464de579804a29578d6208532997#dir-dd)** 
     * **dir [FEM](dir_9979b4129249ce11fc2c99b83354e4cd#dir-fem)** 
+    * **dir [Installation](dir_752c2856a7b57cde83852f513a4b2406#dir-installation)** 
     * **dir [Mesh](dir_ec87cf412d8ccea1eeb3627eb4fa01c6#dir-mesh)** 
     * **dir [PIL](dir_f9a0c3f01fe9851b37159c14231554d6#dir-pil)** 
     * **dir [Quadrature](dir_b634d0fe501cae15bdcb744b638085a9#dir-quadrature)** 
+    * **dir [Tools](dir_853e9cc866ada37d4aaa8e7e66319459#dir-tools)** 
     * **dir [dir_9f4cddc909819601728af6cdccdeb177](dir_9f4cddc909819601728af6cdccdeb177#dir-external)** 
 * **dir [doxybook2](dir_2e48ef47d4032b722dcfcc75c6aa310a#dir-doxybook2)** 
     * **dir [dir_47d54e52c37f6418ca30f5c08b75d05e](dir_47d54e52c37f6418ca30f5c08b75d05e#dir-include)** 
@@ -76,6 +83,8 @@
         * **file [structcmd_8h](structcmd_8h#file-structcmd.h)** <br>[A](Classes/class_a.md) Documented file. 
         * **file [tag_8cpp](tag_8cpp#file-tag.cpp)** 
         * **file [templ_8cpp](templ_8cpp#file-templ.cpp)** 
+* **file [gammaSurface.dox](gamma_surface_8dox#file-gammasurface.dox)** 
+* **file [generateInputFiles.dox](generate_input_files_8dox#file-generateinputfiles.dox)** 
 * **file [hoffman2.dox](hoffman2_8dox#file-hoffman2.dox)** 
 * **dir [dir_d44c64559bbebec7f509842c48db8b23](dir_d44c64559bbebec7f509842c48db8b23#dir-include)** 
     * **dir [ClusterDynamics](dir_f9e6aa92fd828bd2581511d30f52999c#dir-clusterdynamics)** 
@@ -503,8 +512,13 @@
     * **file [infinite_displacement_8m](infinite_displacement_8m#file-infinitedisplacement.m)** 
     * **file [int___r_8m](int___r_8m#file-int-r.m)** 
     * **file [test_straight_exp_8m](test_straight_exp_8m#file-teststraightexp.m)** 
+* **file [mdSolidSolutionsCorrelations.dox](md_solid_solutions_correlations_8dox#file-mdsolidsolutionscorrelations.dox)** 
+* **file [mdSolidSolutionsNoiseSample.dox](md_solid_solutions_noise_sample_8dox#file-mdsolidsolutionsnoisesample.dox)** 
+* **file [mdStackingFaultCorrelations.dox](md_stacking_fault_correlations_8dox#file-mdstackingfaultcorrelations.dox)** 
+* **file [mdStackingFaultNoiseSample.dox](md_stacking_fault_noise_sample_8dox#file-mdstackingfaultnoisesample.dox)** 
 * **file [metis.dox](metis_8dox#file-metis.dox)** 
 * **file [openmpi.dox](openmpi_8dox#file-openmpi.dox)** 
+* **file [periodicFields.dox](periodic_fields_8dox#file-periodicfields.dox)** 
 * **dir [dir_7837fde3ab9c1fb2fc5be7b717af8d79](dir_7837fde3ab9c1fb2fc5be7b717af8d79#dir-python)** 
     * **file [_d_d_mobility_py_8py](_d_d_mobility_py_8py#file-ddmobilitypy.py)** 
     * **file [_m_lglide_solver_8py](_m_lglide_solver_8py#file-mlglidesolver.py)** 
@@ -780,4 +794,4 @@
 
 -------------------------------
 
-Updated on 2026-07-21 at 19:11:22 +0000
+Updated on 2026-07-23 at 17:34:08 +0000

@@ -1,0 +1,21 @@
+---
+title: AnalyticalSolidSolutionCorrelations
+
+---
+
+# AnalyticalSolidSolutionCorrelations
+
+
+
+This test uses an analytical method **(?)** to input a material like that generated for other tests **(am I allowed to say that?)** and creates a noise model for two distinct planes of the material and then plots them for easier visualization.
+
+To that end, scrolling down to the "main" section of the file, (in addition to the material files themselves) one can edit the resolution of the grid that will be generated. **(And more)**
+
+(Not sure I fully understand &ndash; is this for better understanding when doing actual dislocation n' stuff?)**
+
+
+# Section One
+
+-------------------------------
+
+Updated on 2026-07-23 at 17:34:08 +0000
