@@ -19,4 +19,4 @@ The dipoleGenerator reads input parameters from the file “microstructureInput.
 
 -------------------------------
 
-Updated on 2026-07-27 at 18:32:32 +0000
+Updated on 2026-07-27 at 18:35:20 +0000
