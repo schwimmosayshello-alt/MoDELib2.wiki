@@ -1,0 +1,68 @@
+---
+title: MicrostructureGeneration/FrankLoopsDensitySpecification.h
+
+---
+
+# MicrostructureGeneration/FrankLoopsDensitySpecification.h
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[model](Namespaces/namespacemodel.md)**  |
+
+## Classes
+
+|                | Name           |
+| -------------- | -------------- |
+| struct | **[model::FrankLoopsDensitySpecification](Classes/structmodel_1_1_frank_loops_density_specification.md)**  |
+
+
+
+
+## Source code
+
+```cpp
+/* This file is part of MoDELib, the Mechanics Of Defects Evolution Library.
+ *
+ *
+ * MoDELib is distributed without any warranty under the
+ * GNU General Public License (GPL) v2 <http://www.gnu.org/licenses/>.
+ */
+
+#ifndef model_FrankLoopsDensitySpecification_H_
+#define model_FrankLoopsDensitySpecification_H_
+
+
+#include <string>
+#include <vector>
+#include <Eigen/Dense>
+
+#include <MicrostructureSpecificationBase.h>
+
+namespace model
+{
+    struct FrankLoopsDensitySpecification : public MicrostructureSpecificationBase
+    {
+        double targetDensity;
+        int numberOfSides;
+        double radiusDistributionMean;
+        double radiusDistributionStd;
+        bool areVacancyLoops;
+        std::vector<int> allowedGrainIDs;
+        std::vector<int> allowedPlaneIDs;
+
+        
+        FrankLoopsDensitySpecification();
+        FrankLoopsDensitySpecification(const std::string& fileName);
+    };
+}
+#endif
+```
+
+
+-------------------------------
+
+Updated on 2026-07-27 at 18:56:12 +0000

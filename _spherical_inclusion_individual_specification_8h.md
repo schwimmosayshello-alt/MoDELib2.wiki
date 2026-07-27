@@ -1,0 +1,71 @@
+---
+title: MicrostructureGeneration/SphericalInclusionIndividualSpecification.h
+
+---
+
+# MicrostructureGeneration/SphericalInclusionIndividualSpecification.h
+
+
+
+## Namespaces
+
+| Name           |
+| -------------- |
+| **[model](Namespaces/namespacemodel.md)**  |
+
+## Classes
+
+|                | Name           |
+| -------------- | -------------- |
+| struct | **[model::SphericalInclusionIndividualSpecification](Classes/structmodel_1_1_spherical_inclusion_individual_specification.md)**  |
+
+
+
+
+## Source code
+
+```cpp
+/* This file is part of MoDELib, the Mechanics Of Defects Evolution Library.
+ *
+ *
+ * MoDELib is distributed without any warranty under the
+ * GNU General Public License (GPL) v2 <http://www.gnu.org/licenses/>.
+ */
+
+#ifndef model_SphericalInclusionIndividualSpecification_H_
+#define model_SphericalInclusionIndividualSpecification_H_
+
+
+#include <string>
+#include <vector>
+#include <Eigen/Dense>
+
+#include <MicrostructureSpecificationBase.h>
+
+namespace model
+{
+    struct SphericalInclusionIndividualSpecification : public MicrostructureSpecificationBase
+    {
+        
+//        static constexpr int dim=3;
+
+        std::vector<double> radii_SI;
+        Eigen::Matrix<double,Eigen::Dynamic,3> centers;
+        Eigen::Matrix<double,Eigen::Dynamic,3*3> eigenDistortions;
+        std::vector<double> velocityReductionFactors;
+        std::vector<int> phaseIDs;
+        bool allowOverlap;
+        bool allowOutside;
+
+
+        SphericalInclusionIndividualSpecification();
+        SphericalInclusionIndividualSpecification(const std::string& fileName);
+    };
+}
+#endif
+```
+
+
+-------------------------------
+
+Updated on 2026-07-27 at 18:56:12 +0000
