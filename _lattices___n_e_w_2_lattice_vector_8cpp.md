@@ -185,4 +185,4 @@ ReciprocalLatticeDirection<3> LatticeVector<3>::cross(const LatticeVector<3> &ot
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:12:10 +0000
+Updated on 2026-07-28 at 15:18:37 +0000
