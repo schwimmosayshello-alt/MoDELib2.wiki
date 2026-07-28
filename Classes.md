@@ -16,8 +16,8 @@
 * **struct [Car](struct_car)** 
 * **struct [CoordStruct](struct_coord_struct)** 
 * **class [D](class_d)** 
-* **namespace [DDMobilityPy](Namespaces/namespace_d_d_mobility_py)** 
-* **namespace [Doxybook2](Namespaces/namespace_doxybook2)** 
+* **namespace [DDMobilityPy](namespace_d_d_mobility_py)** 
+* **namespace [Doxybook2](namespace_doxybook2)** 
     * **struct [Config](struct_doxybook2_1_1_config)** 
     * **struct [DefaultTemplate](struct_doxybook2_1_1_default_template)** 
     * **class [Doxygen](class_doxybook2_1_1_doxygen)** 
@@ -31,23 +31,23 @@
         * **struct [Location](struct_doxybook2_1_1_node_1_1_location)** 
         * **struct [Param](struct_doxybook2_1_1_node_1_1_param)** 
         * **struct [ParameterListItem](struct_doxybook2_1_1_node_1_1_parameter_list_item)** 
-    * **namespace [Path](Namespaces/namespace_doxybook2_1_1_path)** 
-        * **namespace [Detail](Namespaces/namespace_doxybook2_1_1_path_1_1_detail)** 
+    * **namespace [Path](namespace_doxybook2_1_1_path)** 
+        * **namespace [Detail](namespace_doxybook2_1_1_path_1_1_detail)** 
     * **class [Renderer](class_doxybook2_1_1_renderer)** 
     * **class [TextMarkdownPrinter](class_doxybook2_1_1_text_markdown_printer)** 
         * **struct [ListData](struct_doxybook2_1_1_text_markdown_printer_1_1_list_data)** 
         * **struct [PrintData](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data)** 
     * **class [TextPlainPrinter](class_doxybook2_1_1_text_plain_printer)** 
     * **class [TextPrinter](class_doxybook2_1_1_text_printer)** 
-    * **namespace [Utils](Namespaces/namespace_doxybook2_1_1_utils)** 
-        * **namespace [Detail](Namespaces/namespace_doxybook2_1_1_utils_1_1_detail)** 
+    * **namespace [Utils](namespace_doxybook2_1_1_utils)** 
+        * **namespace [Detail](namespace_doxybook2_1_1_utils_1_1_detail)** 
     * **class [Xml](class_doxybook2_1_1_xml)** 
         * **class [Element](class_doxybook2_1_1_xml_1_1_element)** 
         * **class [Node](class_doxybook2_1_1_xml_1_1_node)** 
     * **class [XmlTextParser](class_doxybook2_1_1_xml_text_parser)** 
         * **struct [Node](struct_doxybook2_1_1_xml_text_parser_1_1_node)** 
 * **class [E](class_e)** 
-* **namespace [Eigen](Namespaces/namespace_eigen)** 
+* **namespace [Eigen](namespace_eigen)** 
     * **struct [NumTraits< model::Rational >](struct_eigen_1_1_num_traits_3_01model_1_1_rational_01_4)** 
     * **struct [NumTraits< model::Rational< IntScalarType > >](struct_eigen_1_1_num_traits_3_01model_1_1_rational_3_01_int_scalar_type_01_4_01_4)** 
 * **class [Enum_Test](class_enum___test)** 
@@ -57,10 +57,10 @@
 * **class [Javadoc_Test](class_javadoc___test)** 
 * **class [LoopLink](class_loop_link)** 
 * **class [LoopNode](class_loop_node)** 
-* **namespace [MLglideSolver](Namespaces/namespace_m_lglide_solver)** 
+* **namespace [MLglideSolver](namespace_m_lglide_solver)** 
     * **class [GCN](class_m_lglide_solver_1_1_g_c_n)** 
 * **class [Memgrp_Test](class_memgrp___test)** 
-* **namespace [N1](Namespaces/namespace_n1)** 
+* **namespace [N1](namespace_n1)** 
 * **class [NetworkLink](class_network_link)** 
 * **struct [Object](struct_object)** 
 * **class [Overload_Test](class_overload___test)** <br>[A]() short description. 
@@ -73,24 +73,24 @@
 * **class [Test< T * >](class_test_3_01_t_01_5_01_4)** 
 * **class [Test< void *, 200 >](class_test_3_01void_01_5_00_01200_01_4)** 
 * **struct [Truck](struct_truck)** 
-* **namespace [TypeTraits](Namespaces/namespace_type_traits)** 
+* **namespace [TypeTraits](namespace_type_traits)** 
 * **struct [Vehicle](struct_vehicle)** 
 * **struct [badsubseg](structbadsubseg)** 
 * **struct [badtriang](structbadtriang)** 
 * **struct [behavior](structbehavior)** 
-* **namespace [defectFields](Namespaces/namespacedefect_fields)** 
-* **namespace [docstring](Namespaces/namespacedocstring)** 
+* **namespace [defectFields](namespacedefect_fields)** 
+* **namespace [docstring](namespacedocstring)** 
     * **class [PyClass](classdocstring_1_1_py_class)** 
 * **struct [event](structevent)** 
 * **struct [flipstacker](structflipstacker)** 
-* **namespace [generateInputFiles](Namespaces/namespacegenerate_input_files)** 
-* **namespace [ifdef _MODEL_MPI_ public Eigen](Namespaces/namespaceifdef_01___m_o_d_e_l___m_p_i___01public_01_eigen)** 
-    * **namespace [Mapelse public Eigen](Namespaces/namespaceifdef_01___m_o_d_e_l___m_p_i___01public_01_eigen_1_1_mapelse_01public_01_eigen)** 
-* **namespace [inja](Namespaces/namespaceinja)** 
-* **namespace [main](Namespaces/namespacemain)** 
+* **namespace [generateInputFiles](namespacegenerate_input_files)** 
+* **namespace [ifdef _MODEL_MPI_ public Eigen](namespaceifdef_01___m_o_d_e_l___m_p_i___01public_01_eigen)** 
+    * **namespace [Mapelse public Eigen](namespaceifdef_01___m_o_d_e_l___m_p_i___01public_01_eigen_1_1_mapelse_01public_01_eigen)** 
+* **namespace [inja](namespaceinja)** 
+* **namespace [main](namespacemain)** 
 * **struct [memorypool](structmemorypool)** 
 * **struct [mesh](structmesh)** 
-* **namespace [model](Namespaces/namespacemodel)** 
+* **namespace [model](namespacemodel)** 
     * **struct [AnalyticalSolidSolutionNoise](structmodel_1_1_analytical_solid_solution_noise)** 
     * **class [AtPoint](classmodel_1_1_at_point)** 
     * **class [AtXmax](classmodel_1_1_at_xmax)** 
@@ -610,28 +610,28 @@
     * **class [WeakProblem](classmodel_1_1_weak_problem)** 
     * **struct [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)** 
     * **class [reverse_range](classmodel_1_1reverse__range)** 
-* **namespace [modelibPy11](Namespaces/namespacemodelib_py11)** 
-* **namespace [modlibUtils](Namespaces/namespacemodlib_utils)** 
+* **namespace [modelibPy11](namespacemodelib_py11)** 
+* **namespace [modlibUtils](namespacemodlib_utils)** 
     * **class [AUX](classmodlib_utils_1_1_a_u_x)** 
     * **class [EVL](classmodlib_utils_1_1_e_v_l)** 
     * **class [PolyCrystalFile](classmodlib_utils_1_1_poly_crystal_file)** 
 * **class [mux_using_with](classmux__using__with)** <br>Mux entity brief description Detailed description of this mux design element. 
     * **class [behavior](classmux__using__with_1_1behavior)** <br>Architecture definition of the MUX. 
-* **namespace [nn](Namespaces/namespacenn)** 
+* **namespace [nn](namespacenn)** 
 * **struct [osub](structosub)** 
 * **struct [otri](structotri)** 
-* **namespace [plotLoops](Namespaces/namespaceplot_loops)** 
-* **namespace [pyexample](Namespaces/namespacepyexample)** <br>Documentation for this module. 
+* **namespace [plotLoops](namespaceplot_loops)** 
+* **namespace [pyexample](namespacepyexample)** <br>Documentation for this module. 
     * **class [PyClass](classpyexample_1_1_py_class)** <br>Documentation for a class. 
 * **struct [splaynode](structsplaynode)** 
-* **namespace [std](Namespaces/namespacestd)** <br>STL namespace. 
-* **namespace [strip_example](Namespaces/namespacestrip__example)** 
-* **namespace [test](Namespaces/namespacetest)** 
-* **namespace [tinyxml2](Namespaces/namespacetinyxml2)** 
+* **namespace [std](namespacestd)** <br>STL namespace. 
+* **namespace [strip_example](namespacestrip__example)** 
+* **namespace [test](namespacetest)** 
+* **namespace [tinyxml2](namespacetinyxml2)** 
 * **struct [triangulateio](structtriangulateio)** 
 
 
 
 -------------------------------
 
-Updated on 2026-07-28 at 14:36:38 +0000
+Updated on 2026-07-28 at 14:46:05 +0000
