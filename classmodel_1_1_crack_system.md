@@ -16,11 +16,11 @@ title: model::CrackSystem
 
 |                | Name           |
 | -------------- | -------------- |
-| VectorDim | **[displacement](Classes/classmodel_1_1_crack_system.md#function-displacement)**(const VectorDim & ) const |
-| template <typename ElementType \> <br>void | **[displacement](Classes/classmodel_1_1_crack_system.md#function-displacement)**([std::vector](Files/infinite_displacement_8m.md#function-vector)< [FEMnodeEvaluation](Classes/structmodel_1_1_f_e_mnode_evaluation.md)< ElementType, dim, 1 >> & ) const |
-| MatrixDim | **[stress](Classes/classmodel_1_1_crack_system.md#function-stress)**(const VectorDim & ) const |
-| MatrixDim | **[plasticDistortion](Classes/classmodel_1_1_crack_system.md#function-plasticdistortion)**() const |
-| MatrixDim | **[plasticDistortionRate](Classes/classmodel_1_1_crack_system.md#function-plasticdistortionrate)**() const |
+| VectorDim | **[displacement](classmodel_1_1_crack_system#function-displacement)**(const VectorDim & ) const |
+| template <typename ElementType \> <br>void | **[displacement](classmodel_1_1_crack_system#function-displacement)**([std::vector](infinite_displacement_8m#function-vector)< [FEMnodeEvaluation](structmodel_1_1_f_e_mnode_evaluation)< ElementType, dim, 1 >> & ) const |
+| MatrixDim | **[stress](classmodel_1_1_crack_system#function-stress)**(const VectorDim & ) const |
+| MatrixDim | **[plasticDistortion](classmodel_1_1_crack_system#function-plasticdistortion)**() const |
+| MatrixDim | **[plasticDistortionRate](classmodel_1_1_crack_system#function-plasticdistortionrate)**() const |
 
 ## Detailed Description
 
@@ -42,7 +42,7 @@ inline VectorDim displacement(
 
 Pposition vector 
 
-The displacement field in the [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md) at P
+The displacement field in the [DefectiveCrystal](classmodel_1_1_defective_crystal) at P
 
 
 ### function displacement
@@ -66,7 +66,7 @@ inline MatrixDim stress(
 
 Pposition vector 
 
-The stress field in the [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md) at P Note:
+The stress field in the [DefectiveCrystal](classmodel_1_1_defective_crystal) at P Note:
 
 
 ### function plasticDistortion
@@ -78,7 +78,7 @@ inline MatrixDim plasticDistortion() const
 
 Pposition vector 
 
-The stress field in the [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md) at P Note:
+The stress field in the [DefectiveCrystal](classmodel_1_1_defective_crystal) at P Note:
 
 
 ### function plasticDistortionRate
@@ -90,9 +90,9 @@ inline MatrixDim plasticDistortionRate() const
 
 Pposition vector 
 
-The stress field in the [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md) at P Note:
+The stress field in the [DefectiveCrystal](classmodel_1_1_defective_crystal) at P Note:
 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

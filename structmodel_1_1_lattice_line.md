@@ -16,26 +16,26 @@ title: model::LatticeLine
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< 3 > | **[LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype)**  |
-| typedef [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< 3 > | **[LatticeDirectionType](Classes/structmodel_1_1_lattice_line.md#typedef-latticedirectiontype)**  |
-| typedef [LatticeVectorType::VectorDimD](Classes/classmodel_1_1_lattice_vector_3_013_01_4.md#typedef-vectordimd) | **[VectorDimD](Classes/structmodel_1_1_lattice_line.md#typedef-vectordimd)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< 3 > | **[LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype)**  |
+| typedef [LatticeDirection](structmodel_1_1_lattice_direction)< 3 > | **[LatticeDirectionType](structmodel_1_1_lattice_line#typedef-latticedirectiontype)**  |
+| typedef [LatticeVectorType::VectorDimD](classmodel_1_1_lattice_vector_3_013_01_4#typedef-vectordimd) | **[VectorDimD](structmodel_1_1_lattice_line#typedef-vectordimd)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LatticeLine](Classes/structmodel_1_1_lattice_line.md#function-latticeline)**(const [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) & P_in, const [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) & d_in) |
-| [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) | **[snapToLattice](Classes/structmodel_1_1_lattice_line.md#function-snaptolattice)**(const [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) & P0) const |
-| [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) | **[snapToLattice](Classes/structmodel_1_1_lattice_line.md#function-snaptolattice)**(const [VectorDimD](Classes/structmodel_1_1_lattice_line.md#typedef-vectordimd) & P0) const |
-| [VectorDimD](Classes/structmodel_1_1_lattice_line.md#typedef-vectordimd) | **[snapToLine](Classes/structmodel_1_1_lattice_line.md#function-snaptoline)**(const [VectorDimD](Classes/structmodel_1_1_lattice_line.md#typedef-vectordimd) & P0) const |
-| bool | **[contains](Classes/structmodel_1_1_lattice_line.md#function-contains)**(const [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) & P0) const |
+| | **[LatticeLine](structmodel_1_1_lattice_line#function-latticeline)**(const [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) & P_in, const [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) & d_in) |
+| [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) | **[snapToLattice](structmodel_1_1_lattice_line#function-snaptolattice)**(const [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) & P0) const |
+| [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) | **[snapToLattice](structmodel_1_1_lattice_line#function-snaptolattice)**(const [VectorDimD](structmodel_1_1_lattice_line#typedef-vectordimd) & P0) const |
+| [VectorDimD](structmodel_1_1_lattice_line#typedef-vectordimd) | **[snapToLine](structmodel_1_1_lattice_line#function-snaptoline)**(const [VectorDimD](structmodel_1_1_lattice_line#typedef-vectordimd) & P0) const |
+| bool | **[contains](structmodel_1_1_lattice_line#function-contains)**(const [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) & P0) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [LatticeVectorType](Classes/structmodel_1_1_lattice_line.md#typedef-latticevectortype) | **[P](Classes/structmodel_1_1_lattice_line.md#variable-p)**  |
-| const [LatticeDirectionType](Classes/structmodel_1_1_lattice_line.md#typedef-latticedirectiontype) | **[d](Classes/structmodel_1_1_lattice_line.md#variable-d)**  |
+| const [LatticeVectorType](structmodel_1_1_lattice_line#typedef-latticevectortype) | **[P](structmodel_1_1_lattice_line#variable-p)**  |
+| const [LatticeDirectionType](structmodel_1_1_lattice_line#typedef-latticedirectiontype) | **[d](structmodel_1_1_lattice_line#variable-d)**  |
 
 ## Public Types Documentation
 
@@ -126,4 +126,4 @@ const LatticeDirectionType d;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

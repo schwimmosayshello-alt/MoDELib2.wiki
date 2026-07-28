@@ -16,7 +16,7 @@ title: model::SimplexVolume< dim, 0 >
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[volume](Classes/structmodel_1_1_simplex_volume_3_01dim_00_010_01_4.md#function-volume)**(const Eigen::Matrix< double, dim, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, 0 >::nVertices > & ) |
+| double | **[volume](structmodel_1_1_simplex_volume_3_01dim_00_010_01_4#function-volume)**(const Eigen::Matrix< double, dim, [SimplexTraits](structmodel_1_1_simplex_traits)< dim, 0 >::nVertices > & ) |
 
 ## Detailed Description
 
@@ -38,4 +38,4 @@ static inline double volume(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

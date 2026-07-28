@@ -18,19 +18,19 @@ Inherits from std::map< size_t, RegionType *const >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef RegionType::SimplexType | **[SimplexType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-simplextype)**  |
-| typedef std::map< size_t, RegionType *const  > | **[RegionMapType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-regionmaptype)**  |
-| typedef std::shared_ptr< RegionType > | **[SharedPtrType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-sharedptrtype)**  |
+| typedef RegionType::SimplexType | **[SimplexType](structmodel_1_1_mesh_region_observer#typedef-simplextype)**  |
+| typedef std::map< size_t, RegionType *const  > | **[RegionMapType](structmodel_1_1_mesh_region_observer#typedef-regionmaptype)**  |
+| typedef std::shared_ptr< RegionType > | **[SharedPtrType](structmodel_1_1_mesh_region_observer#typedef-sharedptrtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [RegionMapType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-regionmaptype) & | **[regions](Classes/structmodel_1_1_mesh_region_observer.md#function-regions)**() const |
-| [RegionMapType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-regionmaptype) & | **[regions](Classes/structmodel_1_1_mesh_region_observer.md#function-regions)**() |
-| RegionType * | **[region](Classes/structmodel_1_1_mesh_region_observer.md#function-region)**(const size_t & k) |
-| const RegionType * | **[region](Classes/structmodel_1_1_mesh_region_observer.md#function-region)**(const size_t & k) const |
-| [SharedPtrType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-sharedptrtype) | **[getSharedRegion](Classes/structmodel_1_1_mesh_region_observer.md#function-getsharedregion)**(const size_t & k) |
+| const [RegionMapType](structmodel_1_1_mesh_region_observer#typedef-regionmaptype) & | **[regions](structmodel_1_1_mesh_region_observer#function-regions)**() const |
+| [RegionMapType](structmodel_1_1_mesh_region_observer#typedef-regionmaptype) & | **[regions](structmodel_1_1_mesh_region_observer#function-regions)**() |
+| RegionType * | **[region](structmodel_1_1_mesh_region_observer#function-region)**(const size_t & k) |
+| const RegionType * | **[region](structmodel_1_1_mesh_region_observer#function-region)**(const size_t & k) const |
+| [SharedPtrType](structmodel_1_1_mesh_region_observer#typedef-sharedptrtype) | **[getSharedRegion](structmodel_1_1_mesh_region_observer#function-getsharedregion)**(const size_t & k) |
 
 ## Detailed Description
 
@@ -107,4 +107,4 @@ inline SharedPtrType getSharedRegion(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

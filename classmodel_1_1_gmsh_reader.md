@@ -18,29 +18,29 @@ Inherits from std::map< size_t, Eigen::Vector3d >, std::map< size_t, GmshElement
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GmshReader](Classes/classmodel_1_1_gmsh_reader.md#function-gmshreader)**(const [std::string](Files/triangle_8cpp.md#variable-string) & meshFileName) |
-| | **[GmshReader](Classes/classmodel_1_1_gmsh_reader.md#function-gmshreader)**(const [std::string](Files/triangle_8cpp.md#variable-string) & meshFileName, const Eigen::Matrix< double, 3, 3 > & A, const Eigen::Matrix< double, 3, 1 > & x0) |
-| const std::map< size_t, Eigen::Vector3d > & | **[nodes](Classes/classmodel_1_1_gmsh_reader.md#function-nodes)**() const |
-| std::map< size_t, Eigen::Vector3d > & | **[nodes](Classes/classmodel_1_1_gmsh_reader.md#function-nodes)**() |
-| const std::map< size_t, [GmshElement](Classes/structmodel_1_1_gmsh_element.md) > & | **[elements](Classes/classmodel_1_1_gmsh_reader.md#function-elements)**() const |
-| std::map< size_t, [GmshElement](Classes/structmodel_1_1_gmsh_element.md) > & | **[elements](Classes/classmodel_1_1_gmsh_reader.md#function-elements)**() |
-| std::map< int, [GmshPhysicalName](Classes/structmodel_1_1_gmsh_physical_name.md) > & | **[physicalNames](Classes/classmodel_1_1_gmsh_reader.md#function-physicalnames)**() |
-| const std::map< int, [GmshPhysicalName](Classes/structmodel_1_1_gmsh_physical_name.md) > & | **[physicalNames](Classes/classmodel_1_1_gmsh_reader.md#function-physicalnames)**() const |
-| void | **[readVersion2](Classes/classmodel_1_1_gmsh_reader.md#function-readversion2)**(std::ifstream & meshFile, const Eigen::Matrix< double, 3, 3 > & A, const Eigen::Matrix< double, 3, 1 > & x0) |
-| void | **[read](Classes/classmodel_1_1_gmsh_reader.md#function-read)**(const [std::string](Files/triangle_8cpp.md#variable-string) & meshFileName, const Eigen::Matrix< double, 3, 3 > & A, const Eigen::Matrix< double, 3, 1 > & x0) |
+| | **[GmshReader](classmodel_1_1_gmsh_reader#function-gmshreader)**(const [std::string](triangle_8cpp#variable-string) & meshFileName) |
+| | **[GmshReader](classmodel_1_1_gmsh_reader#function-gmshreader)**(const [std::string](triangle_8cpp#variable-string) & meshFileName, const Eigen::Matrix< double, 3, 3 > & A, const Eigen::Matrix< double, 3, 1 > & x0) |
+| const std::map< size_t, Eigen::Vector3d > & | **[nodes](classmodel_1_1_gmsh_reader#function-nodes)**() const |
+| std::map< size_t, Eigen::Vector3d > & | **[nodes](classmodel_1_1_gmsh_reader#function-nodes)**() |
+| const std::map< size_t, [GmshElement](structmodel_1_1_gmsh_element) > & | **[elements](classmodel_1_1_gmsh_reader#function-elements)**() const |
+| std::map< size_t, [GmshElement](structmodel_1_1_gmsh_element) > & | **[elements](classmodel_1_1_gmsh_reader#function-elements)**() |
+| std::map< int, [GmshPhysicalName](structmodel_1_1_gmsh_physical_name) > & | **[physicalNames](classmodel_1_1_gmsh_reader#function-physicalnames)**() |
+| const std::map< int, [GmshPhysicalName](structmodel_1_1_gmsh_physical_name) > & | **[physicalNames](classmodel_1_1_gmsh_reader#function-physicalnames)**() const |
+| void | **[readVersion2](classmodel_1_1_gmsh_reader#function-readversion2)**(std::ifstream & meshFile, const Eigen::Matrix< double, 3, 3 > & A, const Eigen::Matrix< double, 3, 1 > & x0) |
+| void | **[read](classmodel_1_1_gmsh_reader#function-read)**(const [std::string](triangle_8cpp#variable-string) & meshFileName, const Eigen::Matrix< double, 3, 3 > & A, const Eigen::Matrix< double, 3, 1 > & x0) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::map< int, [std::string](Files/triangle_8cpp.md#variable-string) > | **[elementTypes](Classes/classmodel_1_1_gmsh_reader.md#variable-elementtypes)**  |
-| float | **[version](Classes/classmodel_1_1_gmsh_reader.md#variable-version)**  |
-| int | **[format](Classes/classmodel_1_1_gmsh_reader.md#variable-format)**  |
-| int | **[size](Classes/classmodel_1_1_gmsh_reader.md#variable-size)**  |
-| int | **[numberPhysicalNames](Classes/classmodel_1_1_gmsh_reader.md#variable-numberphysicalnames)**  |
-| int | **[numberNodes](Classes/classmodel_1_1_gmsh_reader.md#variable-numbernodes)**  |
-| int | **[numberElements](Classes/classmodel_1_1_gmsh_reader.md#variable-numberelements)**  |
-| std::map< int, size_t > | **[numberElementsByType](Classes/classmodel_1_1_gmsh_reader.md#variable-numberelementsbytype)**  |
+| const std::map< int, [std::string](triangle_8cpp#variable-string) > | **[elementTypes](classmodel_1_1_gmsh_reader#variable-elementtypes)**  |
+| float | **[version](classmodel_1_1_gmsh_reader#variable-version)**  |
+| int | **[format](classmodel_1_1_gmsh_reader#variable-format)**  |
+| int | **[size](classmodel_1_1_gmsh_reader#variable-size)**  |
+| int | **[numberPhysicalNames](classmodel_1_1_gmsh_reader#variable-numberphysicalnames)**  |
+| int | **[numberNodes](classmodel_1_1_gmsh_reader#variable-numbernodes)**  |
+| int | **[numberElements](classmodel_1_1_gmsh_reader#variable-numberelements)**  |
+| std::map< int, size_t > | **[numberElementsByType](classmodel_1_1_gmsh_reader#variable-numberelementsbytype)**  |
 
 ## Public Functions Documentation
 
@@ -188,4 +188,4 @@ std::map< int, size_t > numberElementsByType;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

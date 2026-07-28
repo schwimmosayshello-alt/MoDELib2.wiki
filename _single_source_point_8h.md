@@ -11,13 +11,13 @@ title: ParticleInteraction/SingleSourcePoint.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SingleSourcePoint](Classes/structmodel_1_1_single_source_point.md)**  |
+| struct | **[model::SingleSourcePoint](structmodel_1_1_single_source_point)**  |
 
 
 
@@ -67,4 +67,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

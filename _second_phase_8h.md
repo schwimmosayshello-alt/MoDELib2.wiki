@@ -11,13 +11,13 @@ title: PolycrystallineMaterials/SecondPhase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SecondPhase](Classes/structmodel_1_1_second_phase.md)**  |
+| struct | **[model::SecondPhase](structmodel_1_1_second_phase)**  |
 
 
 
@@ -72,4 +72,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

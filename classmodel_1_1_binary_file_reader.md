@@ -8,7 +8,7 @@ summary: A class template that reads generic binary files containing arrays of D
 
 
 
-[A](Classes/class_a.md) class template that reads generic binary files containing arrays of DataType elements.  [More...](#detailed-description)
+[A](class_a) class template that reads generic binary files containing arrays of DataType elements.  [More...](#detailed-description)
 
 
 `#include <BinaryFileReader.h>`
@@ -19,9 +19,9 @@ Inherits from std::vector< DataType >
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BinaryFileReader](Classes/classmodel_1_1_binary_file_reader.md#function-binaryfilereader)**(const [std::string](Files/triangle_8cpp.md#variable-string) & filename) |
-| size_t | **[bytes](Classes/classmodel_1_1_binary_file_reader.md#function-bytes)**() const |
-| const bool & | **[success](Classes/classmodel_1_1_binary_file_reader.md#function-success)**() const |
+| | **[BinaryFileReader](classmodel_1_1_binary_file_reader#function-binaryfilereader)**(const [std::string](triangle_8cpp#variable-string) & filename) |
+| size_t | **[bytes](classmodel_1_1_binary_file_reader#function-bytes)**() const |
+| const bool & | **[success](classmodel_1_1_binary_file_reader#function-success)**() const |
 
 ## Detailed Description
 
@@ -30,7 +30,7 @@ template <typename DataType >
 class model::BinaryFileReader;
 ```
 
-[A](Classes/class_a.md) class template that reads generic binary files containing arrays of DataType elements. 
+[A](class_a) class template that reads generic binary files containing arrays of DataType elements. 
 
 remember that there are 8 bytes in a double so, for example, if double fnum[4] = {9.5, -3.4, 1.0, 2.1}; then sizeof(fnum) is 32 
 
@@ -70,4 +70,4 @@ The number of bytes in the file read
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

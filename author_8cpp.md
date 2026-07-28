@@ -11,7 +11,7 @@ title: examples/author.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[SomeNiceClass](Classes/class_some_nice_class.md)** <br>Pretty nice class.  |
+| class | **[SomeNiceClass](class_some_nice_class)** <br>Pretty nice class.  |
 
 
 
@@ -26,4 +26,4 @@ class SomeNiceClass {};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

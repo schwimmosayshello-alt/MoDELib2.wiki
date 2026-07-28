@@ -16,24 +16,24 @@ title: Doxybook2::Generator
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[SummarySection](Classes/struct_doxybook2_1_1_generator_1_1_summary_section.md)**  |
+| struct | **[SummarySection](struct_doxybook2_1_1_generator_1_1_summary_section)**  |
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::unordered_set< [Kind](Namespaces/namespace_doxybook2.md#enum-kind) > | **[Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter)**  |
+| typedef std::unordered_set< [Kind](namespace_doxybook2#enum-kind) > | **[Filter](class_doxybook2_1_1_generator#typedef-filter)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Generator](Classes/class_doxybook2_1_1_generator.md#function-generator)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config, const [Doxygen](Classes/class_doxybook2_1_1_doxygen.md) & doxygen, const [JsonConverter](Classes/class_doxybook2_1_1_json_converter.md) & jsonConverter, const std::optional< [std::string](Files/triangle_8cpp.md#variable-string) > & templatesPath) |
-| void | **[print](Classes/class_doxybook2_1_1_generator.md#function-print)**(const [Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter) & filter, const [Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter) & skip) |
-| void | **[json](Classes/class_doxybook2_1_1_generator.md#function-json)**(const [Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter) & filter, const [Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter) & skip) |
-| void | **[manifest](Classes/class_doxybook2_1_1_generator.md#function-manifest)**() |
-| void | **[printIndex](Classes/class_doxybook2_1_1_generator.md#function-printindex)**([FolderCategory](Namespaces/namespace_doxybook2.md#enum-foldercategory) type, const [Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter) & filter, const [Filter](Classes/class_doxybook2_1_1_generator.md#typedef-filter) & skip) |
-| void | **[summary](Classes/class_doxybook2_1_1_generator.md#function-summary)**(const [std::string](Files/triangle_8cpp.md#variable-string) & inputFile, const [std::string](Files/triangle_8cpp.md#variable-string) & outputFile, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [SummarySection](Classes/struct_doxybook2_1_1_generator_1_1_summary_section.md) > & sections) |
+| | **[Generator](class_doxybook2_1_1_generator#function-generator)**(const [Config](struct_doxybook2_1_1_config) & config, const [Doxygen](class_doxybook2_1_1_doxygen) & doxygen, const [JsonConverter](class_doxybook2_1_1_json_converter) & jsonConverter, const std::optional< [std::string](triangle_8cpp#variable-string) > & templatesPath) |
+| void | **[print](class_doxybook2_1_1_generator#function-print)**(const [Filter](class_doxybook2_1_1_generator#typedef-filter) & filter, const [Filter](class_doxybook2_1_1_generator#typedef-filter) & skip) |
+| void | **[json](class_doxybook2_1_1_generator#function-json)**(const [Filter](class_doxybook2_1_1_generator#typedef-filter) & filter, const [Filter](class_doxybook2_1_1_generator#typedef-filter) & skip) |
+| void | **[manifest](class_doxybook2_1_1_generator#function-manifest)**() |
+| void | **[printIndex](class_doxybook2_1_1_generator#function-printindex)**([FolderCategory](namespace_doxybook2#enum-foldercategory) type, const [Filter](class_doxybook2_1_1_generator#typedef-filter) & filter, const [Filter](class_doxybook2_1_1_generator#typedef-filter) & skip) |
+| void | **[summary](class_doxybook2_1_1_generator#function-summary)**(const [std::string](triangle_8cpp#variable-string) & inputFile, const [std::string](triangle_8cpp#variable-string) & outputFile, const [std::vector](infinite_displacement_8m#function-vector)< [SummarySection](struct_doxybook2_1_1_generator_1_1_summary_section) > & sections) |
 
 ## Public Types Documentation
 
@@ -109,4 +109,4 @@ void summary(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

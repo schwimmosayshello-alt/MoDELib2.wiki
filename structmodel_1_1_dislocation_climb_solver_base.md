@@ -12,50 +12,50 @@ title: model::DislocationClimbSolverBase
 
 `#include <DislocationClimbSolverFactory.h>`
 
-Inherits from [model::DislocationVelocitySolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_velocity_solver_base.md), std::vector< Eigen::Array< double, 1, ClusterDynamicsParameters< TypeTraits< DislocationNetworkType >::dim >::mSize > >
+Inherits from [model::DislocationVelocitySolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_velocity_solver_base), std::vector< Eigen::Array< double, 1, ClusterDynamicsParameters< TypeTraits< DislocationNetworkType >::dim >::mSize > >
 
-Inherited by [model::GalerkinClimbSolver< DislocationNetworkType >](Classes/classmodel_1_1_galerkin_climb_solver.md)
+Inherited by [model::GalerkinClimbSolver< DislocationNetworkType >](classmodel_1_1_galerkin_climb_solver)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Array< double, 1, [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< [dim](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-dim) >::mSize > > | **[ScalarVelocitiesContainerType](Classes/structmodel_1_1_dislocation_climb_solver_base.md#typedef-scalarvelocitiescontainertype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< Eigen::Array< double, 1, [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< [dim](structmodel_1_1_dislocation_climb_solver_base#variable-dim) >::mSize > > | **[ScalarVelocitiesContainerType](structmodel_1_1_dislocation_climb_solver_base#typedef-scalarvelocitiescontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationClimbSolverBase](Classes/structmodel_1_1_dislocation_climb_solver_base.md#function-dislocationclimbsolverbase)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN, const [ClusterDynamics](Classes/structmodel_1_1_cluster_dynamics.md)< [dim](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-dim) > * const CD_in) |
-| double | **[getVclimbRef](Classes/structmodel_1_1_dislocation_climb_solver_base.md#function-getvclimbref)**() const |
-| virtual void | **[computeClimbScalarVelocities](Classes/structmodel_1_1_dislocation_climb_solver_base.md#function-computeclimbscalarvelocities)**(const bool & updateStiffness) =0 |
-| const [ScalarVelocitiesContainerType](Classes/structmodel_1_1_dislocation_climb_solver_base.md#typedef-scalarvelocitiescontainertype) & | **[scalarVelocities](Classes/structmodel_1_1_dislocation_climb_solver_base.md#function-scalarvelocities)**() const |
-| [ScalarVelocitiesContainerType](Classes/structmodel_1_1_dislocation_climb_solver_base.md#typedef-scalarvelocitiescontainertype) & | **[scalarVelocities](Classes/structmodel_1_1_dislocation_climb_solver_base.md#function-scalarvelocities)**() |
+| | **[DislocationClimbSolverBase](structmodel_1_1_dislocation_climb_solver_base#function-dislocationclimbsolverbase)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN, const [ClusterDynamics](structmodel_1_1_cluster_dynamics)< [dim](structmodel_1_1_dislocation_climb_solver_base#variable-dim) > * const CD_in) |
+| double | **[getVclimbRef](structmodel_1_1_dislocation_climb_solver_base#function-getvclimbref)**() const |
+| virtual void | **[computeClimbScalarVelocities](structmodel_1_1_dislocation_climb_solver_base#function-computeclimbscalarvelocities)**(const bool & updateStiffness) =0 |
+| const [ScalarVelocitiesContainerType](structmodel_1_1_dislocation_climb_solver_base#typedef-scalarvelocitiescontainertype) & | **[scalarVelocities](structmodel_1_1_dislocation_climb_solver_base#function-scalarvelocities)**() const |
+| [ScalarVelocitiesContainerType](structmodel_1_1_dislocation_climb_solver_base#typedef-scalarvelocitiescontainertype) & | **[scalarVelocities](structmodel_1_1_dislocation_climb_solver_base#function-scalarvelocities)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-dim)**  |
-| const double | **[glideEquilibriumRate](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-glideequilibriumrate)**  |
-| const [ClusterDynamics](Classes/structmodel_1_1_cluster_dynamics.md)< [dim](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-dim) > *const | **[CD](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-cd)**  |
-| const double | **[vClimbRef](Classes/structmodel_1_1_dislocation_climb_solver_base.md#variable-vclimbref)**  |
+| constexpr int | **[dim](structmodel_1_1_dislocation_climb_solver_base#variable-dim)**  |
+| const double | **[glideEquilibriumRate](structmodel_1_1_dislocation_climb_solver_base#variable-glideequilibriumrate)**  |
+| const [ClusterDynamics](structmodel_1_1_cluster_dynamics)< [dim](structmodel_1_1_dislocation_climb_solver_base#variable-dim) > *const | **[CD](structmodel_1_1_dislocation_climb_solver_base#variable-cd)**  |
+| const double | **[vClimbRef](structmodel_1_1_dislocation_climb_solver_base#variable-vclimbref)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_velocity_solver_base.md)**
+**Public Functions inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_velocity_solver_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-dislocationvelocitysolverbase)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| virtual | **[~DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-~dislocationvelocitysolverbase)**() =default |
-| virtual Eigen::VectorXd | **[getNodeVelocities](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-getnodevelocities)**() const =0 |
+| | **[DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base#function-dislocationvelocitysolverbase)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| virtual | **[~DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base#function-~dislocationvelocitysolverbase)**() =default |
+| virtual Eigen::VectorXd | **[getNodeVelocities](structmodel_1_1_dislocation_velocity_solver_base#function-getnodevelocities)**() const =0 |
 
-**Public Attributes inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_velocity_solver_base.md)**
+**Public Attributes inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_velocity_solver_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & | **[DN](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#variable-dn)**  |
+| const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & | **[DN](structmodel_1_1_dislocation_velocity_solver_base#variable-dn)**  |
 
 
 ## Detailed Description
@@ -102,7 +102,7 @@ virtual void computeClimbScalarVelocities(
 ```
 
 
-**Reimplemented by**: [model::GalerkinClimbSolver::computeClimbScalarVelocities](Classes/classmodel_1_1_galerkin_climb_solver.md#function-computeclimbscalarvelocities)
+**Reimplemented by**: [model::GalerkinClimbSolver::computeClimbScalarVelocities](classmodel_1_1_galerkin_climb_solver#function-computeclimbscalarvelocities)
 
 
 ### function scalarVelocities
@@ -151,4 +151,4 @@ const double vClimbRef;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

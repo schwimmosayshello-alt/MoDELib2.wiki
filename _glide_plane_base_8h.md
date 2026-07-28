@@ -11,13 +11,13 @@ title: GlidePlanes/GlidePlaneBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md)**  |
+| struct | **[model::GlidePlaneBase](structmodel_1_1_glide_plane_base)**  |
 
 
 
@@ -79,4 +79,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

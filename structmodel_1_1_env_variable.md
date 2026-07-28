@@ -8,7 +8,7 @@ summary: A simple class used to extract environment variables.
 
 
 
-[A](Classes/class_a.md) simple class used to extract environment variables.  [More...](#detailed-description)
+[A](class_a) simple class used to extract environment variables.  [More...](#detailed-description)
 
 
 `#include <EnvVariable.h>`
@@ -19,8 +19,8 @@ Inherits from std::string
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getVariable](Classes/structmodel_1_1_env_variable.md#function-getvariable)**(const [std::string](Files/triangle_8cpp.md#variable-string) & varname) |
-| | **[EnvVariable](Classes/structmodel_1_1_env_variable.md#function-envvariable)**(const [std::string](Files/triangle_8cpp.md#variable-string) & varname) |
+| [std::string](triangle_8cpp#variable-string) | **[getVariable](structmodel_1_1_env_variable#function-getvariable)**(const [std::string](triangle_8cpp#variable-string) & varname) |
+| | **[EnvVariable](structmodel_1_1_env_variable#function-envvariable)**(const [std::string](triangle_8cpp#variable-string) & varname) |
 
 ## Detailed Description
 
@@ -28,7 +28,7 @@ Inherits from std::string
 struct model::EnvVariable;
 ```
 
-[A](Classes/class_a.md) simple class used to extract environment variables. 
+[A](class_a) simple class used to extract environment variables. 
 
 Sample usage: 
 
@@ -65,4 +65,4 @@ inline EnvVariable(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

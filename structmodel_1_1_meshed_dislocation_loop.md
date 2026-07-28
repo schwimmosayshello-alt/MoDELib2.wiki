@@ -16,36 +16,36 @@ title: model::MeshedDislocationLoop
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-matrixdim)**  |
-| typedef [CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)< double, 2, float > | **[CompareType](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-comparetype)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](structmodel_1_1_meshed_dislocation_loop#typedef-matrixdim)**  |
+| typedef [CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)< double, 2, float > | **[CompareType](structmodel_1_1_meshed_dislocation_loop#typedef-comparetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MeshedDislocationLoop](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-mesheddislocationloop)**(const [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) & burgers_in, const [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< 3 > & plane, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, 3, 1 >> & globalBndPts, const [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< 3 > & DN, const double & meshSize, const double & localMeshSize) |
-| void | **[update](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-update)**() |
-| [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) | **[plasticDisplacementKernel](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-plasticdisplacementkernel)**(const Eigen::Ref< const [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) > & x) const |
-| Eigen::Matrix< double, Eigen::Dynamic, 3 > | **[plasticDisplacement](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-plasticdisplacement)**(Eigen::Ref< const Eigen::Matrix< double, Eigen::Dynamic, 3 >> points) const |
-| [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) | **[triangleAreaVector](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-triangleareavector)**(const Eigen::Vector3i & tri) const |
-| double | **[solidAngle](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-solidangle)**(const [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) & x, const size_t & triID) const |
-| template <typename T \> <br>int | **[sgn](Classes/structmodel_1_1_meshed_dislocation_loop.md#function-sgn)**(const T & val) |
+| | **[MeshedDislocationLoop](structmodel_1_1_meshed_dislocation_loop#function-mesheddislocationloop)**(const [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) & burgers_in, const [GlidePlane](structmodel_1_1_glide_plane)< 3 > & plane, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, 3, 1 >> & globalBndPts, const [DislocationNetwork](classmodel_1_1_dislocation_network)< 3 > & DN, const double & meshSize, const double & localMeshSize) |
+| void | **[update](structmodel_1_1_meshed_dislocation_loop#function-update)**() |
+| [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) | **[plasticDisplacementKernel](structmodel_1_1_meshed_dislocation_loop#function-plasticdisplacementkernel)**(const Eigen::Ref< const [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) > & x) const |
+| Eigen::Matrix< double, Eigen::Dynamic, 3 > | **[plasticDisplacement](structmodel_1_1_meshed_dislocation_loop#function-plasticdisplacement)**(Eigen::Ref< const Eigen::Matrix< double, Eigen::Dynamic, 3 >> points) const |
+| [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) | **[triangleAreaVector](structmodel_1_1_meshed_dislocation_loop#function-triangleareavector)**(const Eigen::Vector3i & tri) const |
+| double | **[solidAngle](structmodel_1_1_meshed_dislocation_loop#function-solidangle)**(const [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) & x, const size_t & triID) const |
+| template <typename T \> <br>int | **[sgn](structmodel_1_1_meshed_dislocation_loop#function-sgn)**(const T & val) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| std::map< Eigen::Matrix< double, 2, 1 >, int, [CompareType](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-comparetype) > | **[uniquePointsIDs](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-uniquepointsids)**  |
-| [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) | **[burgers](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-burgers)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) > | **[periodicShifts](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-periodicshifts)**  |
-| std::deque< [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) > | **[points](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-points)**  |
-| std::deque< [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) > | **[heightPoints](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-heightpoints)**  |
-| std::deque< [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) > | **[displacements](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-displacements)**  |
-| std::deque< [VectorDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-vectordim) > | **[heightDisplacements](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-heightdisplacements)**  |
-| std::deque< [MatrixDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-matrixdim) > | **[invVertexMatrix](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-invvertexmatrix)**  |
-| std::deque< [MatrixDim](Classes/structmodel_1_1_meshed_dislocation_loop.md#typedef-matrixdim) > | **[defGradients](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-defgradients)**  |
-| std::deque< Eigen::Vector3i > | **[triangles](Classes/structmodel_1_1_meshed_dislocation_loop.md#variable-triangles)**  |
+| std::map< Eigen::Matrix< double, 2, 1 >, int, [CompareType](structmodel_1_1_meshed_dislocation_loop#typedef-comparetype) > | **[uniquePointsIDs](structmodel_1_1_meshed_dislocation_loop#variable-uniquepointsids)**  |
+| [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) | **[burgers](structmodel_1_1_meshed_dislocation_loop#variable-burgers)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) > | **[periodicShifts](structmodel_1_1_meshed_dislocation_loop#variable-periodicshifts)**  |
+| std::deque< [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) > | **[points](structmodel_1_1_meshed_dislocation_loop#variable-points)**  |
+| std::deque< [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) > | **[heightPoints](structmodel_1_1_meshed_dislocation_loop#variable-heightpoints)**  |
+| std::deque< [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) > | **[displacements](structmodel_1_1_meshed_dislocation_loop#variable-displacements)**  |
+| std::deque< [VectorDim](structmodel_1_1_meshed_dislocation_loop#typedef-vectordim) > | **[heightDisplacements](structmodel_1_1_meshed_dislocation_loop#variable-heightdisplacements)**  |
+| std::deque< [MatrixDim](structmodel_1_1_meshed_dislocation_loop#typedef-matrixdim) > | **[invVertexMatrix](structmodel_1_1_meshed_dislocation_loop#variable-invvertexmatrix)**  |
+| std::deque< [MatrixDim](structmodel_1_1_meshed_dislocation_loop#typedef-matrixdim) > | **[defGradients](structmodel_1_1_meshed_dislocation_loop#variable-defgradients)**  |
+| std::deque< Eigen::Vector3i > | **[triangles](structmodel_1_1_meshed_dislocation_loop#variable-triangles)**  |
 
 ## Public Types Documentation
 
@@ -214,4 +214,4 @@ std::deque< Eigen::Vector3i > triangles;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

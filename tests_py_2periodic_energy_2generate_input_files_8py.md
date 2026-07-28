@@ -11,7 +11,7 @@ title: periodicEnergy/testsPy/periodicEnergy/generateInputFiles.py
 
 | Name           |
 | -------------- |
-| **[generateInputFiles](Namespaces/namespacegenerate_input_files.md)**  |
+| **[generateInputFiles](namespacegenerate_input_files)**  |
 
 
 
@@ -33,24 +33,24 @@ for x in folders:
 DDfile='DD.txt'
 DDfileTemplate='../../Library/DislocationDynamics/'+DDfile
 print("\033[1;32mCreating  DDfile\033[0m")
-shutil.copy2(DDfileTemplate,'inputFiles/'+DDfile)
-setInputVariable('inputFiles/'+DDfile,'Lmax','20')  # max segment length (in Burgers vector units)
-setInputVariable('inputFiles/'+DDfile,'outputFrequency','1')  # output frequency
-setInputVariable('inputFiles/'+DDfile,'outputQuadraturePoints','1')  # output quadrature data
-setInputVariable('inputFiles/'+DDfile,'computeElasticEnergyPerLength','1')  # output quadrature data
-setInputVariable('inputFiles/'+DDfile,'Nsteps','1')  # number of simulation steps
-#setInputVector('inputFiles/'+DDfile,'nodalVelocityConstraints',np.array([0.0,1.0,0.0]),'Velocty constrained in the x direction')
-setInputVariable('inputFiles/'+DDfile,'quadPerLength','1.0')
-setInputVector('inputFiles/'+DDfile,'periodicImageSize',np.array([0,2,0]),'n of images in each direction')
-setInputVariable('inputFiles/'+DDfile,'EwaldLengthFactor','1.0')
-setInputVariable('inputFiles/'+DDfile,'maxJunctionIterations','0')
-setInputVariable('inputFiles/'+DDfile,'remeshFrequency','0')
+shutil.copy2(DDfileTemplate,'input'+DDfile)
+setInputVariable('input'+DDfile,'Lmax','20')  # max segment length (in Burgers vector units)
+setInputVariable('input'+DDfile,'outputFrequency','1')  # output frequency
+setInputVariable('input'+DDfile,'outputQuadraturePoints','1')  # output quadrature data
+setInputVariable('input'+DDfile,'computeElasticEnergyPerLength','1')  # output quadrature data
+setInputVariable('input'+DDfile,'Nsteps','1')  # number of simulation steps
+#setInputVector('input'+DDfile,'nodalVelocityConstraints',np.array([0.0,1.0,0.0]),'Velocty constrained in the x direction')
+setInputVariable('input'+DDfile,'quadPerLength','1.0')
+setInputVector('input'+DDfile,'periodicImageSize',np.array([0,2,0]),'n of images in each direction')
+setInputVariable('input'+DDfile,'EwaldLengthFactor','1.0')
+setInputVariable('input'+DDfile,'maxJunctionIterations','0')
+setInputVariable('input'+DDfile,'remeshFrequency','0')
 
 
 materialFile='W.txt';
 materialFileTemplate='../../Library/Materials/'+materialFile;
-shutil.copy2(materialFileTemplate,'inputFiles/'+materialFile)
-b_SI=getValueInFile('inputFiles/'+materialFile,'b_SI')
+shutil.copy2(materialFileTemplate,'input'+materialFile)
+b_SI=getValueInFile('input'+materialFile,'b_SI')
 h_SI=b_SI/np.sqrt(2.0/3.0) # plane heigh in BCC
 
 
@@ -58,15 +58,15 @@ h_SI=b_SI/np.sqrt(2.0/3.0) # plane heigh in BCC
 elasticDeformatinoFile='ElasticDeformation.txt';
 elasticDeformatinoFileTemplate='../../Library/ElasticDeformation/'+elasticDeformatinoFile;
 print("\033[1;32mCreating  elasticDeformatinoFile\033[0m")
-shutil.copy2(elasticDeformatinoFileTemplate,'inputFiles/'+elasticDeformatinoFile)
-#setInputVector('inputFiles/'+elasticDeformatinoFile,'ExternalStress0',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied stress')
-setInputVector('inputFiles/'+elasticDeformatinoFile,'ExternalStressRate',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied strain rate')
-setInputVector('inputFiles/'+elasticDeformatinoFile,'stiffnessRatio',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'stiffness ratio')
+shutil.copy2(elasticDeformatinoFileTemplate,'input'+elasticDeformatinoFile)
+#setInputVector('input'+elasticDeformatinoFile,'ExternalStress0',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied stress')
+setInputVector('input'+elasticDeformatinoFile,'ExternalStressRate',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied strain rate')
+setInputVector('input'+elasticDeformatinoFile,'stiffnessRatio',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'stiffness ratio')
 
 meshFile='unitCube24.msh';
 meshFileTemplate='../../Library/Meshes/'+meshFile;
 print("\033[1;32mCreating  polycrystalFile\033[0m")
-shutil.copy2(meshFileTemplate,'inputFiles/'+meshFile)
+shutil.copy2(meshFileTemplate,'input'+meshFile)
 pf=PolyCrystalFile(materialFile);
 pf.absoluteTemperature=300;
 pf.meshFile=meshFile
@@ -81,19 +81,19 @@ pf.write('inputFiles')
 microstructureFile1='periodicDipoleIndividual.txt';
 microstructureFileTemplate='../../Library/Microstructures/'+microstructureFile1;
 print("\033[1;32mCreating  microstructureFile\033[0m")
-shutil.copy2(microstructureFileTemplate,'inputFiles/'+microstructureFile1) # target filename is /dst/dir/file.ext
-setInputVector('inputFiles/'+microstructureFile1,'slipSystemIDs',np.array([0]),'slip system IDs for each dipole')
-setInputVector('inputFiles/'+microstructureFile1,'exitFaceIDs',np.array([1]),'4 is for edge, 2 for screw')
-setInputVector('inputFiles/'+microstructureFile1,'dipoleCenters',np.array([0.0,0.0,0.0]),'dipole center')
-setInputVector('inputFiles/'+microstructureFile1,'nodesPerLine',np.array([0]),'number of extra nodes on each dipole')
-setInputVector('inputFiles/'+microstructureFile1,'dipoleHeights',np.array([np.round(200e-10/h_SI)]),'height of each dipole, in number of planes')
-setInputVector('inputFiles/'+microstructureFile1,'glideSteps',np.array([1.0]),'step of each dipole in the glide plane')
+shutil.copy2(microstructureFileTemplate,'input'+microstructureFile1) # target filename is /dst/dir/file.ext
+setInputVector('input'+microstructureFile1,'slipSystemIDs',np.array([0]),'slip system IDs for each dipole')
+setInputVector('input'+microstructureFile1,'exitFaceIDs',np.array([1]),'4 is for edge, 2 for screw')
+setInputVector('input'+microstructureFile1,'dipoleCenters',np.array([0.0,0.0,0.0]),'dipole center')
+setInputVector('input'+microstructureFile1,'nodesPerLine',np.array([0]),'number of extra nodes on each dipole')
+setInputVector('input'+microstructureFile1,'dipoleHeights',np.array([np.round(200e-10/h_SI)]),'height of each dipole, in number of planes')
+setInputVector('input'+microstructureFile1,'glideSteps',np.array([1.0]),'step of each dipole in the glide plane')
 
 
 
 
 print("\033[1;32mCreating  initialMicrostructureFile\033[0m")
-with open('inputFiles/initialMicrostructure.txt', "w") as initialMicrostructureFile:
+with open('inputinitialMicrostructure.txt', "w") as initialMicrostructureFile:
     initialMicrostructureFile.write('microstructureFile='+microstructureFile1+';\n')
 #    initialMicrostructureFile.write('microstructureFile='+microstructureFile2+';\n')
 ```
@@ -101,4 +101,4 @@ with open('inputFiles/initialMicrostructure.txt', "w") as initialMicrostructureF
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

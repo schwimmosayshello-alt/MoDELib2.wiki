@@ -11,7 +11,7 @@ title: examples/class.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Test](Classes/class_test.md)** <br>This is a test class.  |
+| class | **[Test](class_test)** <br>This is a test class.  |
 
 
 
@@ -29,4 +29,4 @@ class Test
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

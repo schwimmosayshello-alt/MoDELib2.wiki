@@ -16,18 +16,18 @@ title: model::MatrixCompanion
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MatrixCompanion](Classes/classmodel_1_1_matrix_companion.md#function-matrixcompanion)**(const VectorNcoeff & coeffsIN) |
-| EigenSolverType::ComplexScalar | **[root](Classes/classmodel_1_1_matrix_companion.md#function-root)**(const int & i) const |
-| Eigen::MatrixXd | **[getCM](Classes/classmodel_1_1_matrix_companion.md#function-getcm)**(const VectorNcoeff & coeffsIN) |
+| | **[MatrixCompanion](classmodel_1_1_matrix_companion#function-matrixcompanion)**(const VectorNcoeff & coeffsIN) |
+| EigenSolverType::ComplexScalar | **[root](classmodel_1_1_matrix_companion#function-root)**(const int & i) const |
+| Eigen::MatrixXd | **[getCM](classmodel_1_1_matrix_companion#function-getcm)**(const VectorNcoeff & coeffsIN) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const VectorNcoeff | **[coeffs](Classes/classmodel_1_1_matrix_companion.md#variable-coeffs)**  |
-| const Eigen::MatrixXd | **[cM](Classes/classmodel_1_1_matrix_companion.md#variable-cm)**  |
-| const EigenSolverType | **[es](Classes/classmodel_1_1_matrix_companion.md#variable-es)**  |
-| const size_t | **[rootSize](Classes/classmodel_1_1_matrix_companion.md#variable-rootsize)**  |
+| const VectorNcoeff | **[coeffs](classmodel_1_1_matrix_companion#variable-coeffs)**  |
+| const Eigen::MatrixXd | **[cM](classmodel_1_1_matrix_companion#variable-cm)**  |
+| const EigenSolverType | **[es](classmodel_1_1_matrix_companion#variable-es)**  |
+| const size_t | **[rootSize](classmodel_1_1_matrix_companion#variable-rootsize)**  |
 
 ## Detailed Description
 
@@ -108,4 +108,4 @@ const size_t rootSize;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

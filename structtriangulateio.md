@@ -16,29 +16,29 @@ title: triangulateio
 
 |                | Name           |
 | -------------- | -------------- |
-| REAL * | **[pointlist](Classes/structtriangulateio.md#variable-pointlist)**  |
-| REAL * | **[pointattributelist](Classes/structtriangulateio.md#variable-pointattributelist)**  |
-| int * | **[pointmarkerlist](Classes/structtriangulateio.md#variable-pointmarkerlist)**  |
-| int | **[numberofpoints](Classes/structtriangulateio.md#variable-numberofpoints)**  |
-| int | **[numberofpointattributes](Classes/structtriangulateio.md#variable-numberofpointattributes)**  |
-| int * | **[trianglelist](Classes/structtriangulateio.md#variable-trianglelist)**  |
-| REAL * | **[triangleattributelist](Classes/structtriangulateio.md#variable-triangleattributelist)**  |
-| REAL * | **[trianglearealist](Classes/structtriangulateio.md#variable-trianglearealist)**  |
-| int * | **[neighborlist](Classes/structtriangulateio.md#variable-neighborlist)**  |
-| int | **[numberoftriangles](Classes/structtriangulateio.md#variable-numberoftriangles)**  |
-| int | **[numberofcorners](Classes/structtriangulateio.md#variable-numberofcorners)**  |
-| int | **[numberoftriangleattributes](Classes/structtriangulateio.md#variable-numberoftriangleattributes)**  |
-| int * | **[segmentlist](Classes/structtriangulateio.md#variable-segmentlist)**  |
-| int * | **[segmentmarkerlist](Classes/structtriangulateio.md#variable-segmentmarkerlist)**  |
-| int | **[numberofsegments](Classes/structtriangulateio.md#variable-numberofsegments)**  |
-| REAL * | **[holelist](Classes/structtriangulateio.md#variable-holelist)**  |
-| int | **[numberofholes](Classes/structtriangulateio.md#variable-numberofholes)**  |
-| REAL * | **[regionlist](Classes/structtriangulateio.md#variable-regionlist)**  |
-| int | **[numberofregions](Classes/structtriangulateio.md#variable-numberofregions)**  |
-| int * | **[edgelist](Classes/structtriangulateio.md#variable-edgelist)**  |
-| int * | **[edgemarkerlist](Classes/structtriangulateio.md#variable-edgemarkerlist)**  |
-| REAL * | **[normlist](Classes/structtriangulateio.md#variable-normlist)**  |
-| int | **[numberofedges](Classes/structtriangulateio.md#variable-numberofedges)**  |
+| REAL * | **[pointlist](structtriangulateio#variable-pointlist)**  |
+| REAL * | **[pointattributelist](structtriangulateio#variable-pointattributelist)**  |
+| int * | **[pointmarkerlist](structtriangulateio#variable-pointmarkerlist)**  |
+| int | **[numberofpoints](structtriangulateio#variable-numberofpoints)**  |
+| int | **[numberofpointattributes](structtriangulateio#variable-numberofpointattributes)**  |
+| int * | **[trianglelist](structtriangulateio#variable-trianglelist)**  |
+| REAL * | **[triangleattributelist](structtriangulateio#variable-triangleattributelist)**  |
+| REAL * | **[trianglearealist](structtriangulateio#variable-trianglearealist)**  |
+| int * | **[neighborlist](structtriangulateio#variable-neighborlist)**  |
+| int | **[numberoftriangles](structtriangulateio#variable-numberoftriangles)**  |
+| int | **[numberofcorners](structtriangulateio#variable-numberofcorners)**  |
+| int | **[numberoftriangleattributes](structtriangulateio#variable-numberoftriangleattributes)**  |
+| int * | **[segmentlist](structtriangulateio#variable-segmentlist)**  |
+| int * | **[segmentmarkerlist](structtriangulateio#variable-segmentmarkerlist)**  |
+| int | **[numberofsegments](structtriangulateio#variable-numberofsegments)**  |
+| REAL * | **[holelist](structtriangulateio#variable-holelist)**  |
+| int | **[numberofholes](structtriangulateio#variable-numberofholes)**  |
+| REAL * | **[regionlist](structtriangulateio#variable-regionlist)**  |
+| int | **[numberofregions](structtriangulateio#variable-numberofregions)**  |
+| int * | **[edgelist](structtriangulateio#variable-edgelist)**  |
+| int * | **[edgemarkerlist](structtriangulateio#variable-edgemarkerlist)**  |
+| REAL * | **[normlist](structtriangulateio#variable-normlist)**  |
+| int | **[numberofedges](structtriangulateio#variable-numberofedges)**  |
 
 ## Public Attributes Documentation
 
@@ -205,4 +205,4 @@ int numberofedges;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

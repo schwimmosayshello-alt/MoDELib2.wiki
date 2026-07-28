@@ -12,40 +12,40 @@ title: model::Plane
 
 `#include <Plane.h>`
 
-Inherited by [model::MeshPlane< dim >](Classes/structmodel_1_1_mesh_plane.md)
+Inherited by [model::MeshPlane< dim >](structmodel_1_1_mesh_plane)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/structmodel_1_1_plane.md#typedef-vectorlowerdim)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_plane.md#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_plane#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](structmodel_1_1_plane#typedef-vectorlowerdim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_plane#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Plane](Classes/structmodel_1_1_plane.md#function-plane)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & p, const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & n) |
-| bool | **[contains](Classes/structmodel_1_1_plane.md#function-contains)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & P0) const |
-| bool | **[isAbove](Classes/structmodel_1_1_plane.md#function-isabove)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & P0) const |
-| bool | **[isBelow](Classes/structmodel_1_1_plane.md#function-isbelow)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & P0) const |
-| [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) | **[snapToPlane](Classes/structmodel_1_1_plane.md#function-snaptoplane)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & P0) const |
-| double | **[distanceTo](Classes/structmodel_1_1_plane.md#function-distanceto)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & P0) const |
-| double | **[signedDistanceTo](Classes/structmodel_1_1_plane.md#function-signeddistanceto)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & P0) const |
-| [VectorLowerDim](Classes/structmodel_1_1_plane.md#typedef-vectorlowerdim) | **[localPosition](Classes/structmodel_1_1_plane.md#function-localposition)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & point) const |
-| [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) | **[globalPosition](Classes/structmodel_1_1_plane.md#function-globalposition)**(const [VectorLowerDim](Classes/structmodel_1_1_plane.md#typedef-vectorlowerdim) & point) const |
-| [VectorLowerDim](Classes/structmodel_1_1_plane.md#typedef-vectorlowerdim) | **[localDirection](Classes/structmodel_1_1_plane.md#function-localdirection)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & dir) const |
-| [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) | **[globalDirection](Classes/structmodel_1_1_plane.md#function-globaldirection)**(const [VectorLowerDim](Classes/structmodel_1_1_plane.md#typedef-vectorlowerdim) & dir) const |
-| [MatrixDim](Classes/structmodel_1_1_plane.md#typedef-matrixdim) | **[getL2G](Classes/structmodel_1_1_plane.md#function-getl2g)**(const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) & z) |
+| | **[Plane](structmodel_1_1_plane#function-plane)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & p, const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & n) |
+| bool | **[contains](structmodel_1_1_plane#function-contains)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & P0) const |
+| bool | **[isAbove](structmodel_1_1_plane#function-isabove)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & P0) const |
+| bool | **[isBelow](structmodel_1_1_plane#function-isbelow)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & P0) const |
+| [VectorDim](structmodel_1_1_plane#typedef-vectordim) | **[snapToPlane](structmodel_1_1_plane#function-snaptoplane)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & P0) const |
+| double | **[distanceTo](structmodel_1_1_plane#function-distanceto)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & P0) const |
+| double | **[signedDistanceTo](structmodel_1_1_plane#function-signeddistanceto)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & P0) const |
+| [VectorLowerDim](structmodel_1_1_plane#typedef-vectorlowerdim) | **[localPosition](structmodel_1_1_plane#function-localposition)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & point) const |
+| [VectorDim](structmodel_1_1_plane#typedef-vectordim) | **[globalPosition](structmodel_1_1_plane#function-globalposition)**(const [VectorLowerDim](structmodel_1_1_plane#typedef-vectorlowerdim) & point) const |
+| [VectorLowerDim](structmodel_1_1_plane#typedef-vectorlowerdim) | **[localDirection](structmodel_1_1_plane#function-localdirection)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & dir) const |
+| [VectorDim](structmodel_1_1_plane#typedef-vectordim) | **[globalDirection](structmodel_1_1_plane#function-globaldirection)**(const [VectorLowerDim](structmodel_1_1_plane#typedef-vectorlowerdim) & dir) const |
+| [MatrixDim](structmodel_1_1_plane#typedef-matrixdim) | **[getL2G](structmodel_1_1_plane#function-getl2g)**(const [VectorDim](structmodel_1_1_plane#typedef-vectordim) & z) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_plane.md#variable-p)**  |
-| const [VectorDim](Classes/structmodel_1_1_plane.md#typedef-vectordim) | **[unitNormal](Classes/structmodel_1_1_plane.md#variable-unitnormal)**  |
-| const [MatrixDim](Classes/structmodel_1_1_plane.md#typedef-matrixdim) | **[L2G](Classes/structmodel_1_1_plane.md#variable-l2g)**  |
+| const [VectorDim](structmodel_1_1_plane#typedef-vectordim) | **[P](structmodel_1_1_plane#variable-p)**  |
+| const [VectorDim](structmodel_1_1_plane#typedef-vectordim) | **[unitNormal](structmodel_1_1_plane#variable-unitnormal)**  |
+| const [MatrixDim](structmodel_1_1_plane#typedef-matrixdim) | **[L2G](structmodel_1_1_plane#variable-l2g)**  |
 
 ## Detailed Description
 
@@ -219,4 +219,4 @@ const MatrixDim L2G;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,31 +16,31 @@ title: model::PolyhedronInclusionIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_polyhedron_inclusion_i_o#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename PolyhedronInclusionType \> <br>| **[PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#function-polyhedroninclusionio)**(const PolyhedronInclusionType & ei) |
-| | **[PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#function-polyhedroninclusionio)**(const size_t & inclusionID_in, const [MatrixDim](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#typedef-matrixdim) & eT_in, const double & mobilityReduction_in, const int & phaseID_in) |
-| | **[PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#function-polyhedroninclusionio)**() |
-| | **[PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#function-polyhedroninclusionio)**(std::stringstream & ss) |
+| template <typename PolyhedronInclusionType \> <br>| **[PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o#function-polyhedroninclusionio)**(const PolyhedronInclusionType & ei) |
+| | **[PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o#function-polyhedroninclusionio)**(const size_t & inclusionID_in, const [MatrixDim](structmodel_1_1_polyhedron_inclusion_i_o#typedef-matrixdim) & eT_in, const double & mobilityReduction_in, const int & phaseID_in) |
+| | **[PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o#function-polyhedroninclusionio)**() |
+| | **[PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o#function-polyhedroninclusionio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[inclusionID](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#variable-inclusionid)**  |
-| [MatrixDim](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#typedef-matrixdim) | **[eT](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#variable-et)**  |
-| double | **[mobilityReduction](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#variable-mobilityreduction)**  |
-| int | **[phaseID](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#variable-phaseid)**  |
+| size_t | **[inclusionID](structmodel_1_1_polyhedron_inclusion_i_o#variable-inclusionid)**  |
+| [MatrixDim](structmodel_1_1_polyhedron_inclusion_i_o#typedef-matrixdim) | **[eT](structmodel_1_1_polyhedron_inclusion_i_o#variable-et)**  |
+| double | **[mobilityReduction](structmodel_1_1_polyhedron_inclusion_i_o#variable-mobilityreduction)**  |
+| int | **[phaseID](structmodel_1_1_polyhedron_inclusion_i_o#variable-phaseid)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md#friend-operator<<)**(T & os, const [PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md)< dim > & ei)  |
+| T & | **[operator<<](structmodel_1_1_polyhedron_inclusion_i_o#friend-operator<<)**(T & os, const [PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o)< dim > & ei)  |
 
 ## Detailed Description
 
@@ -143,4 +143,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

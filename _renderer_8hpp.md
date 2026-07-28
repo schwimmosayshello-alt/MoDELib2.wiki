@@ -11,14 +11,14 @@ title: Doxybook/Renderer.hpp
 
 | Name           |
 | -------------- |
-| **[inja](Namespaces/namespaceinja.md)**  |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[inja](namespaceinja)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxybook2::Renderer](Classes/class_doxybook2_1_1_renderer.md)**  |
+| class | **[Doxybook2::Renderer](class_doxybook2_1_1_renderer)**  |
 
 
 
@@ -64,4 +64,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

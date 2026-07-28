@@ -16,8 +16,8 @@ title: Doxybook2::DefaultTemplate
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[src](Classes/struct_doxybook2_1_1_default_template.md#variable-src)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[dependencies](Classes/struct_doxybook2_1_1_default_template.md#variable-dependencies)**  |
+| [std::string](triangle_8cpp#variable-string) | **[src](struct_doxybook2_1_1_default_template#variable-src)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[dependencies](struct_doxybook2_1_1_default_template#variable-dependencies)**  |
 
 ## Public Attributes Documentation
 
@@ -37,4 +37,4 @@ std::vector< std::string > dependencies;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,110 +12,110 @@ title: model::AnalyticalSolidSolutionNoise
 
 `#include <AnalyticalSolidSolutionNoise.h>`
 
-Inherits from [model::GlidePlaneNoiseBase< 2 >](Classes/structmodel_1_1_glide_plane_noise_base.md), [model::UniformPeriodicGrid< 2 >](Classes/structmodel_1_1_uniform_periodic_grid.md), std::vector< NoiseType >
+Inherits from [model::GlidePlaneNoiseBase< 2 >](structmodel_1_1_glide_plane_noise_base), [model::UniformPeriodicGrid< 2 >](structmodel_1_1_uniform_periodic_grid), std::vector< NoiseType >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [NoiseTraits](Classes/structmodel_1_1_noise_traits.md)< 2 >::[REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) | **[REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar)**  |
-| typedef [NoiseTraits](Classes/structmodel_1_1_noise_traits.md)< 2 >::[COMPLEX](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-complex) | **[COMPLEX](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-complex)**  |
-| typedef [NoiseTraits](Classes/structmodel_1_1_noise_traits.md)< 2 >::[GridSizeType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-gridsizetype) | **[GridSizeType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-gridsizetype)**  |
-| typedef [NoiseTraitsBase::GridSpacingType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridspacingtype) | **[GridSpacingType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-gridspacingtype)**  |
-| typedef [NoiseTraits](Classes/structmodel_1_1_noise_traits.md)< 2 >::[NoiseType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-noisetype) | **[NoiseType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-noisetype)**  |
-| typedef [NoiseTraits](Classes/structmodel_1_1_noise_traits.md)< 2 >::[NoiseContainerType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-noisecontainertype) | **[NoiseContainerType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-noisecontainertype)**  |
+| typedef [NoiseTraits](structmodel_1_1_noise_traits)< 2 >::[REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) | **[REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar)**  |
+| typedef [NoiseTraits](structmodel_1_1_noise_traits)< 2 >::[COMPLEX](structmodel_1_1_analytical_solid_solution_noise#typedef-complex) | **[COMPLEX](structmodel_1_1_analytical_solid_solution_noise#typedef-complex)**  |
+| typedef [NoiseTraits](structmodel_1_1_noise_traits)< 2 >::[GridSizeType](structmodel_1_1_analytical_solid_solution_noise#typedef-gridsizetype) | **[GridSizeType](structmodel_1_1_analytical_solid_solution_noise#typedef-gridsizetype)**  |
+| typedef [NoiseTraitsBase::GridSpacingType](structmodel_1_1_noise_traits_base#typedef-gridspacingtype) | **[GridSpacingType](structmodel_1_1_analytical_solid_solution_noise#typedef-gridspacingtype)**  |
+| typedef [NoiseTraits](structmodel_1_1_noise_traits)< 2 >::[NoiseType](structmodel_1_1_analytical_solid_solution_noise#typedef-noisetype) | **[NoiseType](structmodel_1_1_analytical_solid_solution_noise#typedef-noisetype)**  |
+| typedef [NoiseTraits](structmodel_1_1_noise_traits)< 2 >::[NoiseContainerType](structmodel_1_1_analytical_solid_solution_noise#typedef-noisecontainertype) | **[NoiseContainerType](structmodel_1_1_analytical_solid_solution_noise#typedef-noisecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) | **[S_xy_k](Classes/structmodel_1_1_analytical_solid_solution_noise.md#function-s-xy-k)**([REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) kx, [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) ky, [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) kz) const |
-| [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) | **[S_xz_k](Classes/structmodel_1_1_analytical_solid_solution_noise.md#function-s-xz-k)**([REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) kx, [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) ky, [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) kz) const |
-| [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) | **[S_yz_k](Classes/structmodel_1_1_analytical_solid_solution_noise.md#function-s-yz-k)**([REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) kx, [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) ky, [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) kz) const |
-| | **[AnalyticalSolidSolutionNoise](Classes/structmodel_1_1_analytical_solid_solution_noise.md#function-analyticalsolidsolutionnoise)**(const [std::string](Files/triangle_8cpp.md#variable-string) & tag, const int & seed, const [GridSizeType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-gridsizetype) & gridSize, const [GridSpacingType](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-gridspacingtype) & gridSpacing, const Eigen::Matrix< double, 2, 2 > & latticeBasis, const double & a_in, const double & a_Cai_in, const double & MSSS) |
-| virtual std::array< [COMPLEX](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-complex), 2 > | **[kCorrelations](Classes/structmodel_1_1_analytical_solid_solution_noise.md#function-kcorrelations)**(const Eigen::Matrix< double, 3, 1 > & kv, const Eigen::Matrix< int, 3, 1 > & kvID) const override |
+| [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) | **[S_xy_k](structmodel_1_1_analytical_solid_solution_noise#function-s-xy-k)**([REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) kx, [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) ky, [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) kz) const |
+| [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) | **[S_xz_k](structmodel_1_1_analytical_solid_solution_noise#function-s-xz-k)**([REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) kx, [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) ky, [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) kz) const |
+| [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) | **[S_yz_k](structmodel_1_1_analytical_solid_solution_noise#function-s-yz-k)**([REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) kx, [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) ky, [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) kz) const |
+| | **[AnalyticalSolidSolutionNoise](structmodel_1_1_analytical_solid_solution_noise#function-analyticalsolidsolutionnoise)**(const [std::string](triangle_8cpp#variable-string) & tag, const int & seed, const [GridSizeType](structmodel_1_1_analytical_solid_solution_noise#typedef-gridsizetype) & gridSize, const [GridSpacingType](structmodel_1_1_analytical_solid_solution_noise#typedef-gridspacingtype) & gridSpacing, const Eigen::Matrix< double, 2, 2 > & latticeBasis, const double & a_in, const double & a_Cai_in, const double & MSSS) |
+| virtual std::array< [COMPLEX](structmodel_1_1_analytical_solid_solution_noise#typedef-complex), 2 > | **[kCorrelations](structmodel_1_1_analytical_solid_solution_noise#function-kcorrelations)**(const Eigen::Matrix< double, 3, 1 > & kv, const Eigen::Matrix< int, 3, 1 > & kvID) const override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) | **[a](Classes/structmodel_1_1_analytical_solid_solution_noise.md#variable-a)**  |
-| const [REAL_SCALAR](Classes/structmodel_1_1_analytical_solid_solution_noise.md#typedef-real-scalar) | **[a_cai](Classes/structmodel_1_1_analytical_solid_solution_noise.md#variable-a-cai)**  |
-| const double | **[stressPrefactor](Classes/structmodel_1_1_analytical_solid_solution_noise.md#variable-stressprefactor)**  |
+| const [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) | **[a](structmodel_1_1_analytical_solid_solution_noise#variable-a)**  |
+| const [REAL_SCALAR](structmodel_1_1_analytical_solid_solution_noise#typedef-real-scalar) | **[a_cai](structmodel_1_1_analytical_solid_solution_noise#variable-a-cai)**  |
+| const double | **[stressPrefactor](structmodel_1_1_analytical_solid_solution_noise#variable-stressprefactor)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::GlidePlaneNoiseBase< 2 >](Classes/structmodel_1_1_glide_plane_noise_base.md)**
+**Public Functions inherited from [model::GlidePlaneNoiseBase< 2 >](structmodel_1_1_glide_plane_noise_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) | **[Wk_Cai](Classes/structmodel_1_1_glide_plane_noise_base.md#function-wk-cai)**([REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) kx, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) ky, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) kz, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) a) |
-| [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) | **[Wk_Cai_squared](Classes/structmodel_1_1_glide_plane_noise_base.md#function-wk-cai-squared)**([REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) kx, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) ky, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) kz, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) a) |
-| [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) | **[W_Cai](Classes/structmodel_1_1_glide_plane_noise_base.md#function-w-cai)**([REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) r2, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) a) |
-| [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) | **[W_t_Cai](Classes/structmodel_1_1_glide_plane_noise_base.md#function-w-t-cai)**([REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) r2, [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) a) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [COMPLEX](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-complex) * > | **[originalKCorrelations](Classes/structmodel_1_1_glide_plane_noise_base.md#function-originalkcorrelations)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [COMPLEX](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-complex) * > | **[noisyKCorrelations](Classes/structmodel_1_1_glide_plane_noise_base.md#function-noisykcorrelations)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [COMPLEX](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-complex) * > & okCorr, std::default_random_engine & generator, std::normal_distribution< [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) > & distribution) const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [REAL_SCALAR](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-real-scalar) * > | **[realNoise](Classes/structmodel_1_1_glide_plane_noise_base.md#function-realnoise)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [COMPLEX](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-complex) * > & nkCorr) const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::vector](Files/infinite_displacement_8m.md#function-vector)< double > > | **[averageNoiseCorrelation](Classes/structmodel_1_1_glide_plane_noise_base.md#function-averagenoisecorrelation)**(const int & reps) const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::vector](Files/infinite_displacement_8m.md#function-vector)< double > > | **[sampleAverageNoise](Classes/structmodel_1_1_glide_plane_noise_base.md#function-sampleaveragenoise)**(const int & reps) const |
-| | **[GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md#function-glideplanenoisebase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & tag_in, const int & seed_in, const [NoiseTraitsBase::GridSizeType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridsizetype) & gridSize_in, const [NoiseTraitsBase::GridSpacingType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridspacingtype) & gridSpacing_SI_in, const Eigen::Matrix< double, 2, 2 > & latticeBasis) |
-| virtual | **[~GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md#function-~glideplanenoisebase)**() |
-| void | **[computeRealNoise](Classes/structmodel_1_1_glide_plane_noise_base.md#function-computerealnoise)**() |
-| void | **[computeRealNoiseStatistics](Classes/structmodel_1_1_glide_plane_noise_base.md#function-computerealnoisestatistics)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & mat) const |
-| [GridSizeType](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-gridsizetype) | **[rowAndColIndices](Classes/structmodel_1_1_glide_plane_noise_base.md#function-rowandcolindices)**(const int & storageIndex) const |
-| int | **[storageIndex](Classes/structmodel_1_1_glide_plane_noise_base.md#function-storageindex)**(const int & i, const int & j) const |
-| void | **[writeFieldSlice](Classes/structmodel_1_1_glide_plane_noise_base.md#function-writefieldslice)**() const |
-| const [NoiseContainerType](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-noisecontainertype) & | **[noiseVector](Classes/structmodel_1_1_glide_plane_noise_base.md#function-noisevector)**() const |
-| [NoiseContainerType](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-noisecontainertype) & | **[noiseVector](Classes/structmodel_1_1_glide_plane_noise_base.md#function-noisevector)**() |
+| [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) | **[Wk_Cai](structmodel_1_1_glide_plane_noise_base#function-wk-cai)**([REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) kx, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) ky, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) kz, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) a) |
+| [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) | **[Wk_Cai_squared](structmodel_1_1_glide_plane_noise_base#function-wk-cai-squared)**([REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) kx, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) ky, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) kz, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) a) |
+| [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) | **[W_Cai](structmodel_1_1_glide_plane_noise_base#function-w-cai)**([REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) r2, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) a) |
+| [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) | **[W_t_Cai](structmodel_1_1_glide_plane_noise_base#function-w-t-cai)**([REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) r2, [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) a) |
+| [std::vector](infinite_displacement_8m#function-vector)< [COMPLEX](structmodel_1_1_glide_plane_noise_base#typedef-complex) * > | **[originalKCorrelations](structmodel_1_1_glide_plane_noise_base#function-originalkcorrelations)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< [COMPLEX](structmodel_1_1_glide_plane_noise_base#typedef-complex) * > | **[noisyKCorrelations](structmodel_1_1_glide_plane_noise_base#function-noisykcorrelations)**(const [std::vector](infinite_displacement_8m#function-vector)< [COMPLEX](structmodel_1_1_glide_plane_noise_base#typedef-complex) * > & okCorr, std::default_random_engine & generator, std::normal_distribution< [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) > & distribution) const |
+| [std::vector](infinite_displacement_8m#function-vector)< [REAL_SCALAR](structmodel_1_1_glide_plane_noise_base#typedef-real-scalar) * > | **[realNoise](structmodel_1_1_glide_plane_noise_base#function-realnoise)**(const [std::vector](infinite_displacement_8m#function-vector)< [COMPLEX](structmodel_1_1_glide_plane_noise_base#typedef-complex) * > & nkCorr) const |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::vector](infinite_displacement_8m#function-vector)< double > > | **[averageNoiseCorrelation](structmodel_1_1_glide_plane_noise_base#function-averagenoisecorrelation)**(const int & reps) const |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::vector](infinite_displacement_8m#function-vector)< double > > | **[sampleAverageNoise](structmodel_1_1_glide_plane_noise_base#function-sampleaveragenoise)**(const int & reps) const |
+| | **[GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base#function-glideplanenoisebase)**(const [std::string](triangle_8cpp#variable-string) & tag_in, const int & seed_in, const [NoiseTraitsBase::GridSizeType](structmodel_1_1_noise_traits_base#typedef-gridsizetype) & gridSize_in, const [NoiseTraitsBase::GridSpacingType](structmodel_1_1_noise_traits_base#typedef-gridspacingtype) & gridSpacing_SI_in, const Eigen::Matrix< double, 2, 2 > & latticeBasis) |
+| virtual | **[~GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base#function-~glideplanenoisebase)**() |
+| void | **[computeRealNoise](structmodel_1_1_glide_plane_noise_base#function-computerealnoise)**() |
+| void | **[computeRealNoiseStatistics](structmodel_1_1_glide_plane_noise_base#function-computerealnoisestatistics)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & mat) const |
+| [GridSizeType](structmodel_1_1_glide_plane_noise_base#typedef-gridsizetype) | **[rowAndColIndices](structmodel_1_1_glide_plane_noise_base#function-rowandcolindices)**(const int & storageIndex) const |
+| int | **[storageIndex](structmodel_1_1_glide_plane_noise_base#function-storageindex)**(const int & i, const int & j) const |
+| void | **[writeFieldSlice](structmodel_1_1_glide_plane_noise_base#function-writefieldslice)**() const |
+| const [NoiseContainerType](structmodel_1_1_glide_plane_noise_base#typedef-noisecontainertype) & | **[noiseVector](structmodel_1_1_glide_plane_noise_base#function-noisevector)**() const |
+| [NoiseContainerType](structmodel_1_1_glide_plane_noise_base#typedef-noisecontainertype) & | **[noiseVector](structmodel_1_1_glide_plane_noise_base#function-noisevector)**() |
 
-**Public Attributes inherited from [model::GlidePlaneNoiseBase< 2 >](Classes/structmodel_1_1_glide_plane_noise_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-tag)**  |
-| const int | **[seed](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-seed)**  |
-| const [GridSizeType](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-gridsizetype) | **[gridSize](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-gridsize)**  |
-| const [GridSpacingType](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-gridspacingtype) | **[gridSpacing](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-gridspacing)**  |
-| const [GridSpacingType](Classes/structmodel_1_1_glide_plane_noise_base.md#typedef-gridspacingtype) | **[gridLength](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-gridlength)**  |
-| const Eigen::Matrix< double, 2, 2 > | **[invTransposeLatticeBasis](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-invtransposelatticebasis)**  |
-| const int & | **[NX](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-nx)**  |
-| const int & | **[NY](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-ny)**  |
-| const int & | **[NZ](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-nz)**  |
-| const int | **[NK](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-nk)**  |
-| const int | **[NR](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-nr)**  |
-| const double & | **[LX](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-lx)**  |
-| const double & | **[LY](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-ly)**  |
-| const double & | **[LZ](Classes/structmodel_1_1_glide_plane_noise_base.md#variable-lz)**  |
-
-**Public Types inherited from [model::UniformPeriodicGrid< 2 >](Classes/structmodel_1_1_uniform_periodic_grid.md)**
+**Public Attributes inherited from [model::GlidePlaneNoiseBase< 2 >](structmodel_1_1_glide_plane_noise_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Array< int,dim, 1 > | **[ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi)**  |
-| typedef Eigen::Array< double, dim, 1 > | **[ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_glide_plane_noise_base#variable-tag)**  |
+| const int | **[seed](structmodel_1_1_glide_plane_noise_base#variable-seed)**  |
+| const [GridSizeType](structmodel_1_1_glide_plane_noise_base#typedef-gridsizetype) | **[gridSize](structmodel_1_1_glide_plane_noise_base#variable-gridsize)**  |
+| const [GridSpacingType](structmodel_1_1_glide_plane_noise_base#typedef-gridspacingtype) | **[gridSpacing](structmodel_1_1_glide_plane_noise_base#variable-gridspacing)**  |
+| const [GridSpacingType](structmodel_1_1_glide_plane_noise_base#typedef-gridspacingtype) | **[gridLength](structmodel_1_1_glide_plane_noise_base#variable-gridlength)**  |
+| const Eigen::Matrix< double, 2, 2 > | **[invTransposeLatticeBasis](structmodel_1_1_glide_plane_noise_base#variable-invtransposelatticebasis)**  |
+| const int & | **[NX](structmodel_1_1_glide_plane_noise_base#variable-nx)**  |
+| const int & | **[NY](structmodel_1_1_glide_plane_noise_base#variable-ny)**  |
+| const int & | **[NZ](structmodel_1_1_glide_plane_noise_base#variable-nz)**  |
+| const int | **[NK](structmodel_1_1_glide_plane_noise_base#variable-nk)**  |
+| const int | **[NR](structmodel_1_1_glide_plane_noise_base#variable-nr)**  |
+| const double & | **[LX](structmodel_1_1_glide_plane_noise_base#variable-lx)**  |
+| const double & | **[LY](structmodel_1_1_glide_plane_noise_base#variable-ly)**  |
+| const double & | **[LZ](structmodel_1_1_glide_plane_noise_base#variable-lz)**  |
 
-**Public Functions inherited from [model::UniformPeriodicGrid< 2 >](Classes/structmodel_1_1_uniform_periodic_grid.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[UniformPeriodicGrid](Classes/structmodel_1_1_uniform_periodic_grid.md#function-uniformperiodicgrid)**(const [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) & gridSize_in, const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & gridSpacing_in) |
-| std::array< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, dim)> | **[posToCornerIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-postocorneridx)**(const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & localPos) const |
-| std::array< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, dim)> | **[posToPeriodicCornerIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-postoperiodiccorneridx)**(const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & localPos) const |
-| [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) | **[idxToPos](Classes/structmodel_1_1_uniform_periodic_grid.md#function-idxtopos)**(const [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) & idx) const |
-| std::array< double, [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, dim)> | **[posToWeights](Classes/structmodel_1_1_uniform_periodic_grid.md#function-postoweights)**(const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & localPos) const |
-| std::pair< std::array< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, dim)>, std::array< double, [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, dim)> > | **[posToPeriodicCornerIdxAndWeights](Classes/structmodel_1_1_uniform_periodic_grid.md#function-postoperiodiccorneridxandweights)**(const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & localPos) const |
-| std::pair< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) > | **[posToIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-postoidx)**(const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & localPos) const |
-| std::pair< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) > | **[posToPeriodicIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-postoperiodicidx)**(const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) & localPos) const |
-| [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) | **[idxToPeriodicIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-idxtoperiodicidx)**(const [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) & gi) const |
-| std::pair< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) > | **[idxToPeriodicIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-idxtoperiodicidx)**(const std::pair< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) > & idx) const |
-| std::array< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, dim)> | **[cornerIdx](Classes/structmodel_1_1_uniform_periodic_grid.md#function-corneridx)**(const std::pair< [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi), [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) > & idx) |
-
-**Public Attributes inherited from [model::UniformPeriodicGrid< 2 >](Classes/structmodel_1_1_uniform_periodic_grid.md)**
+**Public Types inherited from [model::UniformPeriodicGrid< 2 >](structmodel_1_1_uniform_periodic_grid)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [ArrayDimI](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimi) | **[gridSize](Classes/structmodel_1_1_uniform_periodic_grid.md#variable-gridsize)**  |
-| const [ArrayDimD](Classes/structmodel_1_1_uniform_periodic_grid.md#typedef-arraydimd) | **[gridSpacing](Classes/structmodel_1_1_uniform_periodic_grid.md#variable-gridspacing)**  |
+| typedef Eigen::Array< int,dim, 1 > | **[ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi)**  |
+| typedef Eigen::Array< double, dim, 1 > | **[ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd)**  |
+
+**Public Functions inherited from [model::UniformPeriodicGrid< 2 >](structmodel_1_1_uniform_periodic_grid)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[UniformPeriodicGrid](structmodel_1_1_uniform_periodic_grid#function-uniformperiodicgrid)**(const [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) & gridSize_in, const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & gridSpacing_in) |
+| std::array< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, dim)> | **[posToCornerIdx](structmodel_1_1_uniform_periodic_grid#function-postocorneridx)**(const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & localPos) const |
+| std::array< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, dim)> | **[posToPeriodicCornerIdx](structmodel_1_1_uniform_periodic_grid#function-postoperiodiccorneridx)**(const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & localPos) const |
+| [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) | **[idxToPos](structmodel_1_1_uniform_periodic_grid#function-idxtopos)**(const [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) & idx) const |
+| std::array< double, [CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, dim)> | **[posToWeights](structmodel_1_1_uniform_periodic_grid#function-postoweights)**(const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & localPos) const |
+| std::pair< std::array< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, dim)>, std::array< double, [CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, dim)> > | **[posToPeriodicCornerIdxAndWeights](structmodel_1_1_uniform_periodic_grid#function-postoperiodiccorneridxandweights)**(const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & localPos) const |
+| std::pair< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) > | **[posToIdx](structmodel_1_1_uniform_periodic_grid#function-postoidx)**(const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & localPos) const |
+| std::pair< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) > | **[posToPeriodicIdx](structmodel_1_1_uniform_periodic_grid#function-postoperiodicidx)**(const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) & localPos) const |
+| [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) | **[idxToPeriodicIdx](structmodel_1_1_uniform_periodic_grid#function-idxtoperiodicidx)**(const [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) & gi) const |
+| std::pair< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) > | **[idxToPeriodicIdx](structmodel_1_1_uniform_periodic_grid#function-idxtoperiodicidx)**(const std::pair< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) > & idx) const |
+| std::array< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, dim)> | **[cornerIdx](structmodel_1_1_uniform_periodic_grid#function-corneridx)**(const std::pair< [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi), [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) > & idx) |
+
+**Public Attributes inherited from [model::UniformPeriodicGrid< 2 >](structmodel_1_1_uniform_periodic_grid)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [ArrayDimI](structmodel_1_1_uniform_periodic_grid#typedef-arraydimi) | **[gridSize](structmodel_1_1_uniform_periodic_grid#variable-gridsize)**  |
+| const [ArrayDimD](structmodel_1_1_uniform_periodic_grid#typedef-arraydimd) | **[gridSpacing](structmodel_1_1_uniform_periodic_grid#variable-gridspacing)**  |
 
 
 ## Public Types Documentation
@@ -223,7 +223,7 @@ virtual std::array< COMPLEX, 2 > kCorrelations(
 ```
 
 
-**Reimplements**: [model::GlidePlaneNoiseBase::kCorrelations](Classes/structmodel_1_1_glide_plane_noise_base.md#function-kcorrelations)
+**Reimplements**: [model::GlidePlaneNoiseBase::kCorrelations](structmodel_1_1_glide_plane_noise_base#function-kcorrelations)
 
 
 ## Public Attributes Documentation
@@ -251,4 +251,4 @@ const double stressPrefactor;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

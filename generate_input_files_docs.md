@@ -12,7 +12,7 @@ If changes are desired after running **generateInputFiles.py**, one can always g
 
 # Material File
 
-After running the **generateInputFiles.py** script, you can navigate to the **inputFiles** folder to find the **polycrystal.txt** document. Before all else, in this document you will find the first line will, by default, be “materialFile=AlMg15.txt;” which will direct **microStructureGenerator** to the material file of the same name. Navigating to the **AlMg15.txt** file, also generated in the **inputFiles** folder, you can see the parameters that MoDELib will use to generate a desired microstructure and dislocations – as well as the units for these parameters when applicable; these parameters are separated into general information, mobility parameters, gamma-surface, [GlidePlane](Classes/structmodel_1_1_glide_plane.md) Noise, Vacancy diffusion, and Second Phases.
+After running the **generateInputFiles.py** script, you can navigate to the **inputFiles** folder to find the **polycrystal.txt** document. Before all else, in this document you will find the first line will, by default, be “materialFile=AlMg15.txt;” which will direct **microStructureGenerator** to the material file of the same name. Navigating to the **AlMg15.txt** file, also generated in the **inputFiles** folder, you can see the parameters that MoDELib will use to generate a desired microstructure and dislocations – as well as the units for these parameters when applicable; these parameters are separated into general information, mobility parameters, gamma-surface, [GlidePlane](structmodel_1_1_glide_plane) Noise, Vacancy diffusion, and Second Phases.
 
 As mentioned earlier, within the **Library** folder of MoDELib, there is a **Materials** folder that contains other commonly used materials for simulation purposes – as long as you insert the material’s **.txt** file into the **inputFiles** folder and change the according parameter in **polycrystal.txt** to match accordingly, the simulation should still run (as long as all the files are still compatible). This can be especially useful when switching between two materials during simulations, as you can have both materials in the same file and quickly switch between them for comparison purposes.
 
@@ -27,4 +27,4 @@ Looking at the **polycrystal.txt** file itself, you can edit (among other things
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -11,15 +11,15 @@ title: Mesh/BoundarySimplex.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::BoundarySimplex](Classes/structmodel_1_1_boundary_simplex.md)**  |
-| struct | **[model::BoundarySimplex< dim, 1 >](Classes/structmodel_1_1_boundary_simplex_3_01dim_00_011_01_4.md)**  |
-| struct | **[model::BoundarySimplex< dim, 0 >](Classes/structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4.md)**  |
+| struct | **[model::BoundarySimplex](structmodel_1_1_boundary_simplex)**  |
+| struct | **[model::BoundarySimplex< dim, 1 >](structmodel_1_1_boundary_simplex_3_01dim_00_011_01_4)**  |
+| struct | **[model::BoundarySimplex< dim, 0 >](structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4)**  |
 
 
 
@@ -211,4 +211,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

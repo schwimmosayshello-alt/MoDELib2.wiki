@@ -12,67 +12,67 @@ title: model::LoopLink
 
 `#include <LoopLink.h>`
 
-Inherits from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)
+Inherits from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopNetworkType](Classes/classmodel_1_1_loop_link.md#typedef-loopnetworktype) | **[LoopNetworkType](Classes/classmodel_1_1_loop_link.md#typedef-loopnetworktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) | **[LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) | **[LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[NetworkLinkType](Classes/classmodel_1_1_loop_link.md#typedef-networklinktype) | **[NetworkLinkType](Classes/classmodel_1_1_loop_link.md#typedef-networklinktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[FlowType](Classes/classmodel_1_1_loop_link.md#typedef-flowtype) | **[FlowType](Classes/classmodel_1_1_loop_link.md#typedef-flowtype)**  |
-| typedef std::array< size_t, 3 > | **[KeyType](Classes/classmodel_1_1_loop_link.md#typedef-keytype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopNetworkType](classmodel_1_1_loop_link#typedef-loopnetworktype) | **[LoopNetworkType](classmodel_1_1_loop_link#typedef-loopnetworktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) | **[LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopType](classmodel_1_1_loop_link#typedef-looptype) | **[LoopType](classmodel_1_1_loop_link#typedef-looptype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[NetworkLinkType](classmodel_1_1_loop_link#typedef-networklinktype) | **[NetworkLinkType](classmodel_1_1_loop_link#typedef-networklinktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[FlowType](classmodel_1_1_loop_link#typedef-flowtype) | **[FlowType](classmodel_1_1_loop_link#typedef-flowtype)**  |
+| typedef std::array< size_t, 3 > | **[KeyType](classmodel_1_1_loop_link#typedef-keytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [KeyType](Classes/classmodel_1_1_loop_link.md#typedef-keytype) | **[loopLinkKey](Classes/classmodel_1_1_loop_link.md#function-looplinkkey)**(const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) > & loop, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & Ni, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & Nj) |
-| | **[LoopLink](Classes/classmodel_1_1_loop_link.md#function-looplink)**(const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & so, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & si, const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) > & pL) |
-| | **[~LoopLink](Classes/classmodel_1_1_loop_link.md#function-~looplink)**() |
-| const std::shared_ptr< [NetworkLinkType](Classes/classmodel_1_1_loop_link.md#typedef-networklinktype) > & | **[networkLink](Classes/classmodel_1_1_loop_link.md#function-networklink)**() const |
-| Derived * | **[twin](Classes/classmodel_1_1_loop_link.md#function-twin)**() const |
-| std::shared_ptr< [NetworkLinkType](Classes/classmodel_1_1_loop_link.md#typedef-networklinktype) > | **[getNetworkLink](Classes/classmodel_1_1_loop_link.md#function-getnetworklink)**() |
-| void | **[resetNetworkLink](Classes/classmodel_1_1_loop_link.md#function-resetnetworklink)**() |
-| const [FlowType](Classes/classmodel_1_1_loop_link.md#typedef-flowtype) & | **[flow](Classes/classmodel_1_1_loop_link.md#function-flow)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/classmodel_1_1_loop_link.md#function-tag)**() const |
+| [KeyType](classmodel_1_1_loop_link#typedef-keytype) | **[loopLinkKey](classmodel_1_1_loop_link#function-looplinkkey)**(const std::shared_ptr< [LoopType](classmodel_1_1_loop_link#typedef-looptype) > & loop, const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & Ni, const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & Nj) |
+| | **[LoopLink](classmodel_1_1_loop_link#function-looplink)**(const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & so, const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & si, const std::shared_ptr< [LoopType](classmodel_1_1_loop_link#typedef-looptype) > & pL) |
+| | **[~LoopLink](classmodel_1_1_loop_link#function-~looplink)**() |
+| const std::shared_ptr< [NetworkLinkType](classmodel_1_1_loop_link#typedef-networklinktype) > & | **[networkLink](classmodel_1_1_loop_link#function-networklink)**() const |
+| Derived * | **[twin](classmodel_1_1_loop_link#function-twin)**() const |
+| std::shared_ptr< [NetworkLinkType](classmodel_1_1_loop_link#typedef-networklinktype) > | **[getNetworkLink](classmodel_1_1_loop_link#function-getnetworklink)**() |
+| void | **[resetNetworkLink](classmodel_1_1_loop_link#function-resetnetworklink)**() |
+| const [FlowType](classmodel_1_1_loop_link#typedef-flowtype) & | **[flow](classmodel_1_1_loop_link#function-flow)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[tag](classmodel_1_1_loop_link#function-tag)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[verboseLevel](Classes/classmodel_1_1_loop_link.md#variable-verboselevel)**  |
-| const [KeyType](Classes/classmodel_1_1_loop_link.md#typedef-keytype) | **[key](Classes/classmodel_1_1_loop_link.md#variable-key)**  |
-| const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > | **[source](Classes/classmodel_1_1_loop_link.md#variable-source)**  |
-| const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > | **[sink](Classes/classmodel_1_1_loop_link.md#variable-sink)**  |
-| const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) > | **[loop](Classes/classmodel_1_1_loop_link.md#variable-loop)**  |
-| Derived * | **[prev](Classes/classmodel_1_1_loop_link.md#variable-prev)**  |
-| Derived * | **[next](Classes/classmodel_1_1_loop_link.md#variable-next)**  |
+| int | **[verboseLevel](classmodel_1_1_loop_link#variable-verboselevel)**  |
+| const [KeyType](classmodel_1_1_loop_link#typedef-keytype) | **[key](classmodel_1_1_loop_link#variable-key)**  |
+| const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > | **[source](classmodel_1_1_loop_link#variable-source)**  |
+| const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > | **[sink](classmodel_1_1_loop_link#variable-sink)**  |
+| const std::shared_ptr< [LoopType](classmodel_1_1_loop_link#typedef-looptype) > | **[loop](classmodel_1_1_loop_link#variable-loop)**  |
+| Derived * | **[prev](classmodel_1_1_loop_link#variable-prev)**  |
+| Derived * | **[next](classmodel_1_1_loop_link#variable-next)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/classmodel_1_1_loop_link.md#friend-operator<<)**(T & os, const [LoopLink](Classes/classmodel_1_1_loop_link.md)< Derived > & ll)  |
+| T & | **[operator<<](classmodel_1_1_loop_link#friend-operator<<)**(T & os, const [LoopLink](classmodel_1_1_loop_link)< Derived > & ll)  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
 
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
 
 
 ## Detailed Description
@@ -271,4 +271,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

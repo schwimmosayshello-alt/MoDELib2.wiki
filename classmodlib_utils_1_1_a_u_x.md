@@ -13,9 +13,9 @@ title: modlibUtils::AUX
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[meshNodes](Classes/classmodlib_utils_1_1_a_u_x.md#variable-meshnodes)**  |
-| | **[gaussPoints](Classes/classmodlib_utils_1_1_a_u_x.md#variable-gausspoints)**  |
-| | **[periodicPatches](Classes/classmodlib_utils_1_1_a_u_x.md#variable-periodicpatches)**  |
+| | **[meshNodes](classmodlib_utils_1_1_a_u_x#variable-meshnodes)**  |
+| | **[gaussPoints](classmodlib_utils_1_1_a_u_x#variable-gausspoints)**  |
+| | **[periodicPatches](classmodlib_utils_1_1_a_u_x#variable-periodicpatches)**  |
 
 ## Public Attributes Documentation
 
@@ -42,4 +42,4 @@ static periodicPatches = np.empty([0,0]);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

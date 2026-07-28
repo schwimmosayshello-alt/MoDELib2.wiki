@@ -8,7 +8,7 @@ summary: Class template defining the GaussLegendre rules for determination of qu
 
 
 
-Class template defining the [GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md) rules for determination of quadrature abscissas and weights.  [More...](#detailed-description)
+Class template defining the [GaussLegendre](structmodel_1_1_gauss_legendre) rules for determination of quadrature abscissas and weights.  [More...](#detailed-description)
 
 
 `#include <UniformOpen.h>`
@@ -17,7 +17,7 @@ Class template defining the [GaussLegendre](Classes/structmodel_1_1_gauss_legend
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UniformOpen](Classes/structmodel_1_1_uniform_open.md#function-uniformopen)**() |
+| | **[UniformOpen](structmodel_1_1_uniform_open#function-uniformopen)**() |
 
 ## Detailed Description
 
@@ -27,7 +27,7 @@ size_t qOrder>
 struct model::UniformOpen;
 ```
 
-Class template defining the [GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md) rules for determination of quadrature abscissas and weights. 
+Class template defining the [GaussLegendre](structmodel_1_1_gauss_legendre) rules for determination of quadrature abscissas and weights. 
 ## Public Functions Documentation
 
 ### function UniformOpen
@@ -39,4 +39,4 @@ inline UniformOpen()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

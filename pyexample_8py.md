@@ -11,13 +11,13 @@ title: examples/pyexample.py
 
 | Name           |
 | -------------- |
-| **[pyexample](Namespaces/namespacepyexample.md)** <br>Documentation for this module.  |
+| **[pyexample](namespacepyexample)** <br>Documentation for this module.  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[pyexample::PyClass](Classes/classpyexample_1_1_py_class.md)** <br>Documentation for a class.  |
+| class | **[pyexample::PyClass](classpyexample_1_1_py_class)** <br>Documentation for a class.  |
 
 
 
@@ -51,4 +51,4 @@ class PyClass:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

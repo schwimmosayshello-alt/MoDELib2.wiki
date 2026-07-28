@@ -18,25 +18,25 @@ Inherits from std::ifstream
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TextFileParser](Classes/classmodel_1_1_text_file_parser.md#function-textfileparser)**(const [std::string](Files/triangle_8cpp.md#variable-string) & _fileName) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[readString](Classes/classmodel_1_1_text_file_parser.md#function-readstring)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< [std::string](Files/triangle_8cpp.md#variable-string), [std::string](Files/triangle_8cpp.md#variable-string) > > | **[readStringVector](Classes/classmodel_1_1_text_file_parser.md#function-readstringvector)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key) |
-| std::set< [std::string](Files/triangle_8cpp.md#variable-string) > | **[readStringSet](Classes/classmodel_1_1_text_file_parser.md#function-readstringset)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| template <typename Scalar \> <br>Scalar | **[readScalar](Classes/classmodel_1_1_text_file_parser.md#function-readscalar)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| template <typename Scalar \> <br>std::set< Scalar > | **[readSet](Classes/classmodel_1_1_text_file_parser.md#function-readset)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| template <typename KeyType ,typename Scalar \> <br>std::tuple< bool, bool, KeyType, [std::vector](Files/infinite_displacement_8m.md#function-vector)< Scalar >, [std::string](Files/triangle_8cpp.md#variable-string) > | **[splitMapLine](Classes/classmodel_1_1_text_file_parser.md#function-splitmapline)**(const [std::string](Files/triangle_8cpp.md#variable-string) & line) const |
-| template <typename KeyType ,typename Scalar \> <br>std::map< KeyType, [std::vector](Files/infinite_displacement_8m.md#function-vector)< Scalar > > | **[readArrayMap](Classes/classmodel_1_1_text_file_parser.md#function-readarraymap)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| template <typename Scalar \> <br>[std::vector](Files/infinite_displacement_8m.md#function-vector)< Scalar > | **[readArray](Classes/classmodel_1_1_text_file_parser.md#function-readarray)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| template <typename Scalar \> <br>Eigen::Matrix< Scalar, Eigen::Dynamic, Eigen::Dynamic > | **[readMatrix](Classes/classmodel_1_1_text_file_parser.md#function-readmatrix)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const size_t & rows, const size_t & cols, const bool & verbose =false) |
-| template <typename Scalar ,int rows,int cols\> <br>Eigen::Matrix< Scalar, rows, cols > | **[readMatrix](Classes/classmodel_1_1_text_file_parser.md#function-readmatrix)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const bool & verbose =false) |
-| template <typename Scalar \> <br>Eigen::Matrix< Scalar, Eigen::Dynamic, Eigen::Dynamic > | **[readMatrixCols](Classes/classmodel_1_1_text_file_parser.md#function-readmatrixcols)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const size_t & cols, const bool & verbose =false) |
-| template <typename Scalar \> <br>Eigen::Matrix< Scalar, Eigen::Dynamic, Eigen::Dynamic > | **[readMatrixRows](Classes/classmodel_1_1_text_file_parser.md#function-readmatrixrows)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key, const size_t & rows, const bool & verbose =false) |
+| | **[TextFileParser](classmodel_1_1_text_file_parser#function-textfileparser)**(const [std::string](triangle_8cpp#variable-string) & _fileName) |
+| [std::string](triangle_8cpp#variable-string) | **[readString](classmodel_1_1_text_file_parser#function-readstring)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| [std::vector](infinite_displacement_8m#function-vector)< std::pair< [std::string](triangle_8cpp#variable-string), [std::string](triangle_8cpp#variable-string) > > | **[readStringVector](classmodel_1_1_text_file_parser#function-readstringvector)**(const [std::string](triangle_8cpp#variable-string) & key) |
+| std::set< [std::string](triangle_8cpp#variable-string) > | **[readStringSet](classmodel_1_1_text_file_parser#function-readstringset)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| template <typename Scalar \> <br>Scalar | **[readScalar](classmodel_1_1_text_file_parser#function-readscalar)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| template <typename Scalar \> <br>std::set< Scalar > | **[readSet](classmodel_1_1_text_file_parser#function-readset)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| template <typename KeyType ,typename Scalar \> <br>std::tuple< bool, bool, KeyType, [std::vector](infinite_displacement_8m#function-vector)< Scalar >, [std::string](triangle_8cpp#variable-string) > | **[splitMapLine](classmodel_1_1_text_file_parser#function-splitmapline)**(const [std::string](triangle_8cpp#variable-string) & line) const |
+| template <typename KeyType ,typename Scalar \> <br>std::map< KeyType, [std::vector](infinite_displacement_8m#function-vector)< Scalar > > | **[readArrayMap](classmodel_1_1_text_file_parser#function-readarraymap)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| template <typename Scalar \> <br>[std::vector](infinite_displacement_8m#function-vector)< Scalar > | **[readArray](classmodel_1_1_text_file_parser#function-readarray)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| template <typename Scalar \> <br>Eigen::Matrix< Scalar, Eigen::Dynamic, Eigen::Dynamic > | **[readMatrix](classmodel_1_1_text_file_parser#function-readmatrix)**(const [std::string](triangle_8cpp#variable-string) & key, const size_t & rows, const size_t & cols, const bool & verbose =false) |
+| template <typename Scalar ,int rows,int cols\> <br>Eigen::Matrix< Scalar, rows, cols > | **[readMatrix](classmodel_1_1_text_file_parser#function-readmatrix)**(const [std::string](triangle_8cpp#variable-string) & key, const bool & verbose =false) |
+| template <typename Scalar \> <br>Eigen::Matrix< Scalar, Eigen::Dynamic, Eigen::Dynamic > | **[readMatrixCols](classmodel_1_1_text_file_parser#function-readmatrixcols)**(const [std::string](triangle_8cpp#variable-string) & key, const size_t & cols, const bool & verbose =false) |
+| template <typename Scalar \> <br>Eigen::Matrix< Scalar, Eigen::Dynamic, Eigen::Dynamic > | **[readMatrixRows](classmodel_1_1_text_file_parser#function-readmatrixrows)**(const [std::string](triangle_8cpp#variable-string) & key, const size_t & rows, const bool & verbose =false) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[fileName](Classes/classmodel_1_1_text_file_parser.md#variable-filename)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[fileName](classmodel_1_1_text_file_parser#variable-filename)**  |
 
 ## Public Functions Documentation
 
@@ -195,4 +195,4 @@ const std::string fileName;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

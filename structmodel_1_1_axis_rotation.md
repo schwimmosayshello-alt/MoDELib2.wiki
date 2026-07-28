@@ -16,21 +16,21 @@ title: model::AxisRotation
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_axis_rotation.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_axis_rotation#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AxisRotation](Classes/structmodel_1_1_axis_rotation.md#function-axisrotation)**(const [VectorDim](Classes/structmodel_1_1_axis_rotation.md#typedef-vectordim) & P_in, const [VectorDim](Classes/structmodel_1_1_axis_rotation.md#typedef-vectordim) & axis, const double & theta) |
-| template <typename NodeType ,int dofPerNode\> <br>Eigen::Matrix< double, dofPerNode, 1 > & | **[operator()](Classes/structmodel_1_1_axis_rotation.md#function-operator())**(const NodeType & node, Eigen::Matrix< double, dofPerNode, 1 > & val) const |
+| | **[AxisRotation](structmodel_1_1_axis_rotation#function-axisrotation)**(const [VectorDim](structmodel_1_1_axis_rotation#typedef-vectordim) & P_in, const [VectorDim](structmodel_1_1_axis_rotation#typedef-vectordim) & axis, const double & theta) |
+| template <typename NodeType ,int dofPerNode\> <br>Eigen::Matrix< double, dofPerNode, 1 > & | **[operator()](structmodel_1_1_axis_rotation#function-operator())**(const NodeType & node, Eigen::Matrix< double, dofPerNode, 1 > & val) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [VectorDim](Classes/structmodel_1_1_axis_rotation.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_axis_rotation.md#variable-p)**  |
-| const Eigen::AngleAxisd | **[R](Classes/structmodel_1_1_axis_rotation.md#variable-r)**  |
+| const [VectorDim](structmodel_1_1_axis_rotation#typedef-vectordim) | **[P](structmodel_1_1_axis_rotation#variable-p)**  |
+| const Eigen::AngleAxisd | **[R](structmodel_1_1_axis_rotation#variable-r)**  |
 
 ## Public Types Documentation
 
@@ -84,4 +84,4 @@ const Eigen::AngleAxisd R;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

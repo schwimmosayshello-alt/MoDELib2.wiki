@@ -11,13 +11,13 @@ title: Quadrature/GaussLegendre_1_48.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GaussLegendre< 1, 48 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0148_01_4.md)**  |
+| struct | **[model::GaussLegendre< 1, 48 >](structmodel_1_1_gauss_legendre_3_011_00_0148_01_4)**  |
 
 
 
@@ -105,4 +105,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

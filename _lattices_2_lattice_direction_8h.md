@@ -11,13 +11,13 @@ title: Lattices/Lattices/LatticeDirection.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)**  |
+| struct | **[model::LatticeDirection](structmodel_1_1_lattice_direction)**  |
 
 
 
@@ -64,4 +64,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,8 +16,8 @@ title: model::StrUtilities
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[removeSpaces](Classes/structmodel_1_1_str_utilities.md#function-removespaces)**([std::string](Files/triangle_8cpp.md#variable-string) key) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[lowercase](Classes/structmodel_1_1_str_utilities.md#function-lowercase)**([std::string](Files/triangle_8cpp.md#variable-string) text) |
+| [std::string](triangle_8cpp#variable-string) | **[removeSpaces](structmodel_1_1_str_utilities#function-removespaces)**([std::string](triangle_8cpp#variable-string) key) |
+| [std::string](triangle_8cpp#variable-string) | **[lowercase](structmodel_1_1_str_utilities#function-lowercase)**([std::string](triangle_8cpp#variable-string) text) |
 
 ## Public Functions Documentation
 
@@ -41,4 +41,4 @@ static inline std::string lowercase(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

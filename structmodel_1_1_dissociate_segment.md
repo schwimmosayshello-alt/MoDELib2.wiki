@@ -16,28 +16,28 @@ title: model::DissociateSegment
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef DislocationSegmentType::VectorDim | **[VectorDim](Classes/structmodel_1_1_dissociate_segment.md#typedef-vectordim)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< DislocationSegmentType::dim > | **[LatticeVectorType](Classes/structmodel_1_1_dissociate_segment.md#typedef-latticevectortype)**  |
+| typedef DislocationSegmentType::VectorDim | **[VectorDim](structmodel_1_1_dissociate_segment#typedef-vectordim)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< DislocationSegmentType::dim > | **[LatticeVectorType](structmodel_1_1_dissociate_segment#typedef-latticevectortype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DissociateSegment](Classes/structmodel_1_1_dissociate_segment.md#function-dissociatesegment)**(const DislocationSegmentType & ds) |
+| | **[DissociateSegment](structmodel_1_1_dissociate_segment#function-dissociatesegment)**(const DislocationSegmentType & ds) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_dissociate_segment.md#variable-dim)**  |
-| constexpr double | **[dissociateDistance](Classes/structmodel_1_1_dissociate_segment.md#variable-dissociatedistance)**  |
-| const size_t | **[sourceID](Classes/structmodel_1_1_dissociate_segment.md#variable-sourceid)**  |
-| const size_t | **[sinkID](Classes/structmodel_1_1_dissociate_segment.md#variable-sinkid)**  |
-| const [Grain](Classes/classmodel_1_1_grain.md)< [dim](Classes/structmodel_1_1_dissociate_segment.md#variable-dim) > & | **[grain](Classes/structmodel_1_1_dissociate_segment.md#variable-grain)**  |
-| bool | **[isValidDissociation](Classes/structmodel_1_1_dissociate_segment.md#variable-isvaliddissociation)**  |
-| [LatticeVectorType](Classes/structmodel_1_1_dissociate_segment.md#typedef-latticevectortype) | **[dissociateMidpoint](Classes/structmodel_1_1_dissociate_segment.md#variable-dissociatemidpoint)**  |
-| [LatticeVectorType](Classes/structmodel_1_1_dissociate_segment.md#typedef-latticevectortype) | **[dissociateBurgers](Classes/structmodel_1_1_dissociate_segment.md#variable-dissociateburgers)**  |
-| [LatticeVectorType](Classes/structmodel_1_1_dissociate_segment.md#typedef-latticevectortype) | **[residualBurgers](Classes/structmodel_1_1_dissociate_segment.md#variable-residualburgers)**  |
+| constexpr int | **[dim](structmodel_1_1_dissociate_segment#variable-dim)**  |
+| constexpr double | **[dissociateDistance](structmodel_1_1_dissociate_segment#variable-dissociatedistance)**  |
+| const size_t | **[sourceID](structmodel_1_1_dissociate_segment#variable-sourceid)**  |
+| const size_t | **[sinkID](structmodel_1_1_dissociate_segment#variable-sinkid)**  |
+| const [Grain](classmodel_1_1_grain)< [dim](structmodel_1_1_dissociate_segment#variable-dim) > & | **[grain](structmodel_1_1_dissociate_segment#variable-grain)**  |
+| bool | **[isValidDissociation](structmodel_1_1_dissociate_segment#variable-isvaliddissociation)**  |
+| [LatticeVectorType](structmodel_1_1_dissociate_segment#typedef-latticevectortype) | **[dissociateMidpoint](structmodel_1_1_dissociate_segment#variable-dissociatemidpoint)**  |
+| [LatticeVectorType](structmodel_1_1_dissociate_segment#typedef-latticevectortype) | **[dissociateBurgers](structmodel_1_1_dissociate_segment#variable-dissociateburgers)**  |
+| [LatticeVectorType](structmodel_1_1_dissociate_segment#typedef-latticevectortype) | **[residualBurgers](structmodel_1_1_dissociate_segment#variable-residualburgers)**  |
 
 ## Detailed Description
 
@@ -140,4 +140,4 @@ LatticeVectorType residualBurgers;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

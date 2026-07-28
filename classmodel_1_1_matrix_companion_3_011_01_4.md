@@ -16,18 +16,18 @@ title: model::MatrixCompanion< 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MatrixCompanion](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#function-matrixcompanion)**(const VectorNcoeff & coeffsIN) |
-| EigenSolverType::ComplexScalar | **[root](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#function-root)**(const int & i) const |
-| MatrixPorder | **[getCM](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#function-getcm)**(const VectorNcoeff & coeffsIN) |
+| | **[MatrixCompanion](classmodel_1_1_matrix_companion_3_011_01_4#function-matrixcompanion)**(const VectorNcoeff & coeffsIN) |
+| EigenSolverType::ComplexScalar | **[root](classmodel_1_1_matrix_companion_3_011_01_4#function-root)**(const int & i) const |
+| MatrixPorder | **[getCM](classmodel_1_1_matrix_companion_3_011_01_4#function-getcm)**(const VectorNcoeff & coeffsIN) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const VectorNcoeff | **[coeffs](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#variable-coeffs)**  |
-| const Eigen::MatrixXd | **[cM](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#variable-cm)**  |
-| const EigenSolverType | **[es](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#variable-es)**  |
-| const size_t | **[rootSize](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md#variable-rootsize)**  |
+| const VectorNcoeff | **[coeffs](classmodel_1_1_matrix_companion_3_011_01_4#variable-coeffs)**  |
+| const Eigen::MatrixXd | **[cM](classmodel_1_1_matrix_companion_3_011_01_4#variable-cm)**  |
+| const EigenSolverType | **[es](classmodel_1_1_matrix_companion_3_011_01_4#variable-es)**  |
+| const size_t | **[rootSize](classmodel_1_1_matrix_companion_3_011_01_4#variable-rootsize)**  |
 
 ## Public Functions Documentation
 
@@ -90,4 +90,4 @@ const size_t rootSize;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

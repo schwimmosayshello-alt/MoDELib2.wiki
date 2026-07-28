@@ -16,10 +16,10 @@ title: model::IntegerMath
 
 |                | Name           |
 | -------------- | -------------- |
-| IntScalarType | **[sgn](Classes/structmodel_1_1_integer_math.md#function-sgn)**(const IntScalarType & a) |
-| IntScalarType | **[gcd](Classes/structmodel_1_1_integer_math.md#function-gcd)**(const IntScalarType & a, const IntScalarType & b) |
-| template <typename ArrayType \> <br>IntScalarType | **[gcd](Classes/structmodel_1_1_integer_math.md#function-gcd)**(const ArrayType & a) |
-| IntScalarType | **[lcm](Classes/structmodel_1_1_integer_math.md#function-lcm)**(const IntScalarType & a, const IntScalarType & b) |
+| IntScalarType | **[sgn](structmodel_1_1_integer_math#function-sgn)**(const IntScalarType & a) |
+| IntScalarType | **[gcd](structmodel_1_1_integer_math#function-gcd)**(const IntScalarType & a, const IntScalarType & b) |
+| template <typename ArrayType \> <br>IntScalarType | **[gcd](structmodel_1_1_integer_math#function-gcd)**(const ArrayType & a) |
+| IntScalarType | **[lcm](structmodel_1_1_integer_math#function-lcm)**(const IntScalarType & a, const IntScalarType & b) |
 
 ## Detailed Description
 
@@ -71,4 +71,4 @@ static inline IntScalarType lcm(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

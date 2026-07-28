@@ -9,13 +9,13 @@ title: Test< T * >
 
  [More...](#detailed-description)
 
-Inherits from [Test< void *, 200 >](Classes/class_test_3_01void_01_5_00_01200_01_4.md)
+Inherits from [Test< void *, 200 >](class_test_3_01void_01_5_00_01200_01_4)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Test](Classes/class_test_3_01_t_01_5_01_4.md#function-test)**() |
+| | **[Test](class_test_3_01_t_01_5_01_4#function-test)**() |
 
 ## Detailed Description
 
@@ -25,7 +25,7 @@ class Test< T * >;
 ```
 
 
-[A](Classes/class_a.md) partial template specialization 
+[A](class_a) partial template specialization 
 
 ## Public Functions Documentation
 
@@ -41,4 +41,4 @@ The constructor of the partial specialization
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

@@ -16,7 +16,7 @@ title: model::ExternalBoundary
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType ,int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>[IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, 1, qOrder, QuadratureRule > | **[boundary](Classes/structmodel_1_1_external_boundary.md#function-boundary)**(const FiniteElementType & fe) |
+| template <typename FiniteElementType ,int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>[IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, 1, qOrder, QuadratureRule > | **[boundary](structmodel_1_1_external_boundary#function-boundary)**(const FiniteElementType & fe) |
 
 ## Public Functions Documentation
 
@@ -34,4 +34,4 @@ static inline IntegrationDomain< FiniteElementType, 1, qOrder, QuadratureRule > 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

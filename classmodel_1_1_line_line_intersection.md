@@ -16,25 +16,25 @@ title: model::LineLineIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[IntersectionType](Classes/classmodel_1_1_line_line_intersection.md#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT, SKEW} |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd)**  |
-| typedef std::tuple< [IntersectionType](Classes/classmodel_1_1_line_line_intersection.md#enum-intersectiontype), [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd), [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd), double, double > | **[SolutionType](Classes/classmodel_1_1_line_line_intersection.md#typedef-solutiontype)**  |
+| enum| **[IntersectionType](classmodel_1_1_line_line_intersection#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT, SKEW} |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd)**  |
+| typedef std::tuple< [IntersectionType](classmodel_1_1_line_line_intersection#enum-intersectiontype), [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd), [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd), double, double > | **[SolutionType](classmodel_1_1_line_line_intersection#typedef-solutiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LineLineIntersection](Classes/classmodel_1_1_line_line_intersection.md#function-linelineintersection)**(const [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd) & A0, const [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd) & D0, const [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd) & A1, const [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd) & D1) |
+| | **[LineLineIntersection](classmodel_1_1_line_line_intersection#function-linelineintersection)**(const [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd) & A0, const [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd) & D0, const [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd) & A1, const [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd) & D1) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [IntersectionType](Classes/classmodel_1_1_line_line_intersection.md#enum-intersectiontype) & | **[type](Classes/classmodel_1_1_line_line_intersection.md#variable-type)**  |
-| const [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd) & | **[x0](Classes/classmodel_1_1_line_line_intersection.md#variable-x0)**  |
-| const [VectorDimD](Classes/classmodel_1_1_line_line_intersection.md#typedef-vectordimd) & | **[x1](Classes/classmodel_1_1_line_line_intersection.md#variable-x1)**  |
-| const double & | **[u0](Classes/classmodel_1_1_line_line_intersection.md#variable-u0)**  |
-| const double & | **[u1](Classes/classmodel_1_1_line_line_intersection.md#variable-u1)**  |
+| const [IntersectionType](classmodel_1_1_line_line_intersection#enum-intersectiontype) & | **[type](classmodel_1_1_line_line_intersection#variable-type)**  |
+| const [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd) & | **[x0](classmodel_1_1_line_line_intersection#variable-x0)**  |
+| const [VectorDimD](classmodel_1_1_line_line_intersection#typedef-vectordimd) & | **[x1](classmodel_1_1_line_line_intersection#variable-x1)**  |
+| const double & | **[u0](classmodel_1_1_line_line_intersection#variable-u0)**  |
+| const double & | **[u1](classmodel_1_1_line_line_intersection#variable-u1)**  |
 
 ## Detailed Description
 
@@ -124,4 +124,4 @@ const double & u1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

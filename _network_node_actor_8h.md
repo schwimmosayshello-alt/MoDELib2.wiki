@@ -11,13 +11,13 @@ title: include/NetworkNodeActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::NetworkNodeActor](Classes/structmodel_1_1_network_node_actor.md)**  |
+| struct | **[model::NetworkNodeActor](structmodel_1_1_network_node_actor)**  |
 
 
 
@@ -129,4 +129,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

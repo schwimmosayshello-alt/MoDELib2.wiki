@@ -11,9 +11,9 @@ title: Doxybook/Utils.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
-| **[Doxybook2::Utils](Namespaces/namespace_doxybook2_1_1_utils.md)**  |
-| **[Doxybook2::Utils::Detail](Namespaces/namespace_doxybook2_1_1_utils_1_1_detail.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
+| **[Doxybook2::Utils](namespace_doxybook2_1_1_utils)**  |
+| **[Doxybook2::Utils::Detail](namespace_doxybook2_1_1_utils_1_1_detail)**  |
 
 
 
@@ -85,4 +85,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

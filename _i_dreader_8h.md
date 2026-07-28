@@ -11,15 +11,15 @@ title: IO/IDreader.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::IDreaderKeySelector](Classes/structmodel_1_1_i_dreader_key_selector.md)**  |
-| struct | **[model::IDreaderKeySelector< 1 >](Classes/structmodel_1_1_i_dreader_key_selector_3_011_01_4.md)**  |
-| class | **[model::IDreader](Classes/classmodel_1_1_i_dreader.md)** <br>[A](Classes/class_a.md) class template.  |
+| struct | **[model::IDreaderKeySelector](structmodel_1_1_i_dreader_key_selector)**  |
+| struct | **[model::IDreaderKeySelector< 1 >](structmodel_1_1_i_dreader_key_selector_3_011_01_4)**  |
+| class | **[model::IDreader](classmodel_1_1_i_dreader)** <br>[A](class_a) class template.  |
 
 
 
@@ -325,4 +325,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

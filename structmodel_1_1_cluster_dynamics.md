@@ -12,78 +12,78 @@ title: model::ClusterDynamics
 
 `#include <ClusterDynamics.h>`
 
-Inherits from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)
+Inherits from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[MatrixDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-matrixdim)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) | **[VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim)**  |
-| typedef [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > | **[MicrostructureContainerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-microstructurecontainertype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[ElementType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-elementtype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[SimplexDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-simplexdim) | **[SimplexDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-simplexdim)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[NodeType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-nodetype) | **[NodeType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-nodetype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[VectorMSize](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectormsize) | **[VectorMSize](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectormsize)**  |
-| typedef [UniformController](Classes/structmodel_1_1_uniform_controller.md)< [mSize](Classes/structmodel_1_1_cluster_dynamics.md#variable-msize) *dim > | **[UniformControllerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-uniformcontrollertype)**  |
-| typedef std::map< size_t, const std::unique_ptr< [UniformControllerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-uniformcontrollertype) > > | **[UniformControllerContainerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-uniformcontrollercontainertype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[MatrixDim](structmodel_1_1_cluster_dynamics#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_cluster_dynamics#typedef-matrixdim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) | **[VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim)**  |
+| typedef [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > | **[MicrostructureContainerType](structmodel_1_1_cluster_dynamics#typedef-microstructurecontainertype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[ElementType](structmodel_1_1_cluster_dynamics#typedef-elementtype) | **[ElementType](structmodel_1_1_cluster_dynamics#typedef-elementtype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[SimplexDim](structmodel_1_1_cluster_dynamics#typedef-simplexdim) | **[SimplexDim](structmodel_1_1_cluster_dynamics#typedef-simplexdim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[NodeType](structmodel_1_1_cluster_dynamics#typedef-nodetype) | **[NodeType](structmodel_1_1_cluster_dynamics#typedef-nodetype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[VectorMSize](structmodel_1_1_cluster_dynamics#typedef-vectormsize) | **[VectorMSize](structmodel_1_1_cluster_dynamics#typedef-vectormsize)**  |
+| typedef [UniformController](structmodel_1_1_uniform_controller)< [mSize](structmodel_1_1_cluster_dynamics#variable-msize) *dim > | **[UniformControllerType](structmodel_1_1_cluster_dynamics#typedef-uniformcontrollertype)**  |
+| typedef std::map< size_t, const std::unique_ptr< [UniformControllerType](structmodel_1_1_cluster_dynamics#typedef-uniformcontrollertype) > > | **[UniformControllerContainerType](structmodel_1_1_cluster_dynamics#typedef-uniformcontrollercontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ClusterDynamics](Classes/structmodel_1_1_cluster_dynamics.md#function-clusterdynamics)**([MicrostructureContainerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-microstructurecontainertype) & mc) |
-| virtual void | **[initializeConfiguration](Classes/structmodel_1_1_cluster_dynamics.md#function-initializeconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) override |
-| virtual void | **[solve](Classes/structmodel_1_1_cluster_dynamics.md#function-solve)**() override |
-| virtual void | **[reSolve](Classes/structmodel_1_1_cluster_dynamics.md#function-resolve)**() override |
-| virtual double | **[getDt](Classes/structmodel_1_1_cluster_dynamics.md#function-getdt)**() const override |
-| virtual void | **[output](Classes/structmodel_1_1_cluster_dynamics.md#function-output)**([DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const override |
-| virtual void | **[updateConfiguration](Classes/structmodel_1_1_cluster_dynamics.md#function-updateconfiguration)**() override |
-| virtual [MatrixDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-matrixdim) | **[averagePlasticDistortion](Classes/structmodel_1_1_cluster_dynamics.md#function-averageplasticdistortion)**() const override |
-| virtual [MatrixDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-matrixdim) | **[averagePlasticDistortionRate](Classes/structmodel_1_1_cluster_dynamics.md#function-averageplasticdistortionrate)**() const override |
-| [VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) | **[displacement](Classes/structmodel_1_1_cluster_dynamics.md#function-displacement)**(const [VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) & , const [NodeType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-nodetype) * const , const [ElementType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-elementtype) * const , const [SimplexDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-simplexdim) * const ) const override |
-| [MatrixDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-matrixdim) | **[stress](Classes/structmodel_1_1_cluster_dynamics.md#function-stress)**(const [VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) & , const [NodeType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-nodetype) * const , const [ElementType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-elementtype) * const , const [SimplexDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-simplexdim) * const ) const override |
-| virtual [MatrixDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-matrixdim) | **[averageStress](Classes/structmodel_1_1_cluster_dynamics.md#function-averagestress)**() const override |
-| [VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) | **[inelasticDisplacementRate](Classes/structmodel_1_1_cluster_dynamics.md#function-inelasticdisplacementrate)**(const [VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-nodetype) * const node, const [ElementType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-simplexdim) * const guess) const override |
-| [VectorMSize](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectormsize) | **[mobileConcentration](Classes/structmodel_1_1_cluster_dynamics.md#function-mobileconcentration)**(const [VectorDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-nodetype) * const node, const [ElementType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/structmodel_1_1_cluster_dynamics.md#typedef-simplexdim) * const guess) const override |
-| void | **[applyBoundaryConditions](Classes/structmodel_1_1_cluster_dynamics.md#function-applyboundaryconditions)**() |
-| [UniformControllerContainerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-uniformcontrollercontainertype) | **[getUniformControllers](Classes/structmodel_1_1_cluster_dynamics.md#function-getuniformcontrollers)**(const [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & ddBase, const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim > & cdp) |
+| | **[ClusterDynamics](structmodel_1_1_cluster_dynamics#function-clusterdynamics)**([MicrostructureContainerType](structmodel_1_1_cluster_dynamics#typedef-microstructurecontainertype) & mc) |
+| virtual void | **[initializeConfiguration](structmodel_1_1_cluster_dynamics#function-initializeconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) override |
+| virtual void | **[solve](structmodel_1_1_cluster_dynamics#function-solve)**() override |
+| virtual void | **[reSolve](structmodel_1_1_cluster_dynamics#function-resolve)**() override |
+| virtual double | **[getDt](structmodel_1_1_cluster_dynamics#function-getdt)**() const override |
+| virtual void | **[output](structmodel_1_1_cluster_dynamics#function-output)**([DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, [DDauxIO](structmodel_1_1_d_daux_i_o)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const override |
+| virtual void | **[updateConfiguration](structmodel_1_1_cluster_dynamics#function-updateconfiguration)**() override |
+| virtual [MatrixDim](structmodel_1_1_cluster_dynamics#typedef-matrixdim) | **[averagePlasticDistortion](structmodel_1_1_cluster_dynamics#function-averageplasticdistortion)**() const override |
+| virtual [MatrixDim](structmodel_1_1_cluster_dynamics#typedef-matrixdim) | **[averagePlasticDistortionRate](structmodel_1_1_cluster_dynamics#function-averageplasticdistortionrate)**() const override |
+| [VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) | **[displacement](structmodel_1_1_cluster_dynamics#function-displacement)**(const [VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) & , const [NodeType](structmodel_1_1_cluster_dynamics#typedef-nodetype) * const , const [ElementType](structmodel_1_1_cluster_dynamics#typedef-elementtype) * const , const [SimplexDim](structmodel_1_1_cluster_dynamics#typedef-simplexdim) * const ) const override |
+| [MatrixDim](structmodel_1_1_cluster_dynamics#typedef-matrixdim) | **[stress](structmodel_1_1_cluster_dynamics#function-stress)**(const [VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) & , const [NodeType](structmodel_1_1_cluster_dynamics#typedef-nodetype) * const , const [ElementType](structmodel_1_1_cluster_dynamics#typedef-elementtype) * const , const [SimplexDim](structmodel_1_1_cluster_dynamics#typedef-simplexdim) * const ) const override |
+| virtual [MatrixDim](structmodel_1_1_cluster_dynamics#typedef-matrixdim) | **[averageStress](structmodel_1_1_cluster_dynamics#function-averagestress)**() const override |
+| [VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) | **[inelasticDisplacementRate](structmodel_1_1_cluster_dynamics#function-inelasticdisplacementrate)**(const [VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) & x, const [NodeType](structmodel_1_1_cluster_dynamics#typedef-nodetype) * const node, const [ElementType](structmodel_1_1_cluster_dynamics#typedef-elementtype) * const ele, const [SimplexDim](structmodel_1_1_cluster_dynamics#typedef-simplexdim) * const guess) const override |
+| [VectorMSize](structmodel_1_1_cluster_dynamics#typedef-vectormsize) | **[mobileConcentration](structmodel_1_1_cluster_dynamics#function-mobileconcentration)**(const [VectorDim](structmodel_1_1_cluster_dynamics#typedef-vectordim) & x, const [NodeType](structmodel_1_1_cluster_dynamics#typedef-nodetype) * const node, const [ElementType](structmodel_1_1_cluster_dynamics#typedef-elementtype) * const ele, const [SimplexDim](structmodel_1_1_cluster_dynamics#typedef-simplexdim) * const guess) const override |
+| void | **[applyBoundaryConditions](structmodel_1_1_cluster_dynamics#function-applyboundaryconditions)**() |
+| [UniformControllerContainerType](structmodel_1_1_cluster_dynamics#typedef-uniformcontrollercontainertype) | **[getUniformControllers](structmodel_1_1_cluster_dynamics#function-getuniformcontrollers)**(const [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & ddBase, const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim > & cdp) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[mSize](Classes/structmodel_1_1_cluster_dynamics.md#variable-msize)**  |
-| constexpr int | **[iSize](Classes/structmodel_1_1_cluster_dynamics.md#variable-isize)**  |
-| const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim > | **[cdp](Classes/structmodel_1_1_cluster_dynamics.md#variable-cdp)**  |
-| const bool | **[useClusterDynamicsFEM](Classes/structmodel_1_1_cluster_dynamics.md#variable-useclusterdynamicsfem)**  |
-| const std::unique_ptr< [ClusterDynamicsFEM](Classes/structmodel_1_1_cluster_dynamics_f_e_m.md)< dim > > | **[clusterDynamicsFEM](Classes/structmodel_1_1_cluster_dynamics.md#variable-clusterdynamicsfem)**  |
-| [UniformControllerContainerType](Classes/structmodel_1_1_cluster_dynamics.md#typedef-uniformcontrollercontainertype) | **[uniformControllers](Classes/structmodel_1_1_cluster_dynamics.md#variable-uniformcontrollers)**  |
+| constexpr int | **[mSize](structmodel_1_1_cluster_dynamics#variable-msize)**  |
+| constexpr int | **[iSize](structmodel_1_1_cluster_dynamics#variable-isize)**  |
+| const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim > | **[cdp](structmodel_1_1_cluster_dynamics#variable-cdp)**  |
+| const bool | **[useClusterDynamicsFEM](structmodel_1_1_cluster_dynamics#variable-useclusterdynamicsfem)**  |
+| const std::unique_ptr< [ClusterDynamicsFEM](structmodel_1_1_cluster_dynamics_f_e_m)< dim > > | **[clusterDynamicsFEM](structmodel_1_1_cluster_dynamics#variable-clusterdynamicsfem)**  |
+| [UniformControllerContainerType](structmodel_1_1_cluster_dynamics#typedef-uniformcontrollercontainertype) | **[uniformControllers](structmodel_1_1_cluster_dynamics#variable-uniformcontrollers)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
+**Public Types inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [FiniteElement](Classes/classmodel_1_1_finite_element.md)< [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) > | **[FiniteElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-finiteelementtype)**  |
+| typedef [FiniteElement](classmodel_1_1_finite_element)< [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) > | **[FiniteElementType](structmodel_1_1_microstructure_base#typedef-finiteelementtype)**  |
 
-**Public Functions inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-microstructurebase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & tag_in, [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > & m_in) |
-| virtual | **[~MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-~microstructurebase)**() =default |
-| double | **[timeSinceLastUpdate](Classes/structmodel_1_1_microstructure_base.md#function-timesincelastupdate)**() const |
-| std::set< const [Grain](Classes/classmodel_1_1_grain.md)< dim > * > | **[pointGrains](Classes/structmodel_1_1_microstructure_base.md#function-pointgrains)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) *const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) *const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) *const guess) const |
-
-**Public Attributes inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
+**Public Functions inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_microstructure_base.md#variable-tag)**  |
-| [MicrostructureContainerType](Classes/structmodel_1_1_microstructure_base.md#typedef-microstructurecontainertype) & | **[microstructures](Classes/structmodel_1_1_microstructure_base.md#variable-microstructures)**  |
-| double | **[lastUpdateTime](Classes/structmodel_1_1_microstructure_base.md#variable-lastupdatetime)**  |
+| | **[MicrostructureBase](structmodel_1_1_microstructure_base#function-microstructurebase)**(const [std::string](triangle_8cpp#variable-string) & tag_in, [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > & m_in) |
+| virtual | **[~MicrostructureBase](structmodel_1_1_microstructure_base#function-~microstructurebase)**() =default |
+| double | **[timeSinceLastUpdate](structmodel_1_1_microstructure_base#function-timesincelastupdate)**() const |
+| std::set< const [Grain](classmodel_1_1_grain)< dim > * > | **[pointGrains](structmodel_1_1_microstructure_base#function-pointgrains)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) *const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) *const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) *const guess) const |
+
+**Public Attributes inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_microstructure_base#variable-tag)**  |
+| [MicrostructureContainerType](structmodel_1_1_microstructure_base#typedef-microstructurecontainertype) & | **[microstructures](structmodel_1_1_microstructure_base#variable-microstructures)**  |
+| double | **[lastUpdateTime](structmodel_1_1_microstructure_base#variable-lastupdatetime)**  |
 
 
 ## Detailed Description
@@ -180,7 +180,7 @@ virtual void initializeConfiguration(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::initializeConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-initializeconfiguration)
+**Reimplements**: [model::MicrostructureBase::initializeConfiguration](structmodel_1_1_microstructure_base#function-initializeconfiguration)
 
 
 ### function solve
@@ -190,7 +190,7 @@ virtual void solve() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::solve](Classes/structmodel_1_1_microstructure_base.md#function-solve)
+**Reimplements**: [model::MicrostructureBase::solve](structmodel_1_1_microstructure_base#function-solve)
 
 
 ### function reSolve
@@ -200,7 +200,7 @@ virtual void reSolve() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::reSolve](Classes/structmodel_1_1_microstructure_base.md#function-resolve)
+**Reimplements**: [model::MicrostructureBase::reSolve](structmodel_1_1_microstructure_base#function-resolve)
 
 
 ### function getDt
@@ -210,7 +210,7 @@ virtual double getDt() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::getDt](Classes/structmodel_1_1_microstructure_base.md#function-getdt)
+**Reimplements**: [model::MicrostructureBase::getDt](structmodel_1_1_microstructure_base#function-getdt)
 
 
 ### function output
@@ -225,7 +225,7 @@ virtual void output(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::output](Classes/structmodel_1_1_microstructure_base.md#function-output)
+**Reimplements**: [model::MicrostructureBase::output](structmodel_1_1_microstructure_base#function-output)
 
 
 ### function updateConfiguration
@@ -235,7 +235,7 @@ virtual void updateConfiguration() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::updateConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-updateconfiguration)
+**Reimplements**: [model::MicrostructureBase::updateConfiguration](structmodel_1_1_microstructure_base#function-updateconfiguration)
 
 
 ### function averagePlasticDistortion
@@ -245,7 +245,7 @@ virtual MatrixDim averagePlasticDistortion() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averagePlasticDistortion](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortion)
+**Reimplements**: [model::MicrostructureBase::averagePlasticDistortion](structmodel_1_1_microstructure_base#function-averageplasticdistortion)
 
 
 ### function averagePlasticDistortionRate
@@ -255,7 +255,7 @@ virtual MatrixDim averagePlasticDistortionRate() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortionrate)
+**Reimplements**: [model::MicrostructureBase::averagePlasticDistortionRate](structmodel_1_1_microstructure_base#function-averageplasticdistortionrate)
 
 
 ### function displacement
@@ -289,7 +289,7 @@ virtual MatrixDim averageStress() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averageStress](Classes/structmodel_1_1_microstructure_base.md#function-averagestress)
+**Reimplements**: [model::MicrostructureBase::averageStress](structmodel_1_1_microstructure_base#function-averagestress)
 
 
 ### function inelasticDisplacementRate
@@ -379,4 +379,4 @@ UniformControllerContainerType uniformControllers;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

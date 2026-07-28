@@ -11,13 +11,13 @@ title: DislocationMobilities/GrainBoundaryMobility.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GrainBoundaryMobility](Classes/structmodel_1_1_grain_boundary_mobility.md)**  |
+| struct | **[model::GrainBoundaryMobility](structmodel_1_1_grain_boundary_mobility)**  |
 
 
 
@@ -113,4 +113,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

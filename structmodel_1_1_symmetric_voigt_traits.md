@@ -16,25 +16,25 @@ title: model::SymmetricVoigtTraits
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< size_t, [voigtSize](Classes/structmodel_1_1_symmetric_voigt_traits.md#variable-voigtsize), 2 > | **[VoigtSizeMatrixType](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-voigtsizematrixtype)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [voigtSize](Classes/structmodel_1_1_symmetric_voigt_traits.md#variable-voigtsize), 1 > | **[VectorVoigt](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-vectorvoigt)**  |
+| typedef Eigen::Matrix< size_t, [voigtSize](structmodel_1_1_symmetric_voigt_traits#variable-voigtsize), 2 > | **[VoigtSizeMatrixType](structmodel_1_1_symmetric_voigt_traits#typedef-voigtsizematrixtype)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_symmetric_voigt_traits#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_symmetric_voigt_traits#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [voigtSize](structmodel_1_1_symmetric_voigt_traits#variable-voigtsize), 1 > | **[VectorVoigt](structmodel_1_1_symmetric_voigt_traits#typedef-vectorvoigt)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SymmetricVoigtTraits](Classes/structmodel_1_1_symmetric_voigt_traits.md#function-symmetricvoigttraits)**(const [VoigtSizeMatrixType](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-voigtsizematrixtype) & voigtOrder_in) |
-| [MatrixDim](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-matrixdim) | **[v2m](Classes/structmodel_1_1_symmetric_voigt_traits.md#function-v2m)**(const Eigen::Matrix< double, [voigtSize](Classes/structmodel_1_1_symmetric_voigt_traits.md#variable-voigtsize), 1 > & voigtvector, const bool & is_strain) const |
-| [VectorVoigt](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-vectorvoigt) | **[m2v](Classes/structmodel_1_1_symmetric_voigt_traits.md#function-m2v)**(const [MatrixDim](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-matrixdim) & input_matrix, const bool & is_strain) const |
+| | **[SymmetricVoigtTraits](structmodel_1_1_symmetric_voigt_traits#function-symmetricvoigttraits)**(const [VoigtSizeMatrixType](structmodel_1_1_symmetric_voigt_traits#typedef-voigtsizematrixtype) & voigtOrder_in) |
+| [MatrixDim](structmodel_1_1_symmetric_voigt_traits#typedef-matrixdim) | **[v2m](structmodel_1_1_symmetric_voigt_traits#function-v2m)**(const Eigen::Matrix< double, [voigtSize](structmodel_1_1_symmetric_voigt_traits#variable-voigtsize), 1 > & voigtvector, const bool & is_strain) const |
+| [VectorVoigt](structmodel_1_1_symmetric_voigt_traits#typedef-vectorvoigt) | **[m2v](structmodel_1_1_symmetric_voigt_traits#function-m2v)**(const [MatrixDim](structmodel_1_1_symmetric_voigt_traits#typedef-matrixdim) & input_matrix, const bool & is_strain) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[voigtSize](Classes/structmodel_1_1_symmetric_voigt_traits.md#variable-voigtsize)**  |
-| const [VoigtSizeMatrixType](Classes/structmodel_1_1_symmetric_voigt_traits.md#typedef-voigtsizematrixtype) | **[tensorIndex](Classes/structmodel_1_1_symmetric_voigt_traits.md#variable-tensorindex)**  |
+| constexpr int | **[voigtSize](structmodel_1_1_symmetric_voigt_traits#variable-voigtsize)**  |
+| const [VoigtSizeMatrixType](structmodel_1_1_symmetric_voigt_traits#typedef-voigtsizematrixtype) | **[tensorIndex](structmodel_1_1_symmetric_voigt_traits#variable-tensorindex)**  |
 
 ## Detailed Description
 
@@ -122,4 +122,4 @@ const VoigtSizeMatrixType tensorIndex;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

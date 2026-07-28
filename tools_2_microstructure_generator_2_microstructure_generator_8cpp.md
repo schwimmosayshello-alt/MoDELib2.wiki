@@ -11,7 +11,7 @@ title: MicrostructureGenerator/tools/MicrostructureGenerator/MicrostructureGener
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[main](Files/tools_2_microstructure_generator_2_microstructure_generator_8cpp.md#function-main)**(int argc, char ** argv) |
+| int | **[main](tools_2_microstructure_generator_2_microstructure_generator_8cpp#function-main)**(int argc, char ** argv) |
 
 
 ## Functions Documentation
@@ -64,4 +64,4 @@ int main(int argc, char** argv)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

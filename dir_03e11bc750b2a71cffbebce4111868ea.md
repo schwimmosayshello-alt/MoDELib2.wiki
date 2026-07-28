@@ -11,10 +11,10 @@ title: Polycrystals
 
 | Name           |
 | -------------- |
-| **[Polycrystals/DissociateSegment.h](Files/_dissociate_segment_8h.md#file-dissociatesegment.h)**  |
-| **[Polycrystals/GrainBoundaryDissociation.h](Files/_grain_boundary_dissociation_8h.md#file-grainboundarydissociation.h)**  |
-| **[Polycrystals/GrainBoundaryTransmission.h](Files/_grain_boundary_transmission_8h.md#file-grainboundarytransmission.h)**  |
-| **[Polycrystals/TransmitSegment.h](Files/_transmit_segment_8h.md#file-transmitsegment.h)**  |
+| **[Polycrystals/DissociateSegment.h](_dissociate_segment_8h#file-dissociatesegment.h)**  |
+| **[Polycrystals/GrainBoundaryDissociation.h](_grain_boundary_dissociation_8h#file-grainboundarydissociation.h)**  |
+| **[Polycrystals/GrainBoundaryTransmission.h](_grain_boundary_transmission_8h#file-grainboundarytransmission.h)**  |
+| **[Polycrystals/TransmitSegment.h](_transmit_segment_8h#file-transmitsegment.h)**  |
 
 
 
@@ -23,4 +23,4 @@ title: Polycrystals
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,8 +16,8 @@ title: model::BoundarySimplex< dim, 0 >
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[isBoundarySimplex](Classes/structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4.md#function-isboundarysimplex)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim > & simplex) |
-| bool | **[isRegionBoundarySimplex](Classes/structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4.md#function-isregionboundarysimplex)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim > & simplex) |
+| bool | **[isBoundarySimplex](structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4#function-isboundarysimplex)**(const [Simplex](classmodel_1_1_simplex)< dim, dim > & simplex) |
+| bool | **[isRegionBoundarySimplex](structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4#function-isregionboundarysimplex)**(const [Simplex](classmodel_1_1_simplex)< dim, dim > & simplex) |
 
 ## Detailed Description
 
@@ -48,4 +48,4 @@ static inline bool isRegionBoundarySimplex(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

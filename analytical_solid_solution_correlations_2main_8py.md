@@ -11,7 +11,7 @@ title: analyticalSolidSolutionCorrelations/analyticalSolidSolutionCorrelations/m
 
 | Name           |
 | -------------- |
-| **[main](Namespaces/namespacemain.md)**  |
+| **[main](namespacemain)**  |
 
 
 
@@ -75,7 +75,7 @@ AnalyticalSolidSolution_parameters = {
             "comment": "grid spacing in each direction",
         },
     },
-    "copy_to": "inputFiles/AnalyticalSolidSolutionNoise.txt",
+    "copy_to": "inputAnalyticalSolidSolutionNoise.txt",
 }
 
 Material_parameters = {
@@ -86,7 +86,7 @@ Material_parameters = {
         "atomsPerUnitCell": "1",
         "dislocationMobilityType": "default",
     },
-    "copy_to": "inputFiles/AlMg5.txt",
+    "copy_to": "inputAlMg5.txt",
 }
 
 Polycrystal_parameters = {
@@ -107,7 +107,7 @@ def processInitialConfigurations() -> None:
     # Copy all template files
     print("\033[1;32mCopying template files...\033[0m")
     for key, src_path in file_templates.items():
-        dest = f"inputFiles/{src_path.name}"
+        dest = f"input{src_path.name}"
         shutil.copy2(src_path.resolve(), dest)
         # shutil.copy2(src_path, dest)
         print(f"Created {dest}")
@@ -207,10 +207,10 @@ def plotComparisonHistogram(realizationNumbers: list):
     fig, axs = plt.subplots(1, 1, figsize=(8, 6), dpi=200)  # Adjusted for two subplots
 
     matFile = str(file_templates["material_file"]).split("/")[-1]
-    b_SI = getValueInFile(f"inputFiles/{matFile}", "b_SI")
-    mu0_SI = getValueInFile(f"inputFiles/{matFile}", "mu0_SI")
+    b_SI = getValueInFile(f"input{matFile}", "b_SI")
+    mu0_SI = getValueInFile(f"input{matFile}", "mu0_SI")
 
-    inputPath = "./inputFiles/"
+    inputPath = "./input"
     for i, realizationNum in enumerate(realizationNumbers):
         data = np.loadtxt(f"{inputPath}/noiseDistributionR{realizationNum}.txt")
         data *= mu0_SI * b_SI
@@ -265,7 +265,7 @@ def main() -> int:
     simulationDir = os.path.abspath(".")
     ddBase = pyMoDELib.DislocationDynamicsBase(simulationDir)
 
-    matFile = "inputFiles/AlMg5.txt"
+    matFile = "inputAlMg5.txt"
     absoluteTemp = 1
     mat = pyMoDELib.PolycrystallineMaterialBase(matFile, absoluteTemp)
     b_SI = getValueInFile(f"{matFile}", "b_SI")
@@ -328,4 +328,4 @@ if __name__ == "__main__":
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

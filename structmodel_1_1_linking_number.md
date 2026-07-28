@@ -16,23 +16,23 @@ title: model::LinkingNumber
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_linking_number#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) | **[unitCross](Classes/structmodel_1_1_linking_number.md#function-unitcross)**(const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & v1, const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & v2) |
-| double | **[myAsin](Classes/structmodel_1_1_linking_number.md#function-myasin)**(const double & x) |
-| double | **[segmentPairLN](Classes/structmodel_1_1_linking_number.md#function-segmentpairln)**(const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & R1, const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & R2, const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & R3, const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & R4) |
-| double | **[loopPairLN](Classes/structmodel_1_1_linking_number.md#function-looppairln)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) > & loop1, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) > & loop2) |
-| double | **[loopPairHelicity](Classes/structmodel_1_1_linking_number.md#function-looppairhelicity)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) > & loop1, const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & b1, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) > & loop2, const [VectorDim](Classes/structmodel_1_1_linking_number.md#typedef-vectordim) & b2) |
+| [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) | **[unitCross](structmodel_1_1_linking_number#function-unitcross)**(const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & v1, const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & v2) |
+| double | **[myAsin](structmodel_1_1_linking_number#function-myasin)**(const double & x) |
+| double | **[segmentPairLN](structmodel_1_1_linking_number#function-segmentpairln)**(const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & R1, const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & R2, const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & R3, const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & R4) |
+| double | **[loopPairLN](structmodel_1_1_linking_number#function-looppairln)**(const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) > & loop1, const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) > & loop2) |
+| double | **[loopPairHelicity](structmodel_1_1_linking_number#function-looppairhelicity)**(const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) > & loop1, const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & b1, const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) > & loop2, const [VectorDim](structmodel_1_1_linking_number#typedef-vectordim) & b2) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[tol](Classes/structmodel_1_1_linking_number.md#variable-tol)**  |
+| constexpr double | **[tol](structmodel_1_1_linking_number#variable-tol)**  |
 
 ## Detailed Description
 
@@ -116,4 +116,4 @@ static constexpr double tol =FLT_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

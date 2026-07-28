@@ -16,32 +16,32 @@ title: model::LinearWeakAssembler< LinearWeakFormType, 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [LinearWeakAssembler](Classes/structmodel_1_1_linear_weak_assembler.md)< LinearWeakFormType, 1 > | **[LinearWeakAssemblerType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-linearweakassemblertype)**  |
-| typedef LinearWeakFormType::LinearFormType | **[LinearFormType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-linearformtype)**  |
-| typedef LinearWeakFormType::IntegrationDomainType | **[IntegrationDomainType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-integrationdomaintype)**  |
-| typedef LinearFormType::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-trialfunctiontype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-trialfunctiontype) >::[ElementType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-elementtype)**  |
-| typedef Eigen::Matrix< double, [dofPerElement](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#variable-dofperelement), 1 > | **[ElementVectorType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-elementvectortype)**  |
-| typedef IntegrationDomainType::QuadratureType | **[QuadratureType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-quadraturetype)**  |
-| typedef [QuadratureType::VectorDim](Files/py_mo_d_e_lib_8cxx.md#typedef-vectordim) | **[AbscissaType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-abscissatype)**  |
+| typedef [LinearWeakAssembler](structmodel_1_1_linear_weak_assembler)< LinearWeakFormType, 1 > | **[LinearWeakAssemblerType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-linearweakassemblertype)**  |
+| typedef LinearWeakFormType::LinearFormType | **[LinearFormType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-linearformtype)**  |
+| typedef LinearWeakFormType::IntegrationDomainType | **[IntegrationDomainType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-integrationdomaintype)**  |
+| typedef LinearFormType::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-trialfunctiontype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-trialfunctiontype) >::[ElementType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-elementtype) | **[ElementType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-elementtype)**  |
+| typedef Eigen::Matrix< double, [dofPerElement](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#variable-dofperelement), 1 > | **[ElementVectorType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-elementvectortype)**  |
+| typedef IntegrationDomainType::QuadratureType | **[QuadratureType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-quadraturetype)**  |
+| typedef [QuadratureType::VectorDim](py_mo_d_e_lib_8cxx#typedef-vectordim) | **[AbscissaType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-abscissatype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LinearWeakAssembler](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#function-linearweakassembler)**(const LinearWeakFormType & lwf_in) |
-| Eigen::Matrix< double, Eigen::Dynamic, 1 > | **[assemble](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#function-assemble)**() const |
-| [ElementVectorType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-elementvectortype) | **[assemblyKernel](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#function-assemblykernel)**(const [AbscissaType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-abscissatype) & a1, const [ElementType](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#typedef-elementtype) & ele, const int & boundaryFace) const |
+| | **[LinearWeakAssembler](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#function-linearweakassembler)**(const LinearWeakFormType & lwf_in) |
+| Eigen::Matrix< double, Eigen::Dynamic, 1 > | **[assemble](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#function-assemble)**() const |
+| [ElementVectorType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-elementvectortype) | **[assemblyKernel](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#function-assemblykernel)**(const [AbscissaType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-abscissatype) & a1, const [ElementType](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#typedef-elementtype) & ele, const int & boundaryFace) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#variable-dim)**  |
-| constexpr static int | **[dofPerNode](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#variable-dofpernode)**  |
-| constexpr static int | **[dofPerElement](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#variable-dofperelement)**  |
-| constexpr static int | **[evalCols](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#variable-evalcols)**  |
-| const LinearWeakFormType & | **[lwf](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md#variable-lwf)**  |
+| constexpr static int | **[dim](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#variable-dim)**  |
+| constexpr static int | **[dofPerNode](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#variable-dofpernode)**  |
+| constexpr static int | **[dofPerElement](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#variable-dofperelement)**  |
+| constexpr static int | **[evalCols](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#variable-evalcols)**  |
+| const LinearWeakFormType & | **[lwf](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4#variable-lwf)**  |
 
 ## Detailed Description
 
@@ -176,4 +176,4 @@ const LinearWeakFormType & lwf;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

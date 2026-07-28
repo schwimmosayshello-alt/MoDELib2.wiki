@@ -16,30 +16,30 @@ title: model::LinearConstraint
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef TrialType::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_linear_constraint.md#typedef-trialfunctiontype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_linear_constraint.md#typedef-trialfunctiontype) >::[ElementType](Classes/structmodel_1_1_linear_constraint.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_linear_constraint.md#typedef-elementtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_linear_constraint.md#typedef-trialfunctiontype) >::[BaryType](Classes/structmodel_1_1_linear_constraint.md#typedef-barytype) | **[BaryType](Classes/structmodel_1_1_linear_constraint.md#typedef-barytype)**  |
+| typedef TrialType::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_linear_constraint#typedef-trialfunctiontype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_linear_constraint#typedef-trialfunctiontype) >::[ElementType](structmodel_1_1_linear_constraint#typedef-elementtype) | **[ElementType](structmodel_1_1_linear_constraint#typedef-elementtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_linear_constraint#typedef-trialfunctiontype) >::[BaryType](structmodel_1_1_linear_constraint#typedef-barytype) | **[BaryType](structmodel_1_1_linear_constraint#typedef-barytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LinearConstraint](Classes/structmodel_1_1_linear_constraint.md#function-linearconstraint)**(const [EvalFunction](Classes/structmodel_1_1_eval_function.md)< EvalType > & eval, const EvalType & eval) |
-| | **[LinearForm](Classes/structmodel_1_1_linear_constraint.md#function-linearform)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< TestType > && test, const EvalType & eval) |
-| | **[LinearForm](Classes/structmodel_1_1_linear_constraint.md#function-linearform)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< TestType > & test, EvalType && eval) |
-| | **[LinearForm](Classes/structmodel_1_1_linear_constraint.md#function-linearform)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< TestType > && test, EvalType && eval) |
-| Eigen::Matrix< double, [dofPerElement](Classes/structmodel_1_1_linear_constraint.md#variable-dofperelement), [evalCols](Classes/structmodel_1_1_linear_constraint.md#variable-evalcols) > | **[operator()](Classes/structmodel_1_1_linear_constraint.md#function-operator())**(const [ElementType](Classes/structmodel_1_1_linear_constraint.md#typedef-elementtype) & ele, const [BaryType](Classes/structmodel_1_1_linear_constraint.md#typedef-barytype) & bary) const |
+| | **[LinearConstraint](structmodel_1_1_linear_constraint#function-linearconstraint)**(const [EvalFunction](structmodel_1_1_eval_function)< EvalType > & eval, const EvalType & eval) |
+| | **[LinearForm](structmodel_1_1_linear_constraint#function-linearform)**([TestExpression](structmodel_1_1_test_expression)< TestType > && test, const EvalType & eval) |
+| | **[LinearForm](structmodel_1_1_linear_constraint#function-linearform)**(const [TestExpression](structmodel_1_1_test_expression)< TestType > & test, EvalType && eval) |
+| | **[LinearForm](structmodel_1_1_linear_constraint#function-linearform)**([TestExpression](structmodel_1_1_test_expression)< TestType > && test, EvalType && eval) |
+| Eigen::Matrix< double, [dofPerElement](structmodel_1_1_linear_constraint#variable-dofperelement), [evalCols](structmodel_1_1_linear_constraint#variable-evalcols) > | **[operator()](structmodel_1_1_linear_constraint#function-operator())**(const [ElementType](structmodel_1_1_linear_constraint#typedef-elementtype) & ele, const [BaryType](structmodel_1_1_linear_constraint#typedef-barytype) & bary) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[evalCols](Classes/structmodel_1_1_linear_constraint.md#variable-evalcols)**  |
-| constexpr static int | **[dim](Classes/structmodel_1_1_linear_constraint.md#variable-dim)**  |
-| constexpr static int | **[dofPerNode](Classes/structmodel_1_1_linear_constraint.md#variable-dofpernode)**  |
-| constexpr static int | **[dofPerElement](Classes/structmodel_1_1_linear_constraint.md#variable-dofperelement)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< EvalType > | **[evalExp](Classes/structmodel_1_1_linear_constraint.md#variable-evalexp)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< TrialType > | **[trialExp](Classes/structmodel_1_1_linear_constraint.md#variable-trialexp)**  |
+| constexpr static int | **[evalCols](structmodel_1_1_linear_constraint#variable-evalcols)**  |
+| constexpr static int | **[dim](structmodel_1_1_linear_constraint#variable-dim)**  |
+| constexpr static int | **[dofPerNode](structmodel_1_1_linear_constraint#variable-dofpernode)**  |
+| constexpr static int | **[dofPerElement](structmodel_1_1_linear_constraint#variable-dofperelement)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< EvalType > | **[evalExp](structmodel_1_1_linear_constraint#variable-evalexp)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< TrialType > | **[trialExp](structmodel_1_1_linear_constraint#variable-trialexp)**  |
 
 ## Detailed Description
 
@@ -170,4 +170,4 @@ ExpressionRef< TrialType > trialExp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

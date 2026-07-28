@@ -16,34 +16,34 @@ title: model::BilinearForm
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 >::[TestExpressionType](Classes/structmodel_1_1_bilinear_form.md#typedef-testexpressiontype) | **[TestExpressionType](Classes/structmodel_1_1_bilinear_form.md#typedef-testexpressiontype)**  |
-| typedef T2 | **[TrialExpressionType](Classes/structmodel_1_1_bilinear_form.md#typedef-trialexpressiontype)**  |
-| typedef T2::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_bilinear_form.md#typedef-trialfunctiontype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_bilinear_form.md#typedef-trialfunctiontype) >::[ElementType](Classes/structmodel_1_1_bilinear_form.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_bilinear_form.md#typedef-elementtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_bilinear_form.md#typedef-trialfunctiontype) >::[BaryType](Classes/structmodel_1_1_bilinear_form.md#typedef-barytype) | **[BaryType](Classes/structmodel_1_1_bilinear_form.md#typedef-barytype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_bilinear_form.md#typedef-trialfunctiontype) >::[FiniteElementType](Classes/structmodel_1_1_bilinear_form.md#typedef-finiteelementtype) | **[FiniteElementType](Classes/structmodel_1_1_bilinear_form.md#typedef-finiteelementtype)**  |
-| typedef Eigen::Matrix< double, [dofPerElement](Classes/structmodel_1_1_bilinear_form.md#variable-dofperelement), [dofPerElement](Classes/structmodel_1_1_bilinear_form.md#variable-dofperelement) > | **[ElementMatrixType](Classes/structmodel_1_1_bilinear_form.md#typedef-elementmatrixtype)**  |
+| typedef [TestExpression](structmodel_1_1_test_expression)< T1 >::[TestExpressionType](structmodel_1_1_bilinear_form#typedef-testexpressiontype) | **[TestExpressionType](structmodel_1_1_bilinear_form#typedef-testexpressiontype)**  |
+| typedef T2 | **[TrialExpressionType](structmodel_1_1_bilinear_form#typedef-trialexpressiontype)**  |
+| typedef T2::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_bilinear_form#typedef-trialfunctiontype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_bilinear_form#typedef-trialfunctiontype) >::[ElementType](structmodel_1_1_bilinear_form#typedef-elementtype) | **[ElementType](structmodel_1_1_bilinear_form#typedef-elementtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_bilinear_form#typedef-trialfunctiontype) >::[BaryType](structmodel_1_1_bilinear_form#typedef-barytype) | **[BaryType](structmodel_1_1_bilinear_form#typedef-barytype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_bilinear_form#typedef-trialfunctiontype) >::[FiniteElementType](structmodel_1_1_bilinear_form#typedef-finiteelementtype) | **[FiniteElementType](structmodel_1_1_bilinear_form#typedef-finiteelementtype)**  |
+| typedef Eigen::Matrix< double, [dofPerElement](structmodel_1_1_bilinear_form#variable-dofperelement), [dofPerElement](structmodel_1_1_bilinear_form#variable-dofperelement) > | **[ElementMatrixType](structmodel_1_1_bilinear_form#typedef-elementmatrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BilinearForm](Classes/structmodel_1_1_bilinear_form.md#function-bilinearform)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > & testE, const T2 & trialE) |
-| | **[BilinearForm](Classes/structmodel_1_1_bilinear_form.md#function-bilinearform)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > && testE, const T2 & trialE) |
-| | **[BilinearForm](Classes/structmodel_1_1_bilinear_form.md#function-bilinearform)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > & testE, T2 && trialE) |
-| | **[BilinearForm](Classes/structmodel_1_1_bilinear_form.md#function-bilinearform)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > && testE, T2 && trialE) |
-| [ElementMatrixType](Classes/structmodel_1_1_bilinear_form.md#typedef-elementmatrixtype) | **[operator()](Classes/structmodel_1_1_bilinear_form.md#function-operator())**(const [ElementType](Classes/structmodel_1_1_bilinear_form.md#typedef-elementtype) & ele, const [BaryType](Classes/structmodel_1_1_bilinear_form.md#typedef-barytype) & bary) const |
+| | **[BilinearForm](structmodel_1_1_bilinear_form#function-bilinearform)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testE, const T2 & trialE) |
+| | **[BilinearForm](structmodel_1_1_bilinear_form#function-bilinearform)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testE, const T2 & trialE) |
+| | **[BilinearForm](structmodel_1_1_bilinear_form#function-bilinearform)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testE, T2 && trialE) |
+| | **[BilinearForm](structmodel_1_1_bilinear_form#function-bilinearform)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testE, T2 && trialE) |
+| [ElementMatrixType](structmodel_1_1_bilinear_form#typedef-elementmatrixtype) | **[operator()](structmodel_1_1_bilinear_form#function-operator())**(const [ElementType](structmodel_1_1_bilinear_form#typedef-elementtype) & ele, const [BaryType](structmodel_1_1_bilinear_form#typedef-barytype) & bary) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_bilinear_form.md#variable-dim)**  |
-| constexpr static int | **[nodesPerElement](Classes/structmodel_1_1_bilinear_form.md#variable-nodesperelement)**  |
-| constexpr static int | **[dofPerNode](Classes/structmodel_1_1_bilinear_form.md#variable-dofpernode)**  |
-| constexpr static int | **[dofPerElement](Classes/structmodel_1_1_bilinear_form.md#variable-dofperelement)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > > | **[testExpr](Classes/structmodel_1_1_bilinear_form.md#variable-testexpr)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< [TrialExpressionType](Classes/structmodel_1_1_bilinear_form.md#typedef-trialexpressiontype) > | **[trialExpr](Classes/structmodel_1_1_bilinear_form.md#variable-trialexpr)**  |
+| constexpr static int | **[dim](structmodel_1_1_bilinear_form#variable-dim)**  |
+| constexpr static int | **[nodesPerElement](structmodel_1_1_bilinear_form#variable-nodesperelement)**  |
+| constexpr static int | **[dofPerNode](structmodel_1_1_bilinear_form#variable-dofpernode)**  |
+| constexpr static int | **[dofPerElement](structmodel_1_1_bilinear_form#variable-dofperelement)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< [TestExpression](structmodel_1_1_test_expression)< T1 > > | **[testExpr](structmodel_1_1_bilinear_form#variable-testexpr)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< [TrialExpressionType](structmodel_1_1_bilinear_form#typedef-trialexpressiontype) > | **[trialExpr](structmodel_1_1_bilinear_form#variable-trialexpr)**  |
 
 ## Detailed Description
 
@@ -54,7 +54,7 @@ struct model::BilinearForm;
 ```
 
 
-[A](Classes/class_a.md) class template representing the product between a [TestExpression](Classes/structmodel_1_1_test_expression.md) and a TrialExpression. 
+[A](class_a) class template representing the product between a [TestExpression](structmodel_1_1_test_expression) and a TrialExpression. 
 
 ## Public Types Documentation
 
@@ -205,4 +205,4 @@ ExpressionRef< TrialExpressionType > trialExpr;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

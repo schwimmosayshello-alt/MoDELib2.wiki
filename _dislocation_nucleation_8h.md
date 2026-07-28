@@ -11,13 +11,13 @@ title: DislocationDynamics/DislocationNucleation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationNucleation](Classes/structmodel_1_1_dislocation_nucleation.md)**  |
+| struct | **[model::DislocationNucleation](structmodel_1_1_dislocation_nucleation)**  |
 
 
 
@@ -75,4 +75,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -18,14 +18,14 @@ Inherits from std::array< double, dim >
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[HullPoint](Classes/structmodel_1_1_hull_point.md#function-hullpoint)**() |
-| | **[HullPoint](Classes/structmodel_1_1_hull_point.md#function-hullpoint)**(const std::array< double, dim > & p_in, const T *const t_in) |
+| | **[HullPoint](structmodel_1_1_hull_point#function-hullpoint)**() |
+| | **[HullPoint](structmodel_1_1_hull_point#function-hullpoint)**(const std::array< double, dim > & p_in, const T *const t_in) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const T *const | **[t](Classes/structmodel_1_1_hull_point.md#variable-t)**  |
+| const T *const | **[t](structmodel_1_1_hull_point#variable-t)**  |
 
 ## Detailed Description
 
@@ -65,4 +65,4 @@ const T *const t;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

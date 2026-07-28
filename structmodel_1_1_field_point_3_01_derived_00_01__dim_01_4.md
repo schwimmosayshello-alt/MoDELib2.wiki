@@ -16,17 +16,17 @@ title: model::FieldPoint< Derived, _dim >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef SpatialCellObserver< Derived, _dim > | **[SpatialCellObserverType](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md#typedef-spatialcellobservertype)**  |
-| typedef SpatialCellObserverType::VectorDimD | **[VectorDimD](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md#typedef-vectordimd)**  |
+| typedef SpatialCellObserver< Derived, _dim > | **[SpatialCellObserverType](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4#typedef-spatialcellobservertype)**  |
+| typedef SpatialCellObserverType::VectorDimD | **[VectorDimD](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4#typedef-vectordimd)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t & | **[mpiID](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md#function-mpiid)**() const |
-| void | **[set_mpiID](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md#function-set-mpiid)**(const size_t & k) |
-| template <typename SourcePointType \> <br>SpatialCellObserver< SourcePointType, _dim >::CellMapType | **[neighborCells](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md#function-neighborcells)**() const |
-| template <typename SourcePointType \> <br>SpatialCellObserver< SourcePointType, _dim >::CellMapType | **[farCells](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md#function-farcells)**() const |
+| const size_t & | **[mpiID](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4#function-mpiid)**() const |
+| void | **[set_mpiID](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4#function-set-mpiid)**(const size_t & k) |
+| template <typename SourcePointType \> <br>SpatialCellObserver< SourcePointType, _dim >::CellMapType | **[neighborCells](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4#function-neighborcells)**() const |
+| template <typename SourcePointType \> <br>SpatialCellObserver< SourcePointType, _dim >::CellMapType | **[farCells](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4#function-farcells)**() const |
 
 ## Detailed Description
 
@@ -94,4 +94,4 @@ a map of the SpatialCell(s) neighboring *this.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

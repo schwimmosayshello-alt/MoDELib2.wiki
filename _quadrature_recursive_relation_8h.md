@@ -11,13 +11,13 @@ title: Quadrature/QuadratureRecursiveRelation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::QuadratureRecursiveRelation](Classes/structmodel_1_1_quadrature_recursive_relation.md)** <br>[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  |
+| struct | **[model::QuadratureRecursiveRelation](structmodel_1_1_quadrature_recursive_relation)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  |
 
 
 
@@ -110,4 +110,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

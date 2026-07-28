@@ -11,7 +11,7 @@ title: examples/enum.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Enum_Test](Classes/class_enum___test.md)**  |
+| class | **[Enum_Test](class_enum___test)**  |
 
 
 
@@ -35,4 +35,4 @@ class Enum_Test
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

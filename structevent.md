@@ -13,10 +13,10 @@ title: event
 
 |                | Name           |
 | -------------- | -------------- |
-| REAL | **[xkey](Classes/structevent.md#variable-xkey)**  |
-| REAL | **[ykey](Classes/structevent.md#variable-ykey)**  |
-| VOID * | **[eventptr](Classes/structevent.md#variable-eventptr)**  |
-| int | **[heapposition](Classes/structevent.md#variable-heapposition)**  |
+| REAL | **[xkey](structevent#variable-xkey)**  |
+| REAL | **[ykey](structevent#variable-ykey)**  |
+| VOID * | **[eventptr](structevent#variable-eventptr)**  |
+| int | **[heapposition](structevent#variable-heapposition)**  |
 
 ## Public Attributes Documentation
 
@@ -50,4 +50,4 @@ int heapposition;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

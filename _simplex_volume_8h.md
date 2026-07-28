@@ -11,14 +11,14 @@ title: Mesh/SimplexVolume.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SimplexVolume](Classes/structmodel_1_1_simplex_volume.md)**  |
-| struct | **[model::SimplexVolume< dim, 0 >](Classes/structmodel_1_1_simplex_volume_3_01dim_00_010_01_4.md)**  |
+| struct | **[model::SimplexVolume](structmodel_1_1_simplex_volume)**  |
+| struct | **[model::SimplexVolume< dim, 0 >](structmodel_1_1_simplex_volume_3_01dim_00_010_01_4)**  |
 
 
 
@@ -86,4 +86,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

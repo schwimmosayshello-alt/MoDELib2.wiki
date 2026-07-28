@@ -11,12 +11,12 @@ title: examples/file.h
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[globalValue](Files/file_8h.md#variable-globalvalue)**  |
+| int | **[globalValue](file_8h#variable-globalvalue)**  |
 
 ## Detailed Description
 
 
-[A](Classes/class_a.md) brief file description. [A](Classes/class_a.md) more elaborated file description. 
+[A](class_a) brief file description. [A](class_a) more elaborated file description. 
 
 
 
@@ -29,7 +29,7 @@ int globalValue;
 ```
 
 
-[A](Classes/class_a.md) global integer value. More details about this value. 
+[A](class_a) global integer value. More details about this value. 
 
 
 
@@ -43,4 +43,4 @@ extern int globalValue;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

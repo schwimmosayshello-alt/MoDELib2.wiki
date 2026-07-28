@@ -11,7 +11,7 @@ title: examples/qtstyle.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[QTstyle_Test](Classes/class_q_tstyle___test.md)** <br>[A]() test class.  |
+| class | **[QTstyle_Test](class_q_tstyle___test)** <br>[A]() test class.  |
 
 
 
@@ -58,4 +58,4 @@ class QTstyle_Test
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

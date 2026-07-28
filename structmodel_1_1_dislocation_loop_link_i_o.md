@@ -16,26 +16,26 @@ title: model::DislocationLoopLinkIO
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename LoopLinkType \> <br>| **[DislocationLoopLinkIO](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#function-dislocationlooplinkio)**(const LoopLinkType & ll) |
-| | **[DislocationLoopLinkIO](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#function-dislocationlooplinkio)**(const size_t & loopID_in, const size_t & sourceID_in, const size_t & sinkID_in, const bool & hasNetworkLink_in, const int & meshLocation_in) |
-| | **[DislocationLoopLinkIO](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#function-dislocationlooplinkio)**() |
-| | **[DislocationLoopLinkIO](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#function-dislocationlooplinkio)**(std::stringstream & ss) |
+| template <typename LoopLinkType \> <br>| **[DislocationLoopLinkIO](structmodel_1_1_dislocation_loop_link_i_o#function-dislocationlooplinkio)**(const LoopLinkType & ll) |
+| | **[DislocationLoopLinkIO](structmodel_1_1_dislocation_loop_link_i_o#function-dislocationlooplinkio)**(const size_t & loopID_in, const size_t & sourceID_in, const size_t & sinkID_in, const bool & hasNetworkLink_in, const int & meshLocation_in) |
+| | **[DislocationLoopLinkIO](structmodel_1_1_dislocation_loop_link_i_o#function-dislocationlooplinkio)**() |
+| | **[DislocationLoopLinkIO](structmodel_1_1_dislocation_loop_link_i_o#function-dislocationlooplinkio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[loopID](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#variable-loopid)**  |
-| size_t | **[sourceID](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#variable-sourceid)**  |
-| size_t | **[sinkID](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#variable-sinkid)**  |
-| bool | **[hasNetworkLink](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#variable-hasnetworklink)**  |
-| int | **[meshLocation](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#variable-meshlocation)**  |
+| size_t | **[loopID](structmodel_1_1_dislocation_loop_link_i_o#variable-loopid)**  |
+| size_t | **[sourceID](structmodel_1_1_dislocation_loop_link_i_o#variable-sourceid)**  |
+| size_t | **[sinkID](structmodel_1_1_dislocation_loop_link_i_o#variable-sinkid)**  |
+| bool | **[hasNetworkLink](structmodel_1_1_dislocation_loop_link_i_o#variable-hasnetworklink)**  |
+| int | **[meshLocation](structmodel_1_1_dislocation_loop_link_i_o#variable-meshlocation)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_dislocation_loop_link_i_o.md#friend-operator<<)**(T & os, const [DislocationLoopLinkIO](Classes/structmodel_1_1_dislocation_loop_link_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_dislocation_loop_link_i_o#friend-operator<<)**(T & os, const [DislocationLoopLinkIO](structmodel_1_1_dislocation_loop_link_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -137,4 +137,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

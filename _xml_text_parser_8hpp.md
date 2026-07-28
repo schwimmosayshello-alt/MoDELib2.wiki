@@ -11,14 +11,14 @@ title: Doxybook/XmlTextParser.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxybook2::XmlTextParser](Classes/class_doxybook2_1_1_xml_text_parser.md)**  |
-| struct | **[Doxybook2::XmlTextParser::Node](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md)**  |
+| class | **[Doxybook2::XmlTextParser](class_doxybook2_1_1_xml_text_parser)**  |
+| struct | **[Doxybook2::XmlTextParser::Node](struct_doxybook2_1_1_xml_text_parser_1_1_node)**  |
 
 
 
@@ -113,4 +113,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

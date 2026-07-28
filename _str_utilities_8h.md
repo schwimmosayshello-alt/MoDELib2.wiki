@@ -11,13 +11,13 @@ title: IO/StrUtilities.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::StrUtilities](Classes/structmodel_1_1_str_utilities.md)**  |
+| struct | **[model::StrUtilities](structmodel_1_1_str_utilities)**  |
 
 
 
@@ -68,4 +68,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

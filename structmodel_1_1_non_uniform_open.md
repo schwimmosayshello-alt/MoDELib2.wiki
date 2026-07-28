@@ -17,7 +17,7 @@ Class template defining the quadrature rules for determination of quadrature abs
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NonUniformOpen](Classes/structmodel_1_1_non_uniform_open.md#function-nonuniformopen)**() |
+| | **[NonUniformOpen](structmodel_1_1_non_uniform_open#function-nonuniformopen)**() |
 
 ## Detailed Description
 
@@ -39,4 +39,4 @@ inline NonUniformOpen()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

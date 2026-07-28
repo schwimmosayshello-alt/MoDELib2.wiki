@@ -16,48 +16,48 @@ title: model::ElasticDeformationFEM
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[ElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-elementtype)**  |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[VectorDim](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-vectordim) | **[VectorDim](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-vectordim)**  |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[MatrixDim](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-matrixdim)**  |
-| typedef [FiniteElement](Classes/classmodel_1_1_finite_element.md)< [ElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-elementtype) > | **[FiniteElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-finiteelementtype)**  |
-| typedef [TrialFunction](Classes/classmodel_1_1_trial_function.md)< '[u](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-u)', dim, [FiniteElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-finiteelementtype) > | **[TrialFunctionType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialfunctiontype)**  |
-| typedef [TrialGrad](Classes/classmodel_1_1_trial_grad.md)< [TrialFunctionType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialfunctiontype) > | **[TrialGradType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialgradtype)**  |
-| typedef [TrialDef](Classes/structmodel_1_1_trial_def.md)< [TrialFunctionType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialfunctiontype) > | **[TrialDefType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialdeftype)**  |
-| typedef Eigen::Matrix< double, dim *(dim+1)/2, dim *(dim+1)/2 > | **[CmatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-cmatrixtype)**  |
-| typedef [Constant](Classes/structmodel_1_1_constant.md)< [CmatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-cmatrixtype), dim *(dim+1)/2, dim *(dim+1)/2 > | **[CconstantType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-cconstanttype)**  |
-| typedef [TrialProd](Classes/structmodel_1_1_trial_prod.md)< [CconstantType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-cconstanttype), [TrialDefType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialdeftype) > | **[TrialStressType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialstresstype)**  |
-| typedef [BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< [TrialDefType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialdeftype), [TrialStressType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialstresstype) > | **[BilinearFormType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-bilinearformtype)**  |
-| typedef [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< [FiniteElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-finiteelementtype), 0, 4, [GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md) > | **[IntegrationDomainType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-integrationdomaintype)**  |
-| typedef [BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md)< [BilinearFormType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-bilinearformtype), [IntegrationDomainType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-integrationdomaintype) > | **[BilinearWeakFormType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-bilinearweakformtype)**  |
-| typedef Eigen::SparseMatrix< double > | **[SparseMatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-sparsematrixtype)**  |
-| typedef [Quadrature](Classes/structmodel_1_1_quadrature.md)< dim, 4, [GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md) > | **[MomentumQuadratureType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-momentumquadraturetype)**  |
-| typedef Eigen::Matrix< double, 2 *dim, dim *ElementType::nodesPerElement > | **[MomentumMatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-momentummatrixtype)**  |
-| typedef [TrialFunction](Classes/classmodel_1_1_trial_function.md)< '[z](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-z)', dim, [FiniteElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-finiteelementtype) > | **[DiffusiveTrialType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-diffusivetrialtype)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[ElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-elementtype) | **[ElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-elementtype)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[VectorDim](structmodel_1_1_elastic_deformation_f_e_m#typedef-vectordim) | **[VectorDim](structmodel_1_1_elastic_deformation_f_e_m#typedef-vectordim)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[MatrixDim](structmodel_1_1_elastic_deformation_f_e_m#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_elastic_deformation_f_e_m#typedef-matrixdim)**  |
+| typedef [FiniteElement](classmodel_1_1_finite_element)< [ElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-elementtype) > | **[FiniteElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-finiteelementtype)**  |
+| typedef [TrialFunction](classmodel_1_1_trial_function)< '[u](structmodel_1_1_elastic_deformation_f_e_m#variable-u)', dim, [FiniteElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-finiteelementtype) > | **[TrialFunctionType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialfunctiontype)**  |
+| typedef [TrialGrad](classmodel_1_1_trial_grad)< [TrialFunctionType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialfunctiontype) > | **[TrialGradType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialgradtype)**  |
+| typedef [TrialDef](structmodel_1_1_trial_def)< [TrialFunctionType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialfunctiontype) > | **[TrialDefType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialdeftype)**  |
+| typedef Eigen::Matrix< double, dim *(dim+1)/2, dim *(dim+1)/2 > | **[CmatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-cmatrixtype)**  |
+| typedef [Constant](structmodel_1_1_constant)< [CmatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-cmatrixtype), dim *(dim+1)/2, dim *(dim+1)/2 > | **[CconstantType](structmodel_1_1_elastic_deformation_f_e_m#typedef-cconstanttype)**  |
+| typedef [TrialProd](structmodel_1_1_trial_prod)< [CconstantType](structmodel_1_1_elastic_deformation_f_e_m#typedef-cconstanttype), [TrialDefType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialdeftype) > | **[TrialStressType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialstresstype)**  |
+| typedef [BilinearForm](structmodel_1_1_bilinear_form)< [TrialDefType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialdeftype), [TrialStressType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialstresstype) > | **[BilinearFormType](structmodel_1_1_elastic_deformation_f_e_m#typedef-bilinearformtype)**  |
+| typedef [IntegrationDomain](structmodel_1_1_integration_domain)< [FiniteElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-finiteelementtype), 0, 4, [GaussLegendre](structmodel_1_1_gauss_legendre) > | **[IntegrationDomainType](structmodel_1_1_elastic_deformation_f_e_m#typedef-integrationdomaintype)**  |
+| typedef [BilinearWeakForm](structmodel_1_1_bilinear_weak_form)< [BilinearFormType](structmodel_1_1_elastic_deformation_f_e_m#typedef-bilinearformtype), [IntegrationDomainType](structmodel_1_1_elastic_deformation_f_e_m#typedef-integrationdomaintype) > | **[BilinearWeakFormType](structmodel_1_1_elastic_deformation_f_e_m#typedef-bilinearweakformtype)**  |
+| typedef Eigen::SparseMatrix< double > | **[SparseMatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-sparsematrixtype)**  |
+| typedef [Quadrature](structmodel_1_1_quadrature)< dim, 4, [GaussLegendre](structmodel_1_1_gauss_legendre) > | **[MomentumQuadratureType](structmodel_1_1_elastic_deformation_f_e_m#typedef-momentumquadraturetype)**  |
+| typedef Eigen::Matrix< double, 2 *dim, dim *ElementType::nodesPerElement > | **[MomentumMatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-momentummatrixtype)**  |
+| typedef [TrialFunction](classmodel_1_1_trial_function)< '[z](structmodel_1_1_elastic_deformation_f_e_m#variable-z)', dim, [FiniteElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-finiteelementtype) > | **[DiffusiveTrialType](structmodel_1_1_elastic_deformation_f_e_m#typedef-diffusivetrialtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [MomentumMatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-momentummatrixtype) | **[elementMomentumKernelMatrix](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#function-elementmomentumkernelmatrix)**(const [VectorDim](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-vectordim) & abscissa, const [ElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-elementtype) & ele) const |
-| [MomentumMatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-momentummatrixtype) | **[elementMomentumMatrix](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#function-elementmomentummatrix)**(const [ElementType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-elementtype) & ele) const |
-| | **[ElasticDeformationFEM](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#function-elasticdeformationfem)**([DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & ddBase_in) |
-| [CmatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-cmatrixtype) | **[get_C](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#function-get-c)**(const double & mu, const double & nu) const |
+| [MomentumMatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-momentummatrixtype) | **[elementMomentumKernelMatrix](structmodel_1_1_elastic_deformation_f_e_m#function-elementmomentumkernelmatrix)**(const [VectorDim](structmodel_1_1_elastic_deformation_f_e_m#typedef-vectordim) & abscissa, const [ElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-elementtype) & ele) const |
+| [MomentumMatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-momentummatrixtype) | **[elementMomentumMatrix](structmodel_1_1_elastic_deformation_f_e_m#function-elementmomentummatrix)**(const [ElementType](structmodel_1_1_elastic_deformation_f_e_m#typedef-elementtype) & ele) const |
+| | **[ElasticDeformationFEM](structmodel_1_1_elastic_deformation_f_e_m#function-elasticdeformationfem)**([DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & ddBase_in) |
+| [CmatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-cmatrixtype) | **[get_C](structmodel_1_1_elastic_deformation_f_e_m#function-get-c)**(const double & mu, const double & nu) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dofPerNode](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-dofpernode)**  |
-| [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & | **[ddBase](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-ddbase)**  |
-| [CmatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-cmatrixtype) | **[C](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-c)**  |
-| [TrialFunctionType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialfunctiontype) | **[u](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-u)**  |
-| [TrialGradType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialgradtype) | **[b](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-b)**  |
-| [TrialDefType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialdeftype) | **[e](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-e)**  |
-| [TrialStressType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-trialstresstype) | **[s](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-s)**  |
-| [IntegrationDomainType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-integrationdomaintype) | **[dV](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-dv)**  |
-| [BilinearWeakFormType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-bilinearweakformtype) | **[bWF](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-bwf)**  |
-| [SparseMatrixType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-sparsematrixtype) | **[A](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-a)**  |
-| [DiffusiveTrialType](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#typedef-diffusivetrialtype) | **[z](Classes/structmodel_1_1_elastic_deformation_f_e_m.md#variable-z)**  |
+| constexpr static int | **[dofPerNode](structmodel_1_1_elastic_deformation_f_e_m#variable-dofpernode)**  |
+| [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & | **[ddBase](structmodel_1_1_elastic_deformation_f_e_m#variable-ddbase)**  |
+| [CmatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-cmatrixtype) | **[C](structmodel_1_1_elastic_deformation_f_e_m#variable-c)**  |
+| [TrialFunctionType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialfunctiontype) | **[u](structmodel_1_1_elastic_deformation_f_e_m#variable-u)**  |
+| [TrialGradType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialgradtype) | **[b](structmodel_1_1_elastic_deformation_f_e_m#variable-b)**  |
+| [TrialDefType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialdeftype) | **[e](structmodel_1_1_elastic_deformation_f_e_m#variable-e)**  |
+| [TrialStressType](structmodel_1_1_elastic_deformation_f_e_m#typedef-trialstresstype) | **[s](structmodel_1_1_elastic_deformation_f_e_m#variable-s)**  |
+| [IntegrationDomainType](structmodel_1_1_elastic_deformation_f_e_m#typedef-integrationdomaintype) | **[dV](structmodel_1_1_elastic_deformation_f_e_m#variable-dv)**  |
+| [BilinearWeakFormType](structmodel_1_1_elastic_deformation_f_e_m#typedef-bilinearweakformtype) | **[bWF](structmodel_1_1_elastic_deformation_f_e_m#variable-bwf)**  |
+| [SparseMatrixType](structmodel_1_1_elastic_deformation_f_e_m#typedef-sparsematrixtype) | **[A](structmodel_1_1_elastic_deformation_f_e_m#variable-a)**  |
+| [DiffusiveTrialType](structmodel_1_1_elastic_deformation_f_e_m#typedef-diffusivetrialtype) | **[z](structmodel_1_1_elastic_deformation_f_e_m#variable-z)**  |
 
 ## Detailed Description
 
@@ -308,4 +308,4 @@ DiffusiveTrialType z;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: Mesh/MeshLine.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::MeshLine](Classes/structmodel_1_1_mesh_line.md)**  |
+| struct | **[model::MeshLine](structmodel_1_1_mesh_line)**  |
 
 
 
@@ -82,4 +82,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

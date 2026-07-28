@@ -11,13 +11,13 @@ title: Utilities/SharedPtrFactories.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::KeyConstructableSharedPtrFactory](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md)**  |
+| struct | **[model::KeyConstructableSharedPtrFactory](structmodel_1_1_key_constructable_shared_ptr_factory)**  |
 
 
 
@@ -107,4 +107,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

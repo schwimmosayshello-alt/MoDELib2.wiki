@@ -12,45 +12,45 @@ title: model::LinearWeakForm
 
 `#include <LinearWeakForm.h>`
 
-Inherits from [model::LinearWeakExpression< LinearWeakForm< _LinearFormType, _IntegrationDomainType > >](Classes/structmodel_1_1_linear_weak_expression.md)
+Inherits from [model::LinearWeakExpression< LinearWeakForm< _LinearFormType, _IntegrationDomainType > >](structmodel_1_1_linear_weak_expression)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _LinearFormType | **[LinearFormType](Classes/structmodel_1_1_linear_weak_form.md#typedef-linearformtype)**  |
-| typedef _IntegrationDomainType | **[IntegrationDomainType](Classes/structmodel_1_1_linear_weak_form.md#typedef-integrationdomaintype)**  |
-| typedef [LinearWeakForm](Classes/structmodel_1_1_linear_weak_form.md)< [LinearFormType](Classes/structmodel_1_1_linear_weak_form.md#typedef-linearformtype), [IntegrationDomainType](Classes/structmodel_1_1_linear_weak_form.md#typedef-integrationdomaintype) > | **[LinearWeakFormType](Classes/structmodel_1_1_linear_weak_form.md#typedef-linearweakformtype)**  |
-| typedef LinearFormType::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_linear_weak_form.md#typedef-trialfunctiontype)**  |
+| typedef _LinearFormType | **[LinearFormType](structmodel_1_1_linear_weak_form#typedef-linearformtype)**  |
+| typedef _IntegrationDomainType | **[IntegrationDomainType](structmodel_1_1_linear_weak_form#typedef-integrationdomaintype)**  |
+| typedef [LinearWeakForm](structmodel_1_1_linear_weak_form)< [LinearFormType](structmodel_1_1_linear_weak_form#typedef-linearformtype), [IntegrationDomainType](structmodel_1_1_linear_weak_form#typedef-integrationdomaintype) > | **[LinearWeakFormType](structmodel_1_1_linear_weak_form#typedef-linearweakformtype)**  |
+| typedef LinearFormType::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_linear_weak_form#typedef-trialfunctiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LinearWeakForm](Classes/structmodel_1_1_linear_weak_form.md#function-linearweakform)**(const [LinearFormType](Classes/structmodel_1_1_linear_weak_form.md#typedef-linearformtype) & lF, const [IntegrationDomainType](Classes/structmodel_1_1_linear_weak_form.md#typedef-integrationdomaintype) & dom) |
-| | **[LinearWeakForm](Classes/structmodel_1_1_linear_weak_form.md#function-linearweakform)**([LinearFormType](Classes/structmodel_1_1_linear_weak_form.md#typedef-linearformtype) && lF, const [IntegrationDomainType](Classes/structmodel_1_1_linear_weak_form.md#typedef-integrationdomaintype) & dom) |
-| Eigen::Matrix< double, Eigen::Dynamic, 1 > | **[globalVector](Classes/structmodel_1_1_linear_weak_form.md#function-globalvector)**() const |
+| | **[LinearWeakForm](structmodel_1_1_linear_weak_form#function-linearweakform)**(const [LinearFormType](structmodel_1_1_linear_weak_form#typedef-linearformtype) & lF, const [IntegrationDomainType](structmodel_1_1_linear_weak_form#typedef-integrationdomaintype) & dom) |
+| | **[LinearWeakForm](structmodel_1_1_linear_weak_form#function-linearweakform)**([LinearFormType](structmodel_1_1_linear_weak_form#typedef-linearformtype) && lF, const [IntegrationDomainType](structmodel_1_1_linear_weak_form#typedef-integrationdomaintype) & dom) |
+| Eigen::Matrix< double, Eigen::Dynamic, 1 > | **[globalVector](structmodel_1_1_linear_weak_form#function-globalvector)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_linear_weak_form.md#variable-dim)**  |
-| constexpr static int | **[domainDim](Classes/structmodel_1_1_linear_weak_form.md#variable-domaindim)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< [LinearFormType](Classes/structmodel_1_1_linear_weak_form.md#typedef-linearformtype) > | **[linearForm](Classes/structmodel_1_1_linear_weak_form.md#variable-linearform)**  |
-| const [IntegrationDomainType](Classes/structmodel_1_1_linear_weak_form.md#typedef-integrationdomaintype) & | **[domain](Classes/structmodel_1_1_linear_weak_form.md#variable-domain)**  |
+| constexpr static int | **[dim](structmodel_1_1_linear_weak_form#variable-dim)**  |
+| constexpr static int | **[domainDim](structmodel_1_1_linear_weak_form#variable-domaindim)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< [LinearFormType](structmodel_1_1_linear_weak_form#typedef-linearformtype) > | **[linearForm](structmodel_1_1_linear_weak_form#variable-linearform)**  |
+| const [IntegrationDomainType](structmodel_1_1_linear_weak_form#typedef-integrationdomaintype) & | **[domain](structmodel_1_1_linear_weak_form#variable-domain)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::LinearWeakExpression< LinearWeakForm< _LinearFormType, _IntegrationDomainType > >](Classes/structmodel_1_1_linear_weak_expression.md)**
+**Public Functions inherited from [model::LinearWeakExpression< LinearWeakForm< _LinearFormType, _IntegrationDomainType > >](structmodel_1_1_linear_weak_expression)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_linear_weak_expression.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_linear_weak_expression.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_linear_weak_expression.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_linear_weak_expression.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_linear_weak_expression.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_linear_weak_expression#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_linear_weak_expression#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_linear_weak_expression#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_linear_weak_expression#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_linear_weak_expression#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -152,4 +152,4 @@ const IntegrationDomainType & domain;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

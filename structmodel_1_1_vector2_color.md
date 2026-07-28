@@ -16,7 +16,7 @@ title: model::Vector2Color
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< int, 3, 1 > | **[v2c](Classes/structmodel_1_1_vector2_color.md#function-v2c)**(Eigen::Matrix< double, 3, 1 > clrVector) |
+| Eigen::Matrix< int, 3, 1 > | **[v2c](structmodel_1_1_vector2_color#function-v2c)**(Eigen::Matrix< double, 3, 1 > clrVector) |
 
 ## Public Functions Documentation
 
@@ -31,4 +31,4 @@ static inline Eigen::Matrix< int, 3, 1 > v2c(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

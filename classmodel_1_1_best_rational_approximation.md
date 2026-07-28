@@ -16,20 +16,20 @@ title: model::BestRationalApproximation
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef int64_t | **[LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype)**  |
+| typedef int64_t | **[LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BestRationalApproximation](Classes/classmodel_1_1_best_rational_approximation.md#function-bestrationalapproximation)**(const double & f, const [LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & md) |
+| | **[BestRationalApproximation](classmodel_1_1_best_rational_approximation#function-bestrationalapproximation)**(const double & f, const [LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & md) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & | **[num](Classes/classmodel_1_1_best_rational_approximation.md#variable-num)**  |
-| const [LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & | **[den](Classes/classmodel_1_1_best_rational_approximation.md#variable-den)**  |
+| const [LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & | **[num](classmodel_1_1_best_rational_approximation#variable-num)**  |
+| const [LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & | **[den](classmodel_1_1_best_rational_approximation#variable-den)**  |
 
 ## Public Types Documentation
 
@@ -70,4 +70,4 @@ const LongIntType & den;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

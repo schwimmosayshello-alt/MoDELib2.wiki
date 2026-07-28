@@ -11,13 +11,13 @@ title: Quadrature/QuadPow.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::QuadPow](Classes/classmodel_1_1_quad_pow.md)**  |
+| class | **[model::QuadPow](classmodel_1_1_quad_pow)**  |
 
 
 
@@ -151,4 +151,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

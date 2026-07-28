@@ -11,15 +11,15 @@ title: Geometry/SplineSegmentBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SplineSegmentBase](Classes/classmodel_1_1_spline_segment_base.md)**  |
-| struct | **[model::SplineSegmentBase< dim, 0 >](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md)**  |
-| struct | **[model::SplineSegmentBase< dim, 1 >](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_011_01_4.md)**  |
+| class | **[model::SplineSegmentBase](classmodel_1_1_spline_segment_base)**  |
+| struct | **[model::SplineSegmentBase< dim, 0 >](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4)**  |
+| struct | **[model::SplineSegmentBase< dim, 1 >](structmodel_1_1_spline_segment_base_3_01dim_00_011_01_4)**  |
 
 
 
@@ -539,4 +539,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -11,13 +11,13 @@ title: PolycrystallineMaterials/SingleCrystalTraits.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::TypeTraits< SingleCrystalBase< dim > >](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md)**  |
+| struct | **[model::TypeTraits< SingleCrystalBase< dim > >](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4)**  |
 
 
 
@@ -69,4 +69,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

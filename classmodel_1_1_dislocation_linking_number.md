@@ -16,13 +16,13 @@ title: model::DislocationLinkingNumber
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationLinkingNumber](Classes/classmodel_1_1_dislocation_linking_number.md#function-dislocationlinkingnumber)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
+| | **[DislocationLinkingNumber](classmodel_1_1_dislocation_linking_number#function-dislocationlinkingnumber)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/classmodel_1_1_dislocation_linking_number.md#friend-operator<<)**(T & os, const [DislocationLinkingNumber](Classes/classmodel_1_1_dislocation_linking_number.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) > & ln)  |
+| T & | **[operator<<](classmodel_1_1_dislocation_linking_number#friend-operator<<)**(T & os, const [DislocationLinkingNumber](classmodel_1_1_dislocation_linking_number)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) > & ln)  |
 
 ## Detailed Description
 
@@ -62,4 +62,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

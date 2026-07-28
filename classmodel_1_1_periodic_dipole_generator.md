@@ -16,8 +16,8 @@ title: model::PeriodicDipoleGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PeriodicDipoleGenerator](Classes/classmodel_1_1_periodic_dipole_generator.md#function-periodicdipolegenerator)**(const [PeriodicDipoleDensitySpecification](Classes/structmodel_1_1_periodic_dipole_density_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
-| | **[PeriodicDipoleGenerator](Classes/classmodel_1_1_periodic_dipole_generator.md#function-periodicdipolegenerator)**(const [PeriodicDipoleIndividualSpecification](Classes/structmodel_1_1_periodic_dipole_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[PeriodicDipoleGenerator](classmodel_1_1_periodic_dipole_generator#function-periodicdipolegenerator)**(const [PeriodicDipoleDensitySpecification](structmodel_1_1_periodic_dipole_density_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
+| | **[PeriodicDipoleGenerator](classmodel_1_1_periodic_dipole_generator#function-periodicdipolegenerator)**(const [PeriodicDipoleIndividualSpecification](structmodel_1_1_periodic_dipole_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ PeriodicDipoleGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

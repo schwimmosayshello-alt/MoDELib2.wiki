@@ -11,13 +11,13 @@ title: MPI/MPIcout.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::MPIcout](Classes/structmodel_1_1_m_p_icout.md)**  |
+| struct | **[model::MPIcout](structmodel_1_1_m_p_icout)**  |
 
 
 
@@ -117,4 +117,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

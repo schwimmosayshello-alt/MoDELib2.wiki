@@ -16,11 +16,11 @@ title: Doxybook2::Node::Param
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[type](Classes/struct_doxybook2_1_1_node_1_1_param.md#variable-type)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[typePlain](Classes/struct_doxybook2_1_1_node_1_1_param.md#variable-typeplain)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/struct_doxybook2_1_1_node_1_1_param.md#variable-name)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[defval](Classes/struct_doxybook2_1_1_node_1_1_param.md#variable-defval)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[defvalPlain](Classes/struct_doxybook2_1_1_node_1_1_param.md#variable-defvalplain)**  |
+| [std::string](triangle_8cpp#variable-string) | **[type](struct_doxybook2_1_1_node_1_1_param#variable-type)**  |
+| [std::string](triangle_8cpp#variable-string) | **[typePlain](struct_doxybook2_1_1_node_1_1_param#variable-typeplain)**  |
+| [std::string](triangle_8cpp#variable-string) | **[name](struct_doxybook2_1_1_node_1_1_param#variable-name)**  |
+| [std::string](triangle_8cpp#variable-string) | **[defval](struct_doxybook2_1_1_node_1_1_param#variable-defval)**  |
+| [std::string](triangle_8cpp#variable-string) | **[defvalPlain](struct_doxybook2_1_1_node_1_1_param#variable-defvalplain)**  |
 
 ## Public Attributes Documentation
 
@@ -61,4 +61,4 @@ std::string defvalPlain;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

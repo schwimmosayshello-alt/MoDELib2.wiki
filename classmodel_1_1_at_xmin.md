@@ -16,10 +16,10 @@ title: model::AtXmin
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType \> <br>| **[AtXmin](Classes/classmodel_1_1_at_xmin.md#function-atxmin)**(const FiniteElementType & fe, const double & tol_in =FLT_EPSILON) |
-| template <typename NodeType \> <br>bool | **[operator()](Classes/classmodel_1_1_at_xmin.md#function-operator())**(const NodeType & node) const |
-| template <int dim\> <br>bool | **[operator()](Classes/classmodel_1_1_at_xmin.md#function-operator())**(const Eigen::Matrix< double, dim, 1 > & P0) const |
-| template <typename FiniteElementType ,size_t qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>[IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, 1, qOrder, QuadratureRule > | **[boundary](Classes/classmodel_1_1_at_xmin.md#function-boundary)**(const FiniteElementType & fe) |
+| template <typename FiniteElementType \> <br>| **[AtXmin](classmodel_1_1_at_xmin#function-atxmin)**(const FiniteElementType & fe, const double & tol_in =FLT_EPSILON) |
+| template <typename NodeType \> <br>bool | **[operator()](classmodel_1_1_at_xmin#function-operator())**(const NodeType & node) const |
+| template <int dim\> <br>bool | **[operator()](classmodel_1_1_at_xmin#function-operator())**(const Eigen::Matrix< double, dim, 1 > & P0) const |
+| template <typename FiniteElementType ,size_t qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>[IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, 1, qOrder, QuadratureRule > | **[boundary](classmodel_1_1_at_xmin#function-boundary)**(const FiniteElementType & fe) |
 
 ## Detailed Description
 
@@ -75,4 +75,4 @@ static inline IntegrationDomain< FiniteElementType, 1, qOrder, QuadratureRule > 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

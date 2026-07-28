@@ -11,7 +11,7 @@ title: MicrostructureGeneration/StackingFaultTetrahedraGenerator.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -349,4 +349,4 @@ void StackingFaultTetrahedraGenerator::generateDensityFCC(const StackingFaultTet
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -14,32 +14,32 @@ title: model::SimplexChild
 
 Inherits from std::map< SimplexTraits< dim, order+1 >::SimplexIDType, const Simplex< dim, order+1 > *const >, std::map< SimplexTraits< dim, order >::SimplexIDType, const Simplex< dim, order > *const >
 
-Inherited by [model::Simplex< _dim, _dim >](Classes/classmodel_1_1_simplex.md), [model::Simplex< dim, order+1 >](Classes/classmodel_1_1_simplex.md), [model::Simplex< dim, dim-1 >](Classes/classmodel_1_1_simplex.md), [model::Simplex< dim, order >](Classes/classmodel_1_1_simplex.md)
+Inherited by [model::Simplex< _dim, _dim >](classmodel_1_1_simplex), [model::Simplex< dim, order+1 >](classmodel_1_1_simplex), [model::Simplex< dim, dim-1 >](classmodel_1_1_simplex), [model::Simplex< dim, order >](classmodel_1_1_simplex)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::[SimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-simplextype) | **[SimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-simplextype)**  |
-| typedef std::map< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::SimplexIDType, const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order) > *const  > | **[SiblingsContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-siblingscontainertype)**  |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 >::[SimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-simplextype) | **[ParentSimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplextype)**  |
-| typedef std::map< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 >::SimplexIDType, const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 > *const  > | **[ParentContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-parentcontainertype)**  |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 >::SimplexIDType | **[ParentSimplexIDType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplexidtype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::[SimplexType](classmodel_1_1_simplex_child#typedef-simplextype) | **[SimplexType](classmodel_1_1_simplex_child#typedef-simplextype)**  |
+| typedef std::map< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::SimplexIDType, const [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order) > *const  > | **[SiblingsContainerType](classmodel_1_1_simplex_child#typedef-siblingscontainertype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)+1 >::[SimplexType](classmodel_1_1_simplex_child#typedef-simplextype) | **[ParentSimplexType](classmodel_1_1_simplex_child#typedef-parentsimplextype)**  |
+| typedef std::map< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)+1 >::SimplexIDType, const [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order)+1 > *const  > | **[ParentContainerType](classmodel_1_1_simplex_child#typedef-parentcontainertype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)+1 >::SimplexIDType | **[ParentSimplexIDType](classmodel_1_1_simplex_child#typedef-parentsimplexidtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[addToParents](Classes/classmodel_1_1_simplex_child.md#function-addtoparents)**(const [ParentSimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplextype) *const pP) |
-| void | **[removeFromParents](Classes/classmodel_1_1_simplex_child.md#function-removefromparents)**(const [ParentSimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplextype) *const pP) |
-| [ParentContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-parentcontainertype) & | **[parents](Classes/classmodel_1_1_simplex_child.md#function-parents)**() |
-| const [ParentContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-parentcontainertype) & | **[parents](Classes/classmodel_1_1_simplex_child.md#function-parents)**() const |
-| const [SiblingsContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-siblingscontainertype) & | **[siblings](Classes/classmodel_1_1_simplex_child.md#function-siblings)**() const |
-| [SiblingsContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-siblingscontainertype) & | **[siblings](Classes/classmodel_1_1_simplex_child.md#function-siblings)**() |
-| bool | **[isBoundarySimplex](Classes/classmodel_1_1_simplex_child.md#function-isboundarysimplex)**() const |
-| bool | **[isRegionBoundarySimplex](Classes/classmodel_1_1_simplex_child.md#function-isregionboundarysimplex)**() const |
-| bool | **[isInRegion](Classes/classmodel_1_1_simplex_child.md#function-isinregion)**(const size_t & rID) const |
-| std::set< size_t > | **[regionIDs](Classes/classmodel_1_1_simplex_child.md#function-regionids)**() const |
+| void | **[addToParents](classmodel_1_1_simplex_child#function-addtoparents)**(const [ParentSimplexType](classmodel_1_1_simplex_child#typedef-parentsimplextype) *const pP) |
+| void | **[removeFromParents](classmodel_1_1_simplex_child#function-removefromparents)**(const [ParentSimplexType](classmodel_1_1_simplex_child#typedef-parentsimplextype) *const pP) |
+| [ParentContainerType](classmodel_1_1_simplex_child#typedef-parentcontainertype) & | **[parents](classmodel_1_1_simplex_child#function-parents)**() |
+| const [ParentContainerType](classmodel_1_1_simplex_child#typedef-parentcontainertype) & | **[parents](classmodel_1_1_simplex_child#function-parents)**() const |
+| const [SiblingsContainerType](classmodel_1_1_simplex_child#typedef-siblingscontainertype) & | **[siblings](classmodel_1_1_simplex_child#function-siblings)**() const |
+| [SiblingsContainerType](classmodel_1_1_simplex_child#typedef-siblingscontainertype) & | **[siblings](classmodel_1_1_simplex_child#function-siblings)**() |
+| bool | **[isBoundarySimplex](classmodel_1_1_simplex_child#function-isboundarysimplex)**() const |
+| bool | **[isRegionBoundarySimplex](classmodel_1_1_simplex_child#function-isregionboundarysimplex)**() const |
+| bool | **[isInRegion](classmodel_1_1_simplex_child#function-isinregion)**(const size_t & rID) const |
+| std::set< size_t > | **[regionIDs](classmodel_1_1_simplex_child#function-regionids)**() const |
 
 ## Detailed Description
 
@@ -97,9 +97,9 @@ inline void addToParents(
 ```
 
 
-pIDthe ID of the parent [Simplex](Classes/classmodel_1_1_simplex.md)
+pIDthe ID of the parent [Simplex](classmodel_1_1_simplex)
 
-pPthe pointer to the parent [Simplex](Classes/classmodel_1_1_simplex.md)
+pPthe pointer to the parent [Simplex](classmodel_1_1_simplex)
 
 
 Adds pP to the parentContainer.
@@ -114,7 +114,7 @@ inline void removeFromParents(
 ```
 
 
-pIDthe ID of the parent [Simplex](Classes/classmodel_1_1_simplex.md)
+pIDthe ID of the parent [Simplex](classmodel_1_1_simplex)
 
 
 Removes pID from the parentContainer.
@@ -180,4 +180,4 @@ inline std::set< size_t > regionIDs() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

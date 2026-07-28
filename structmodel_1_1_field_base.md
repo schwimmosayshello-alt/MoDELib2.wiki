@@ -16,16 +16,16 @@ title: model::FieldBase
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[@28](Classes/structmodel_1_1_field_base.md#enum-@28)** { rows =_rows} |
-| enum| **[@29](Classes/structmodel_1_1_field_base.md#enum-@29)** { cols =_cols} |
-| typedef _Scalar | **[Scalar](Classes/structmodel_1_1_field_base.md#typedef-scalar)**  |
-| typedef Eigen::Matrix< [Scalar](Classes/structmodel_1_1_field_base.md#typedef-scalar), [rows](Classes/structmodel_1_1_field_base.md#enumvalue-rows), [cols](Classes/structmodel_1_1_field_base.md#enumvalue-cols) > | **[MatrixType](Classes/structmodel_1_1_field_base.md#typedef-matrixtype)**  |
+| enum| **[@28](structmodel_1_1_field_base#enum-@28)** { rows =_rows} |
+| enum| **[@29](structmodel_1_1_field_base#enum-@29)** { cols =_cols} |
+| typedef _Scalar | **[Scalar](structmodel_1_1_field_base#typedef-scalar)**  |
+| typedef Eigen::Matrix< [Scalar](structmodel_1_1_field_base#typedef-scalar), [rows](structmodel_1_1_field_base#enumvalue-rows), [cols](structmodel_1_1_field_base#enumvalue-cols) > | **[MatrixType](structmodel_1_1_field_base#typedef-matrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename ParticleType \> <br>[MatrixType](Classes/structmodel_1_1_field_base.md#typedef-matrixtype) | **[addSourceContribution](Classes/structmodel_1_1_field_base.md#function-addsourcecontribution)**(const ParticleType & ) |
+| template <typename ParticleType \> <br>[MatrixType](structmodel_1_1_field_base#typedef-matrixtype) | **[addSourceContribution](structmodel_1_1_field_base#function-addsourcecontribution)**(const ParticleType & ) |
 
 ## Detailed Description
 
@@ -84,4 +84,4 @@ static inline MatrixType addSourceContribution(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

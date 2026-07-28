@@ -11,31 +11,31 @@ title: manual_beta/testStraightExp.m
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[figure](Files/test_straight_exp_8m.md#function-figure)**(1 ) |
-| [f](Files/triangle_8cpp.md#variable-f) | **[plot](Files/test_straight_exp_8m.md#function-plot)**('[k](Files/triangle_8cpp.md#variable-k)' ) |
-| | **[figure](Files/test_straight_exp_8m.md#function-figure)**(2 ) |
+| | **[figure](test_straight_exp_8m#function-figure)**(1 ) |
+| [f](triangle_8cpp#variable-f) | **[plot](test_straight_exp_8m#function-plot)**('[k](triangle_8cpp#variable-k)' ) |
+| | **[figure](test_straight_exp_8m#function-figure)**(2 ) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [close](Files/structcmd_8h.md#function-close) all clear all clc | **[a](Files/test_straight_exp_8m.md#variable-a)**  |
-| | **[t](Files/test_straight_exp_8m.md#variable-t)**  |
-| | **[N](Files/test_straight_exp_8m.md#variable-n)**  |
-| | **[Ax](Files/test_straight_exp_8m.md#variable-ax)**  |
-| | **[Ay](Files/test_straight_exp_8m.md#variable-ay)**  |
-| | **[Bx](Files/test_straight_exp_8m.md#variable-bx)**  |
-| | **[By](Files/test_straight_exp_8m.md#variable-by)**  |
-| | **[Tx](Files/test_straight_exp_8m.md#variable-tx)**  |
-| | **[Ty](Files/test_straight_exp_8m.md#variable-ty)**  |
-| | **[x](Files/test_straight_exp_8m.md#variable-x)**  |
-| | **[y](Files/test_straight_exp_8m.md#variable-y)**  |
-| | **[num](Files/test_straight_exp_8m.md#variable-num)**  |
-| | **[den](Files/test_straight_exp_8m.md#variable-den)**  |
-| | **[f](Files/test_straight_exp_8m.md#variable-f)**  |
-| | **[Y](Files/test_straight_exp_8m.md#variable-y)**  |
-| | **[den1](Files/test_straight_exp_8m.md#variable-den1)**  |
-| | **[f1](Files/test_straight_exp_8m.md#variable-f1)**  |
+| [close](structcmd_8h#function-close) all clear all clc | **[a](test_straight_exp_8m#variable-a)**  |
+| | **[t](test_straight_exp_8m#variable-t)**  |
+| | **[N](test_straight_exp_8m#variable-n)**  |
+| | **[Ax](test_straight_exp_8m#variable-ax)**  |
+| | **[Ay](test_straight_exp_8m#variable-ay)**  |
+| | **[Bx](test_straight_exp_8m#variable-bx)**  |
+| | **[By](test_straight_exp_8m#variable-by)**  |
+| | **[Tx](test_straight_exp_8m#variable-tx)**  |
+| | **[Ty](test_straight_exp_8m#variable-ty)**  |
+| | **[x](test_straight_exp_8m#variable-x)**  |
+| | **[y](test_straight_exp_8m#variable-y)**  |
+| | **[num](test_straight_exp_8m#variable-num)**  |
+| | **[den](test_straight_exp_8m#variable-den)**  |
+| | **[f](test_straight_exp_8m#variable-f)**  |
+| | **[Y](test_straight_exp_8m#variable-y)**  |
+| | **[den1](test_straight_exp_8m#variable-den1)**  |
+| | **[f1](test_straight_exp_8m#variable-f1)**  |
 
 
 ## Functions Documentation
@@ -247,4 +247,4 @@ axis equal
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

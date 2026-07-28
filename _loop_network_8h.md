@@ -11,14 +11,14 @@ title: LoopNetwork/LoopNetwork.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::NullFlow](Classes/structmodel_1_1_null_flow.md)**  |
-| class | **[model::LoopNetwork](Classes/classmodel_1_1_loop_network.md)**  |
+| struct | **[model::NullFlow](structmodel_1_1_null_flow)**  |
+| class | **[model::LoopNetwork](classmodel_1_1_loop_network)**  |
 
 
 
@@ -654,4 +654,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

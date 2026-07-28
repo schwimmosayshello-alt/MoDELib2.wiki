@@ -12,17 +12,17 @@ title: model::QuadPowDynamic< pOrder, QuadratureRule, qOrder, otherOrders... >
 
 `#include <QuadPowDynamic.h>`
 
-Inherits from [model::QuadPowDynamic< pOrder, QuadratureRule, otherOrders... >](Classes/structmodel_1_1_quad_pow_dynamic.md)
+Inherits from [model::QuadPowDynamic< pOrder, QuadratureRule, otherOrders... >](structmodel_1_1_quad_pow_dynamic)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder+1 > & | **[uPow](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md#function-upow)**(const int & N) |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder > & | **[duPow](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md#function-dupow)**(const int & N) |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > & | **[dduPow](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md#function-ddupow)**(const int & N) |
-| int | **[lowerOrder](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md#function-lowerorder)**(const int & k) |
-| int | **[lowerOrder](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md#function-lowerorder)**(const double & d) |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder+1 > & | **[uPow](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4#function-upow)**(const int & N) |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder > & | **[duPow](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4#function-dupow)**(const int & N) |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > & | **[dduPow](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4#function-ddupow)**(const int & N) |
+| int | **[lowerOrder](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4#function-lowerorder)**(const int & k) |
+| int | **[lowerOrder](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4#function-lowerorder)**(const double & d) |
 
 ## Detailed Description
 
@@ -83,4 +83,4 @@ static inline int lowerOrder(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

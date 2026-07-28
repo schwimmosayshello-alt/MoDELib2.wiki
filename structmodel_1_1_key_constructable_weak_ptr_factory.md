@@ -18,15 +18,15 @@ Inherits from std::map< ValueType::KeyType, const std::weak_ptr< ValueType >, st
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
 
 ## Detailed Description
 
@@ -73,4 +73,4 @@ inline SharedPtrType getFromKey(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: LoopNetwork/NetworkLink.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::NetworkLink](Classes/classmodel_1_1_network_link.md)**  |
+| class | **[model::NetworkLink](classmodel_1_1_network_link)**  |
 
 
 
@@ -294,4 +294,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

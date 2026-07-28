@@ -18,22 +18,22 @@ Inherits from std::map< std::string, std::shared_ptr< GlidePlaneNoiseBase< 2 > >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_glide_plane_noise.md#typedef-vectordim)**  |
-| typedef [NoiseTraitsBase::GridSizeType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridsizetype) | **[GridSizeType](Classes/structmodel_1_1_glide_plane_noise.md#typedef-gridsizetype)**  |
-| typedef std::map< [std::string](Files/triangle_8cpp.md#variable-string), std::shared_ptr< [GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md)< 2 > > > | **[SolidSolutionNoiseContainer](Classes/structmodel_1_1_glide_plane_noise.md#typedef-solidsolutionnoisecontainer)**  |
-| typedef std::map< [std::string](Files/triangle_8cpp.md#variable-string), std::shared_ptr< [GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md)< 1 > > > | **[StackingFaultNoiseContainer](Classes/structmodel_1_1_glide_plane_noise.md#typedef-stackingfaultnoisecontainer)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_glide_plane_noise#typedef-vectordim)**  |
+| typedef [NoiseTraitsBase::GridSizeType](structmodel_1_1_noise_traits_base#typedef-gridsizetype) | **[GridSizeType](structmodel_1_1_glide_plane_noise#typedef-gridsizetype)**  |
+| typedef std::map< [std::string](triangle_8cpp#variable-string), std::shared_ptr< [GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base)< 2 > > > | **[SolidSolutionNoiseContainer](structmodel_1_1_glide_plane_noise#typedef-solidsolutionnoisecontainer)**  |
+| typedef std::map< [std::string](triangle_8cpp#variable-string), std::shared_ptr< [GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base)< 1 > > > | **[StackingFaultNoiseContainer](structmodel_1_1_glide_plane_noise#typedef-stackingfaultnoisecontainer)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GlidePlaneNoise](Classes/structmodel_1_1_glide_plane_noise.md#function-glideplanenoise)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & mat) |
-| std::tuple< double, double, double > | **[gridInterp](Classes/structmodel_1_1_glide_plane_noise.md#function-gridinterp)**(const Eigen::Matrix< double, 2, 1 > & localPos) const |
-| std::tuple< double, double, double > | **[gridVal](Classes/structmodel_1_1_glide_plane_noise.md#function-gridval)**(const Eigen::Array< int, 2, 1 > & idx) const |
-| const [SolidSolutionNoiseContainer](Classes/structmodel_1_1_glide_plane_noise.md#typedef-solidsolutionnoisecontainer) & | **[solidSolutionNoise](Classes/structmodel_1_1_glide_plane_noise.md#function-solidsolutionnoise)**() const |
-| [SolidSolutionNoiseContainer](Classes/structmodel_1_1_glide_plane_noise.md#typedef-solidsolutionnoisecontainer) & | **[solidSolutionNoise](Classes/structmodel_1_1_glide_plane_noise.md#function-solidsolutionnoise)**() |
-| const [StackingFaultNoiseContainer](Classes/structmodel_1_1_glide_plane_noise.md#typedef-stackingfaultnoisecontainer) & | **[stackingFaultNoise](Classes/structmodel_1_1_glide_plane_noise.md#function-stackingfaultnoise)**() const |
-| [StackingFaultNoiseContainer](Classes/structmodel_1_1_glide_plane_noise.md#typedef-stackingfaultnoisecontainer) & | **[stackingFaultNoise](Classes/structmodel_1_1_glide_plane_noise.md#function-stackingfaultnoise)**() |
+| | **[GlidePlaneNoise](structmodel_1_1_glide_plane_noise#function-glideplanenoise)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & mat) |
+| std::tuple< double, double, double > | **[gridInterp](structmodel_1_1_glide_plane_noise#function-gridinterp)**(const Eigen::Matrix< double, 2, 1 > & localPos) const |
+| std::tuple< double, double, double > | **[gridVal](structmodel_1_1_glide_plane_noise#function-gridval)**(const Eigen::Array< int, 2, 1 > & idx) const |
+| const [SolidSolutionNoiseContainer](structmodel_1_1_glide_plane_noise#typedef-solidsolutionnoisecontainer) & | **[solidSolutionNoise](structmodel_1_1_glide_plane_noise#function-solidsolutionnoise)**() const |
+| [SolidSolutionNoiseContainer](structmodel_1_1_glide_plane_noise#typedef-solidsolutionnoisecontainer) & | **[solidSolutionNoise](structmodel_1_1_glide_plane_noise#function-solidsolutionnoise)**() |
+| const [StackingFaultNoiseContainer](structmodel_1_1_glide_plane_noise#typedef-stackingfaultnoisecontainer) & | **[stackingFaultNoise](structmodel_1_1_glide_plane_noise#function-stackingfaultnoise)**() const |
+| [StackingFaultNoiseContainer](structmodel_1_1_glide_plane_noise#typedef-stackingfaultnoisecontainer) & | **[stackingFaultNoise](structmodel_1_1_glide_plane_noise#function-stackingfaultnoise)**() |
 
 ## Public Types Documentation
 
@@ -124,4 +124,4 @@ StackingFaultNoiseContainer & stackingFaultNoise()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

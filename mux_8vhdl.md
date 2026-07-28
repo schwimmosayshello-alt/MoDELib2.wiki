@@ -12,7 +12,7 @@ summary: 2:1 Mux using with-select
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[mux_using_with](Classes/classmux__using__with.md)** <br>Mux entity brief description Detailed description of this mux design element.  |
+| class | **[mux_using_with](classmux__using__with)** <br>Mux entity brief description Detailed description of this mux design element.  |
 
 
 
@@ -47,4 +47,4 @@ end architecture;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

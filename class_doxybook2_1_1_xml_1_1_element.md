@@ -16,25 +16,25 @@ title: Doxybook2::Xml::Element
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Element](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-element)**() =default |
-| | **[Element](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-element)**(tinyxml2::XMLElement * ptr) |
-| | **[~Element](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-~element)**() =default |
-| void | **[allChildElements](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-allchildelements)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name, const [ElementCallback](Classes/class_doxybook2_1_1_xml.md#typedef-elementcallback) & callback) const |
-| [Node](Classes/class_doxybook2_1_1_xml_1_1_node.md) | **[asNode](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-asnode)**() const |
-| [Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) | **[nextSiblingElement](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-nextsiblingelement)**() const |
-| [Node](Classes/class_doxybook2_1_1_xml_1_1_node.md) | **[nextSibling](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-nextsibling)**() const |
-| [Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) | **[nextSiblingElement](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-nextsiblingelement)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name) const |
-| [Node](Classes/class_doxybook2_1_1_xml_1_1_node.md) | **[firstChild](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-firstchild)**() const |
-| [Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) | **[firstChildElement](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-firstchildelement)**() const |
-| [Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) | **[firstChildElement](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-firstchildelement)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name) const |
-| int | **[getLine](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-getline)**() const |
-| const [Xml](Classes/class_doxybook2_1_1_xml.md) & | **[getDocument](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-getdocument)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getAttr](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-getattr)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name) const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getAttr](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-getattr)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name, const [std::string](Files/triangle_8cpp.md#variable-string) & defaultValue) const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getName](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-getname)**() const |
-| bool | **[hasText](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-hastext)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getText](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-gettext)**() const |
-| | **[operator bool](Classes/class_doxybook2_1_1_xml_1_1_element.md#function-operator-bool)**() const |
+| | **[Element](class_doxybook2_1_1_xml_1_1_element#function-element)**() =default |
+| | **[Element](class_doxybook2_1_1_xml_1_1_element#function-element)**(tinyxml2::XMLElement * ptr) |
+| | **[~Element](class_doxybook2_1_1_xml_1_1_element#function-~element)**() =default |
+| void | **[allChildElements](class_doxybook2_1_1_xml_1_1_element#function-allchildelements)**(const [std::string](triangle_8cpp#variable-string) & name, const [ElementCallback](class_doxybook2_1_1_xml#typedef-elementcallback) & callback) const |
+| [Node](class_doxybook2_1_1_xml_1_1_node) | **[asNode](class_doxybook2_1_1_xml_1_1_element#function-asnode)**() const |
+| [Element](class_doxybook2_1_1_xml_1_1_element) | **[nextSiblingElement](class_doxybook2_1_1_xml_1_1_element#function-nextsiblingelement)**() const |
+| [Node](class_doxybook2_1_1_xml_1_1_node) | **[nextSibling](class_doxybook2_1_1_xml_1_1_element#function-nextsibling)**() const |
+| [Element](class_doxybook2_1_1_xml_1_1_element) | **[nextSiblingElement](class_doxybook2_1_1_xml_1_1_element#function-nextsiblingelement)**(const [std::string](triangle_8cpp#variable-string) & name) const |
+| [Node](class_doxybook2_1_1_xml_1_1_node) | **[firstChild](class_doxybook2_1_1_xml_1_1_element#function-firstchild)**() const |
+| [Element](class_doxybook2_1_1_xml_1_1_element) | **[firstChildElement](class_doxybook2_1_1_xml_1_1_element#function-firstchildelement)**() const |
+| [Element](class_doxybook2_1_1_xml_1_1_element) | **[firstChildElement](class_doxybook2_1_1_xml_1_1_element#function-firstchildelement)**(const [std::string](triangle_8cpp#variable-string) & name) const |
+| int | **[getLine](class_doxybook2_1_1_xml_1_1_element#function-getline)**() const |
+| const [Xml](class_doxybook2_1_1_xml) & | **[getDocument](class_doxybook2_1_1_xml_1_1_element#function-getdocument)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[getAttr](class_doxybook2_1_1_xml_1_1_element#function-getattr)**(const [std::string](triangle_8cpp#variable-string) & name) const |
+| [std::string](triangle_8cpp#variable-string) | **[getAttr](class_doxybook2_1_1_xml_1_1_element#function-getattr)**(const [std::string](triangle_8cpp#variable-string) & name, const [std::string](triangle_8cpp#variable-string) & defaultValue) const |
+| [std::string](triangle_8cpp#variable-string) | **[getName](class_doxybook2_1_1_xml_1_1_element#function-getname)**() const |
+| bool | **[hasText](class_doxybook2_1_1_xml_1_1_element#function-hastext)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[getText](class_doxybook2_1_1_xml_1_1_element#function-gettext)**() const |
+| | **[operator bool](class_doxybook2_1_1_xml_1_1_element#function-operator-bool)**() const |
 
 ## Public Functions Documentation
 
@@ -187,4 +187,4 @@ inline operator bool() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

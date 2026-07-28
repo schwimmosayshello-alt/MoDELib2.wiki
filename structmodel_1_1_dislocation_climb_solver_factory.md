@@ -16,13 +16,13 @@ title: model::DislocationClimbSolverFactory
 
 |                | Name           |
 | -------------- | -------------- |
-| std::shared_ptr< [DislocationClimbSolverBase](Classes/structmodel_1_1_dislocation_climb_solver_base.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) > > | **[getClimbSolver](Classes/structmodel_1_1_dislocation_climb_solver_factory.md#function-getclimbsolver)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN, const [std::string](Files/triangle_8cpp.md#variable-string) & solverType) |
+| std::shared_ptr< [DislocationClimbSolverBase](structmodel_1_1_dislocation_climb_solver_base)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) > > | **[getClimbSolver](structmodel_1_1_dislocation_climb_solver_factory#function-getclimbsolver)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN, const [std::string](triangle_8cpp#variable-string) & solverType) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_dislocation_climb_solver_factory.md#variable-dim)**  |
+| constexpr int | **[dim](structmodel_1_1_dislocation_climb_solver_factory#variable-dim)**  |
 
 ## Detailed Description
 
@@ -54,4 +54,4 @@ static constexpr int dim =TypeTraits<DislocationNetworkType>::dim;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

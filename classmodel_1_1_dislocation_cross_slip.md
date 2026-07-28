@@ -16,16 +16,16 @@ title: model::DislocationCrossSlip
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationCrossSlip](Classes/classmodel_1_1_dislocation_cross_slip.md#function-dislocationcrossslip)**([DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| void | **[findCrossSlipSegments](Classes/classmodel_1_1_dislocation_cross_slip.md#function-findcrossslipsegments)**() |
-| void | **[execute](Classes/classmodel_1_1_dislocation_cross_slip.md#function-execute)**() |
-| std::shared_ptr< [BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) > > | **[getModel](Classes/classmodel_1_1_dislocation_cross_slip.md#function-getmodel)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO) |
+| | **[DislocationCrossSlip](classmodel_1_1_dislocation_cross_slip#function-dislocationcrossslip)**([DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| void | **[findCrossSlipSegments](classmodel_1_1_dislocation_cross_slip#function-findcrossslipsegments)**() |
+| void | **[execute](classmodel_1_1_dislocation_cross_slip#function-execute)**() |
+| std::shared_ptr< [BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) > > | **[getModel](classmodel_1_1_dislocation_cross_slip#function-getmodel)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const int | **[verboseCrossSlip](Classes/classmodel_1_1_dislocation_cross_slip.md#variable-verbosecrossslip)**  |
+| const int | **[verboseCrossSlip](classmodel_1_1_dislocation_cross_slip#variable-verbosecrossslip)**  |
 
 ## Detailed Description
 
@@ -80,4 +80,4 @@ const int verboseCrossSlip;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

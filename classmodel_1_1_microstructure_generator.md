@@ -16,52 +16,52 @@ title: model::MicrostructureGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & | **[traits](Classes/classmodel_1_1_microstructure_generator.md#function-traits)**() const |
-| const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< 3 > & | **[config](Classes/classmodel_1_1_microstructure_generator.md#function-config)**() const |
-| const [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< 3 > & | **[aux](Classes/classmodel_1_1_microstructure_generator.md#function-aux)**() const |
-| [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< 3 > & | **[config](Classes/classmodel_1_1_microstructure_generator.md#function-config)**() |
-| [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< 3 > & | **[aux](Classes/classmodel_1_1_microstructure_generator.md#function-aux)**() |
-| | **[MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md#function-microstructuregenerator)**([DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< 3 > & ddBase_in) |
-| void | **[readMicrostructureFile](Classes/classmodel_1_1_microstructure_generator.md#function-readmicrostructurefile)**() |
-| void | **[addShearLoopDensity](Classes/classmodel_1_1_microstructure_generator.md#function-addshearloopdensity)**(const [ShearLoopDensitySpecification](Classes/structmodel_1_1_shear_loop_density_specification.md) & spec) |
-| void | **[addShearLoopIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addshearloopindividual)**(const [ShearLoopIndividualSpecification](Classes/structmodel_1_1_shear_loop_individual_specification.md) & spec) |
-| void | **[addPeriodicDipoleDensity](Classes/classmodel_1_1_microstructure_generator.md#function-addperiodicdipoledensity)**(const [PeriodicDipoleDensitySpecification](Classes/structmodel_1_1_periodic_dipole_density_specification.md) & spec) |
-| void | **[addPeriodicDipoleIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addperiodicdipoleindividual)**(const [PeriodicDipoleIndividualSpecification](Classes/structmodel_1_1_periodic_dipole_individual_specification.md) & spec) |
-| void | **[addPrismaticLoopDensity](Classes/classmodel_1_1_microstructure_generator.md#function-addprismaticloopdensity)**(const [PrismaticLoopDensitySpecification](Classes/structmodel_1_1_prismatic_loop_density_specification.md) & spec) |
-| void | **[addPrismaticLoopIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addprismaticloopindividual)**(const [PrismaticLoopIndividualSpecification](Classes/structmodel_1_1_prismatic_loop_individual_specification.md) & spec) |
-| void | **[addFrankLoopsDensity](Classes/classmodel_1_1_microstructure_generator.md#function-addfrankloopsdensity)**(const [FrankLoopsDensitySpecification](Classes/structmodel_1_1_frank_loops_density_specification.md) & spec) |
-| void | **[addFrankLoopsIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addfrankloopsindividual)**(const [FrankLoopsIndividualSpecification](Classes/structmodel_1_1_frank_loops_individual_specification.md) & spec) |
-| void | **[addStackingFaultTetrahedraDensity](Classes/classmodel_1_1_microstructure_generator.md#function-addstackingfaulttetrahedradensity)**(const [StackingFaultTetrahedraDensitySpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_density_specification.md) & spec) |
-| void | **[addStackingFaultTetrahedraIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addstackingfaulttetrahedraindividual)**(const [StackingFaultTetrahedraIndividualSpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_individual_specification.md) & spec) |
-| void | **[addSphericalInclusionDensity](Classes/classmodel_1_1_microstructure_generator.md#function-addsphericalinclusiondensity)**(const [SphericalInclusionDensitySpecification](Classes/structmodel_1_1_spherical_inclusion_density_specification.md) & spec) |
-| void | **[addSphericalInclusionIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addsphericalinclusionindividual)**(const [SphericalInclusionIndividualSpecification](Classes/structmodel_1_1_spherical_inclusion_individual_specification.md) & spec) |
-| void | **[addPolyhedronInclusionIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addpolyhedroninclusionindividual)**(const [PolyhedronInclusionIndividualSpecification](Classes/structmodel_1_1_polyhedron_inclusion_individual_specification.md) & spec) |
-| void | **[addPlanarLoopIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addplanarloopindividual)**(const [PlanarLoopIndividualSpecification](Classes/structmodel_1_1_planar_loop_individual_specification.md) & spec) |
-| void | **[addCircularCrackIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addcircularcrackindividual)**(const [CircularCrackIndividualSpecification](Classes/structmodel_1_1_circular_crack_individual_specification.md) & spec) |
-| void | **[addCrackMeshIndividual](Classes/classmodel_1_1_microstructure_generator.md#function-addcrackmeshindividual)**(const [CrackMeshIndividualSpecification](Classes/structmodel_1_1_crack_mesh_individual_specification.md) & spec) |
-| size_t | **[insertLoop](Classes/classmodel_1_1_microstructure_generator.md#function-insertloop)**(const VectorDimD & b, const VectorDimD & unitNormal, const VectorDimD & P0, const size_t & grainID, const [DislocationLoopType](Classes/structmodel_1_1_dislocation_loop_i_o.md#enum-dislocationlooptype) & loopType) |
-| size_t | **[insertLoopNode](Classes/classmodel_1_1_microstructure_generator.md#function-insertloopnode)**(const size_t & loopID, const VectorDimD & loopNodePos, const size_t & networkNodeID, const VectorDimD & loopNodeShift, const std::pair< short int, short int > & periodicEdgeIDs) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t > | **[insertLoopLinks](Classes/classmodel_1_1_microstructure_generator.md#function-insertlooplinks)**(const size_t & loopID, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t > & loopNodeIDs) |
-| size_t | **[insertNetworkNode](Classes/classmodel_1_1_microstructure_generator.md#function-insertnetworknode)**(const VectorDimD & networkNodePos) |
-| size_t | **[insertInclusion](Classes/classmodel_1_1_microstructure_generator.md#function-insertinclusion)**(const VectorDimD & pos, const double & R, const Eigen::Matrix< double, dim, dim > & eT, const double & vrc, const int & type) |
-| size_t | **[insertInclusion](Classes/classmodel_1_1_microstructure_generator.md#function-insertinclusion)**(const std::map< size_t, Eigen::Vector3d > & nodes, const std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t >> & faceMap, const Eigen::Matrix< double, dim, dim > & eT, const double & vrc, const int & type) |
-| void | **[writeConfigFiles](Classes/classmodel_1_1_microstructure_generator.md#function-writeconfigfiles)**(const size_t & fileID) |
-| bool | **[insertJunctionLoop](Classes/classmodel_1_1_microstructure_generator.md#function-insertjunctionloop)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDimD > & loopNodePos, const std::shared_ptr< [PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)< 3 >> & periodicPlane, const VectorDimD & b, const VectorDimD & unitNormal, const VectorDimD & P0, const size_t & grainID, const [DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md)< dim >::[DislocationLoopType](Classes/structmodel_1_1_dislocation_loop_i_o.md#enum-dislocationlooptype) & loopType) |
-| bool | **[insertCrackMesh](Classes/classmodel_1_1_microstructure_generator.md#function-insertcrackmesh)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDimD > & nodes, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDimD > & burgers, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDimI > & triangles) |
-| bool | **[allPointsInGrain](Classes/classmodel_1_1_microstructure_generator.md#function-allpointsingrain)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDimD > & points, const int & grainID) |
-| bool | **[allPointsInMesh](Classes/classmodel_1_1_microstructure_generator.md#function-allpointsinmesh)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDimD > & points) |
+| const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & | **[traits](classmodel_1_1_microstructure_generator#function-traits)**() const |
+| const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< 3 > & | **[config](classmodel_1_1_microstructure_generator#function-config)**() const |
+| const [DDauxIO](structmodel_1_1_d_daux_i_o)< 3 > & | **[aux](classmodel_1_1_microstructure_generator#function-aux)**() const |
+| [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< 3 > & | **[config](classmodel_1_1_microstructure_generator#function-config)**() |
+| [DDauxIO](structmodel_1_1_d_daux_i_o)< 3 > & | **[aux](classmodel_1_1_microstructure_generator#function-aux)**() |
+| | **[MicrostructureGenerator](classmodel_1_1_microstructure_generator#function-microstructuregenerator)**([DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< 3 > & ddBase_in) |
+| void | **[readMicrostructureFile](classmodel_1_1_microstructure_generator#function-readmicrostructurefile)**() |
+| void | **[addShearLoopDensity](classmodel_1_1_microstructure_generator#function-addshearloopdensity)**(const [ShearLoopDensitySpecification](structmodel_1_1_shear_loop_density_specification) & spec) |
+| void | **[addShearLoopIndividual](classmodel_1_1_microstructure_generator#function-addshearloopindividual)**(const [ShearLoopIndividualSpecification](structmodel_1_1_shear_loop_individual_specification) & spec) |
+| void | **[addPeriodicDipoleDensity](classmodel_1_1_microstructure_generator#function-addperiodicdipoledensity)**(const [PeriodicDipoleDensitySpecification](structmodel_1_1_periodic_dipole_density_specification) & spec) |
+| void | **[addPeriodicDipoleIndividual](classmodel_1_1_microstructure_generator#function-addperiodicdipoleindividual)**(const [PeriodicDipoleIndividualSpecification](structmodel_1_1_periodic_dipole_individual_specification) & spec) |
+| void | **[addPrismaticLoopDensity](classmodel_1_1_microstructure_generator#function-addprismaticloopdensity)**(const [PrismaticLoopDensitySpecification](structmodel_1_1_prismatic_loop_density_specification) & spec) |
+| void | **[addPrismaticLoopIndividual](classmodel_1_1_microstructure_generator#function-addprismaticloopindividual)**(const [PrismaticLoopIndividualSpecification](structmodel_1_1_prismatic_loop_individual_specification) & spec) |
+| void | **[addFrankLoopsDensity](classmodel_1_1_microstructure_generator#function-addfrankloopsdensity)**(const [FrankLoopsDensitySpecification](structmodel_1_1_frank_loops_density_specification) & spec) |
+| void | **[addFrankLoopsIndividual](classmodel_1_1_microstructure_generator#function-addfrankloopsindividual)**(const [FrankLoopsIndividualSpecification](structmodel_1_1_frank_loops_individual_specification) & spec) |
+| void | **[addStackingFaultTetrahedraDensity](classmodel_1_1_microstructure_generator#function-addstackingfaulttetrahedradensity)**(const [StackingFaultTetrahedraDensitySpecification](structmodel_1_1_stacking_fault_tetrahedra_density_specification) & spec) |
+| void | **[addStackingFaultTetrahedraIndividual](classmodel_1_1_microstructure_generator#function-addstackingfaulttetrahedraindividual)**(const [StackingFaultTetrahedraIndividualSpecification](structmodel_1_1_stacking_fault_tetrahedra_individual_specification) & spec) |
+| void | **[addSphericalInclusionDensity](classmodel_1_1_microstructure_generator#function-addsphericalinclusiondensity)**(const [SphericalInclusionDensitySpecification](structmodel_1_1_spherical_inclusion_density_specification) & spec) |
+| void | **[addSphericalInclusionIndividual](classmodel_1_1_microstructure_generator#function-addsphericalinclusionindividual)**(const [SphericalInclusionIndividualSpecification](structmodel_1_1_spherical_inclusion_individual_specification) & spec) |
+| void | **[addPolyhedronInclusionIndividual](classmodel_1_1_microstructure_generator#function-addpolyhedroninclusionindividual)**(const [PolyhedronInclusionIndividualSpecification](structmodel_1_1_polyhedron_inclusion_individual_specification) & spec) |
+| void | **[addPlanarLoopIndividual](classmodel_1_1_microstructure_generator#function-addplanarloopindividual)**(const [PlanarLoopIndividualSpecification](structmodel_1_1_planar_loop_individual_specification) & spec) |
+| void | **[addCircularCrackIndividual](classmodel_1_1_microstructure_generator#function-addcircularcrackindividual)**(const [CircularCrackIndividualSpecification](structmodel_1_1_circular_crack_individual_specification) & spec) |
+| void | **[addCrackMeshIndividual](classmodel_1_1_microstructure_generator#function-addcrackmeshindividual)**(const [CrackMeshIndividualSpecification](structmodel_1_1_crack_mesh_individual_specification) & spec) |
+| size_t | **[insertLoop](classmodel_1_1_microstructure_generator#function-insertloop)**(const VectorDimD & b, const VectorDimD & unitNormal, const VectorDimD & P0, const size_t & grainID, const [DislocationLoopType](structmodel_1_1_dislocation_loop_i_o#enum-dislocationlooptype) & loopType) |
+| size_t | **[insertLoopNode](classmodel_1_1_microstructure_generator#function-insertloopnode)**(const size_t & loopID, const VectorDimD & loopNodePos, const size_t & networkNodeID, const VectorDimD & loopNodeShift, const std::pair< short int, short int > & periodicEdgeIDs) |
+| [std::vector](infinite_displacement_8m#function-vector)< size_t > | **[insertLoopLinks](classmodel_1_1_microstructure_generator#function-insertlooplinks)**(const size_t & loopID, const [std::vector](infinite_displacement_8m#function-vector)< size_t > & loopNodeIDs) |
+| size_t | **[insertNetworkNode](classmodel_1_1_microstructure_generator#function-insertnetworknode)**(const VectorDimD & networkNodePos) |
+| size_t | **[insertInclusion](classmodel_1_1_microstructure_generator#function-insertinclusion)**(const VectorDimD & pos, const double & R, const Eigen::Matrix< double, dim, dim > & eT, const double & vrc, const int & type) |
+| size_t | **[insertInclusion](classmodel_1_1_microstructure_generator#function-insertinclusion)**(const std::map< size_t, Eigen::Vector3d > & nodes, const std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< size_t >> & faceMap, const Eigen::Matrix< double, dim, dim > & eT, const double & vrc, const int & type) |
+| void | **[writeConfigFiles](classmodel_1_1_microstructure_generator#function-writeconfigfiles)**(const size_t & fileID) |
+| bool | **[insertJunctionLoop](classmodel_1_1_microstructure_generator#function-insertjunctionloop)**(const [std::vector](infinite_displacement_8m#function-vector)< VectorDimD > & loopNodePos, const std::shared_ptr< [PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)< 3 >> & periodicPlane, const VectorDimD & b, const VectorDimD & unitNormal, const VectorDimD & P0, const size_t & grainID, const [DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o)< dim >::[DislocationLoopType](structmodel_1_1_dislocation_loop_i_o#enum-dislocationlooptype) & loopType) |
+| bool | **[insertCrackMesh](classmodel_1_1_microstructure_generator#function-insertcrackmesh)**(const [std::vector](infinite_displacement_8m#function-vector)< VectorDimD > & nodes, const [std::vector](infinite_displacement_8m#function-vector)< VectorDimD > & burgers, const [std::vector](infinite_displacement_8m#function-vector)< VectorDimI > & triangles) |
+| bool | **[allPointsInGrain](classmodel_1_1_microstructure_generator#function-allpointsingrain)**(const [std::vector](infinite_displacement_8m#function-vector)< VectorDimD > & points, const int & grainID) |
+| bool | **[allPointsInMesh](classmodel_1_1_microstructure_generator#function-allpointsinmesh)**(const [std::vector](infinite_displacement_8m#function-vector)< VectorDimD > & points) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< 3 > & | **[ddBase](Classes/classmodel_1_1_microstructure_generator.md#variable-ddbase)**  |
-| [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< 3 > | **[configIO](Classes/classmodel_1_1_microstructure_generator.md#variable-configio)**  |
-| [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< 3 > | **[auxIO](Classes/classmodel_1_1_microstructure_generator.md#variable-auxio)**  |
-| const bool | **[outputBinary](Classes/classmodel_1_1_microstructure_generator.md#variable-outputbinary)**  |
-| const double | **[minSize](Classes/classmodel_1_1_microstructure_generator.md#variable-minsize)**  |
-| const double | **[maxSize](Classes/classmodel_1_1_microstructure_generator.md#variable-maxsize)**  |
-| std::map< VectorDimD, size_t, [CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)< double, dim, float > > | **[uniqueNetworkNodeMap](Classes/classmodel_1_1_microstructure_generator.md#variable-uniquenetworknodemap)**  |
+| [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< 3 > & | **[ddBase](classmodel_1_1_microstructure_generator#variable-ddbase)**  |
+| [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< 3 > | **[configIO](classmodel_1_1_microstructure_generator#variable-configio)**  |
+| [DDauxIO](structmodel_1_1_d_daux_i_o)< 3 > | **[auxIO](classmodel_1_1_microstructure_generator#variable-auxio)**  |
+| const bool | **[outputBinary](classmodel_1_1_microstructure_generator#variable-outputbinary)**  |
+| const double | **[minSize](classmodel_1_1_microstructure_generator#variable-minsize)**  |
+| const double | **[maxSize](classmodel_1_1_microstructure_generator#variable-maxsize)**  |
+| std::map< VectorDimD, size_t, [CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)< double, dim, float > > | **[uniqueNetworkNodeMap](classmodel_1_1_microstructure_generator#variable-uniquenetworknodemap)**  |
 
 ## Public Functions Documentation
 
@@ -438,4 +438,4 @@ std::map< VectorDimD, size_t, CompareVectorsByComponent< double, dim, float > > 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,7 +11,7 @@ title: DDqt/DDqt.cxx
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[main](Files/_d_dqt_8cxx.md#function-main)**(int argc, char * argv[]) |
+| int | **[main](_d_dqt_8cxx#function-main)**(int argc, char * argv[]) |
 
 
 ## Functions Documentation
@@ -64,4 +64,4 @@ int main(int argc, char *argv[])
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

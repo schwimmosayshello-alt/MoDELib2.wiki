@@ -11,13 +11,13 @@ title: FEM/AtXmax.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::AtXmax](Classes/classmodel_1_1_at_xmax.md)**  |
+| class | **[model::AtXmax](classmodel_1_1_at_xmax)**  |
 
 
 
@@ -124,4 +124,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

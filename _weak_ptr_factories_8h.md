@@ -11,14 +11,14 @@ title: Utilities/WeakPtrFactories.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)**  |
-| struct | **[model::KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**  |
+| struct | **[model::WeakPtrFactory](structmodel_1_1_weak_ptr_factory)**  |
+| struct | **[model::KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)**  |
 
 
 
@@ -601,4 +601,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

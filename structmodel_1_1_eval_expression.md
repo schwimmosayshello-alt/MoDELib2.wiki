@@ -12,50 +12,50 @@ title: model::EvalExpression
 
 `#include <EvalExpression.h>`
 
-Inherits from [model::EvalFunction< EvalExpression< TrialExpressionType > >](Classes/structmodel_1_1_eval_function.md)
+Inherits from [model::EvalFunction< EvalExpression< TrialExpressionType > >](structmodel_1_1_eval_function)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef TrialExpressionType::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_eval_expression.md#typedef-trialfunctiontype)**  |
-| typedef Eigen::Matrix< double, [rows](Classes/structmodel_1_1_eval_expression.md#variable-rows), 1 > | **[EvalMatrixType](Classes/structmodel_1_1_eval_expression.md#typedef-evalmatrixtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_eval_expression.md#typedef-trialfunctiontype) >::[ElementType](Classes/structmodel_1_1_eval_expression.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_eval_expression.md#typedef-elementtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_eval_expression.md#typedef-trialfunctiontype) >::[BaryType](Classes/structmodel_1_1_eval_expression.md#typedef-barytype) | **[BaryType](Classes/structmodel_1_1_eval_expression.md#typedef-barytype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/structmodel_1_1_eval_expression.md#typedef-trialfunctiontype) >::[NodeType](Classes/structmodel_1_1_eval_expression.md#typedef-nodetype) | **[NodeType](Classes/structmodel_1_1_eval_expression.md#typedef-nodetype)**  |
-| typedef [TrialBase](Classes/classmodel_1_1_trial_base.md)< [TrialFunctionType](Classes/structmodel_1_1_eval_expression.md#typedef-trialfunctiontype) > | **[TrialBaseType](Classes/structmodel_1_1_eval_expression.md#typedef-trialbasetype)**  |
+| typedef TrialExpressionType::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_eval_expression#typedef-trialfunctiontype)**  |
+| typedef Eigen::Matrix< double, [rows](structmodel_1_1_eval_expression#variable-rows), 1 > | **[EvalMatrixType](structmodel_1_1_eval_expression#typedef-evalmatrixtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_eval_expression#typedef-trialfunctiontype) >::[ElementType](structmodel_1_1_eval_expression#typedef-elementtype) | **[ElementType](structmodel_1_1_eval_expression#typedef-elementtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_eval_expression#typedef-trialfunctiontype) >::[BaryType](structmodel_1_1_eval_expression#typedef-barytype) | **[BaryType](structmodel_1_1_eval_expression#typedef-barytype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](structmodel_1_1_eval_expression#typedef-trialfunctiontype) >::[NodeType](structmodel_1_1_eval_expression#typedef-nodetype) | **[NodeType](structmodel_1_1_eval_expression#typedef-nodetype)**  |
+| typedef [TrialBase](classmodel_1_1_trial_base)< [TrialFunctionType](structmodel_1_1_eval_expression#typedef-trialfunctiontype) > | **[TrialBaseType](structmodel_1_1_eval_expression#typedef-trialbasetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[EvalExpression](Classes/structmodel_1_1_eval_expression.md#function-evalexpression)**(const TrialExpressionType & te) |
-| | **[EvalExpression](Classes/structmodel_1_1_eval_expression.md#function-evalexpression)**(TrialExpressionType && te) |
-| [EvalMatrixType](Classes/structmodel_1_1_eval_expression.md#typedef-evalmatrixtype) | **[operator()](Classes/structmodel_1_1_eval_expression.md#function-operator())**(const [ElementType](Classes/structmodel_1_1_eval_expression.md#typedef-elementtype) & ele, const [BaryType](Classes/structmodel_1_1_eval_expression.md#typedef-barytype) & bary) const |
-| [EvalMatrixType](Classes/structmodel_1_1_eval_expression.md#typedef-evalmatrixtype) | **[operator()](Classes/structmodel_1_1_eval_expression.md#function-operator())**(const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_eval_expression.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/structmodel_1_1_eval_expression.md#variable-dim), [dim](Classes/structmodel_1_1_eval_expression.md#variable-dim) > *const guess) const |
-| [EvalMatrixType](Classes/structmodel_1_1_eval_expression.md#typedef-evalmatrixtype) | **[operator()](Classes/structmodel_1_1_eval_expression.md#function-operator())**(const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_eval_expression.md#variable-dim), 1 > & P) const |
-| [EvalMatrixType](Classes/structmodel_1_1_eval_expression.md#typedef-evalmatrixtype) | **[operator()](Classes/structmodel_1_1_eval_expression.md#function-operator())**(const [NodeType](Classes/structmodel_1_1_eval_expression.md#typedef-nodetype) & node) const |
+| | **[EvalExpression](structmodel_1_1_eval_expression#function-evalexpression)**(const TrialExpressionType & te) |
+| | **[EvalExpression](structmodel_1_1_eval_expression#function-evalexpression)**(TrialExpressionType && te) |
+| [EvalMatrixType](structmodel_1_1_eval_expression#typedef-evalmatrixtype) | **[operator()](structmodel_1_1_eval_expression#function-operator())**(const [ElementType](structmodel_1_1_eval_expression#typedef-elementtype) & ele, const [BaryType](structmodel_1_1_eval_expression#typedef-barytype) & bary) const |
+| [EvalMatrixType](structmodel_1_1_eval_expression#typedef-evalmatrixtype) | **[operator()](structmodel_1_1_eval_expression#function-operator())**(const Eigen::Matrix< double, [dim](structmodel_1_1_eval_expression#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](structmodel_1_1_eval_expression#variable-dim), [dim](structmodel_1_1_eval_expression#variable-dim) > *const guess) const |
+| [EvalMatrixType](structmodel_1_1_eval_expression#typedef-evalmatrixtype) | **[operator()](structmodel_1_1_eval_expression#function-operator())**(const Eigen::Matrix< double, [dim](structmodel_1_1_eval_expression#variable-dim), 1 > & P) const |
+| [EvalMatrixType](structmodel_1_1_eval_expression#typedef-evalmatrixtype) | **[operator()](structmodel_1_1_eval_expression#function-operator())**(const [NodeType](structmodel_1_1_eval_expression#typedef-nodetype) & node) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[rows](Classes/structmodel_1_1_eval_expression.md#variable-rows)**  |
-| constexpr static int | **[cols](Classes/structmodel_1_1_eval_expression.md#variable-cols)**  |
-| constexpr static int | **[dim](Classes/structmodel_1_1_eval_expression.md#variable-dim)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< TrialExpressionType > | **[trialExp](Classes/structmodel_1_1_eval_expression.md#variable-trialexp)**  |
+| constexpr static int | **[rows](structmodel_1_1_eval_expression#variable-rows)**  |
+| constexpr static int | **[cols](structmodel_1_1_eval_expression#variable-cols)**  |
+| constexpr static int | **[dim](structmodel_1_1_eval_expression#variable-dim)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< TrialExpressionType > | **[trialExp](structmodel_1_1_eval_expression#variable-trialexp)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::EvalFunction< EvalExpression< TrialExpressionType > >](Classes/structmodel_1_1_eval_function.md)**
+**Public Functions inherited from [model::EvalFunction< EvalExpression< TrialExpressionType > >](structmodel_1_1_eval_function)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_eval_function.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_eval_function#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -158,7 +158,7 @@ inline EvalMatrixType operator()(
 
 Pthe position vector 
 
-guessthe [Simplex](Classes/classmodel_1_1_simplex.md) where the search starts 
+guessthe [Simplex](classmodel_1_1_simplex) where the search starts 
 
 the value of trialExp expression at position P. If P is ouside the mesh, a zero matrix is returned.
 
@@ -223,4 +223,4 @@ ExpressionRef< TrialExpressionType > trialExp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

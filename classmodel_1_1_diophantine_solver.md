@@ -16,9 +16,9 @@ title: model::DiophantineSolver
 
 |                | Name           |
 | -------------- | -------------- |
-| long int | **[extended_gcd](Classes/classmodel_1_1_diophantine_solver.md#function-extended-gcd)**(long int a, long int b, long int & x, long int & y) |
-| void | **[solveDiophantine2vars](Classes/classmodel_1_1_diophantine_solver.md#function-solvediophantine2vars)**(long int a, long int b, long int c, long int & x, long int & y) |
-| void | **[solveDiophantine3vars](Classes/classmodel_1_1_diophantine_solver.md#function-solvediophantine3vars)**(const Eigen::Matrix< long int, 3, 1 > & alphas, const long int t1, Eigen::Matrix< long int, 3, 1 > & sols) |
+| long int | **[extended_gcd](classmodel_1_1_diophantine_solver#function-extended-gcd)**(long int a, long int b, long int & x, long int & y) |
+| void | **[solveDiophantine2vars](classmodel_1_1_diophantine_solver#function-solvediophantine2vars)**(long int a, long int b, long int c, long int & x, long int & y) |
+| void | **[solveDiophantine3vars](classmodel_1_1_diophantine_solver#function-solvediophantine3vars)**(const Eigen::Matrix< long int, 3, 1 > & alphas, const long int t1, Eigen::Matrix< long int, 3, 1 > & sols) |
 
 ## Public Functions Documentation
 
@@ -60,4 +60,4 @@ static inline void solveDiophantine3vars(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

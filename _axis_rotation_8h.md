@@ -11,13 +11,13 @@ title: FEM/AxisRotation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::AxisRotation](Classes/structmodel_1_1_axis_rotation.md)**  |
+| struct | **[model::AxisRotation](structmodel_1_1_axis_rotation)**  |
 
 
 
@@ -82,4 +82,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

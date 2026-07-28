@@ -16,9 +16,9 @@ title: model::QuadPow
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder+1 > | **[uPow](Classes/classmodel_1_1_quad_pow.md#variable-upow)**  |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder > | **[duPow](Classes/classmodel_1_1_quad_pow.md#variable-dupow)**  |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > | **[dduPow](Classes/classmodel_1_1_quad_pow.md#variable-ddupow)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder+1 > | **[uPow](classmodel_1_1_quad_pow#variable-upow)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder > | **[duPow](classmodel_1_1_quad_pow#variable-dupow)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > | **[dduPow](classmodel_1_1_quad_pow#variable-ddupow)**  |
 
 ## Detailed Description
 
@@ -54,4 +54,4 @@ static const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > dduPow =QuadPow<p
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

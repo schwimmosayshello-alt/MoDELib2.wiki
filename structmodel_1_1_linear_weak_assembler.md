@@ -16,13 +16,13 @@ title: model::LinearWeakAssembler
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LinearWeakAssembler](Classes/structmodel_1_1_linear_weak_assembler.md#function-linearweakassembler)**(const LinearWeakFormType & lwf_in) |
+| | **[LinearWeakAssembler](structmodel_1_1_linear_weak_assembler#function-linearweakassembler)**(const LinearWeakFormType & lwf_in) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const LinearWeakFormType & | **[lwf](Classes/structmodel_1_1_linear_weak_assembler.md#variable-lwf)**  |
+| const LinearWeakFormType & | **[lwf](structmodel_1_1_linear_weak_assembler#variable-lwf)**  |
 
 ## Detailed Description
 
@@ -54,4 +54,4 @@ const LinearWeakFormType & lwf;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: PolycrystallineMaterials/Polycrystal.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::Polycrystal](Classes/classmodel_1_1_polycrystal.md)**  |
+| class | **[model::Polycrystal](classmodel_1_1_polycrystal)**  |
 
 
 
@@ -101,4 +101,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

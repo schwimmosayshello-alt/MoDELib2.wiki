@@ -11,24 +11,24 @@ title: main
 
 |                | Name           |
 | -------------- | -------------- |
-| None | **[processInitialConfigurations](Namespaces/namespacemain.md#function-processinitialconfigurations)**() |
-| def | **[constructDotGrid](Namespaces/namespacemain.md#function-constructdotgrid)**(NX NX, NY NY, unitVec1 unitVec1, unitVec2 unitVec2) |
-| def | **[initUnitVectors](Namespaces/namespacemain.md#function-initunitvectors)**(str originalCorrVTK) |
-| def | **[plotComparisonHistogram](Namespaces/namespacemain.md#function-plotcomparisonhistogram)**(list realizationNumbers) |
-| np.ndarray | **[circularShift](Namespaces/namespacemain.md#function-circularshift)**(np.ndarray corrArray, np.ndarray gridSize) |
-| int | **[main](Namespaces/namespacemain.md#function-main)**() |
-| def | **[readVTKnoise](Namespaces/namespacemain.md#function-readvtknoise)**(str fname) |
+| None | **[processInitialConfigurations](namespacemain#function-processinitialconfigurations)**() |
+| def | **[constructDotGrid](namespacemain#function-constructdotgrid)**(NX NX, NY NY, unitVec1 unitVec1, unitVec2 unitVec2) |
+| def | **[initUnitVectors](namespacemain#function-initunitvectors)**(str originalCorrVTK) |
+| def | **[plotComparisonHistogram](namespacemain#function-plotcomparisonhistogram)**(list realizationNumbers) |
+| np.ndarray | **[circularShift](namespacemain#function-circularshift)**(np.ndarray corrArray, np.ndarray gridSize) |
+| int | **[main](namespacemain#function-main)**() |
+| def | **[readVTKnoise](namespacemain#function-readvtknoise)**(str fname) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| dictionary | **[file_templates](Namespaces/namespacemain.md#variable-file-templates)**  |
-| dictionary | **[AnalyticalSolidSolution_parameters](Namespaces/namespacemain.md#variable-analyticalsolidsolution-parameters)**  |
-| dictionary | **[Material_parameters](Namespaces/namespacemain.md#variable-material-parameters)**  |
-| dictionary | **[Polycrystal_parameters](Namespaces/namespacemain.md#variable-polycrystal-parameters)**  |
-| dictionary | **[MDSolidSolution_parameters](Namespaces/namespacemain.md#variable-mdsolidsolution-parameters)**  |
-| dictionary | **[MDStackingFault_parameters](Namespaces/namespacemain.md#variable-mdstackingfault-parameters)**  |
+| dictionary | **[file_templates](namespacemain#variable-file-templates)**  |
+| dictionary | **[AnalyticalSolidSolution_parameters](namespacemain#variable-analyticalsolidsolution-parameters)**  |
+| dictionary | **[Material_parameters](namespacemain#variable-material-parameters)**  |
+| dictionary | **[Polycrystal_parameters](namespacemain#variable-polycrystal-parameters)**  |
+| dictionary | **[MDSolidSolution_parameters](namespacemain#variable-mdsolidsolution-parameters)**  |
+| dictionary | **[MDStackingFault_parameters](namespacemain#variable-mdstackingfault-parameters)**  |
 
 
 ## Functions Documentation
@@ -140,7 +140,7 @@ dictionary AnalyticalSolidSolution_parameters =  {
             "comment": "grid spacing in each direction",
         },
     },
-    "copy_to": "inputFiles/AnalyticalSolidSolutionNoise.txt",
+    "copy_to": "inputAnalyticalSolidSolutionNoise.txt",
 };
 ```
 
@@ -156,7 +156,7 @@ dictionary Material_parameters =  {
         "atomsPerUnitCell": "1",
         "dislocationMobilityType": "default",
     },
-    "copy_to": "inputFiles/AlMg5.txt",
+    "copy_to": "inputAlMg5.txt",
 };
 ```
 
@@ -210,7 +210,7 @@ dictionary MDSolidSolution_parameters =  {
             "comment": "grid spacing in each direction",
         },
     },
-    "copy_to": "inputFiles/MDSolidSolution.txt",
+    "copy_to": "inputMDSolidSolution.txt",
 };
 ```
 
@@ -242,7 +242,7 @@ dictionary MDStackingFault_parameters =  {
             "comment": "grid spacing in each direction",
         },
     },
-    "copy_to": "inputFiles/MDStackingFault.txt",
+    "copy_to": "inputMDStackingFault.txt",
 };
 ```
 
@@ -252,4 +252,4 @@ dictionary MDStackingFault_parameters =  {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

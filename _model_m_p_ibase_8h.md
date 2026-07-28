@@ -11,13 +11,13 @@ title: MPI/ModelMPIbase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md)**  |
+| class | **[model::ModelMPIbase](classmodel_1_1_model_m_p_ibase)**  |
 
 
 
@@ -121,4 +121,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

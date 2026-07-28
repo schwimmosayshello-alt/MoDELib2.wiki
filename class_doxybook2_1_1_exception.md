@@ -18,9 +18,9 @@ Inherits from std::exception
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Exception](Classes/class_doxybook2_1_1_exception.md#function-exception)**() =default |
-| | **[Exception](Classes/class_doxybook2_1_1_exception.md#function-exception)**([std::string](Files/triangle_8cpp.md#variable-string) msg) |
-| const char * | **[what](Classes/class_doxybook2_1_1_exception.md#function-what)**() const override |
+| | **[Exception](class_doxybook2_1_1_exception#function-exception)**() =default |
+| | **[Exception](class_doxybook2_1_1_exception#function-exception)**([std::string](triangle_8cpp#variable-string) msg) |
+| const char * | **[what](class_doxybook2_1_1_exception#function-what)**() const override |
 
 ## Public Functions Documentation
 
@@ -49,4 +49,4 @@ inline const char * what() const override
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

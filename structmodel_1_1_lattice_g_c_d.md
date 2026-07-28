@@ -16,15 +16,15 @@ title: model::LatticeGCD
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_lattice_g_c_d.md#typedef-vectordimi)**  |
+| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](structmodel_1_1_lattice_g_c_d#typedef-vectordimi)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| long int | **[gcd](Classes/structmodel_1_1_lattice_g_c_d.md#function-gcd)**(const long int & a, const long int & b) |
-| long int | **[gcd](Classes/structmodel_1_1_lattice_g_c_d.md#function-gcd)**(const long int & a, const long int & b, const long int & c) |
-| long int | **[gcd](Classes/structmodel_1_1_lattice_g_c_d.md#function-gcd)**(const [VectorDimI](Classes/structmodel_1_1_lattice_g_c_d.md#typedef-vectordimi) & v) |
+| long int | **[gcd](structmodel_1_1_lattice_g_c_d#function-gcd)**(const long int & a, const long int & b) |
+| long int | **[gcd](structmodel_1_1_lattice_g_c_d#function-gcd)**(const long int & a, const long int & b, const long int & c) |
+| long int | **[gcd](structmodel_1_1_lattice_g_c_d#function-gcd)**(const [VectorDimI](structmodel_1_1_lattice_g_c_d#typedef-vectordimi) & v) |
 
 ## Detailed Description
 
@@ -76,4 +76,4 @@ static long int gcd(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

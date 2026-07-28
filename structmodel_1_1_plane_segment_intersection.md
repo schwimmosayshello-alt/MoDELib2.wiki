@@ -16,26 +16,26 @@ title: model::PlaneSegmentIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[IntersectionType](Classes/structmodel_1_1_plane_segment_intersection.md#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT, OFFSET} |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd)**  |
-| typedef std::tuple< [IntersectionType](Classes/structmodel_1_1_plane_segment_intersection.md#enum-intersectiontype), [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd), [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) > | **[SolutionType](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-solutiontype)**  |
+| enum| **[IntersectionType](structmodel_1_1_plane_segment_intersection#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT, OFFSET} |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd)**  |
+| typedef std::tuple< [IntersectionType](structmodel_1_1_plane_segment_intersection#enum-intersectiontype), [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd), [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) > | **[SolutionType](structmodel_1_1_plane_segment_intersection#typedef-solutiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [SolutionType](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-solutiontype) | **[findIntersection](Classes/structmodel_1_1_plane_segment_intersection.md#function-findintersection)**(const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & P0, const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & Normal, const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & v0, const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & v1) |
-| | **[PlaneSegmentIntersection](Classes/structmodel_1_1_plane_segment_intersection.md#function-planesegmentintersection)**(const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & P0, const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & N, const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & v0, const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) & v1) |
-| | **[PlaneSegmentIntersection](Classes/structmodel_1_1_plane_segment_intersection.md#function-planesegmentintersection)**(const [Plane](Classes/structmodel_1_1_plane.md)< dim > & plane, const [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)< dim > & seg) |
+| [SolutionType](structmodel_1_1_plane_segment_intersection#typedef-solutiontype) | **[findIntersection](structmodel_1_1_plane_segment_intersection#function-findintersection)**(const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & P0, const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & Normal, const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & v0, const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & v1) |
+| | **[PlaneSegmentIntersection](structmodel_1_1_plane_segment_intersection#function-planesegmentintersection)**(const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & P0, const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & N, const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & v0, const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) & v1) |
+| | **[PlaneSegmentIntersection](structmodel_1_1_plane_segment_intersection#function-planesegmentintersection)**(const [Plane](structmodel_1_1_plane)< dim > & plane, const [FiniteLineSegment](structmodel_1_1_finite_line_segment)< dim > & seg) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [SolutionType](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-solutiontype) | **[sol](Classes/structmodel_1_1_plane_segment_intersection.md#variable-sol)**  |
-| const [IntersectionType](Classes/structmodel_1_1_plane_segment_intersection.md#enum-intersectiontype) & | **[type](Classes/structmodel_1_1_plane_segment_intersection.md#variable-type)**  |
-| const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) | **[x0](Classes/structmodel_1_1_plane_segment_intersection.md#variable-x0)**  |
-| const [VectorDimD](Classes/structmodel_1_1_plane_segment_intersection.md#typedef-vectordimd) | **[x1](Classes/structmodel_1_1_plane_segment_intersection.md#variable-x1)**  |
+| const [SolutionType](structmodel_1_1_plane_segment_intersection#typedef-solutiontype) | **[sol](structmodel_1_1_plane_segment_intersection#variable-sol)**  |
+| const [IntersectionType](structmodel_1_1_plane_segment_intersection#enum-intersectiontype) & | **[type](structmodel_1_1_plane_segment_intersection#variable-type)**  |
+| const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) | **[x0](structmodel_1_1_plane_segment_intersection#variable-x0)**  |
+| const [VectorDimD](structmodel_1_1_plane_segment_intersection#typedef-vectordimd) | **[x1](structmodel_1_1_plane_segment_intersection#variable-x1)**  |
 
 ## Detailed Description
 
@@ -140,4 +140,4 @@ const VectorDimD x1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

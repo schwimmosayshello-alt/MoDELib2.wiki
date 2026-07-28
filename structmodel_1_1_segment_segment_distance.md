@@ -16,50 +16,50 @@ title: model::SegmentSegmentDistance
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< long double, dim, 1 > | **[VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld)**  |
-| typedef std::tuple< [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim), double, double > | **[IntersectionPointType](Classes/structmodel_1_1_segment_segment_distance.md#typedef-intersectionpointtype)**  |
-| typedef std::deque< [IntersectionPointType](Classes/structmodel_1_1_segment_segment_distance.md#typedef-intersectionpointtype) > | **[IntersectionContainerType](Classes/structmodel_1_1_segment_segment_distance.md#typedef-intersectioncontainertype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim)**  |
+| typedef Eigen::Matrix< long double, dim, 1 > | **[VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld)**  |
+| typedef std::tuple< [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim), double, double > | **[IntersectionPointType](structmodel_1_1_segment_segment_distance#typedef-intersectionpointtype)**  |
+| typedef std::deque< [IntersectionPointType](structmodel_1_1_segment_segment_distance#typedef-intersectionpointtype) > | **[IntersectionContainerType](structmodel_1_1_segment_segment_distance#typedef-intersectioncontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| long double | **[limitRange](Classes/structmodel_1_1_segment_segment_distance.md#function-limitrange)**(const long double & v) |
-| std::pair< long double, long double > | **[step4U](Classes/structmodel_1_1_segment_segment_distance.md#function-step4u)**(const long double & T) const |
-| std::pair< long double, long double > | **[step4](Classes/structmodel_1_1_segment_segment_distance.md#function-step4)**(const long double & U) const |
-| std::pair< long double, long double > | **[step3](Classes/structmodel_1_1_segment_segment_distance.md#function-step3)**(const long double & T) const |
-| std::pair< long double, long double > | **[step2](Classes/structmodel_1_1_segment_segment_distance.md#function-step2)**() const |
-| std::pair< long double, long double > | **[getTU](Classes/structmodel_1_1_segment_segment_distance.md#function-gettu)**() const |
-| | **[SegmentSegmentDistance](Classes/structmodel_1_1_segment_segment_distance.md#function-segmentsegmentdistance)**(const [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim) & A0, const [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim) & B0, const [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim) & C0, const [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim) & D0, const double & degeneracyValue_in =0.0) |
-| [IntersectionContainerType](Classes/structmodel_1_1_segment_segment_distance.md#typedef-intersectioncontainertype) | **[intersectionSegment](Classes/structmodel_1_1_segment_segment_distance.md#function-intersectionsegment)**() const |
-| bool | **[isIntersecting](Classes/structmodel_1_1_segment_segment_distance.md#function-isintersecting)**(const double tolerance =FLT_EPSILON) const |
+| long double | **[limitRange](structmodel_1_1_segment_segment_distance#function-limitrange)**(const long double & v) |
+| std::pair< long double, long double > | **[step4U](structmodel_1_1_segment_segment_distance#function-step4u)**(const long double & T) const |
+| std::pair< long double, long double > | **[step4](structmodel_1_1_segment_segment_distance#function-step4)**(const long double & U) const |
+| std::pair< long double, long double > | **[step3](structmodel_1_1_segment_segment_distance#function-step3)**(const long double & T) const |
+| std::pair< long double, long double > | **[step2](structmodel_1_1_segment_segment_distance#function-step2)**() const |
+| std::pair< long double, long double > | **[getTU](structmodel_1_1_segment_segment_distance#function-gettu)**() const |
+| | **[SegmentSegmentDistance](structmodel_1_1_segment_segment_distance#function-segmentsegmentdistance)**(const [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim) & A0, const [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim) & B0, const [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim) & C0, const [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim) & D0, const double & degeneracyValue_in =0.0) |
+| [IntersectionContainerType](structmodel_1_1_segment_segment_distance#typedef-intersectioncontainertype) | **[intersectionSegment](structmodel_1_1_segment_segment_distance#function-intersectionsegment)**() const |
+| bool | **[isIntersecting](structmodel_1_1_segment_segment_distance#function-isintersecting)**(const double tolerance =FLT_EPSILON) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[tol](Classes/structmodel_1_1_segment_segment_distance.md#variable-tol)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[A](Classes/structmodel_1_1_segment_segment_distance.md#variable-a)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[B](Classes/structmodel_1_1_segment_segment_distance.md#variable-b)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[C](Classes/structmodel_1_1_segment_segment_distance.md#variable-c)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[D](Classes/structmodel_1_1_segment_segment_distance.md#variable-d)**  |
-| const double | **[degeneracyValue](Classes/structmodel_1_1_segment_segment_distance.md#variable-degeneracyvalue)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[d1](Classes/structmodel_1_1_segment_segment_distance.md#variable-d1)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[d2](Classes/structmodel_1_1_segment_segment_distance.md#variable-d2)**  |
-| const [VectorDimLD](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordimld) | **[d12](Classes/structmodel_1_1_segment_segment_distance.md#variable-d12)**  |
-| const long double | **[R](Classes/structmodel_1_1_segment_segment_distance.md#variable-r)**  |
-| const long double | **[S1](Classes/structmodel_1_1_segment_segment_distance.md#variable-s1)**  |
-| const long double | **[S2](Classes/structmodel_1_1_segment_segment_distance.md#variable-s2)**  |
-| const long double | **[D1](Classes/structmodel_1_1_segment_segment_distance.md#variable-d1)**  |
-| const long double | **[D2](Classes/structmodel_1_1_segment_segment_distance.md#variable-d2)**  |
-| const long double | **[den](Classes/structmodel_1_1_segment_segment_distance.md#variable-den)**  |
-| const std::pair< long double, long double > | **[tu](Classes/structmodel_1_1_segment_segment_distance.md#variable-tu)**  |
-| const long double | **[t](Classes/structmodel_1_1_segment_segment_distance.md#variable-t)**  |
-| const long double | **[u](Classes/structmodel_1_1_segment_segment_distance.md#variable-u)**  |
-| const long double | **[dMin](Classes/structmodel_1_1_segment_segment_distance.md#variable-dmin)**  |
-| const [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim) | **[x0](Classes/structmodel_1_1_segment_segment_distance.md#variable-x0)**  |
-| const [VectorDim](Classes/structmodel_1_1_segment_segment_distance.md#typedef-vectordim) | **[x1](Classes/structmodel_1_1_segment_segment_distance.md#variable-x1)**  |
+| constexpr double | **[tol](structmodel_1_1_segment_segment_distance#variable-tol)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[A](structmodel_1_1_segment_segment_distance#variable-a)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[B](structmodel_1_1_segment_segment_distance#variable-b)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[C](structmodel_1_1_segment_segment_distance#variable-c)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[D](structmodel_1_1_segment_segment_distance#variable-d)**  |
+| const double | **[degeneracyValue](structmodel_1_1_segment_segment_distance#variable-degeneracyvalue)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[d1](structmodel_1_1_segment_segment_distance#variable-d1)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[d2](structmodel_1_1_segment_segment_distance#variable-d2)**  |
+| const [VectorDimLD](structmodel_1_1_segment_segment_distance#typedef-vectordimld) | **[d12](structmodel_1_1_segment_segment_distance#variable-d12)**  |
+| const long double | **[R](structmodel_1_1_segment_segment_distance#variable-r)**  |
+| const long double | **[S1](structmodel_1_1_segment_segment_distance#variable-s1)**  |
+| const long double | **[S2](structmodel_1_1_segment_segment_distance#variable-s2)**  |
+| const long double | **[D1](structmodel_1_1_segment_segment_distance#variable-d1)**  |
+| const long double | **[D2](structmodel_1_1_segment_segment_distance#variable-d2)**  |
+| const long double | **[den](structmodel_1_1_segment_segment_distance#variable-den)**  |
+| const std::pair< long double, long double > | **[tu](structmodel_1_1_segment_segment_distance#variable-tu)**  |
+| const long double | **[t](structmodel_1_1_segment_segment_distance#variable-t)**  |
+| const long double | **[u](structmodel_1_1_segment_segment_distance#variable-u)**  |
+| const long double | **[dMin](structmodel_1_1_segment_segment_distance#variable-dmin)**  |
+| const [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim) | **[x0](structmodel_1_1_segment_segment_distance#variable-x0)**  |
+| const [VectorDim](structmodel_1_1_segment_segment_distance#typedef-vectordim) | **[x1](structmodel_1_1_segment_segment_distance#variable-x1)**  |
 
 ## Detailed Description
 
@@ -172,13 +172,13 @@ SegmentSegmentDistance(
 ```
 
 
-[A](Classes/class_a.md)start point of first segment 
+[A](class_a)start point of first segment 
 
-[B](Classes/class_b.md)end point of first segment 
+[B](class_b)end point of first segment 
 
-[C](Classes/class_c.md)start point of second segment 
+[C](class_c)start point of second segment 
 
-[D](Classes/class_d.md)end point of second segment
+[D](class_d)end point of second segment
 
 
 ### function intersectionSegment
@@ -348,4 +348,4 @@ const VectorDim x1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

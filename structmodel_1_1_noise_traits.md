@@ -16,19 +16,19 @@ title: model::NoiseTraits
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [NoiseTraitsBase::REAL_SCALAR](Classes/structmodel_1_1_noise_traits_base.md#typedef-real-scalar) | **[REAL_SCALAR](Classes/structmodel_1_1_noise_traits.md#typedef-real-scalar)**  |
-| typedef [NoiseTraitsBase::COMPLEX](Classes/structmodel_1_1_noise_traits_base.md#typedef-complex) | **[COMPLEX](Classes/structmodel_1_1_noise_traits.md#typedef-complex)**  |
-| typedef [NoiseTraitsBase::GridSizeType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridsizetype) | **[GridSizeType](Classes/structmodel_1_1_noise_traits.md#typedef-gridsizetype)**  |
-| typedef Eigen::Matrix< [REAL_SCALAR](Classes/structmodel_1_1_noise_traits.md#typedef-real-scalar), 1, [N](Files/test_straight_exp_8m.md#variable-n) > | **[NoiseType](Classes/structmodel_1_1_noise_traits.md#typedef-noisetype)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [NoiseType](Classes/structmodel_1_1_noise_traits.md#typedef-noisetype) > | **[NoiseContainerType](Classes/structmodel_1_1_noise_traits.md#typedef-noisecontainertype)**  |
+| typedef [NoiseTraitsBase::REAL_SCALAR](structmodel_1_1_noise_traits_base#typedef-real-scalar) | **[REAL_SCALAR](structmodel_1_1_noise_traits#typedef-real-scalar)**  |
+| typedef [NoiseTraitsBase::COMPLEX](structmodel_1_1_noise_traits_base#typedef-complex) | **[COMPLEX](structmodel_1_1_noise_traits#typedef-complex)**  |
+| typedef [NoiseTraitsBase::GridSizeType](structmodel_1_1_noise_traits_base#typedef-gridsizetype) | **[GridSizeType](structmodel_1_1_noise_traits#typedef-gridsizetype)**  |
+| typedef Eigen::Matrix< [REAL_SCALAR](structmodel_1_1_noise_traits#typedef-real-scalar), 1, [N](test_straight_exp_8m#variable-n) > | **[NoiseType](structmodel_1_1_noise_traits#typedef-noisetype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [NoiseType](structmodel_1_1_noise_traits#typedef-noisetype) > | **[NoiseContainerType](structmodel_1_1_noise_traits#typedef-noisecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [NoiseType](Classes/structmodel_1_1_noise_traits.md#typedef-noisetype) & | **[fromMatrix](Classes/structmodel_1_1_noise_traits.md#function-frommatrix)**(const Eigen::Matrix< [REAL_SCALAR](Classes/structmodel_1_1_noise_traits.md#typedef-real-scalar), 1, [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
-| [NoiseType](Classes/structmodel_1_1_noise_traits.md#typedef-noisetype) | **[Zero](Classes/structmodel_1_1_noise_traits.md#function-zero)**() |
-| [NoiseType](Classes/structmodel_1_1_noise_traits.md#typedef-noisetype) | **[squared](Classes/structmodel_1_1_noise_traits.md#function-squared)**(const [NoiseType](Classes/structmodel_1_1_noise_traits.md#typedef-noisetype) & m) |
+| const [NoiseType](structmodel_1_1_noise_traits#typedef-noisetype) & | **[fromMatrix](structmodel_1_1_noise_traits#function-frommatrix)**(const Eigen::Matrix< [REAL_SCALAR](structmodel_1_1_noise_traits#typedef-real-scalar), 1, [N](test_straight_exp_8m#variable-n) > & m) |
+| [NoiseType](structmodel_1_1_noise_traits#typedef-noisetype) | **[Zero](structmodel_1_1_noise_traits#function-zero)**() |
+| [NoiseType](structmodel_1_1_noise_traits#typedef-noisetype) | **[squared](structmodel_1_1_noise_traits#function-squared)**(const [NoiseType](structmodel_1_1_noise_traits#typedef-noisetype) & m) |
 
 ## Detailed Description
 
@@ -103,4 +103,4 @@ static NoiseType squared(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

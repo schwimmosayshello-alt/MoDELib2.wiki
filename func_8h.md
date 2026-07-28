@@ -11,7 +11,7 @@ title: examples/func.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Fn_Test](Classes/class_fn___test.md)** <br>[Fn_Test]() class.  |
+| class | **[Fn_Test](class_fn___test)** <br>[Fn_Test]() class.  |
 
 
 
@@ -31,4 +31,4 @@ const char *Fn_Test::member(char c,int n) throw(std::out_of_range) {}
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

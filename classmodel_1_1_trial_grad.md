@@ -12,52 +12,52 @@ title: model::TrialGrad
 
 `#include <TrialGrad.h>`
 
-Inherits from [model::TrialExpressionBase< TrialGrad< T > >](Classes/structmodel_1_1_trial_expression_base.md)
+Inherits from [model::TrialExpressionBase< TrialGrad< T > >](structmodel_1_1_trial_expression_base)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef T::TrialFunctionType | **[TrialFunctionType](Classes/classmodel_1_1_trial_grad.md#typedef-trialfunctiontype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/classmodel_1_1_trial_grad.md#typedef-trialfunctiontype) >::[ElementType](Classes/classmodel_1_1_trial_grad.md#typedef-elementtype) | **[ElementType](Classes/classmodel_1_1_trial_grad.md#typedef-elementtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/classmodel_1_1_trial_grad.md#typedef-trialfunctiontype) >::[BaryType](Classes/classmodel_1_1_trial_grad.md#typedef-barytype) | **[BaryType](Classes/classmodel_1_1_trial_grad.md#typedef-barytype)**  |
-| typedef Eigen::Matrix< double, [rows](Classes/classmodel_1_1_trial_grad.md#variable-rows), [dofPerElement](Classes/classmodel_1_1_trial_grad.md#variable-dofperelement) > | **[ShapeFunctionMatrixType](Classes/classmodel_1_1_trial_grad.md#typedef-shapefunctionmatrixtype)**  |
-| typedef Eigen::Matrix< double, [rows](Classes/classmodel_1_1_trial_grad.md#variable-rows), 1 > | **[EvalMatrixType](Classes/classmodel_1_1_trial_grad.md#typedef-evalmatrixtype)**  |
+| typedef T::TrialFunctionType | **[TrialFunctionType](classmodel_1_1_trial_grad#typedef-trialfunctiontype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](classmodel_1_1_trial_grad#typedef-trialfunctiontype) >::[ElementType](classmodel_1_1_trial_grad#typedef-elementtype) | **[ElementType](classmodel_1_1_trial_grad#typedef-elementtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](classmodel_1_1_trial_grad#typedef-trialfunctiontype) >::[BaryType](classmodel_1_1_trial_grad#typedef-barytype) | **[BaryType](classmodel_1_1_trial_grad#typedef-barytype)**  |
+| typedef Eigen::Matrix< double, [rows](classmodel_1_1_trial_grad#variable-rows), [dofPerElement](classmodel_1_1_trial_grad#variable-dofperelement) > | **[ShapeFunctionMatrixType](classmodel_1_1_trial_grad#typedef-shapefunctionmatrixtype)**  |
+| typedef Eigen::Matrix< double, [rows](classmodel_1_1_trial_grad#variable-rows), 1 > | **[EvalMatrixType](classmodel_1_1_trial_grad#typedef-evalmatrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialGrad](Classes/classmodel_1_1_trial_grad.md#function-trialgrad)**(const T & exp) |
-| | **[TrialGrad](Classes/classmodel_1_1_trial_grad.md#function-trialgrad)**(T && exp) |
-| [ShapeFunctionMatrixType](Classes/classmodel_1_1_trial_grad.md#typedef-shapefunctionmatrixtype) | **[sfm](Classes/classmodel_1_1_trial_grad.md#function-sfm)**(const [ElementType](Classes/classmodel_1_1_trial_grad.md#typedef-elementtype) & ele, const [BaryType](Classes/classmodel_1_1_trial_grad.md#typedef-barytype) & bary) const |
+| | **[TrialGrad](classmodel_1_1_trial_grad#function-trialgrad)**(const T & exp) |
+| | **[TrialGrad](classmodel_1_1_trial_grad#function-trialgrad)**(T && exp) |
+| [ShapeFunctionMatrixType](classmodel_1_1_trial_grad#typedef-shapefunctionmatrixtype) | **[sfm](classmodel_1_1_trial_grad#function-sfm)**(const [ElementType](classmodel_1_1_trial_grad#typedef-elementtype) & ele, const [BaryType](classmodel_1_1_trial_grad#typedef-barytype) & bary) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/classmodel_1_1_trial_grad.md#variable-dim)**  |
-| constexpr static int | **[dofPerElement](Classes/classmodel_1_1_trial_grad.md#variable-dofperelement)**  |
-| constexpr static int | **[rows](Classes/classmodel_1_1_trial_grad.md#variable-rows)**  |
-| constexpr static int | **[cols](Classes/classmodel_1_1_trial_grad.md#variable-cols)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< T > | **[op](Classes/classmodel_1_1_trial_grad.md#variable-op)**  |
+| constexpr static int | **[dim](classmodel_1_1_trial_grad#variable-dim)**  |
+| constexpr static int | **[dofPerElement](classmodel_1_1_trial_grad#variable-dofperelement)**  |
+| constexpr static int | **[rows](classmodel_1_1_trial_grad#variable-rows)**  |
+| constexpr static int | **[cols](classmodel_1_1_trial_grad#variable-cols)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< T > | **[op](classmodel_1_1_trial_grad#variable-op)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::TrialExpressionBase< TrialGrad< T > >](Classes/structmodel_1_1_trial_expression_base.md)**
+**Public Functions inherited from [model::TrialExpressionBase< TrialGrad< T > >](structmodel_1_1_trial_expression_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**() =default |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & other) =delete |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && other) =default |
-| Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_trial_expression_base.md#function-operator-const-derived-&)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 0 > | **[onDomain](Classes/structmodel_1_1_trial_expression_base.md#function-ondomain)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 1 > | **[onBoundary](Classes/structmodel_1_1_trial_expression_base.md#function-onboundary)**() const |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**() =default |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & other) =delete |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && other) =default |
+| Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_trial_expression_base#function-operator-const-derived-&)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 0 > | **[onDomain](structmodel_1_1_trial_expression_base#function-ondomain)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 1 > | **[onBoundary](structmodel_1_1_trial_expression_base#function-onboundary)**() const |
 
 
 ## Detailed Description
@@ -173,4 +173,4 @@ ExpressionRef< T > op;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

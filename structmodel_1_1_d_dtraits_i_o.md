@@ -16,30 +16,30 @@ title: model::DDtraitsIO
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[SimulationType](Classes/structmodel_1_1_d_dtraits_i_o.md#enum-simulationtype)** { FINITE_NO_FEM =0, FINITE_FEM =1, PERIODIC_IMAGES =2, PERIODIC_FEM =3} |
+| enum| **[SimulationType](structmodel_1_1_d_dtraits_i_o#enum-simulationtype)** { FINITE_NO_FEM =0, FINITE_FEM =1, PERIODIC_IMAGES =2, PERIODIC_FEM =3} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md#function-ddtraitsio)**(const [std::string](Files/triangle_8cpp.md#variable-string) & folderName) |
+| | **[DDtraitsIO](structmodel_1_1_d_dtraits_i_o#function-ddtraitsio)**(const [std::string](triangle_8cpp#variable-string) & folderName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[simulationFolder](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-simulationfolder)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[inputFilesFolder](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-inputfilesfolder)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[evlFolder](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-evlfolder)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[auxFolder](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-auxfolder)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[fFolder](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-ffolder)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[dcFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-dcfile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[fFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-ffile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[flabFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-flabfile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[polyFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-polyfile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[materialFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-materialfile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[microstructureFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-microstructurefile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[meshFile](Classes/structmodel_1_1_d_dtraits_i_o.md#variable-meshfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[simulationFolder](structmodel_1_1_d_dtraits_i_o#variable-simulationfolder)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[inputFilesFolder](structmodel_1_1_d_dtraits_i_o#variable-inputfilesfolder)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[evlFolder](structmodel_1_1_d_dtraits_i_o#variable-evlfolder)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[auxFolder](structmodel_1_1_d_dtraits_i_o#variable-auxfolder)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[fFolder](structmodel_1_1_d_dtraits_i_o#variable-ffolder)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[dcFile](structmodel_1_1_d_dtraits_i_o#variable-dcfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[fFile](structmodel_1_1_d_dtraits_i_o#variable-ffile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[flabFile](structmodel_1_1_d_dtraits_i_o#variable-flabfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[polyFile](structmodel_1_1_d_dtraits_i_o#variable-polyfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[materialFile](structmodel_1_1_d_dtraits_i_o#variable-materialfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[microstructureFile](structmodel_1_1_d_dtraits_i_o#variable-microstructurefile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[meshFile](structmodel_1_1_d_dtraits_i_o#variable-meshfile)**  |
 
 ## Public Types Documentation
 
@@ -154,4 +154,4 @@ const std::string meshFile;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

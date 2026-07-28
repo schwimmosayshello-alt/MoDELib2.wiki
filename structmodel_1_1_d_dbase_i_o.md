@@ -12,28 +12,28 @@ title: model::DDbaseIO
 
 `#include <DDbaseIO.h>`
 
-Inherited by [model::DDauxIO< 3 >](Classes/structmodel_1_1_d_daux_i_o.md), [model::DDconfigIO< 3 >](Classes/classmodel_1_1_d_dconfig_i_o.md), [model::DDauxIO< dim >](Classes/structmodel_1_1_d_daux_i_o.md), [model::DDconfigIO< dim >](Classes/classmodel_1_1_d_dconfig_i_o.md)
+Inherited by [model::DDauxIO< 3 >](structmodel_1_1_d_daux_i_o), [model::DDconfigIO< 3 >](classmodel_1_1_d_dconfig_i_o), [model::DDauxIO< dim >](structmodel_1_1_d_daux_i_o), [model::DDconfigIO< dim >](classmodel_1_1_d_dconfig_i_o)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDbaseIO](Classes/structmodel_1_1_d_dbase_i_o.md#function-ddbaseio)**(const [std::string](Files/triangle_8cpp.md#variable-string) & outFolderName_in, const [std::string](Files/triangle_8cpp.md#variable-string) & fileNamePrefix_in, const [std::string](Files/triangle_8cpp.md#variable-string) & outFolderSuffix_in ="") |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getBinFilename](Classes/structmodel_1_1_d_dbase_i_o.md#function-getbinfilename)**(const size_t & runID) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getTxtFilename](Classes/structmodel_1_1_d_dbase_i_o.md#function-gettxtfilename)**(const size_t & runID) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getTxtSegmentFilename](Classes/structmodel_1_1_d_dbase_i_o.md#function-gettxtsegmentfilename)**(const size_t & runID) |
-| bool | **[isBinGood](Classes/structmodel_1_1_d_dbase_i_o.md#function-isbingood)**(const size_t & frameID) |
-| bool | **[isTxtGood](Classes/structmodel_1_1_d_dbase_i_o.md#function-istxtgood)**(const size_t & frameID) |
-| template <typename T \> <br>void | **[binWrite](Classes/structmodel_1_1_d_dbase_i_o.md#function-binwrite)**(std::ofstream & of, const T & o) |
-| template <typename T \> <br>void | **[binRead](Classes/structmodel_1_1_d_dbase_i_o.md#function-binread)**(std::ifstream & file, T *& memblock, const size_t & arraySize) |
+| | **[DDbaseIO](structmodel_1_1_d_dbase_i_o#function-ddbaseio)**(const [std::string](triangle_8cpp#variable-string) & outFolderName_in, const [std::string](triangle_8cpp#variable-string) & fileNamePrefix_in, const [std::string](triangle_8cpp#variable-string) & outFolderSuffix_in ="") |
+| [std::string](triangle_8cpp#variable-string) | **[getBinFilename](structmodel_1_1_d_dbase_i_o#function-getbinfilename)**(const size_t & runID) |
+| [std::string](triangle_8cpp#variable-string) | **[getTxtFilename](structmodel_1_1_d_dbase_i_o#function-gettxtfilename)**(const size_t & runID) |
+| [std::string](triangle_8cpp#variable-string) | **[getTxtSegmentFilename](structmodel_1_1_d_dbase_i_o#function-gettxtsegmentfilename)**(const size_t & runID) |
+| bool | **[isBinGood](structmodel_1_1_d_dbase_i_o#function-isbingood)**(const size_t & frameID) |
+| bool | **[isTxtGood](structmodel_1_1_d_dbase_i_o#function-istxtgood)**(const size_t & frameID) |
+| template <typename T \> <br>void | **[binWrite](structmodel_1_1_d_dbase_i_o#function-binwrite)**(std::ofstream & of, const T & o) |
+| template <typename T \> <br>void | **[binRead](structmodel_1_1_d_dbase_i_o#function-binread)**(std::ifstream & file, T *& memblock, const size_t & arraySize) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[outFolderName](Classes/structmodel_1_1_d_dbase_i_o.md#variable-outfoldername)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[fileNamePrefix](Classes/structmodel_1_1_d_dbase_i_o.md#variable-filenameprefix)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[outFolderSuffix](Classes/structmodel_1_1_d_dbase_i_o.md#variable-outfoldersuffix)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[outFolderName](structmodel_1_1_d_dbase_i_o#variable-outfoldername)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[fileNamePrefix](structmodel_1_1_d_dbase_i_o#variable-filenameprefix)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[outFolderSuffix](structmodel_1_1_d_dbase_i_o#variable-outfoldersuffix)**  |
 
 ## Public Functions Documentation
 
@@ -141,4 +141,4 @@ const std::string outFolderSuffix;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

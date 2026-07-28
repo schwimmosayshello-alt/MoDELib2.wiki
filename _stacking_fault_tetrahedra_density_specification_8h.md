@@ -11,13 +11,13 @@ title: MicrostructureGeneration/StackingFaultTetrahedraDensitySpecification.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::StackingFaultTetrahedraDensitySpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_density_specification.md)**  |
+| struct | **[model::StackingFaultTetrahedraDensitySpecification](structmodel_1_1_stacking_fault_tetrahedra_density_specification)**  |
 
 
 
@@ -61,4 +61,4 @@ struct StackingFaultTetrahedraDensitySpecification : public MicrostructureSpecif
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -16,16 +16,16 @@ title: model::DDtimeStepper
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDtimeStepper](Classes/structmodel_1_1_d_dtime_stepper.md#function-ddtimestepper)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| double | **[getDt](Classes/structmodel_1_1_d_dtime_stepper.md#function-getdt)**(const double & vRef, const double & vFactor) const |
+| | **[DDtimeStepper](structmodel_1_1_d_dtime_stepper#function-ddtimestepper)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| double | **[getDt](structmodel_1_1_d_dtime_stepper#function-getdt)**(const double & vRef, const double & vFactor) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & | **[DN](Classes/structmodel_1_1_d_dtime_stepper.md#variable-dn)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[timeSteppingMethod](Classes/structmodel_1_1_d_dtime_stepper.md#variable-timesteppingmethod)**  |
-| const double | **[dxMax](Classes/structmodel_1_1_d_dtime_stepper.md#variable-dxmax)**  |
+| const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & | **[DN](structmodel_1_1_d_dtime_stepper#variable-dn)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[timeSteppingMethod](structmodel_1_1_d_dtime_stepper#variable-timesteppingmethod)**  |
+| const double | **[dxMax](structmodel_1_1_d_dtime_stepper#variable-dxmax)**  |
 
 ## Detailed Description
 
@@ -80,4 +80,4 @@ const double dxMax;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -18,16 +18,16 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDqtVTKwidget](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md#function-ddqtvtkwidget)**(QWidget * parent) |
+| | **[DDqtVTKwidget](structmodel_1_1_d_dqt_v_t_kwidget#function-ddqtvtkwidget)**(QWidget * parent) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< 3 > | **[ddBase](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md#variable-ddbase)**  |
-| QLabel * | **[workingDirLabel](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md#variable-workingdirlabel)**  |
-| [SimplicialMeshActor](Classes/structmodel_1_1_simplicial_mesh_actor.md) * | **[meshActor](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md#variable-meshactor)**  |
-| [DefectiveCrystalActor](Classes/structmodel_1_1_defective_crystal_actor.md) * | **[defectiveCrystalActor](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md#variable-defectivecrystalactor)**  |
+| [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< 3 > | **[ddBase](structmodel_1_1_d_dqt_v_t_kwidget#variable-ddbase)**  |
+| QLabel * | **[workingDirLabel](structmodel_1_1_d_dqt_v_t_kwidget#variable-workingdirlabel)**  |
+| [SimplicialMeshActor](structmodel_1_1_simplicial_mesh_actor) * | **[meshActor](structmodel_1_1_d_dqt_v_t_kwidget#variable-meshactor)**  |
+| [DefectiveCrystalActor](structmodel_1_1_defective_crystal_actor) * | **[defectiveCrystalActor](structmodel_1_1_d_dqt_v_t_kwidget#variable-defectivecrystalactor)**  |
 
 ## Public Functions Documentation
 
@@ -72,4 +72,4 @@ DefectiveCrystalActor * defectiveCrystalActor;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

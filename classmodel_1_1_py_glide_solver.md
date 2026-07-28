@@ -12,44 +12,44 @@ title: model::PyGlideSolver
 
 `#include <PyGlideSolver.h>`
 
-Inherits from [model::DislocationGlideSolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_glide_solver_base.md), [model::DislocationVelocitySolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_velocity_solver_base.md)
+Inherits from [model::DislocationGlideSolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_glide_solver_base), [model::DislocationVelocitySolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_velocity_solver_base)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::MatrixXd | **[updateUnconnectedNodePythonVelocity](Classes/classmodel_1_1_py_glide_solver.md#function-updateunconnectednodepythonvelocity)**(const Eigen::MatrixXd & nodePythonVelocity, const std::map< size_t, size_t > & removedNodeIDmap) const |
-| Eigen::MatrixXd | **[updateBoundaryNodePythonVelocity](Classes/classmodel_1_1_py_glide_solver.md#function-updateboundarynodepythonvelocity)**(const Eigen::MatrixXd & nodePythonVelocity, const std::map< size_t, size_t > & removedNodeIDmap) const |
-| | **[PyGlideSolver](Classes/classmodel_1_1_py_glide_solver.md#function-pyglidesolver)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| virtual Eigen::VectorXd | **[getNodeVelocities](Classes/classmodel_1_1_py_glide_solver.md#function-getnodevelocities)**() const override |
+| Eigen::MatrixXd | **[updateUnconnectedNodePythonVelocity](classmodel_1_1_py_glide_solver#function-updateunconnectednodepythonvelocity)**(const Eigen::MatrixXd & nodePythonVelocity, const std::map< size_t, size_t > & removedNodeIDmap) const |
+| Eigen::MatrixXd | **[updateBoundaryNodePythonVelocity](classmodel_1_1_py_glide_solver#function-updateboundarynodepythonvelocity)**(const Eigen::MatrixXd & nodePythonVelocity, const std::map< size_t, size_t > & removedNodeIDmap) const |
+| | **[PyGlideSolver](classmodel_1_1_py_glide_solver#function-pyglidesolver)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| virtual Eigen::VectorXd | **[getNodeVelocities](classmodel_1_1_py_glide_solver#function-getnodevelocities)**() const override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[pyModuleName](Classes/classmodel_1_1_py_glide_solver.md#variable-pymodulename)**  |
-| pybind11::module | **[pyModule](Classes/classmodel_1_1_py_glide_solver.md#variable-pymodule)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[pyModuleName](classmodel_1_1_py_glide_solver#variable-pymodulename)**  |
+| pybind11::module | **[pyModule](classmodel_1_1_py_glide_solver#variable-pymodule)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::DislocationGlideSolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_glide_solver_base.md)**
+**Public Functions inherited from [model::DislocationGlideSolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_glide_solver_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationGlideSolverBase](Classes/structmodel_1_1_dislocation_glide_solver_base.md#function-dislocationglidesolverbase)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN) |
+| | **[DislocationGlideSolverBase](structmodel_1_1_dislocation_glide_solver_base#function-dislocationglidesolverbase)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN) |
 
-**Public Functions inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_velocity_solver_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-dislocationvelocitysolverbase)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| virtual | **[~DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-~dislocationvelocitysolverbase)**() =default |
-
-**Public Attributes inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_velocity_solver_base.md)**
+**Public Functions inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_velocity_solver_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & | **[DN](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#variable-dn)**  |
+| | **[DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base#function-dislocationvelocitysolverbase)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| virtual | **[~DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base#function-~dislocationvelocitysolverbase)**() =default |
+
+**Public Attributes inherited from [model::DislocationVelocitySolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_velocity_solver_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & | **[DN](structmodel_1_1_dislocation_velocity_solver_base#variable-dn)**  |
 
 
 ## Detailed Description
@@ -97,7 +97,7 @@ virtual Eigen::VectorXd getNodeVelocities() const override
 ```
 
 
-**Reimplements**: [model::DislocationVelocitySolverBase::getNodeVelocities](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-getnodevelocities)
+**Reimplements**: [model::DislocationVelocitySolverBase::getNodeVelocities](structmodel_1_1_dislocation_velocity_solver_base#function-getnodevelocities)
 
 
 ## Public Attributes Documentation
@@ -118,4 +118,4 @@ pybind11::module pyModule;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

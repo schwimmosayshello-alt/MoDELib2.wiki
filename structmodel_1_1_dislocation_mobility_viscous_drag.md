@@ -12,63 +12,63 @@ title: model::DislocationMobilityViscousDrag
 
 `#include <DislocationMobilityViscousDrag.h>`
 
-Inherits from [model::DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md), [model::StaticID< DislocationMobilityBase >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base), [model::StaticID< DislocationMobilityBase >](classmodel_1_1_static_i_d)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationMobilityViscousDrag](Classes/structmodel_1_1_dislocation_mobility_viscous_drag.md#function-dislocationmobilityviscousdrag)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const double & B0_SI, const double & B1_SI) |
-| virtual double | **[velocity](Classes/structmodel_1_1_dislocation_mobility_viscous_drag.md#function-velocity)**(const [MatrixDim](Classes/structmodel_1_1_dislocation_mobility_base.md#typedef-matrixdim) & S, const [VectorDim](Classes/structmodel_1_1_dislocation_mobility_base.md#typedef-vectordim) & b, const [VectorDim](Classes/structmodel_1_1_dislocation_mobility_base.md#typedef-vectordim) & n, const double & T, const double & dL, const double & dt, const std::shared_ptr< [StochasticForceGenerator](Classes/structmodel_1_1_stochastic_force_generator.md) > & sfg) const override |
+| | **[DislocationMobilityViscousDrag](structmodel_1_1_dislocation_mobility_viscous_drag#function-dislocationmobilityviscousdrag)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const double & B0_SI, const double & B1_SI) |
+| virtual double | **[velocity](structmodel_1_1_dislocation_mobility_viscous_drag#function-velocity)**(const [MatrixDim](structmodel_1_1_dislocation_mobility_base#typedef-matrixdim) & S, const [VectorDim](structmodel_1_1_dislocation_mobility_base#typedef-vectordim) & b, const [VectorDim](structmodel_1_1_dislocation_mobility_base#typedef-vectordim) & n, const double & T, const double & dL, const double & dt, const std::shared_ptr< [StochasticForceGenerator](structmodel_1_1_stochastic_force_generator) > & sfg) const override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[kB](Classes/structmodel_1_1_dislocation_mobility_viscous_drag.md#variable-kb)**  |
-| const double | **[B0](Classes/structmodel_1_1_dislocation_mobility_viscous_drag.md#variable-b0)**  |
-| const double | **[B1](Classes/structmodel_1_1_dislocation_mobility_viscous_drag.md#variable-b1)**  |
+| const double | **[kB](structmodel_1_1_dislocation_mobility_viscous_drag#variable-kb)**  |
+| const double | **[B0](structmodel_1_1_dislocation_mobility_viscous_drag#variable-b0)**  |
+| const double | **[B1](structmodel_1_1_dislocation_mobility_viscous_drag#variable-b1)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md)**
+**Public Types inherited from [model::DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](Classes/structmodel_1_1_dislocation_mobility_base.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_mobility_base.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](structmodel_1_1_dislocation_mobility_base#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_dislocation_mobility_base#typedef-vectordim)**  |
 
-**Public Functions inherited from [model::DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md#function-dislocationmobilitybase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name_in) |
-| virtual | **[~DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md#function-~dislocationmobilitybase)**() |
-
-**Public Attributes inherited from [model::DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md)**
+**Public Functions inherited from [model::DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[kB_SI](Classes/structmodel_1_1_dislocation_mobility_base.md#variable-kb-si)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/structmodel_1_1_dislocation_mobility_base.md#variable-name)**  |
+| | **[DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base#function-dislocationmobilitybase)**(const [std::string](triangle_8cpp#variable-string) & name_in) |
+| virtual | **[~DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base#function-~dislocationmobilitybase)**() |
 
-**Public Functions inherited from [model::StaticID< DislocationMobilityBase >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
-
-**Public Attributes inherited from [model::StaticID< DislocationMobilityBase >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| constexpr double | **[kB_SI](structmodel_1_1_dislocation_mobility_base#variable-kb-si)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[name](structmodel_1_1_dislocation_mobility_base#variable-name)**  |
+
+**Public Functions inherited from [model::StaticID< DislocationMobilityBase >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< DislocationMobilityBase >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Public Functions Documentation
@@ -99,7 +99,7 @@ virtual double velocity(
 ```
 
 
-**Reimplements**: [model::DislocationMobilityBase::velocity](Classes/structmodel_1_1_dislocation_mobility_base.md#function-velocity)
+**Reimplements**: [model::DislocationMobilityBase::velocity](structmodel_1_1_dislocation_mobility_base#function-velocity)
 
 
 ## Public Attributes Documentation
@@ -127,4 +127,4 @@ const double B1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

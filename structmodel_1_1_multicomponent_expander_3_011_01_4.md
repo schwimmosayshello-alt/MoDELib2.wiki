@@ -16,9 +16,9 @@ title: model::MulticomponentExpander< 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T ,int N\> <br>const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & | **[expandSF](Classes/structmodel_1_1_multicomponent_expander_3_011_01_4.md#function-expandsf)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
-| template <typename T ,int dim,int N\> <br>const Eigen::Matrix< T, dim, [N](Files/test_straight_exp_8m.md#variable-n) > & | **[expandSFgrad](Classes/structmodel_1_1_multicomponent_expander_3_011_01_4.md#function-expandsfgrad)**(const Eigen::Matrix< T, dim, [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
-| template <typename T ,int N\> <br>const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & | **[expandSFdef](Classes/structmodel_1_1_multicomponent_expander_3_011_01_4.md#function-expandsfdef)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
+| template <typename T ,int N\> <br>const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & | **[expandSF](structmodel_1_1_multicomponent_expander_3_011_01_4#function-expandsf)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & m) |
+| template <typename T ,int dim,int N\> <br>const Eigen::Matrix< T, dim, [N](test_straight_exp_8m#variable-n) > & | **[expandSFgrad](structmodel_1_1_multicomponent_expander_3_011_01_4#function-expandsfgrad)**(const Eigen::Matrix< T, dim, [N](test_straight_exp_8m#variable-n) > & m) |
+| template <typename T ,int N\> <br>const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & | **[expandSFdef](structmodel_1_1_multicomponent_expander_3_011_01_4#function-expandsfdef)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & m) |
 
 ## Public Functions Documentation
 
@@ -58,4 +58,4 @@ static inline const Eigen::Matrix< T, 1, N > & expandSFdef(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

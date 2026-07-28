@@ -16,25 +16,25 @@ title: model::DefectiveCrystalParameters
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[manageRestart](Classes/structmodel_1_1_defective_crystal_parameters.md#function-managerestart)**() |
-| | **[DefectiveCrystalParameters](Classes/structmodel_1_1_defective_crystal_parameters.md#function-defectivecrystalparameters)**(const [std::string](Files/triangle_8cpp.md#variable-string) & folderName) |
+| void | **[manageRestart](structmodel_1_1_defective_crystal_parameters#function-managerestart)**() |
+| | **[DefectiveCrystalParameters](structmodel_1_1_defective_crystal_parameters#function-defectivecrystalparameters)**(const [std::string](triangle_8cpp#variable-string) & folderName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) | **[traitsIO](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-traitsio)**  |
-| const int | **[useFEM](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-usefem)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[physics](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-physics)**  |
-| const long int | **[Nsteps](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-nsteps)**  |
-| const int | **[maxResolveSteps](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-maxresolvesteps)**  |
-| const std::set< int > | **[periodicFaceIDs](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-periodicfaceids)**  |
-| const double | **[dtMax](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-dtmax)**  |
-| const int | **[outputFrequency](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-outputfrequency)**  |
-| const bool | **[outputBinary](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-outputbinary)**  |
-| long int | **[runID](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-runid)**  |
-| double | **[totalTime](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-totaltime)**  |
-| double | **[dt](Classes/structmodel_1_1_defective_crystal_parameters.md#variable-dt)**  |
+| const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) | **[traitsIO](structmodel_1_1_defective_crystal_parameters#variable-traitsio)**  |
+| const int | **[useFEM](structmodel_1_1_defective_crystal_parameters#variable-usefem)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[physics](structmodel_1_1_defective_crystal_parameters#variable-physics)**  |
+| const long int | **[Nsteps](structmodel_1_1_defective_crystal_parameters#variable-nsteps)**  |
+| const int | **[maxResolveSteps](structmodel_1_1_defective_crystal_parameters#variable-maxresolvesteps)**  |
+| const std::set< int > | **[periodicFaceIDs](structmodel_1_1_defective_crystal_parameters#variable-periodicfaceids)**  |
+| const double | **[dtMax](structmodel_1_1_defective_crystal_parameters#variable-dtmax)**  |
+| const int | **[outputFrequency](structmodel_1_1_defective_crystal_parameters#variable-outputfrequency)**  |
+| const bool | **[outputBinary](structmodel_1_1_defective_crystal_parameters#variable-outputbinary)**  |
+| long int | **[runID](structmodel_1_1_defective_crystal_parameters#variable-runid)**  |
+| double | **[totalTime](structmodel_1_1_defective_crystal_parameters#variable-totaltime)**  |
+| double | **[dt](structmodel_1_1_defective_crystal_parameters#variable-dt)**  |
 
 ## Public Functions Documentation
 
@@ -142,4 +142,4 @@ double dt;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

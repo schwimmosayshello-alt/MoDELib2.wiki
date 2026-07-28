@@ -11,13 +11,13 @@ title: include/NetworkLoopActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::NetworkLoopActor](Classes/structmodel_1_1_network_loop_actor.md)**  |
+| struct | **[model::NetworkLoopActor](structmodel_1_1_network_loop_actor)**  |
 
 
 
@@ -138,4 +138,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

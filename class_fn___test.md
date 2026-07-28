@@ -17,7 +17,7 @@ summary: Fn_Test class.
 
 |                | Name           |
 | -------------- | -------------- |
-| const char * | **[member](Classes/class_fn___test.md#function-member)**(char c, int n)<br>[A]() member function.  |
+| const char * | **[member](class_fn___test#function-member)**(char c, int n)<br>[A]() member function.  |
 
 ## Detailed Description
 
@@ -27,7 +27,7 @@ class Fn_Test;
 
 [Fn_Test]() class. 
 
-Details about [Fn_Test](Classes/class_fn___test.md). 
+Details about [Fn_Test](class_fn___test). 
 
 ## Public Functions Documentation
 
@@ -57,4 +57,4 @@ const char * member(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

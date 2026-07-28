@@ -17,13 +17,13 @@ Class template that defines the isoparametric coordinate transformation between 
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[IsoparametricMapping](Classes/classmodel_1_1_isoparametric_mapping.md#function-isoparametricmapping)**(const ElementType & ele_in) |
-| Eigen::Matrix< double, dim, 1 > | **[position](Classes/classmodel_1_1_isoparametric_mapping.md#function-position)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
-| Eigen::Matrix< double, dim, dim > | **[Fs](Classes/classmodel_1_1_isoparametric_mapping.md#function-fs)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
-| double | **[J](Classes/classmodel_1_1_isoparametric_mapping.md#function-j)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
-| double | **[absJ](Classes/classmodel_1_1_isoparametric_mapping.md#function-absj)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
-| Eigen::Matrix< double, dim, dim > | **[Gs](Classes/classmodel_1_1_isoparametric_mapping.md#function-gs)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
-| Eigen::Matrix< double, dim, 1 > | **[jGN](Classes/classmodel_1_1_isoparametric_mapping.md#function-jgn)**(const Eigen::Matrix< double, 1, dim+1 > & bary, const int & n) const |
+| | **[IsoparametricMapping](classmodel_1_1_isoparametric_mapping#function-isoparametricmapping)**(const ElementType & ele_in) |
+| Eigen::Matrix< double, dim, 1 > | **[position](classmodel_1_1_isoparametric_mapping#function-position)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
+| Eigen::Matrix< double, dim, dim > | **[Fs](classmodel_1_1_isoparametric_mapping#function-fs)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
+| double | **[J](classmodel_1_1_isoparametric_mapping#function-j)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
+| double | **[absJ](classmodel_1_1_isoparametric_mapping#function-absj)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
+| Eigen::Matrix< double, dim, dim > | **[Gs](classmodel_1_1_isoparametric_mapping#function-gs)**(const Eigen::Matrix< double, 1, dim+1 > & bary) const |
+| Eigen::Matrix< double, dim, 1 > | **[jGN](classmodel_1_1_isoparametric_mapping#function-jgn)**(const Eigen::Matrix< double, 1, dim+1 > & bary, const int & n) const |
 
 ## Detailed Description
 
@@ -126,4 +126,4 @@ inline Eigen::Matrix< double, dim, 1 > jGN(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,65 +16,65 @@ title: Doxybook2::Node
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[ClassReference](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md)**  |
-| struct | **[Data](Classes/struct_doxybook2_1_1_node_1_1_data.md)**  |
-| struct | **[Location](Classes/struct_doxybook2_1_1_node_1_1_location.md)**  |
-| struct | **[Param](Classes/struct_doxybook2_1_1_node_1_1_param.md)**  |
-| struct | **[ParameterListItem](Classes/struct_doxybook2_1_1_node_1_1_parameter_list_item.md)**  |
+| struct | **[ClassReference](struct_doxybook2_1_1_node_1_1_class_reference)**  |
+| struct | **[Data](struct_doxybook2_1_1_node_1_1_data)**  |
+| struct | **[Location](struct_doxybook2_1_1_node_1_1_location)**  |
+| struct | **[Param](struct_doxybook2_1_1_node_1_1_param)**  |
+| struct | **[ParameterListItem](struct_doxybook2_1_1_node_1_1_parameter_list_item)**  |
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::list< [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) > | **[Children](Classes/class_doxybook2_1_1_node.md#typedef-children)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [ParameterListItem](Classes/struct_doxybook2_1_1_node_1_1_parameter_list_item.md) > | **[ParameterList](Classes/class_doxybook2_1_1_node.md#typedef-parameterlist)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [ClassReference](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md) > | **[ClassReferences](Classes/class_doxybook2_1_1_node.md#typedef-classreferences)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [Param](Classes/struct_doxybook2_1_1_node_1_1_param.md) > | **[Params](Classes/class_doxybook2_1_1_node.md#typedef-params)**  |
-| typedef std::unordered_map< [std::string](Files/triangle_8cpp.md#variable-string), [Data](Classes/struct_doxybook2_1_1_node_1_1_data.md) > | **[ChildrenData](Classes/class_doxybook2_1_1_node.md#typedef-childrendata)**  |
-| typedef std::tuple< [Data](Classes/struct_doxybook2_1_1_node_1_1_data.md), [ChildrenData](Classes/class_doxybook2_1_1_node.md#typedef-childrendata) > | **[LoadDataResult](Classes/class_doxybook2_1_1_node.md#typedef-loaddataresult)**  |
+| typedef std::list< [NodePtr](namespace_doxybook2#typedef-nodeptr) > | **[Children](class_doxybook2_1_1_node#typedef-children)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [ParameterListItem](struct_doxybook2_1_1_node_1_1_parameter_list_item) > | **[ParameterList](class_doxybook2_1_1_node#typedef-parameterlist)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [ClassReference](struct_doxybook2_1_1_node_1_1_class_reference) > | **[ClassReferences](class_doxybook2_1_1_node#typedef-classreferences)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [Param](struct_doxybook2_1_1_node_1_1_param) > | **[Params](class_doxybook2_1_1_node#typedef-params)**  |
+| typedef std::unordered_map< [std::string](triangle_8cpp#variable-string), [Data](struct_doxybook2_1_1_node_1_1_data) > | **[ChildrenData](class_doxybook2_1_1_node#typedef-childrendata)**  |
+| typedef std::tuple< [Data](struct_doxybook2_1_1_node_1_1_data), [ChildrenData](class_doxybook2_1_1_node#typedef-childrendata) > | **[LoadDataResult](class_doxybook2_1_1_node#typedef-loaddataresult)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) | **[parse](Classes/class_doxybook2_1_1_node.md#function-parse)**([NodeCacheMap](Namespaces/namespace_doxybook2.md#typedef-nodecachemap) & cache, const [std::string](Files/triangle_8cpp.md#variable-string) & inputDir, const [std::string](Files/triangle_8cpp.md#variable-string) & refid, bool isGroupOrFile) |
-| [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) | **[parse](Classes/class_doxybook2_1_1_node.md#function-parse)**([NodeCacheMap](Namespaces/namespace_doxybook2.md#typedef-nodecachemap) & cache, const [std::string](Files/triangle_8cpp.md#variable-string) & inputDir, const [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) & ptr, bool isGroupOrFile) |
-| [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) | **[parse](Classes/class_doxybook2_1_1_node.md#function-parse)**([Xml::Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) & memberdef, const [std::string](Files/triangle_8cpp.md#variable-string) & refid) |
-| | **[Node](Classes/class_doxybook2_1_1_node.md#function-node)**(const [std::string](Files/triangle_8cpp.md#variable-string) & refid) |
-| | **[~Node](Classes/class_doxybook2_1_1_node.md#function-~node)**() |
-| [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) | **[find](Classes/class_doxybook2_1_1_node.md#function-find)**(const [std::string](Files/triangle_8cpp.md#variable-string) & refid) const |
-| [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) | **[findChild](Classes/class_doxybook2_1_1_node.md#function-findchild)**(const [std::string](Files/triangle_8cpp.md#variable-string) & refid) const |
-| bool | **[isStructured](Classes/class_doxybook2_1_1_node.md#function-isstructured)**() const |
-| bool | **[isLanguage](Classes/class_doxybook2_1_1_node.md#function-islanguage)**() const |
-| bool | **[isFileOrDir](Classes/class_doxybook2_1_1_node.md#function-isfileordir)**() const |
-| [Kind](Namespaces/namespace_doxybook2.md#enum-kind) | **[getKind](Classes/class_doxybook2_1_1_node.md#function-getkind)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getLanguage](Classes/class_doxybook2_1_1_node.md#function-getlanguage)**() const |
-| [Type](Namespaces/namespace_doxybook2.md#enum-type) | **[getType](Classes/class_doxybook2_1_1_node.md#function-gettype)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getRefid](Classes/class_doxybook2_1_1_node.md#function-getrefid)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getQualifiedName](Classes/class_doxybook2_1_1_node.md#function-getqualifiedname)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getName](Classes/class_doxybook2_1_1_node.md#function-getname)**() const |
-| const [Node](Classes/class_doxybook2_1_1_node.md) * | **[getParent](Classes/class_doxybook2_1_1_node.md#function-getparent)**() const |
-| const [Node](Classes/class_doxybook2_1_1_node.md) * | **[getGroup](Classes/class_doxybook2_1_1_node.md#function-getgroup)**() const |
-| bool | **[isEmpty](Classes/class_doxybook2_1_1_node.md#function-isempty)**() const |
-| const [Children](Classes/class_doxybook2_1_1_node.md#typedef-children) & | **[getChildren](Classes/class_doxybook2_1_1_node.md#function-getchildren)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getXmlPath](Classes/class_doxybook2_1_1_node.md#function-getxmlpath)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getBrief](Classes/class_doxybook2_1_1_node.md#function-getbrief)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getSummary](Classes/class_doxybook2_1_1_node.md#function-getsummary)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getTitle](Classes/class_doxybook2_1_1_node.md#function-gettitle)**() const |
-| [Visibility](Namespaces/namespace_doxybook2.md#enum-visibility) | **[getVisibility](Classes/class_doxybook2_1_1_node.md#function-getvisibility)**() const |
-| [Virtual](Namespaces/namespace_doxybook2.md#enum-virtual) | **[getVirtual](Classes/class_doxybook2_1_1_node.md#function-getvirtual)**() const |
-| const [ClassReferences](Classes/class_doxybook2_1_1_node.md#typedef-classreferences) & | **[getBaseClasses](Classes/class_doxybook2_1_1_node.md#function-getbaseclasses)**() const |
-| const [ClassReferences](Classes/class_doxybook2_1_1_node.md#typedef-classreferences) & | **[getDerivedClasses](Classes/class_doxybook2_1_1_node.md#function-getderivedclasses)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getUrl](Classes/class_doxybook2_1_1_node.md#function-geturl)**() const |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getAnchor](Classes/class_doxybook2_1_1_node.md#function-getanchor)**() const |
-| void | **[finalize](Classes/class_doxybook2_1_1_node.md#function-finalize)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & plainPrinter, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & markdownPrinter, const [NodeCacheMap](Namespaces/namespace_doxybook2.md#typedef-nodecachemap) & cache) |
-| [LoadDataResult](Classes/class_doxybook2_1_1_node.md#typedef-loaddataresult) | **[loadData](Classes/class_doxybook2_1_1_node.md#function-loaddata)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & plainPrinter, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & markdownPrinter, const [NodeCacheMap](Namespaces/namespace_doxybook2.md#typedef-nodecachemap) & cache) const |
+| [NodePtr](namespace_doxybook2#typedef-nodeptr) | **[parse](class_doxybook2_1_1_node#function-parse)**([NodeCacheMap](namespace_doxybook2#typedef-nodecachemap) & cache, const [std::string](triangle_8cpp#variable-string) & inputDir, const [std::string](triangle_8cpp#variable-string) & refid, bool isGroupOrFile) |
+| [NodePtr](namespace_doxybook2#typedef-nodeptr) | **[parse](class_doxybook2_1_1_node#function-parse)**([NodeCacheMap](namespace_doxybook2#typedef-nodecachemap) & cache, const [std::string](triangle_8cpp#variable-string) & inputDir, const [NodePtr](namespace_doxybook2#typedef-nodeptr) & ptr, bool isGroupOrFile) |
+| [NodePtr](namespace_doxybook2#typedef-nodeptr) | **[parse](class_doxybook2_1_1_node#function-parse)**([Xml::Element](class_doxybook2_1_1_xml_1_1_element) & memberdef, const [std::string](triangle_8cpp#variable-string) & refid) |
+| | **[Node](class_doxybook2_1_1_node#function-node)**(const [std::string](triangle_8cpp#variable-string) & refid) |
+| | **[~Node](class_doxybook2_1_1_node#function-~node)**() |
+| [NodePtr](namespace_doxybook2#typedef-nodeptr) | **[find](class_doxybook2_1_1_node#function-find)**(const [std::string](triangle_8cpp#variable-string) & refid) const |
+| [NodePtr](namespace_doxybook2#typedef-nodeptr) | **[findChild](class_doxybook2_1_1_node#function-findchild)**(const [std::string](triangle_8cpp#variable-string) & refid) const |
+| bool | **[isStructured](class_doxybook2_1_1_node#function-isstructured)**() const |
+| bool | **[isLanguage](class_doxybook2_1_1_node#function-islanguage)**() const |
+| bool | **[isFileOrDir](class_doxybook2_1_1_node#function-isfileordir)**() const |
+| [Kind](namespace_doxybook2#enum-kind) | **[getKind](class_doxybook2_1_1_node#function-getkind)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[getLanguage](class_doxybook2_1_1_node#function-getlanguage)**() const |
+| [Type](namespace_doxybook2#enum-type) | **[getType](class_doxybook2_1_1_node#function-gettype)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getRefid](class_doxybook2_1_1_node#function-getrefid)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getQualifiedName](class_doxybook2_1_1_node#function-getqualifiedname)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getName](class_doxybook2_1_1_node#function-getname)**() const |
+| const [Node](class_doxybook2_1_1_node) * | **[getParent](class_doxybook2_1_1_node#function-getparent)**() const |
+| const [Node](class_doxybook2_1_1_node) * | **[getGroup](class_doxybook2_1_1_node#function-getgroup)**() const |
+| bool | **[isEmpty](class_doxybook2_1_1_node#function-isempty)**() const |
+| const [Children](class_doxybook2_1_1_node#typedef-children) & | **[getChildren](class_doxybook2_1_1_node#function-getchildren)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getXmlPath](class_doxybook2_1_1_node#function-getxmlpath)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getBrief](class_doxybook2_1_1_node#function-getbrief)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getSummary](class_doxybook2_1_1_node#function-getsummary)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getTitle](class_doxybook2_1_1_node#function-gettitle)**() const |
+| [Visibility](namespace_doxybook2#enum-visibility) | **[getVisibility](class_doxybook2_1_1_node#function-getvisibility)**() const |
+| [Virtual](namespace_doxybook2#enum-virtual) | **[getVirtual](class_doxybook2_1_1_node#function-getvirtual)**() const |
+| const [ClassReferences](class_doxybook2_1_1_node#typedef-classreferences) & | **[getBaseClasses](class_doxybook2_1_1_node#function-getbaseclasses)**() const |
+| const [ClassReferences](class_doxybook2_1_1_node#typedef-classreferences) & | **[getDerivedClasses](class_doxybook2_1_1_node#function-getderivedclasses)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getUrl](class_doxybook2_1_1_node#function-geturl)**() const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getAnchor](class_doxybook2_1_1_node#function-getanchor)**() const |
+| void | **[finalize](class_doxybook2_1_1_node#function-finalize)**(const [Config](struct_doxybook2_1_1_config) & config, const [TextPrinter](class_doxybook2_1_1_text_printer) & plainPrinter, const [TextPrinter](class_doxybook2_1_1_text_printer) & markdownPrinter, const [NodeCacheMap](namespace_doxybook2#typedef-nodecachemap) & cache) |
+| [LoadDataResult](class_doxybook2_1_1_node#typedef-loaddataresult) | **[loadData](class_doxybook2_1_1_node#function-loaddata)**(const [Config](struct_doxybook2_1_1_config) & config, const [TextPrinter](class_doxybook2_1_1_text_printer) & plainPrinter, const [TextPrinter](class_doxybook2_1_1_text_printer) & markdownPrinter, const [NodeCacheMap](namespace_doxybook2#typedef-nodecachemap) & cache) const |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxygen](Classes/class_doxybook2_1_1_node.md#friend-doxygen)**  |
+| class | **[Doxygen](class_doxybook2_1_1_node#friend-doxygen)**  |
 
 ## Public Types Documentation
 
@@ -388,4 +388,4 @@ friend class Doxygen(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

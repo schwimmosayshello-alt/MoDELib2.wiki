@@ -11,13 +11,13 @@ title: MicrostructureGeneration/CircularCrackIndividualSpecification.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::CircularCrackIndividualSpecification](Classes/structmodel_1_1_circular_crack_individual_specification.md)**  |
+| struct | **[model::CircularCrackIndividualSpecification](structmodel_1_1_circular_crack_individual_specification)**  |
 
 
 
@@ -65,4 +65,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

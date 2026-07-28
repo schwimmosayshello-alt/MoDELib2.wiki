@@ -11,13 +11,13 @@ title: Math/NullSpaceSolver.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::NullSpaceSolver](Classes/classmodel_1_1_null_space_solver.md)**  |
+| class | **[model::NullSpaceSolver](classmodel_1_1_null_space_solver)**  |
 
 
 
@@ -134,4 +134,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

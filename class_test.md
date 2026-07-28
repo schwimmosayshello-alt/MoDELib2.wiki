@@ -17,8 +17,8 @@ This is a test class.  [More...](#detailed-description)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Test](Classes/class_test.md#function-test)**() |
-| | **[Test](Classes/class_test.md#function-test)**(const [Test](Classes/class_test.md) & t) |
+| | **[Test](class_test#function-test)**() |
+| | **[Test](class_test#function-test)**(const [Test](class_test) & t) |
 
 ## Detailed Description
 
@@ -30,9 +30,9 @@ class Test;
 
 This is a test class. 
 
-[A](Classes/class_a.md) template class
+[A](class_a) template class
 
-Some details about the [Test](Classes/class_test.md) class. 
+Some details about the [Test](class_test) class. 
 
 ## Public Functions Documentation
 
@@ -60,4 +60,4 @@ The copy constructor
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

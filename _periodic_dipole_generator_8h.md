@@ -11,13 +11,13 @@ title: MicrostructureGeneration/PeriodicDipoleGenerator.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::PeriodicDipoleGenerator](Classes/classmodel_1_1_periodic_dipole_generator.md)**  |
+| class | **[model::PeriodicDipoleGenerator](classmodel_1_1_periodic_dipole_generator)**  |
 
 
 
@@ -80,4 +80,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -16,7 +16,7 @@ title: model::StringToScalar< long long >
 
 |                | Name           |
 | -------------- | -------------- |
-| long long | **[toScalar](Classes/structmodel_1_1_string_to_scalar_3_01long_01long_01_4.md#function-toscalar)**(const [std::string](Files/triangle_8cpp.md#variable-string) & str) |
+| long long | **[toScalar](structmodel_1_1_string_to_scalar_3_01long_01long_01_4#function-toscalar)**(const [std::string](triangle_8cpp#variable-string) & str) |
 
 ## Public Functions Documentation
 
@@ -31,4 +31,4 @@ static inline long long toScalar(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

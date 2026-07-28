@@ -11,13 +11,13 @@ title: Utilities/EnvVariable.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::EnvVariable](Classes/structmodel_1_1_env_variable.md)** <br>[A](Classes/class_a.md) simple class used to extract environment variables.  |
+| struct | **[model::EnvVariable](structmodel_1_1_env_variable)** <br>[A](class_a) simple class used to extract environment variables.  |
 
 
 
@@ -67,4 +67,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

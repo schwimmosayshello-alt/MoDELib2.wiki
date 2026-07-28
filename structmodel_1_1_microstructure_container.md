@@ -12,75 +12,75 @@ title: model::MicrostructureContainer
 
 `#include <MicrostructureContainer.h>`
 
-Inherits from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md), std::vector< std::shared_ptr< MicrostructureBase< dim > > >
+Inherits from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base), std::vector< std::shared_ptr< MicrostructureBase< dim > > >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_microstructure_container.md#typedef-matrixdim)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) | **[VectorDim](Classes/structmodel_1_1_microstructure_container.md#typedef-vectordim)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_microstructure_container.md#typedef-elementtype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) | **[NodeType](Classes/structmodel_1_1_microstructure_container.md#typedef-nodetype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) | **[SimplexDim](Classes/structmodel_1_1_microstructure_container.md#typedef-simplexdim)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[VectorMSize](Classes/structmodel_1_1_microstructure_base.md#typedef-vectormsize) | **[VectorMSize](Classes/structmodel_1_1_microstructure_container.md#typedef-vectormsize)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::shared_ptr< [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim > > > | **[BaseContainerType](Classes/structmodel_1_1_microstructure_container.md#typedef-basecontainertype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_microstructure_container#typedef-matrixdim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) | **[VectorDim](structmodel_1_1_microstructure_container#typedef-vectordim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) | **[ElementType](structmodel_1_1_microstructure_container#typedef-elementtype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) | **[NodeType](structmodel_1_1_microstructure_container#typedef-nodetype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) | **[SimplexDim](structmodel_1_1_microstructure_container#typedef-simplexdim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[VectorMSize](structmodel_1_1_microstructure_base#typedef-vectormsize) | **[VectorMSize](structmodel_1_1_microstructure_container#typedef-vectormsize)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< std::shared_ptr< [MicrostructureBase](structmodel_1_1_microstructure_base)< dim > > > | **[BaseContainerType](structmodel_1_1_microstructure_container#typedef-basecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md#function-microstructurecontainer)**([DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & ddBase_in) |
-| const [BaseContainerType](Classes/structmodel_1_1_microstructure_container.md#typedef-basecontainertype) & | **[microstructures](Classes/structmodel_1_1_microstructure_container.md#function-microstructures)**() const |
-| [BaseContainerType](Classes/structmodel_1_1_microstructure_container.md#typedef-basecontainertype) & | **[microstructures](Classes/structmodel_1_1_microstructure_container.md#function-microstructures)**() |
-| virtual void | **[initializeConfiguration](Classes/structmodel_1_1_microstructure_container.md#function-initializeconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) override |
-| virtual void | **[solve](Classes/structmodel_1_1_microstructure_container.md#function-solve)**() override |
-| virtual void | **[reSolve](Classes/structmodel_1_1_microstructure_container.md#function-resolve)**() override |
-| virtual double | **[getDt](Classes/structmodel_1_1_microstructure_container.md#function-getdt)**() const override |
-| virtual void | **[output](Classes/structmodel_1_1_microstructure_container.md#function-output)**([DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const override |
-| virtual void | **[updateConfiguration](Classes/structmodel_1_1_microstructure_container.md#function-updateconfiguration)**() override |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[averagePlasticDistortion](Classes/structmodel_1_1_microstructure_container.md#function-averageplasticdistortion)**() const override |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_container.md#function-averageplasticdistortionrate)**() const override |
-| virtual [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) | **[displacement](Classes/structmodel_1_1_microstructure_container.md#function-displacement)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const guess) const override |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[stress](Classes/structmodel_1_1_microstructure_container.md#function-stress)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const guess) const override |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[averageStress](Classes/structmodel_1_1_microstructure_container.md#function-averagestress)**() const override |
-| virtual [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) | **[inelasticDisplacementRate](Classes/structmodel_1_1_microstructure_container.md#function-inelasticdisplacementrate)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const guess) const override |
-| virtual [VectorMSize](Classes/structmodel_1_1_microstructure_base.md#typedef-vectormsize) | **[mobileConcentration](Classes/structmodel_1_1_microstructure_container.md#function-mobileconcentration)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const guess) const override |
-| template <typename MicrostructureType \> <br>std::set< std::shared_ptr< MicrostructureType > > | **[getTypedMicrostructures](Classes/structmodel_1_1_microstructure_container.md#function-gettypedmicrostructures)**() const |
-| template <typename MicrostructureType \> <br>std::shared_ptr< MicrostructureType > | **[getUniqueTypedMicrostructure](Classes/structmodel_1_1_microstructure_container.md#function-getuniquetypedmicrostructure)**() const |
+| | **[MicrostructureContainer](structmodel_1_1_microstructure_container#function-microstructurecontainer)**([DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & ddBase_in) |
+| const [BaseContainerType](structmodel_1_1_microstructure_container#typedef-basecontainertype) & | **[microstructures](structmodel_1_1_microstructure_container#function-microstructures)**() const |
+| [BaseContainerType](structmodel_1_1_microstructure_container#typedef-basecontainertype) & | **[microstructures](structmodel_1_1_microstructure_container#function-microstructures)**() |
+| virtual void | **[initializeConfiguration](structmodel_1_1_microstructure_container#function-initializeconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) override |
+| virtual void | **[solve](structmodel_1_1_microstructure_container#function-solve)**() override |
+| virtual void | **[reSolve](structmodel_1_1_microstructure_container#function-resolve)**() override |
+| virtual double | **[getDt](structmodel_1_1_microstructure_container#function-getdt)**() const override |
+| virtual void | **[output](structmodel_1_1_microstructure_container#function-output)**([DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, [DDauxIO](structmodel_1_1_d_daux_i_o)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const override |
+| virtual void | **[updateConfiguration](structmodel_1_1_microstructure_container#function-updateconfiguration)**() override |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[averagePlasticDistortion](structmodel_1_1_microstructure_container#function-averageplasticdistortion)**() const override |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[averagePlasticDistortionRate](structmodel_1_1_microstructure_container#function-averageplasticdistortionrate)**() const override |
+| virtual [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) | **[displacement](structmodel_1_1_microstructure_container#function-displacement)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const guess) const override |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[stress](structmodel_1_1_microstructure_container#function-stress)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const guess) const override |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[averageStress](structmodel_1_1_microstructure_container#function-averagestress)**() const override |
+| virtual [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) | **[inelasticDisplacementRate](structmodel_1_1_microstructure_container#function-inelasticdisplacementrate)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const guess) const override |
+| virtual [VectorMSize](structmodel_1_1_microstructure_base#typedef-vectormsize) | **[mobileConcentration](structmodel_1_1_microstructure_container#function-mobileconcentration)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const guess) const override |
+| template <typename MicrostructureType \> <br>std::set< std::shared_ptr< MicrostructureType > > | **[getTypedMicrostructures](structmodel_1_1_microstructure_container#function-gettypedmicrostructures)**() const |
+| template <typename MicrostructureType \> <br>std::shared_ptr< MicrostructureType > | **[getUniqueTypedMicrostructure](structmodel_1_1_microstructure_container#function-getuniquetypedmicrostructure)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & | **[ddBase](Classes/structmodel_1_1_microstructure_container.md#variable-ddbase)**  |
+| [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & | **[ddBase](structmodel_1_1_microstructure_container#variable-ddbase)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
+**Public Types inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > | **[MicrostructureContainerType](Classes/structmodel_1_1_microstructure_base.md#typedef-microstructurecontainertype)**  |
-| typedef [FiniteElement](Classes/classmodel_1_1_finite_element.md)< [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) > | **[FiniteElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-finiteelementtype)**  |
+| typedef [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > | **[MicrostructureContainerType](structmodel_1_1_microstructure_base#typedef-microstructurecontainertype)**  |
+| typedef [FiniteElement](classmodel_1_1_finite_element)< [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) > | **[FiniteElementType](structmodel_1_1_microstructure_base#typedef-finiteelementtype)**  |
 
-**Public Functions inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-microstructurebase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & tag_in, [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > & m_in) |
-| virtual | **[~MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-~microstructurebase)**() =default |
-| double | **[timeSinceLastUpdate](Classes/structmodel_1_1_microstructure_base.md#function-timesincelastupdate)**() const |
-| std::set< const [Grain](Classes/classmodel_1_1_grain.md)< dim > * > | **[pointGrains](Classes/structmodel_1_1_microstructure_base.md#function-pointgrains)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) *const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) *const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) *const guess) const |
-
-**Public Attributes inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
+**Public Functions inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[mSize](Classes/structmodel_1_1_microstructure_base.md#variable-msize)**  |
-| constexpr int | **[iSize](Classes/structmodel_1_1_microstructure_base.md#variable-isize)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_microstructure_base.md#variable-tag)**  |
-| double | **[lastUpdateTime](Classes/structmodel_1_1_microstructure_base.md#variable-lastupdatetime)**  |
+| | **[MicrostructureBase](structmodel_1_1_microstructure_base#function-microstructurebase)**(const [std::string](triangle_8cpp#variable-string) & tag_in, [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > & m_in) |
+| virtual | **[~MicrostructureBase](structmodel_1_1_microstructure_base#function-~microstructurebase)**() =default |
+| double | **[timeSinceLastUpdate](structmodel_1_1_microstructure_base#function-timesincelastupdate)**() const |
+| std::set< const [Grain](classmodel_1_1_grain)< dim > * > | **[pointGrains](structmodel_1_1_microstructure_base#function-pointgrains)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) *const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) *const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) *const guess) const |
+
+**Public Attributes inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| constexpr int | **[mSize](structmodel_1_1_microstructure_base#variable-msize)**  |
+| constexpr int | **[iSize](structmodel_1_1_microstructure_base#variable-isize)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_microstructure_base#variable-tag)**  |
+| double | **[lastUpdateTime](structmodel_1_1_microstructure_base#variable-lastupdatetime)**  |
 
 
 ## Detailed Description
@@ -177,7 +177,7 @@ virtual void initializeConfiguration(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::initializeConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-initializeconfiguration)
+**Reimplements**: [model::MicrostructureBase::initializeConfiguration](structmodel_1_1_microstructure_base#function-initializeconfiguration)
 
 
 ### function solve
@@ -187,7 +187,7 @@ virtual void solve() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::solve](Classes/structmodel_1_1_microstructure_base.md#function-solve)
+**Reimplements**: [model::MicrostructureBase::solve](structmodel_1_1_microstructure_base#function-solve)
 
 
 ### function reSolve
@@ -197,7 +197,7 @@ virtual void reSolve() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::reSolve](Classes/structmodel_1_1_microstructure_base.md#function-resolve)
+**Reimplements**: [model::MicrostructureBase::reSolve](structmodel_1_1_microstructure_base#function-resolve)
 
 
 ### function getDt
@@ -207,7 +207,7 @@ virtual double getDt() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::getDt](Classes/structmodel_1_1_microstructure_base.md#function-getdt)
+**Reimplements**: [model::MicrostructureBase::getDt](structmodel_1_1_microstructure_base#function-getdt)
 
 
 ### function output
@@ -222,7 +222,7 @@ virtual void output(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::output](Classes/structmodel_1_1_microstructure_base.md#function-output)
+**Reimplements**: [model::MicrostructureBase::output](structmodel_1_1_microstructure_base#function-output)
 
 
 ### function updateConfiguration
@@ -232,7 +232,7 @@ virtual void updateConfiguration() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::updateConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-updateconfiguration)
+**Reimplements**: [model::MicrostructureBase::updateConfiguration](structmodel_1_1_microstructure_base#function-updateconfiguration)
 
 
 ### function averagePlasticDistortion
@@ -242,7 +242,7 @@ virtual MatrixDim averagePlasticDistortion() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averagePlasticDistortion](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortion)
+**Reimplements**: [model::MicrostructureBase::averagePlasticDistortion](structmodel_1_1_microstructure_base#function-averageplasticdistortion)
 
 
 ### function averagePlasticDistortionRate
@@ -252,7 +252,7 @@ virtual MatrixDim averagePlasticDistortionRate() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortionrate)
+**Reimplements**: [model::MicrostructureBase::averagePlasticDistortionRate](structmodel_1_1_microstructure_base#function-averageplasticdistortionrate)
 
 
 ### function displacement
@@ -267,7 +267,7 @@ virtual VectorDim displacement(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::displacement](Classes/structmodel_1_1_microstructure_base.md#function-displacement)
+**Reimplements**: [model::MicrostructureBase::displacement](structmodel_1_1_microstructure_base#function-displacement)
 
 
 ### function stress
@@ -282,7 +282,7 @@ virtual MatrixDim stress(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::stress](Classes/structmodel_1_1_microstructure_base.md#function-stress)
+**Reimplements**: [model::MicrostructureBase::stress](structmodel_1_1_microstructure_base#function-stress)
 
 
 ### function averageStress
@@ -292,7 +292,7 @@ virtual MatrixDim averageStress() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averageStress](Classes/structmodel_1_1_microstructure_base.md#function-averagestress)
+**Reimplements**: [model::MicrostructureBase::averageStress](structmodel_1_1_microstructure_base#function-averagestress)
 
 
 ### function inelasticDisplacementRate
@@ -307,7 +307,7 @@ virtual VectorDim inelasticDisplacementRate(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::inelasticDisplacementRate](Classes/structmodel_1_1_microstructure_base.md#function-inelasticdisplacementrate)
+**Reimplements**: [model::MicrostructureBase::inelasticDisplacementRate](structmodel_1_1_microstructure_base#function-inelasticdisplacementrate)
 
 
 ### function mobileConcentration
@@ -322,7 +322,7 @@ virtual VectorMSize mobileConcentration(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::mobileConcentration](Classes/structmodel_1_1_microstructure_base.md#function-mobileconcentration)
+**Reimplements**: [model::MicrostructureBase::mobileConcentration](structmodel_1_1_microstructure_base#function-mobileconcentration)
 
 
 ### function getTypedMicrostructures
@@ -352,4 +352,4 @@ DislocationDynamicsBase< dim > & ddBase;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

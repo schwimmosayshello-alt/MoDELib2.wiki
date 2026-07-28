@@ -11,15 +11,15 @@ title: Mesh/SimplexTraits.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SimplexID](Classes/structmodel_1_1_simplex_i_d.md)**  |
-| struct | **[model::SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)**  |
-| struct | **[model::SimplexTraits< dim, 0 >](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md)**  |
+| struct | **[model::SimplexID](structmodel_1_1_simplex_i_d)**  |
+| struct | **[model::SimplexTraits](structmodel_1_1_simplex_traits)**  |
+| struct | **[model::SimplexTraits< dim, 0 >](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4)**  |
 
 
 
@@ -204,4 +204,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

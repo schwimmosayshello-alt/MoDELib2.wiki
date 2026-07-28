@@ -17,15 +17,15 @@ Class template that computes tangent, curvature and torsion of a parametric curv
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[get_j](Classes/classmodel_1_1_parametric_curve.md#function-get-j)**(const double & u) const |
-| double | **[get_jSquare](Classes/classmodel_1_1_parametric_curve.md#function-get-jsquare)**(const double & u) const |
-| VectorDim | **[get_rl](Classes/classmodel_1_1_parametric_curve.md#function-get-rl)**(const double & u) const |
-| double | **[get_ju](Classes/classmodel_1_1_parametric_curve.md#function-get-ju)**(const double & u) const |
-| VectorDim | **[get_rll](Classes/classmodel_1_1_parametric_curve.md#function-get-rll)**(const double & u) const |
-| double | **[get_kappa](Classes/classmodel_1_1_parametric_curve.md#function-get-kappa)**(const double & u) const<br>the scalar curvature  |
-| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>double | **[arcLength](Classes/classmodel_1_1_parametric_curve.md#function-arclength)**() const |
-| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>VectorDim | **[rm](Classes/classmodel_1_1_parametric_curve.md#function-rm)**() const |
-| VectorDim | **[rm_integrand](Classes/classmodel_1_1_parametric_curve.md#function-rm-integrand)**(const double & u) const |
+| double | **[get_j](classmodel_1_1_parametric_curve#function-get-j)**(const double & u) const |
+| double | **[get_jSquare](classmodel_1_1_parametric_curve#function-get-jsquare)**(const double & u) const |
+| VectorDim | **[get_rl](classmodel_1_1_parametric_curve#function-get-rl)**(const double & u) const |
+| double | **[get_ju](classmodel_1_1_parametric_curve#function-get-ju)**(const double & u) const |
+| VectorDim | **[get_rll](classmodel_1_1_parametric_curve#function-get-rll)**(const double & u) const |
+| double | **[get_kappa](classmodel_1_1_parametric_curve#function-get-kappa)**(const double & u) const<br>the scalar curvature  |
+| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>double | **[arcLength](classmodel_1_1_parametric_curve#function-arclength)**() const |
+| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>VectorDim | **[rm](classmodel_1_1_parametric_curve#function-rm)**() const |
+| VectorDim | **[rm_integrand](classmodel_1_1_parametric_curve#function-rm-integrand)**(const double & u) const |
 
 ## Detailed Description
 
@@ -141,4 +141,4 @@ inline VectorDim rm_integrand(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

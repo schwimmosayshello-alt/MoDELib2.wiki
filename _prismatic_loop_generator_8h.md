@@ -11,13 +11,13 @@ title: MicrostructureGeneration/PrismaticLoopGenerator.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::PrismaticLoopGenerator](Classes/classmodel_1_1_prismatic_loop_generator.md)**  |
+| class | **[model::PrismaticLoopGenerator](classmodel_1_1_prismatic_loop_generator)**  |
 
 
 
@@ -99,4 +99,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

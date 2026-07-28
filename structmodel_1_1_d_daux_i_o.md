@@ -12,57 +12,57 @@ title: model::DDauxIO
 
 `#include <DDauxIO.h>`
 
-Inherits from [model::DDbaseIO](Classes/structmodel_1_1_d_dbase_i_o.md), std::vector< MeshNodeIO< dim > >, std::vector< PeriodicPlanePatchIO< dim > >, std::vector< DislocationQuadraturePointIO< dim > >
+Inherits from [model::DDbaseIO](structmodel_1_1_d_dbase_i_o), std::vector< MeshNodeIO< dim > >, std::vector< PeriodicPlanePatchIO< dim > >, std::vector< DislocationQuadraturePointIO< dim > >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_d_daux_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_d_daux_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md#function-ddauxio)**(const [std::string](Files/triangle_8cpp.md#variable-string) & folderName) |
-| void | **[clear](Classes/structmodel_1_1_d_daux_i_o.md#function-clear)**() |
-| void | **[addPeriodicGlidePlane](Classes/structmodel_1_1_d_daux_i_o.md#function-addperiodicglideplane)**(const [PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)< dim > & pgp) |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md)< dim > > & | **[meshNodes](Classes/structmodel_1_1_d_daux_i_o.md#function-meshnodes)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md)< dim > > & | **[meshNodes](Classes/structmodel_1_1_d_daux_i_o.md#function-meshnodes)**() |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md)< dim > > & | **[periodicGlidePlanePatches](Classes/structmodel_1_1_d_daux_i_o.md#function-periodicglideplanepatches)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md)< dim > > & | **[periodicGlidePlanePatches](Classes/structmodel_1_1_d_daux_i_o.md#function-periodicglideplanepatches)**() |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [DislocationQuadraturePointIO](Classes/structmodel_1_1_dislocation_quadrature_point_i_o.md)< dim > > & | **[quadraturePoints](Classes/structmodel_1_1_d_daux_i_o.md#function-quadraturepoints)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [DislocationQuadraturePointIO](Classes/structmodel_1_1_dislocation_quadrature_point_i_o.md)< dim > > & | **[quadraturePoints](Classes/structmodel_1_1_d_daux_i_o.md#function-quadraturepoints)**() |
-| void | **[write](Classes/structmodel_1_1_d_daux_i_o.md#function-write)**(const size_t & runID, const bool & outputBinary) |
-| void | **[writeTxt](Classes/structmodel_1_1_d_daux_i_o.md#function-writetxt)**(const long int & runID) |
-| void | **[writeBin](Classes/structmodel_1_1_d_daux_i_o.md#function-writebin)**(const size_t & runID) |
-| void | **[readBin](Classes/structmodel_1_1_d_daux_i_o.md#function-readbin)**(const size_t & runID) |
-| void | **[readTxt](Classes/structmodel_1_1_d_daux_i_o.md#function-readtxt)**(const size_t & runID) |
-| void | **[printLog](Classes/structmodel_1_1_d_daux_i_o.md#function-printlog)**(const std::chrono::time_point< std::chrono::system_clock > & t0) const |
-| void | **[read](Classes/structmodel_1_1_d_daux_i_o.md#function-read)**(const size_t & runID) |
+| | **[DDauxIO](structmodel_1_1_d_daux_i_o#function-ddauxio)**(const [std::string](triangle_8cpp#variable-string) & folderName) |
+| void | **[clear](structmodel_1_1_d_daux_i_o#function-clear)**() |
+| void | **[addPeriodicGlidePlane](structmodel_1_1_d_daux_i_o#function-addperiodicglideplane)**(const [PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)< dim > & pgp) |
+| const [std::vector](infinite_displacement_8m#function-vector)< [MeshNodeIO](structmodel_1_1_mesh_node_i_o)< dim > > & | **[meshNodes](structmodel_1_1_d_daux_i_o#function-meshnodes)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< [MeshNodeIO](structmodel_1_1_mesh_node_i_o)< dim > > & | **[meshNodes](structmodel_1_1_d_daux_i_o#function-meshnodes)**() |
+| const [std::vector](infinite_displacement_8m#function-vector)< [PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o)< dim > > & | **[periodicGlidePlanePatches](structmodel_1_1_d_daux_i_o#function-periodicglideplanepatches)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< [PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o)< dim > > & | **[periodicGlidePlanePatches](structmodel_1_1_d_daux_i_o#function-periodicglideplanepatches)**() |
+| const [std::vector](infinite_displacement_8m#function-vector)< [DislocationQuadraturePointIO](structmodel_1_1_dislocation_quadrature_point_i_o)< dim > > & | **[quadraturePoints](structmodel_1_1_d_daux_i_o#function-quadraturepoints)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< [DislocationQuadraturePointIO](structmodel_1_1_dislocation_quadrature_point_i_o)< dim > > & | **[quadraturePoints](structmodel_1_1_d_daux_i_o#function-quadraturepoints)**() |
+| void | **[write](structmodel_1_1_d_daux_i_o#function-write)**(const size_t & runID, const bool & outputBinary) |
+| void | **[writeTxt](structmodel_1_1_d_daux_i_o#function-writetxt)**(const long int & runID) |
+| void | **[writeBin](structmodel_1_1_d_daux_i_o#function-writebin)**(const size_t & runID) |
+| void | **[readBin](structmodel_1_1_d_daux_i_o#function-readbin)**(const size_t & runID) |
+| void | **[readTxt](structmodel_1_1_d_daux_i_o#function-readtxt)**(const size_t & runID) |
+| void | **[printLog](structmodel_1_1_d_daux_i_o#function-printlog)**(const std::chrono::time_point< std::chrono::system_clock > & t0) const |
+| void | **[read](structmodel_1_1_d_daux_i_o#function-read)**(const size_t & runID) |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::DDbaseIO](Classes/structmodel_1_1_d_dbase_i_o.md)**
+**Public Functions inherited from [model::DDbaseIO](structmodel_1_1_d_dbase_i_o)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDbaseIO](Classes/structmodel_1_1_d_dbase_i_o.md#function-ddbaseio)**(const [std::string](Files/triangle_8cpp.md#variable-string) & outFolderName_in, const [std::string](Files/triangle_8cpp.md#variable-string) & fileNamePrefix_in, const [std::string](Files/triangle_8cpp.md#variable-string) & outFolderSuffix_in ="") |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getBinFilename](Classes/structmodel_1_1_d_dbase_i_o.md#function-getbinfilename)**(const size_t & runID) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getTxtFilename](Classes/structmodel_1_1_d_dbase_i_o.md#function-gettxtfilename)**(const size_t & runID) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getTxtSegmentFilename](Classes/structmodel_1_1_d_dbase_i_o.md#function-gettxtsegmentfilename)**(const size_t & runID) |
-| bool | **[isBinGood](Classes/structmodel_1_1_d_dbase_i_o.md#function-isbingood)**(const size_t & frameID) |
-| bool | **[isTxtGood](Classes/structmodel_1_1_d_dbase_i_o.md#function-istxtgood)**(const size_t & frameID) |
-| template <typename T \> <br>void | **[binWrite](Classes/structmodel_1_1_d_dbase_i_o.md#function-binwrite)**(std::ofstream & of, const T & o) |
-| template <typename T \> <br>void | **[binRead](Classes/structmodel_1_1_d_dbase_i_o.md#function-binread)**(std::ifstream & file, T *& memblock, const size_t & arraySize) |
+| | **[DDbaseIO](structmodel_1_1_d_dbase_i_o#function-ddbaseio)**(const [std::string](triangle_8cpp#variable-string) & outFolderName_in, const [std::string](triangle_8cpp#variable-string) & fileNamePrefix_in, const [std::string](triangle_8cpp#variable-string) & outFolderSuffix_in ="") |
+| [std::string](triangle_8cpp#variable-string) | **[getBinFilename](structmodel_1_1_d_dbase_i_o#function-getbinfilename)**(const size_t & runID) |
+| [std::string](triangle_8cpp#variable-string) | **[getTxtFilename](structmodel_1_1_d_dbase_i_o#function-gettxtfilename)**(const size_t & runID) |
+| [std::string](triangle_8cpp#variable-string) | **[getTxtSegmentFilename](structmodel_1_1_d_dbase_i_o#function-gettxtsegmentfilename)**(const size_t & runID) |
+| bool | **[isBinGood](structmodel_1_1_d_dbase_i_o#function-isbingood)**(const size_t & frameID) |
+| bool | **[isTxtGood](structmodel_1_1_d_dbase_i_o#function-istxtgood)**(const size_t & frameID) |
+| template <typename T \> <br>void | **[binWrite](structmodel_1_1_d_dbase_i_o#function-binwrite)**(std::ofstream & of, const T & o) |
+| template <typename T \> <br>void | **[binRead](structmodel_1_1_d_dbase_i_o#function-binread)**(std::ifstream & file, T *& memblock, const size_t & arraySize) |
 
-**Public Attributes inherited from [model::DDbaseIO](Classes/structmodel_1_1_d_dbase_i_o.md)**
+**Public Attributes inherited from [model::DDbaseIO](structmodel_1_1_d_dbase_i_o)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[outFolderName](Classes/structmodel_1_1_d_dbase_i_o.md#variable-outfoldername)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[fileNamePrefix](Classes/structmodel_1_1_d_dbase_i_o.md#variable-filenameprefix)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[outFolderSuffix](Classes/structmodel_1_1_d_dbase_i_o.md#variable-outfoldersuffix)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[outFolderName](structmodel_1_1_d_dbase_i_o#variable-outfoldername)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[fileNamePrefix](structmodel_1_1_d_dbase_i_o#variable-filenameprefix)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[outFolderSuffix](structmodel_1_1_d_dbase_i_o#variable-outfoldersuffix)**  |
 
 
 ## Detailed Description
@@ -216,4 +216,4 @@ void read(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

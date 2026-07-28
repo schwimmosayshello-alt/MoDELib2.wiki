@@ -11,13 +11,13 @@ title: examples/docstring.py
 
 | Name           |
 | -------------- |
-| **[docstring](Namespaces/namespacedocstring.md)**  |
+| **[docstring](namespacedocstring)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[docstring::PyClass](Classes/classdocstring_1_1_py_class.md)**  |
+| class | **[docstring::PyClass](classdocstring_1_1_py_class)**  |
 
 
 
@@ -57,4 +57,4 @@ class PyClass:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

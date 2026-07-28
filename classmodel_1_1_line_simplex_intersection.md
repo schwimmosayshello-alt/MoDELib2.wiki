@@ -16,7 +16,7 @@ title: model::LineSimplexIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| std::map< float, VectorDim > | **[lineTriangleIntersection](Classes/classmodel_1_1_line_simplex_intersection.md#function-linetriangleintersection)**(const VectorDim & X, const VectorDim & s, const VectorDim & P1, const VectorDim & P2, const VectorDim & P3) |
+| std::map< float, VectorDim > | **[lineTriangleIntersection](classmodel_1_1_line_simplex_intersection#function-linetriangleintersection)**(const VectorDim & X, const VectorDim & s, const VectorDim & P1, const VectorDim & P2, const VectorDim & P3) |
 
 ## Detailed Description
 
@@ -42,4 +42,4 @@ static std::map< float, VectorDim > lineTriangleIntersection(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

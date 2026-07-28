@@ -16,25 +16,25 @@ title: model::GrainBoundaryMobility
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](Classes/structmodel_1_1_grain_boundary_mobility.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_grain_boundary_mobility.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](structmodel_1_1_grain_boundary_mobility#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_grain_boundary_mobility#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename DislocationMobilityType \> <br>| **[GrainBoundaryMobility](Classes/structmodel_1_1_grain_boundary_mobility.md#function-grainboundarymobility)**(const DislocationMobilityType & dm, const double & spacing, const double & gbE) |
-| double | **[velocity](Classes/structmodel_1_1_grain_boundary_mobility.md#function-velocity)**(const [MatrixDim](Classes/structmodel_1_1_grain_boundary_mobility.md#typedef-matrixdim) & S, const [VectorDim](Classes/structmodel_1_1_grain_boundary_mobility.md#typedef-vectordim) & b, const [VectorDim](Classes/structmodel_1_1_grain_boundary_mobility.md#typedef-vectordim) & , const [VectorDim](Classes/structmodel_1_1_grain_boundary_mobility.md#typedef-vectordim) & n, const double & T) const |
+| template <typename DislocationMobilityType \> <br>| **[GrainBoundaryMobility](structmodel_1_1_grain_boundary_mobility#function-grainboundarymobility)**(const DislocationMobilityType & dm, const double & spacing, const double & gbE) |
+| double | **[velocity](structmodel_1_1_grain_boundary_mobility#function-velocity)**(const [MatrixDim](structmodel_1_1_grain_boundary_mobility#typedef-matrixdim) & S, const [VectorDim](structmodel_1_1_grain_boundary_mobility#typedef-vectordim) & b, const [VectorDim](structmodel_1_1_grain_boundary_mobility#typedef-vectordim) & , const [VectorDim](structmodel_1_1_grain_boundary_mobility#typedef-vectordim) & n, const double & T) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[kB](Classes/structmodel_1_1_grain_boundary_mobility.md#variable-kb)** <br>Boltzmann constant in [eV].  |
-| const double | **[B0](Classes/structmodel_1_1_grain_boundary_mobility.md#variable-b0)**  |
-| const double | **[B1](Classes/structmodel_1_1_grain_boundary_mobility.md#variable-b1)**  |
-| const double | **[dH0](Classes/structmodel_1_1_grain_boundary_mobility.md#variable-dh0)**  |
-| const double | **[tauP](Classes/structmodel_1_1_grain_boundary_mobility.md#variable-taup)**  |
+| constexpr double | **[kB](structmodel_1_1_grain_boundary_mobility#variable-kb)** <br>Boltzmann constant in [eV].  |
+| const double | **[B0](structmodel_1_1_grain_boundary_mobility#variable-b0)**  |
+| const double | **[B1](structmodel_1_1_grain_boundary_mobility#variable-b1)**  |
+| const double | **[dH0](structmodel_1_1_grain_boundary_mobility#variable-dh0)**  |
+| const double | **[tauP](structmodel_1_1_grain_boundary_mobility#variable-taup)**  |
 
 ## Public Types Documentation
 
@@ -122,4 +122,4 @@ const double tauP;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

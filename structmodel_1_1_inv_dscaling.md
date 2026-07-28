@@ -12,43 +12,43 @@ title: model::InvDscaling
 
 `#include <ClusterDynamicsFEM.h>`
 
-Inherits from [model::EvalFunction< InvDscaling< dim > >](Classes/structmodel_1_1_eval_function.md)
+Inherits from [model::EvalFunction< InvDscaling< dim > >](structmodel_1_1_eval_function)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[ElementType](Classes/structmodel_1_1_inv_dscaling.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_inv_dscaling.md#typedef-elementtype)**  |
-| typedef Eigen::Matrix< double, dim+1, 1 > | **[BaryType](Classes/structmodel_1_1_inv_dscaling.md#typedef-barytype)**  |
-| typedef Eigen::Matrix< double, [rows](Classes/structmodel_1_1_inv_dscaling.md#variable-rows), [cols](Classes/structmodel_1_1_inv_dscaling.md#variable-cols) > | **[MatrixType](Classes/structmodel_1_1_inv_dscaling.md#typedef-matrixtype)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[ElementType](structmodel_1_1_inv_dscaling#typedef-elementtype) | **[ElementType](structmodel_1_1_inv_dscaling#typedef-elementtype)**  |
+| typedef Eigen::Matrix< double, dim+1, 1 > | **[BaryType](structmodel_1_1_inv_dscaling#typedef-barytype)**  |
+| typedef Eigen::Matrix< double, [rows](structmodel_1_1_inv_dscaling#variable-rows), [cols](structmodel_1_1_inv_dscaling#variable-cols) > | **[MatrixType](structmodel_1_1_inv_dscaling#typedef-matrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InvDscaling](Classes/structmodel_1_1_inv_dscaling.md#function-invdscaling)**(const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim > & cdp_in) |
-| const [MatrixType](Classes/structmodel_1_1_inv_dscaling.md#typedef-matrixtype) | **[operator()](Classes/structmodel_1_1_inv_dscaling.md#function-operator())**(const [ElementType](Classes/structmodel_1_1_inv_dscaling.md#typedef-elementtype) & elem, const [BaryType](Classes/structmodel_1_1_inv_dscaling.md#typedef-barytype) & bary) const |
+| | **[InvDscaling](structmodel_1_1_inv_dscaling#function-invdscaling)**(const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim > & cdp_in) |
+| const [MatrixType](structmodel_1_1_inv_dscaling#typedef-matrixtype) | **[operator()](structmodel_1_1_inv_dscaling#function-operator())**(const [ElementType](structmodel_1_1_inv_dscaling#typedef-elementtype) & elem, const [BaryType](structmodel_1_1_inv_dscaling#typedef-barytype) & bary) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[mSize](Classes/structmodel_1_1_inv_dscaling.md#variable-msize)**  |
-| constexpr static int | **[rows](Classes/structmodel_1_1_inv_dscaling.md#variable-rows)**  |
-| constexpr static int | **[cols](Classes/structmodel_1_1_inv_dscaling.md#variable-cols)**  |
-| const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim > & | **[cdp](Classes/structmodel_1_1_inv_dscaling.md#variable-cdp)**  |
+| constexpr static int | **[mSize](structmodel_1_1_inv_dscaling#variable-msize)**  |
+| constexpr static int | **[rows](structmodel_1_1_inv_dscaling#variable-rows)**  |
+| constexpr static int | **[cols](structmodel_1_1_inv_dscaling#variable-cols)**  |
+| const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim > & | **[cdp](structmodel_1_1_inv_dscaling#variable-cdp)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::EvalFunction< InvDscaling< dim > >](Classes/structmodel_1_1_eval_function.md)**
+**Public Functions inherited from [model::EvalFunction< InvDscaling< dim > >](structmodel_1_1_eval_function)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_eval_function.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_eval_function#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -134,4 +134,4 @@ const ClusterDynamicsParameters< dim > & cdp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

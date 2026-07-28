@@ -12,66 +12,66 @@ title: model::GammaSurface
 
 `#include <GammaSurface.h>`
 
-Inherits from [model::PeriodicLatticeInterpolant< 2 >](Classes/structmodel_1_1_periodic_lattice_interpolant.md)
+Inherits from [model::PeriodicLatticeInterpolant< 2 >](structmodel_1_1_periodic_lattice_interpolant)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_gamma_surface.md#variable-dim), 1 > | **[VectorDim](Classes/structmodel_1_1_gamma_surface.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim), 1 > | **[VectorLowerDim](Classes/structmodel_1_1_gamma_surface.md#typedef-vectorlowerdim)**  |
-| typedef Eigen::Matrix< size_t, [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim), 1 > | **[VectorLowerDimI](Classes/structmodel_1_1_gamma_surface.md#typedef-vectorlowerdimi)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_gamma_surface.md#variable-dim), [dim](Classes/structmodel_1_1_gamma_surface.md#variable-dim) > | **[MatrixDim](Classes/structmodel_1_1_gamma_surface.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim), [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim) > | **[MatrixLowerDim](Classes/structmodel_1_1_gamma_surface.md#typedef-matrixlowerdim)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_gamma_surface#variable-dim), 1 > | **[VectorDim](structmodel_1_1_gamma_surface#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim), 1 > | **[VectorLowerDim](structmodel_1_1_gamma_surface#typedef-vectorlowerdim)**  |
+| typedef Eigen::Matrix< size_t, [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim), 1 > | **[VectorLowerDimI](structmodel_1_1_gamma_surface#typedef-vectorlowerdimi)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_gamma_surface#variable-dim), [dim](structmodel_1_1_gamma_surface#variable-dim) > | **[MatrixDim](structmodel_1_1_gamma_surface#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim), [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim) > | **[MatrixLowerDim](structmodel_1_1_gamma_surface#typedef-matrixlowerdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GammaSurface](Classes/structmodel_1_1_gamma_surface.md#function-gammasurface)**(const [MatrixLowerDim](Classes/structmodel_1_1_gamma_surface.md#typedef-matrixlowerdim) & A, const Eigen::Matrix< double, Eigen::Dynamic, [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim) > & waveVectors, const Eigen::Matrix< double, Eigen::Dynamic, [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim)+1 > & f, const int & rotSymm, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, [lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim), 1 >> & mirSymm) |
-| double | **[misfitEnergy](Classes/structmodel_1_1_gamma_surface.md#function-misfitenergy)**(const [VectorLowerDim](Classes/structmodel_1_1_gamma_surface.md#typedef-vectorlowerdim) & b) const |
+| | **[GammaSurface](structmodel_1_1_gamma_surface#function-gammasurface)**(const [MatrixLowerDim](structmodel_1_1_gamma_surface#typedef-matrixlowerdim) & A, const Eigen::Matrix< double, Eigen::Dynamic, [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim) > & waveVectors, const Eigen::Matrix< double, Eigen::Dynamic, [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim)+1 > & f, const int & rotSymm, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, [lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim), 1 >> & mirSymm) |
+| double | **[misfitEnergy](structmodel_1_1_gamma_surface#function-misfitenergy)**(const [VectorLowerDim](structmodel_1_1_gamma_surface#typedef-vectorlowerdim) & b) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_gamma_surface.md#variable-dim)**  |
-| constexpr int | **[lowerDim](Classes/structmodel_1_1_gamma_surface.md#variable-lowerdim)**  |
+| constexpr int | **[dim](structmodel_1_1_gamma_surface#variable-dim)**  |
+| constexpr int | **[lowerDim](structmodel_1_1_gamma_surface#variable-lowerdim)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::PeriodicLatticeInterpolant< 2 >](Classes/structmodel_1_1_periodic_lattice_interpolant.md)**
+**Public Types inherited from [model::PeriodicLatticeInterpolant< 2 >](structmodel_1_1_periodic_lattice_interpolant)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< size_t, dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-vectordimi)**  |
-| typedef Eigen::Matrix< size_t, dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-vectordimi)**  |
+| typedef Eigen::Matrix< size_t, dim, 1 > | **[VectorDimI](structmodel_1_1_periodic_lattice_interpolant#typedef-vectordimi)**  |
+| typedef Eigen::Matrix< size_t, dim, 1 > | **[VectorDimI](structmodel_1_1_periodic_lattice_interpolant#typedef-vectordimi)**  |
 
-**Public Functions inherited from [model::PeriodicLatticeInterpolant< 2 >](Classes/structmodel_1_1_periodic_lattice_interpolant.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) > | **[getSymMatrices](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-getsymmatrices)**(const int & rotSymm, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, 1 >> & mirSymm) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) > | **[getSymMatrices](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-getsymmatrices)**(const int & rotSymm, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, 1 >> & mirSymm) |
-| Eigen::MatrixXd | **[getSinCosCoeffs](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-getsincoscoeffs)**(const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f) const |
-| std::pair< double, double > | **[sinKXcosKX](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-sinkxcoskx)**(const int & r, const [VectorDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-vectordim) & x) const |
-| | **[PeriodicLatticeInterpolant](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-periodiclatticeinterpolant)**(const [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) & A_in, const Eigen::Matrix< double, Eigen::Dynamic, dim > & waveVectors_in, const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f, const int & rotSymm, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, 1 >> & N) |
-| double | **[operator()](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-operator())**(const [VectorDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-vectordim) & x) const |
-| Eigen::MatrixXd | **[getSinCosCoeffs](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-getsincoscoeffs)**(const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f) const |
-| std::pair< double, double > | **[sinKXcosKX](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-sinkxcoskx)**(const int & r, const [VectorDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-vectordim) & x) const |
-| | **[PeriodicLatticeInterpolant](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-periodiclatticeinterpolant)**(const [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) & A_in, const Eigen::Matrix< double, Eigen::Dynamic, dim > & waveVectors_in, const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f, const int & rotSymm, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, 1 >> & N) |
-| double | **[operator()](Classes/structmodel_1_1_periodic_lattice_interpolant.md#function-operator())**(const [VectorDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-vectordim) & x) const |
-
-**Public Attributes inherited from [model::PeriodicLatticeInterpolant< 2 >](Classes/structmodel_1_1_periodic_lattice_interpolant.md)**
+**Public Functions inherited from [model::PeriodicLatticeInterpolant< 2 >](structmodel_1_1_periodic_lattice_interpolant)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) | **[A](Classes/structmodel_1_1_periodic_lattice_interpolant.md#variable-a)**  |
-| const [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) | **[B](Classes/structmodel_1_1_periodic_lattice_interpolant.md#variable-b)**  |
-| const Eigen::Matrix< double, Eigen::Dynamic, dim > | **[waveVectors](Classes/structmodel_1_1_periodic_lattice_interpolant.md#variable-wavevectors)**  |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [MatrixDim](Classes/structmodel_1_1_periodic_lattice_interpolant.md#typedef-matrixdim) > | **[symMatrices](Classes/structmodel_1_1_periodic_lattice_interpolant.md#variable-symmatrices)**  |
-| const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > | **[points](Classes/structmodel_1_1_periodic_lattice_interpolant.md#variable-points)**  |
-| const Eigen::Matrix< double, Eigen::Dynamic, 2 > | **[sinCosCoeffs](Classes/structmodel_1_1_periodic_lattice_interpolant.md#variable-sincoscoeffs)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) > | **[getSymMatrices](structmodel_1_1_periodic_lattice_interpolant#function-getsymmatrices)**(const int & rotSymm, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & mirSymm) |
+| [std::vector](infinite_displacement_8m#function-vector)< [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) > | **[getSymMatrices](structmodel_1_1_periodic_lattice_interpolant#function-getsymmatrices)**(const int & rotSymm, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & mirSymm) |
+| Eigen::MatrixXd | **[getSinCosCoeffs](structmodel_1_1_periodic_lattice_interpolant#function-getsincoscoeffs)**(const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f) const |
+| std::pair< double, double > | **[sinKXcosKX](structmodel_1_1_periodic_lattice_interpolant#function-sinkxcoskx)**(const int & r, const [VectorDim](structmodel_1_1_periodic_lattice_interpolant#typedef-vectordim) & x) const |
+| | **[PeriodicLatticeInterpolant](structmodel_1_1_periodic_lattice_interpolant#function-periodiclatticeinterpolant)**(const [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) & A_in, const Eigen::Matrix< double, Eigen::Dynamic, dim > & waveVectors_in, const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f, const int & rotSymm, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & N) |
+| double | **[operator()](structmodel_1_1_periodic_lattice_interpolant#function-operator())**(const [VectorDim](structmodel_1_1_periodic_lattice_interpolant#typedef-vectordim) & x) const |
+| Eigen::MatrixXd | **[getSinCosCoeffs](structmodel_1_1_periodic_lattice_interpolant#function-getsincoscoeffs)**(const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f) const |
+| std::pair< double, double > | **[sinKXcosKX](structmodel_1_1_periodic_lattice_interpolant#function-sinkxcoskx)**(const int & r, const [VectorDim](structmodel_1_1_periodic_lattice_interpolant#typedef-vectordim) & x) const |
+| | **[PeriodicLatticeInterpolant](structmodel_1_1_periodic_lattice_interpolant#function-periodiclatticeinterpolant)**(const [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) & A_in, const Eigen::Matrix< double, Eigen::Dynamic, dim > & waveVectors_in, const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > & f, const int & rotSymm, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & N) |
+| double | **[operator()](structmodel_1_1_periodic_lattice_interpolant#function-operator())**(const [VectorDim](structmodel_1_1_periodic_lattice_interpolant#typedef-vectordim) & x) const |
+
+**Public Attributes inherited from [model::PeriodicLatticeInterpolant< 2 >](structmodel_1_1_periodic_lattice_interpolant)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) | **[A](structmodel_1_1_periodic_lattice_interpolant#variable-a)**  |
+| const [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) | **[B](structmodel_1_1_periodic_lattice_interpolant#variable-b)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, dim > | **[waveVectors](structmodel_1_1_periodic_lattice_interpolant#variable-wavevectors)**  |
+| const [std::vector](infinite_displacement_8m#function-vector)< [MatrixDim](structmodel_1_1_periodic_lattice_interpolant#typedef-matrixdim) > | **[symMatrices](structmodel_1_1_periodic_lattice_interpolant#variable-symmatrices)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, dim+1 > | **[points](structmodel_1_1_periodic_lattice_interpolant#variable-points)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, 2 > | **[sinCosCoeffs](structmodel_1_1_periodic_lattice_interpolant#variable-sincoscoeffs)**  |
 
 
 ## Public Types Documentation
@@ -153,4 +153,4 @@ static constexpr int lowerDim =dim-1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

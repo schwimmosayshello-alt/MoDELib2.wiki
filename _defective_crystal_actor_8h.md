@@ -11,13 +11,13 @@ title: include/DefectiveCrystalActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DefectiveCrystalActor](Classes/structmodel_1_1_defective_crystal_actor.md)**  |
+| struct | **[model::DefectiveCrystalActor](structmodel_1_1_defective_crystal_actor)**  |
 
 
 
@@ -137,4 +137,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,7 +11,7 @@ title: dipoleNoise/tutorials/dipoleNoise/generateInputFiles.py
 
 | Name           |
 | -------------- |
-| **[generateInputFiles](Namespaces/namespacegenerate_input_files.md)**  |
+| **[generateInputFiles](namespacegenerate_input_files)**  |
 
 
 
@@ -33,15 +33,15 @@ for x in folders:
 DCfile='DefectiveCrystal.txt'
 DCfileTemplate='../../Library/DefectiveCrystal/'+DCfile
 print("\033[1;32mCreating  DDfile\033[0m")
-shutil.copy2(DCfileTemplate,'inputFiles/'+DCfile)
-setInputVariable('inputFiles/'+DCfile,'physics','DislocationDynamics ElasticDeformation')
-setInputVariable('inputFiles/'+DCfile,'useFEM','0')
-setInputVariable('inputFiles/'+DCfile,'Nsteps','10000')  # number of simulation steps
-setInputVariable('inputFiles/'+DCfile,'maxResolveSteps','0')  # number of simulation steps
-setInputVariable('inputFiles/'+DCfile,'dtMax','1e25')
-setInputVariable('inputFiles/'+DCfile,'outputFrequency','100')  # output frequency
-setInputVector('inputFiles/'+DCfile,'periodicImageSize',np.array([2,2,2]),'n of images in each direction')
-setInputVariable('inputFiles/'+DCfile,'EwaldLengthFactor','1.0')
+shutil.copy2(DCfileTemplate,'input'+DCfile)
+setInputVariable('input'+DCfile,'physics','DislocationDynamics ElasticDeformation')
+setInputVariable('input'+DCfile,'useFEM','0')
+setInputVariable('input'+DCfile,'Nsteps','10000')  # number of simulation steps
+setInputVariable('input'+DCfile,'maxResolveSteps','0')  # number of simulation steps
+setInputVariable('input'+DCfile,'dtMax','1e25')
+setInputVariable('input'+DCfile,'outputFrequency','100')  # output frequency
+setInputVector('input'+DCfile,'periodicImageSize',np.array([2,2,2]),'n of images in each direction')
+setInputVariable('input'+DCfile,'EwaldLengthFactor','1.0')
 
 # Make a local copy of noise file, and modify that copy if necessary
 gridSize=1024;
@@ -51,69 +51,69 @@ boxSize=gridSize*gridSpacing;
 noiseFile='AnalyticalSolidSolutionNoise.txt'
 noiseFileTemplate='../../Library/GlidePlaneNoise/'+noiseFile;
 print("\033[1;32mCreating  noiseFile\033[0m")
-shutil.copy2(noiseFileTemplate,'inputFiles/'+noiseFile) # target filename is /dst/dir/file.ext
+shutil.copy2(noiseFileTemplate,'input'+noiseFile) # target filename is /dst/dir/file.ext
 #setInputVariable(noiseFile,'seed','1')
-setInputVariable('inputFiles/'+noiseFile,'MSSS_SI','0.45e18')
-setInputVariable('inputFiles/'+noiseFile,'seed','6')
-setInputVector('inputFiles/'+noiseFile,'gridSize',np.array([gridSize,gridSize,64]),'noise grid size')
+setInputVariable('input'+noiseFile,'MSSS_SI','0.45e18')
+setInputVariable('input'+noiseFile,'seed','6')
+setInputVector('input'+noiseFile,'gridSize',np.array([gridSize,gridSize,64]),'noise grid size')
 
 #noiseFile='MDSolidSolution.txt';
 #noiseFileTemplate='../../Library/GlidePlaneNoise/'+noiseFile;
 #print("\033[1;32mCreating  noiseFile\033[0m")
-#shutil.copy2(noiseFileTemplate,'inputFiles/'+noiseFile) # target filename is /dst/dir/file.ext
-#setInputVariable('inputFiles/'+noiseFile,'type','MDSolidSolutionNoise')
-#setInputVariable('inputFiles/'+noiseFile,'tag','0')
-#setInputVariable('inputFiles/'+noiseFile,'seed','0')
-#setInputVariable('inputFiles/'+noiseFile,'correlationFile_L',os.path.abspath('../../Library/GlidePlaneNoise/MDSolidSolutionCorrelations_L_MoNbTi.vtk'))
-#setInputVariable('inputFiles/'+noiseFile,'correlationFile_T',os.path.abspath('../../Library/GlidePlaneNoise/MDSolidSolutionCorrelations_T_MoNbTi.vtk'))
-#setInputVector('inputFiles/'+noiseFile,'gridSize',np.array([100,100,1]),'number of grid points in each direction')
-#setInputVector('inputFiles/'+noiseFile,'gridSpacing_SI',np.array([1.12e-10,1.06e-10,1e-10]),'grid spacing in each direction')
-#setInputVariable('inputFiles/'+noiseFile,'a_cai_SI','0')
+#shutil.copy2(noiseFileTemplate,'input'+noiseFile) # target filename is /dst/dir/file.ext
+#setInputVariable('input'+noiseFile,'type','MDSolidSolutionNoise')
+#setInputVariable('input'+noiseFile,'tag','0')
+#setInputVariable('input'+noiseFile,'seed','0')
+#setInputVariable('input'+noiseFile,'correlationFile_L',os.path.abspath('../../Library/GlidePlaneNoise/MDSolidSolutionCorrelations_L_MoNbTi.vtk'))
+#setInputVariable('input'+noiseFile,'correlationFile_T',os.path.abspath('../../Library/GlidePlaneNoise/MDSolidSolutionCorrelations_T_MoNbTi.vtk'))
+#setInputVector('input'+noiseFile,'gridSize',np.array([100,100,1]),'number of grid points in each direction')
+#setInputVector('input'+noiseFile,'gridSpacing_SI',np.array([1.12e-10,1.06e-10,1e-10]),'grid spacing in each direction')
+#setInputVariable('input'+noiseFile,'a_cai_SI','0')
 
 # Make a local copy of material file, and modify that copy if necessary
 materialFile='AlMg15.txt';
 materialFileTemplate='../../Library/Materials/'+materialFile;
 print("\033[1;32mCreating  materialFile\033[0m")
-shutil.copy2(materialFileTemplate,'inputFiles/'+materialFile)
-#setInputVariable('inputFiles/'+materialFile,'enabledSlipSystems','Shockley')
-setInputVariable('inputFiles/'+materialFile,'glidePlaneNoise',noiseFile)
-b_SI=getValueInFile('inputFiles/'+materialFile,'b_SI')
+shutil.copy2(materialFileTemplate,'input'+materialFile)
+#setInputVariable('input'+materialFile,'enabledSlipSystems','Shockley')
+setInputVariable('input'+materialFile,'glidePlaneNoise',noiseFile)
+b_SI=getValueInFile('input'+materialFile,'b_SI')
 
 # Make a local copy of DD parameters file and modify that copy if necessary
 DDfile='DD.txt'
 DDfileTemplate='../../Library/DislocationDynamics/'+DDfile
 print("\033[1;32mCreating  DDfile\033[0m")
-shutil.copy2(DDfileTemplate,'inputFiles/'+DDfile)
-setInputVariable('inputFiles/'+DDfile,'timeSteppingMethod','adaptive') # adaptive or fixed
-setInputVariable('inputFiles/'+DDfile,'dxMax','1') # max nodal displacement for when timeSteppingMethod=adaptive
-setInputVariable('inputFiles/'+DDfile,'use_velocityFilter','0') # don't filter velocity if noise is enabled
-setInputVariable('inputFiles/'+DDfile,'use_stochasticForce','0') # Langevin thermal noise enabled
-setInputVariable('inputFiles/'+DDfile,'alphaLineTension','1')
-setInputVariable('inputFiles/'+DDfile,'Lmin','5')  # min segment length (in Burgers vector units)
-setInputVariable('inputFiles/'+DDfile,'Lmax','20')  # max segment length (in Burgers vector units)
-setInputVariable('inputFiles/'+DDfile,'outputQuadraturePoints','1')  # output quadrature data
-setInputVariable('inputFiles/'+DDfile,'computeElasticEnergyPerLength','1')  # output quadrature data
-setInputVariable('inputFiles/'+DDfile,'glideSolverType','Galerkin')  # type of glide solver, or none
-setInputVariable('inputFiles/'+DDfile,'climbSolverType','none')  # type of clim solver, or none
-setInputVector('inputFiles/'+DDfile,'nodalVelocityConstraints',np.array([0.0,1.0,0.0]),'Velocty constrained in the x direction')
-setInputVariable('inputFiles/'+DDfile,'remeshFrequency','0')
-setInputVariable('inputFiles/'+DDfile,'maxJunctionIterations','0')
-setInputVariable('inputFiles/'+DDfile,'quadPerLength','1.0')
+shutil.copy2(DDfileTemplate,'input'+DDfile)
+setInputVariable('input'+DDfile,'timeSteppingMethod','adaptive') # adaptive or fixed
+setInputVariable('input'+DDfile,'dxMax','1') # max nodal displacement for when timeSteppingMethod=adaptive
+setInputVariable('input'+DDfile,'use_velocityFilter','0') # don't filter velocity if noise is enabled
+setInputVariable('input'+DDfile,'use_stochasticForce','0') # Langevin thermal noise enabled
+setInputVariable('input'+DDfile,'alphaLineTension','1')
+setInputVariable('input'+DDfile,'Lmin','5')  # min segment length (in Burgers vector units)
+setInputVariable('input'+DDfile,'Lmax','20')  # max segment length (in Burgers vector units)
+setInputVariable('input'+DDfile,'outputQuadraturePoints','1')  # output quadrature data
+setInputVariable('input'+DDfile,'computeElasticEnergyPerLength','1')  # output quadrature data
+setInputVariable('input'+DDfile,'glideSolverType','Galerkin')  # type of glide solver, or none
+setInputVariable('input'+DDfile,'climbSolverType','none')  # type of clim solver, or none
+setInputVector('input'+DDfile,'nodalVelocityConstraints',np.array([0.0,1.0,0.0]),'Velocty constrained in the x direction')
+setInputVariable('input'+DDfile,'remeshFrequency','0')
+setInputVariable('input'+DDfile,'maxJunctionIterations','0')
+setInputVariable('input'+DDfile,'quadPerLength','1.0')
 
 # Make a local copy of ElasticDeformation file, and modify that copy if necessary
 elasticDeformatinoFile='ElasticDeformation.txt';
 elasticDeformatinoFileTemplate='../../Library/ElasticDeformation/'+elasticDeformatinoFile;
 print("\033[1;32mCreating  elasticDeformatinoFile\033[0m")
-shutil.copy2(elasticDeformatinoFileTemplate,'inputFiles/'+elasticDeformatinoFile)
-#setInputVector('inputFiles/'+elasticDeformatinoFile,'ExternalStress0',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied stress')
-setInputVector('inputFiles/'+elasticDeformatinoFile,'ExternalStrainRate',np.array([0.0,0.0,0.0,0.0,0.0,1e-8]),'applied strain rate')
-setInputVector('inputFiles/'+elasticDeformatinoFile,'stiffnessRatio',np.array([0.0,0.0,0.0,0.0,0.0,1e20]),'stiffness ratio')
+shutil.copy2(elasticDeformatinoFileTemplate,'input'+elasticDeformatinoFile)
+#setInputVector('input'+elasticDeformatinoFile,'ExternalStress0',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied stress')
+setInputVector('input'+elasticDeformatinoFile,'ExternalStrainRate',np.array([0.0,0.0,0.0,0.0,0.0,1e-8]),'applied strain rate')
+setInputVector('input'+elasticDeformatinoFile,'stiffnessRatio',np.array([0.0,0.0,0.0,0.0,0.0,1e20]),'stiffness ratio')
 
 # Create polycrystal.txt using local material file
 meshFile='unitCube24.msh';
 meshFileTemplate='../../Library/Meshes/'+meshFile;
 print("\033[1;32mCreating  polycrystalFile\033[0m")
-shutil.copy2(meshFileTemplate,'inputFiles/'+meshFile)
+shutil.copy2(meshFileTemplate,'input'+meshFile)
 pf=PolyCrystalFile(materialFile);
 pf.absoluteTemperature=300;
 pf.meshFile=meshFile
@@ -127,7 +127,7 @@ microstructureFiles = []
 microstructureFileID=1;
 microstructureName='periodicDipoleIndividual.txt';
 microstructureFileTemplate='../../Library/Microstructures/'+microstructureName;
-microstructureFileLocal='inputFiles/microstructureFile'+str(microstructureFileID)+'.txt'
+microstructureFileLocal='inputmicrostructureFile'+str(microstructureFileID)+'.txt'
 microstructureFiles.append('microstructureFile'+str(microstructureFileID)+'.txt')
 print("\033[1;32mCreating  microstructureFile"+str(microstructureFileID)+"\033[0m")
 shutil.copy2(microstructureFileTemplate,microstructureFileLocal) # target filename is /dst/dir/file.ext
@@ -139,7 +139,7 @@ setInputVector(microstructureFileLocal,'dipoleHeights',np.array([boxSize/b_SI/4/
 setInputVector(microstructureFileLocal,'glideSteps',np.array([100.0,30.0]),'step of each dipole in the glide plane')
 
 print("\033[1;32mCreating  initialMicrostructureFile\033[0m")
-with open('inputFiles/initialMicrostructure.txt', "w") as initialMicrostructureFile:
+with open('inputinitialMicrostructure.txt', "w") as initialMicrostructureFile:
     for micrFile in microstructureFiles:
         initialMicrostructureFile.write('microstructureFile='+micrFile+';\n')
 ```
@@ -147,4 +147,4 @@ with open('inputFiles/initialMicrostructure.txt', "w") as initialMicrostructureF
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

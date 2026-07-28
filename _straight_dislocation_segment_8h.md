@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/StraightDislocationSegment.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::StraightDislocationSegment](Classes/classmodel_1_1_straight_dislocation_segment.md)**  |
+| class | **[model::StraightDislocationSegment](classmodel_1_1_straight_dislocation_segment)**  |
 
 
 
@@ -97,4 +97,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

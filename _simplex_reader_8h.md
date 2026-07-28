@@ -11,15 +11,15 @@ title: Mesh/SimplexReader.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SimplexReaderBase](Classes/structmodel_1_1_simplex_reader_base.md)**  |
-| struct | **[model::SimplexReader](Classes/structmodel_1_1_simplex_reader.md)**  |
-| struct | **[model::SimplexReader< 3 >](Classes/structmodel_1_1_simplex_reader_3_013_01_4.md)**  |
+| struct | **[model::SimplexReaderBase](structmodel_1_1_simplex_reader_base)**  |
+| struct | **[model::SimplexReader](structmodel_1_1_simplex_reader)**  |
+| struct | **[model::SimplexReader< 3 >](structmodel_1_1_simplex_reader_3_013_01_4)**  |
 
 
 
@@ -192,4 +192,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

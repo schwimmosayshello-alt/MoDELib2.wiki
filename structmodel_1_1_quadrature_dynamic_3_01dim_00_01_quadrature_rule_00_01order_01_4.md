@@ -16,27 +16,27 @@ title: model::QuadratureDynamic< dim, QuadratureRule, order >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [VectorDimTypeSelector](Classes/structmodel_1_1_vector_dim_type_selector.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::[VectorDim](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#typedef-vectordim) | **[VectorDim](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#typedef-vectordim)**  |
+| typedef [VectorDimTypeSelector](structmodel_1_1_vector_dim_type_selector)< dim, [order](triangle_8cpp#variable-order) >::[VectorDim](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#typedef-vectordim) | **[VectorDim](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const double & | **[weight](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-weight)**(const short unsigned int & N, const short unsigned int & k) |
-| const [VectorDim](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#typedef-vectordim) | **[abscissa](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-abscissa)**(const short unsigned int & N, const short unsigned int & k) |
-| template <typename IntegrandType \> <br>void | **[integrate](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-integrate)**(const short unsigned int & N, IntegrandType(*)(const double &) fp, IntegrandType & intgrl) |
-| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-integrate)**(const short unsigned int & N, const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const [VectorDim](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#typedef-vectordim) &, const Args &...) const mfp, const Args &... args) |
-| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-integrate)**(const short unsigned int & N, const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const int &, const Args &...) const mfp, const Args &... args) |
-| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-execute)**(const short unsigned int & N, AnyClass *const C, void(AnyClass::*)(const [VectorDim](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#typedef-vectordim) &, const Args &...) mfp, const Args &... args) |
-| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-execute)**(const short unsigned int & N, AnyClass *const C, void(AnyClass::*)(const int &, const Args &...) mfp, const Args &... args) |
-| std::set< int > | **[fillSet](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-fillset)**(std::set< int > & temp) |
-| std::set< int > | **[fillSet](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#function-fillset)**() |
+| const double & | **[weight](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-weight)**(const short unsigned int & N, const short unsigned int & k) |
+| const [VectorDim](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#typedef-vectordim) | **[abscissa](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-abscissa)**(const short unsigned int & N, const short unsigned int & k) |
+| template <typename IntegrandType \> <br>void | **[integrate](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-integrate)**(const short unsigned int & N, IntegrandType(*)(const double &) fp, IntegrandType & intgrl) |
+| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-integrate)**(const short unsigned int & N, const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const [VectorDim](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#typedef-vectordim) &, const Args &...) const mfp, const Args &... args) |
+| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-integrate)**(const short unsigned int & N, const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const int &, const Args &...) const mfp, const Args &... args) |
+| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-execute)**(const short unsigned int & N, AnyClass *const C, void(AnyClass::*)(const [VectorDim](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#typedef-vectordim) &, const Args &...) mfp, const Args &... args) |
+| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-execute)**(const short unsigned int & N, AnyClass *const C, void(AnyClass::*)(const int &, const Args &...) mfp, const Args &... args) |
+| std::set< int > | **[fillSet](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-fillset)**(std::set< int > & temp) |
+| std::set< int > | **[fillSet](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#function-fillset)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::set< int > | **[orderSet](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md#variable-orderset)**  |
+| const std::set< int > | **[orderSet](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4#variable-orderset)**  |
 
 ## Detailed Description
 
@@ -177,4 +177,4 @@ static const std::set< int > orderSet =QuadratureDynamic<dim,QuadratureRule,orde
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

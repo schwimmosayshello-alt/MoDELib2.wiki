@@ -11,7 +11,7 @@ title: DDvtk/VTKsegments.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -60,7 +60,7 @@ double getEwaldLength(const std::vector<Eigen::Matrix<double,dim,1>>& periodicBa
 }
 
     VTKsegments::VTKsegments(const std::string& folderName) :
-    /* init */ perser(folderName+"/inputFiles/vtkSegments.txt")
+    /* init */ perser(folderName+"/inputvtkSegments.txt")
     /* init */,material(perser.readString("materialFile",true),perser.readScalar<double>("absoluteTemperature",true))
     /* init */,quadPerLength(perser.readScalar<double>("quadPerLength",true))
     /* init */,externalStress(perser.readMatrix<double>("ExternalStress0",3,3,true))
@@ -660,4 +660,4 @@ double VTKsegments::latticeParameter() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

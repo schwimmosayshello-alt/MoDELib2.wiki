@@ -12,99 +12,99 @@ title: model::Simplex< dim, 0 >
 
 `#include <Simplex.h>`
 
-Inherits from [model::SimplexBase< dim, 0 >](Classes/structmodel_1_1_simplex_base.md), [model::SimplexChild< dim, 0 >](Classes/classmodel_1_1_simplex_child.md), [model::StaticID< SimplexBase< _dim, order > >](Classes/classmodel_1_1_static_i_d.md), std::map< SimplexTraits< dim, order+1 >::SimplexIDType, const Simplex< dim, order+1 > *const >
+Inherits from [model::SimplexBase< dim, 0 >](structmodel_1_1_simplex_base), [model::SimplexChild< dim, 0 >](classmodel_1_1_simplex_child), [model::StaticID< SimplexBase< _dim, order > >](classmodel_1_1_static_i_d), std::map< SimplexTraits< dim, order+1 >::SimplexIDType, const Simplex< dim, order+1 > *const >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[@18](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#enum-@18)** { order =0} |
-| enum| **[@19](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#enum-@19)** { nVertices =SimplexTraits<dim,order>::nVertices} |
-| enum| **[@20](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#enum-@20)** { nFaces =SimplexTraits<dim,order>::nFaces} |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), [order](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#enumvalue-order) >::[SimplexIDType](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#typedef-simplexidtype) | **[SimplexIDType](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#typedef-simplexidtype)**  |
+| enum| **[@18](classmodel_1_1_simplex_3_01dim_00_010_01_4#enum-@18)** { order =0} |
+| enum| **[@19](classmodel_1_1_simplex_3_01dim_00_010_01_4#enum-@19)** { nVertices =SimplexTraits<dim,order>::nVertices} |
+| enum| **[@20](classmodel_1_1_simplex_3_01dim_00_010_01_4#enum-@20)** { nFaces =SimplexTraits<dim,order>::nFaces} |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< [dim](structmodel_1_1_simplex_base#variable-dim), [order](classmodel_1_1_simplex_3_01dim_00_010_01_4#enumvalue-order) >::[SimplexIDType](classmodel_1_1_simplex_3_01dim_00_010_01_4#typedef-simplexidtype) | **[SimplexIDType](classmodel_1_1_simplex_3_01dim_00_010_01_4#typedef-simplexidtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Simplex](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#function-simplex)**([SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim) > *const m, const [SimplexIDType](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#typedef-simplexidtype) & vIN) |
-| | **[~Simplex](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#function-~simplex)**() |
-| std::set< const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), 0 > * > | **[boundaryNeighbors](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#function-boundaryneighbors)**() const |
-| Eigen::Matrix< double, [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), 1 > | **[outNormal](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#function-outnormal)**() const |
-| Eigen::Matrix< double, [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), 1 > | **[outNormal](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#function-outnormal)**(const size_t & rID) const |
+| | **[Simplex](classmodel_1_1_simplex_3_01dim_00_010_01_4#function-simplex)**([SimplicialMesh](classmodel_1_1_simplicial_mesh)< [dim](structmodel_1_1_simplex_base#variable-dim) > *const m, const [SimplexIDType](classmodel_1_1_simplex_3_01dim_00_010_01_4#typedef-simplexidtype) & vIN) |
+| | **[~Simplex](classmodel_1_1_simplex_3_01dim_00_010_01_4#function-~simplex)**() |
+| std::set< const [Simplex](classmodel_1_1_simplex)< [dim](structmodel_1_1_simplex_base#variable-dim), 0 > * > | **[boundaryNeighbors](classmodel_1_1_simplex_3_01dim_00_010_01_4#function-boundaryneighbors)**() const |
+| Eigen::Matrix< double, [dim](structmodel_1_1_simplex_base#variable-dim), 1 > | **[outNormal](classmodel_1_1_simplex_3_01dim_00_010_01_4#function-outnormal)**() const |
+| Eigen::Matrix< double, [dim](structmodel_1_1_simplex_base#variable-dim), 1 > | **[outNormal](classmodel_1_1_simplex_3_01dim_00_010_01_4#function-outnormal)**(const size_t & rID) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), 1 > | **[P0](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md#variable-p0)**  |
+| const Eigen::Matrix< double, [dim](structmodel_1_1_simplex_base#variable-dim), 1 > | **[P0](classmodel_1_1_simplex_3_01dim_00_010_01_4#variable-p0)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::SimplexBase< dim, 0 >](Classes/structmodel_1_1_simplex_base.md)**
+**Public Types inherited from [model::SimplexBase< dim, 0 >](structmodel_1_1_simplex_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), [order](Files/triangle_8cpp.md#variable-order) > | **[SimplexTraitsType](Classes/structmodel_1_1_simplex_base.md#typedef-simplextraitstype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< [dim](structmodel_1_1_simplex_base#variable-dim), [order](triangle_8cpp#variable-order) > | **[SimplexTraitsType](structmodel_1_1_simplex_base#typedef-simplextraitstype)**  |
 
-**Public Functions inherited from [model::SimplexBase< dim, 0 >](Classes/structmodel_1_1_simplex_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[SimplexBase](Classes/structmodel_1_1_simplex_base.md#function-simplexbase)**([SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim) > *const m, const [SimplexIDType](Classes/structmodel_1_1_simplex_base.md#typedef-simplexidtype) & vIN) |
-| [SimplexObserverBase](Classes/structmodel_1_1_simplex_observer_base.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), [order](Files/triangle_8cpp.md#variable-order) > & | **[observer](Classes/structmodel_1_1_simplex_base.md#function-observer)**() |
-| std::array< const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), 0 > *, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim), [order](Files/triangle_8cpp.md#variable-order) >::nVertices > | **[vertices](Classes/structmodel_1_1_simplex_base.md#function-vertices)**() const |
-
-**Public Attributes inherited from [model::SimplexBase< dim, 0 >](Classes/structmodel_1_1_simplex_base.md)**
+**Public Functions inherited from [model::SimplexBase< dim, 0 >](structmodel_1_1_simplex_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr short int | **[dim](Classes/structmodel_1_1_simplex_base.md#variable-dim)**  |
-| [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< [dim](Classes/structmodel_1_1_simplex_base.md#variable-dim) > *const | **[mesh](Classes/structmodel_1_1_simplex_base.md#variable-mesh)**  |
-| const [SimplexIDType](Classes/structmodel_1_1_simplex_base.md#typedef-simplexidtype) | **[xID](Classes/structmodel_1_1_simplex_base.md#variable-xid)**  |
+| | **[SimplexBase](structmodel_1_1_simplex_base#function-simplexbase)**([SimplicialMesh](classmodel_1_1_simplicial_mesh)< [dim](structmodel_1_1_simplex_base#variable-dim) > *const m, const [SimplexIDType](structmodel_1_1_simplex_base#typedef-simplexidtype) & vIN) |
+| [SimplexObserverBase](structmodel_1_1_simplex_observer_base)< [dim](structmodel_1_1_simplex_base#variable-dim), [order](triangle_8cpp#variable-order) > & | **[observer](structmodel_1_1_simplex_base#function-observer)**() |
+| std::array< const [Simplex](classmodel_1_1_simplex)< [dim](structmodel_1_1_simplex_base#variable-dim), 0 > *, [SimplexTraits](structmodel_1_1_simplex_traits)< [dim](structmodel_1_1_simplex_base#variable-dim), [order](triangle_8cpp#variable-order) >::nVertices > | **[vertices](structmodel_1_1_simplex_base#function-vertices)**() const |
 
-**Public Types inherited from [model::SimplexChild< dim, 0 >](Classes/classmodel_1_1_simplex_child.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::[SimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-simplextype) | **[SimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-simplextype)**  |
-| typedef std::map< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::SimplexIDType, const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order) > *const  > | **[SiblingsContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-siblingscontainertype)**  |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 >::[SimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-simplextype) | **[ParentSimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplextype)**  |
-| typedef std::map< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 >::SimplexIDType, const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 > *const  > | **[ParentContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-parentcontainertype)**  |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 >::SimplexIDType | **[ParentSimplexIDType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplexidtype)**  |
-
-**Public Functions inherited from [model::SimplexChild< dim, 0 >](Classes/classmodel_1_1_simplex_child.md)**
+**Public Attributes inherited from [model::SimplexBase< dim, 0 >](structmodel_1_1_simplex_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[addToParents](Classes/classmodel_1_1_simplex_child.md#function-addtoparents)**(const [ParentSimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplextype) *const pP) |
-| void | **[removeFromParents](Classes/classmodel_1_1_simplex_child.md#function-removefromparents)**(const [ParentSimplexType](Classes/classmodel_1_1_simplex_child.md#typedef-parentsimplextype) *const pP) |
-| [ParentContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-parentcontainertype) & | **[parents](Classes/classmodel_1_1_simplex_child.md#function-parents)**() |
-| const [ParentContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-parentcontainertype) & | **[parents](Classes/classmodel_1_1_simplex_child.md#function-parents)**() const |
-| const [SiblingsContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-siblingscontainertype) & | **[siblings](Classes/classmodel_1_1_simplex_child.md#function-siblings)**() const |
-| [SiblingsContainerType](Classes/classmodel_1_1_simplex_child.md#typedef-siblingscontainertype) & | **[siblings](Classes/classmodel_1_1_simplex_child.md#function-siblings)**() |
-| bool | **[isBoundarySimplex](Classes/classmodel_1_1_simplex_child.md#function-isboundarysimplex)**() const |
-| bool | **[isRegionBoundarySimplex](Classes/classmodel_1_1_simplex_child.md#function-isregionboundarysimplex)**() const |
-| bool | **[isInRegion](Classes/classmodel_1_1_simplex_child.md#function-isinregion)**(const size_t & rID) const |
-| std::set< size_t > | **[regionIDs](Classes/classmodel_1_1_simplex_child.md#function-regionids)**() const |
+| constexpr short int | **[dim](structmodel_1_1_simplex_base#variable-dim)**  |
+| [SimplicialMesh](classmodel_1_1_simplicial_mesh)< [dim](structmodel_1_1_simplex_base#variable-dim) > *const | **[mesh](structmodel_1_1_simplex_base#variable-mesh)**  |
+| const [SimplexIDType](structmodel_1_1_simplex_base#typedef-simplexidtype) | **[xID](structmodel_1_1_simplex_base#variable-xid)**  |
 
-**Public Functions inherited from [model::StaticID< SimplexBase< _dim, order > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Types inherited from [model::SimplexChild< dim, 0 >](classmodel_1_1_simplex_child)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::[SimplexType](classmodel_1_1_simplex_child#typedef-simplextype) | **[SimplexType](classmodel_1_1_simplex_child#typedef-simplextype)**  |
+| typedef std::map< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::SimplexIDType, const [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order) > *const  > | **[SiblingsContainerType](classmodel_1_1_simplex_child#typedef-siblingscontainertype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)+1 >::[SimplexType](classmodel_1_1_simplex_child#typedef-simplextype) | **[ParentSimplexType](classmodel_1_1_simplex_child#typedef-parentsimplextype)**  |
+| typedef std::map< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)+1 >::SimplexIDType, const [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order)+1 > *const  > | **[ParentContainerType](classmodel_1_1_simplex_child#typedef-parentcontainertype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)+1 >::SimplexIDType | **[ParentSimplexIDType](classmodel_1_1_simplex_child#typedef-parentsimplexidtype)**  |
 
-**Public Attributes inherited from [model::StaticID< SimplexBase< _dim, order > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::SimplexChild< dim, 0 >](classmodel_1_1_simplex_child)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| void | **[addToParents](classmodel_1_1_simplex_child#function-addtoparents)**(const [ParentSimplexType](classmodel_1_1_simplex_child#typedef-parentsimplextype) *const pP) |
+| void | **[removeFromParents](classmodel_1_1_simplex_child#function-removefromparents)**(const [ParentSimplexType](classmodel_1_1_simplex_child#typedef-parentsimplextype) *const pP) |
+| [ParentContainerType](classmodel_1_1_simplex_child#typedef-parentcontainertype) & | **[parents](classmodel_1_1_simplex_child#function-parents)**() |
+| const [ParentContainerType](classmodel_1_1_simplex_child#typedef-parentcontainertype) & | **[parents](classmodel_1_1_simplex_child#function-parents)**() const |
+| const [SiblingsContainerType](classmodel_1_1_simplex_child#typedef-siblingscontainertype) & | **[siblings](classmodel_1_1_simplex_child#function-siblings)**() const |
+| [SiblingsContainerType](classmodel_1_1_simplex_child#typedef-siblingscontainertype) & | **[siblings](classmodel_1_1_simplex_child#function-siblings)**() |
+| bool | **[isBoundarySimplex](classmodel_1_1_simplex_child#function-isboundarysimplex)**() const |
+| bool | **[isRegionBoundarySimplex](classmodel_1_1_simplex_child#function-isregionboundarysimplex)**() const |
+| bool | **[isInRegion](classmodel_1_1_simplex_child#function-isinregion)**(const size_t & rID) const |
+| std::set< size_t > | **[regionIDs](classmodel_1_1_simplex_child#function-regionids)**() const |
+
+**Public Functions inherited from [model::StaticID< SimplexBase< _dim, order > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< SimplexBase< _dim, order > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -162,12 +162,12 @@ Simplex(
 ```
 
 
-vINthe (possibly unsorted) ID of this [Simplex](Classes/classmodel_1_1_simplex.md)
+vINthe (possibly unsorted) ID of this [Simplex](classmodel_1_1_simplex)
 
 
 Constructur performs the following operations:
 
--1 Adds this to the [SimplexObserver](Classes/structmodel_1_1_simplex_observer.md)
+-1 Adds this to the [SimplexObserver](structmodel_1_1_simplex_observer)
 
 
 ### function ~Simplex
@@ -211,4 +211,4 @@ const Eigen::Matrix< double, dim, 1 > P0;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

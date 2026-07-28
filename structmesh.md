@@ -13,59 +13,59 @@ title: mesh
 
 |                | Name           |
 | -------------- | -------------- |
-| struct [memorypool](Classes/structmemorypool.md) | **[triangles](Classes/structmesh.md#variable-triangles)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[subsegs](Classes/structmesh.md#variable-subsegs)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[vertices](Classes/structmesh.md#variable-vertices)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[viri](Classes/structmesh.md#variable-viri)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[badsubsegs](Classes/structmesh.md#variable-badsubsegs)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[badtriangles](Classes/structmesh.md#variable-badtriangles)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[flipstackers](Classes/structmesh.md#variable-flipstackers)**  |
-| struct [memorypool](Classes/structmemorypool.md) | **[splaynodes](Classes/structmesh.md#variable-splaynodes)**  |
-| struct [badtriang](Classes/structbadtriang.md) *[4096] | **[queuefront](Classes/structmesh.md#variable-queuefront)**  |
-| struct [badtriang](Classes/structbadtriang.md) *[4096] | **[queuetail](Classes/structmesh.md#variable-queuetail)**  |
-| int[4096] | **[nextnonemptyq](Classes/structmesh.md#variable-nextnonemptyq)**  |
-| int | **[firstnonemptyq](Classes/structmesh.md#variable-firstnonemptyq)**  |
-| struct [flipstacker](Classes/structflipstacker.md) * | **[lastflip](Classes/structmesh.md#variable-lastflip)**  |
-| REAL | **[xmin](Classes/structmesh.md#variable-xmin)**  |
-| REAL | **[xmax](Classes/structmesh.md#variable-xmax)**  |
-| REAL | **[ymin](Classes/structmesh.md#variable-ymin)**  |
-| REAL | **[ymax](Classes/structmesh.md#variable-ymax)**  |
-| REAL | **[xminextreme](Classes/structmesh.md#variable-xminextreme)**  |
-| int | **[invertices](Classes/structmesh.md#variable-invertices)**  |
-| int | **[inelements](Classes/structmesh.md#variable-inelements)**  |
-| int | **[insegments](Classes/structmesh.md#variable-insegments)**  |
-| int | **[holes](Classes/structmesh.md#variable-holes)**  |
-| int | **[regions](Classes/structmesh.md#variable-regions)**  |
-| int | **[undeads](Classes/structmesh.md#variable-undeads)**  |
-| long | **[edges](Classes/structmesh.md#variable-edges)**  |
-| int | **[mesh_dim](Classes/structmesh.md#variable-mesh-dim)**  |
-| int | **[nextras](Classes/structmesh.md#variable-nextras)**  |
-| int | **[eextras](Classes/structmesh.md#variable-eextras)**  |
-| long | **[hullsize](Classes/structmesh.md#variable-hullsize)**  |
-| int | **[steinerleft](Classes/structmesh.md#variable-steinerleft)**  |
-| int | **[vertexmarkindex](Classes/structmesh.md#variable-vertexmarkindex)**  |
-| int | **[vertex2triindex](Classes/structmesh.md#variable-vertex2triindex)**  |
-| int | **[highorderindex](Classes/structmesh.md#variable-highorderindex)**  |
-| int | **[elemattribindex](Classes/structmesh.md#variable-elemattribindex)**  |
-| int | **[areaboundindex](Classes/structmesh.md#variable-areaboundindex)**  |
-| int | **[checksegments](Classes/structmesh.md#variable-checksegments)**  |
-| int | **[checkquality](Classes/structmesh.md#variable-checkquality)**  |
-| int | **[readnodefile](Classes/structmesh.md#variable-readnodefile)**  |
-| long | **[samples](Classes/structmesh.md#variable-samples)**  |
-| long | **[incirclecount](Classes/structmesh.md#variable-incirclecount)**  |
-| long | **[counterclockcount](Classes/structmesh.md#variable-counterclockcount)**  |
-| long | **[orient3dcount](Classes/structmesh.md#variable-orient3dcount)**  |
-| long | **[hyperbolacount](Classes/structmesh.md#variable-hyperbolacount)**  |
-| long | **[circumcentercount](Classes/structmesh.md#variable-circumcentercount)**  |
-| long | **[circletopcount](Classes/structmesh.md#variable-circletopcount)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[infvertex1](Classes/structmesh.md#variable-infvertex1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[infvertex2](Classes/structmesh.md#variable-infvertex2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[infvertex3](Classes/structmesh.md#variable-infvertex3)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[dummytri](Classes/structmesh.md#variable-dummytri)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[dummytribase](Classes/structmesh.md#variable-dummytribase)**  |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) * | **[dummysub](Classes/structmesh.md#variable-dummysub)**  |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) * | **[dummysubbase](Classes/structmesh.md#variable-dummysubbase)**  |
-| struct [otri](Classes/structotri.md) | **[recenttri](Classes/structmesh.md#variable-recenttri)**  |
+| struct [memorypool](structmemorypool) | **[triangles](structmesh#variable-triangles)**  |
+| struct [memorypool](structmemorypool) | **[subsegs](structmesh#variable-subsegs)**  |
+| struct [memorypool](structmemorypool) | **[vertices](structmesh#variable-vertices)**  |
+| struct [memorypool](structmemorypool) | **[viri](structmesh#variable-viri)**  |
+| struct [memorypool](structmemorypool) | **[badsubsegs](structmesh#variable-badsubsegs)**  |
+| struct [memorypool](structmemorypool) | **[badtriangles](structmesh#variable-badtriangles)**  |
+| struct [memorypool](structmemorypool) | **[flipstackers](structmesh#variable-flipstackers)**  |
+| struct [memorypool](structmemorypool) | **[splaynodes](structmesh#variable-splaynodes)**  |
+| struct [badtriang](structbadtriang) *[4096] | **[queuefront](structmesh#variable-queuefront)**  |
+| struct [badtriang](structbadtriang) *[4096] | **[queuetail](structmesh#variable-queuetail)**  |
+| int[4096] | **[nextnonemptyq](structmesh#variable-nextnonemptyq)**  |
+| int | **[firstnonemptyq](structmesh#variable-firstnonemptyq)**  |
+| struct [flipstacker](structflipstacker) * | **[lastflip](structmesh#variable-lastflip)**  |
+| REAL | **[xmin](structmesh#variable-xmin)**  |
+| REAL | **[xmax](structmesh#variable-xmax)**  |
+| REAL | **[ymin](structmesh#variable-ymin)**  |
+| REAL | **[ymax](structmesh#variable-ymax)**  |
+| REAL | **[xminextreme](structmesh#variable-xminextreme)**  |
+| int | **[invertices](structmesh#variable-invertices)**  |
+| int | **[inelements](structmesh#variable-inelements)**  |
+| int | **[insegments](structmesh#variable-insegments)**  |
+| int | **[holes](structmesh#variable-holes)**  |
+| int | **[regions](structmesh#variable-regions)**  |
+| int | **[undeads](structmesh#variable-undeads)**  |
+| long | **[edges](structmesh#variable-edges)**  |
+| int | **[mesh_dim](structmesh#variable-mesh-dim)**  |
+| int | **[nextras](structmesh#variable-nextras)**  |
+| int | **[eextras](structmesh#variable-eextras)**  |
+| long | **[hullsize](structmesh#variable-hullsize)**  |
+| int | **[steinerleft](structmesh#variable-steinerleft)**  |
+| int | **[vertexmarkindex](structmesh#variable-vertexmarkindex)**  |
+| int | **[vertex2triindex](structmesh#variable-vertex2triindex)**  |
+| int | **[highorderindex](structmesh#variable-highorderindex)**  |
+| int | **[elemattribindex](structmesh#variable-elemattribindex)**  |
+| int | **[areaboundindex](structmesh#variable-areaboundindex)**  |
+| int | **[checksegments](structmesh#variable-checksegments)**  |
+| int | **[checkquality](structmesh#variable-checkquality)**  |
+| int | **[readnodefile](structmesh#variable-readnodefile)**  |
+| long | **[samples](structmesh#variable-samples)**  |
+| long | **[incirclecount](structmesh#variable-incirclecount)**  |
+| long | **[counterclockcount](structmesh#variable-counterclockcount)**  |
+| long | **[orient3dcount](structmesh#variable-orient3dcount)**  |
+| long | **[hyperbolacount](structmesh#variable-hyperbolacount)**  |
+| long | **[circumcentercount](structmesh#variable-circumcentercount)**  |
+| long | **[circletopcount](structmesh#variable-circletopcount)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[infvertex1](structmesh#variable-infvertex1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[infvertex2](structmesh#variable-infvertex2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[infvertex3](structmesh#variable-infvertex3)**  |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[dummytri](structmesh#variable-dummytri)**  |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[dummytribase](structmesh#variable-dummytribase)**  |
+| [subseg](triangle_8cpp#typedef-subseg) * | **[dummysub](structmesh#variable-dummysub)**  |
+| [subseg](triangle_8cpp#typedef-subseg) * | **[dummysubbase](structmesh#variable-dummysubbase)**  |
+| struct [otri](structotri) | **[recenttri](structmesh#variable-recenttri)**  |
 
 ## Public Attributes Documentation
 
@@ -442,4 +442,4 @@ struct otri recenttri;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

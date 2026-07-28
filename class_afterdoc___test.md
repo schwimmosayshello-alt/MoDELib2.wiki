@@ -16,19 +16,19 @@ title: Afterdoc_Test
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[EnumType](Classes/class_afterdoc___test.md#enum-enumtype)** { EVal1, EVal2} |
+| enum| **[EnumType](class_afterdoc___test#enum-enumtype)** { EVal1, EVal2} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[member](Classes/class_afterdoc___test.md#function-member)**()<br>a member function.  |
+| void | **[member](class_afterdoc___test#function-member)**()<br>a member function.  |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[value](Classes/class_afterdoc___test.md#variable-value)**  |
+| int | **[value](class_afterdoc___test#variable-value)**  |
 
 ## Detailed Description
 
@@ -37,7 +37,7 @@ class Afterdoc_Test;
 ```
 
 
-[A](Classes/class_a.md) test class 
+[A](class_a) test class 
 
 ## Public Types Documentation
 
@@ -78,4 +78,4 @@ an integer value
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

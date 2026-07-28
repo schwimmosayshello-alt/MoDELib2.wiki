@@ -14,4 +14,4 @@ WIP **I think it calculates the stresses in periodic domains with dislocation di
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

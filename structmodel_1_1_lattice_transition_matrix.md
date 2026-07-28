@@ -12,48 +12,48 @@ title: model::LatticeTransitionMatrix
 
 `#include <LatticeTransitionMatrix.h>`
 
-Inherits from [model::RationalMatrix< dim >](Classes/classmodel_1_1_rational_matrix.md)
+Inherits from [model::RationalMatrix< dim >](classmodel_1_1_rational_matrix)
 
-Inherited by [model::CSL< dim >](Classes/classmodel_1_1_c_s_l.md), [model::DSCL< dim >](Classes/classmodel_1_1_d_s_c_l.md)
+Inherited by [model::CSL< dim >](classmodel_1_1_c_s_l), [model::DSCL< dim >](classmodel_1_1_d_s_c_l)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-vectordimi)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-matrixdimd)**  |
-| typedef [Lattice](Classes/classmodel_1_1_lattice.md)< dim > | **[LatticeType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-latticetype)**  |
-| typedef long long int | **[IntValueType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-intvaluetype)**  |
-| typedef Eigen::Matrix< [IntValueType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-intvaluetype), dim, dim > | **[MatrixInt](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-matrixint)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_lattice_transition_matrix#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](structmodel_1_1_lattice_transition_matrix#typedef-vectordimi)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](structmodel_1_1_lattice_transition_matrix#typedef-matrixdimd)**  |
+| typedef [Lattice](classmodel_1_1_lattice)< dim > | **[LatticeType](structmodel_1_1_lattice_transition_matrix#typedef-latticetype)**  |
+| typedef long long int | **[IntValueType](structmodel_1_1_lattice_transition_matrix#typedef-intvaluetype)**  |
+| typedef Eigen::Matrix< [IntValueType](structmodel_1_1_lattice_transition_matrix#typedef-intvaluetype), dim, dim > | **[MatrixInt](structmodel_1_1_lattice_transition_matrix#typedef-matrixint)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [IntValueType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-intvaluetype) | **[gcd](Classes/structmodel_1_1_lattice_transition_matrix.md#function-gcd)**(const [IntValueType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-intvaluetype) & a, const [IntValueType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-intvaluetype) & b) |
-| [RationalMatrix](Classes/classmodel_1_1_rational_matrix.md)< dim > | **[getTransitionMatrix](Classes/structmodel_1_1_lattice_transition_matrix.md#function-gettransitionmatrix)**(const [LatticeType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-latticetype) & A, const [LatticeType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-latticetype) & B) |
-| | **[LatticeTransitionMatrix](Classes/structmodel_1_1_lattice_transition_matrix.md#function-latticetransitionmatrix)**(const [LatticeType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-latticetype) & A_in, const [LatticeType](Classes/structmodel_1_1_lattice_transition_matrix.md#typedef-latticetype) & B_in) |
+| [IntValueType](structmodel_1_1_lattice_transition_matrix#typedef-intvaluetype) | **[gcd](structmodel_1_1_lattice_transition_matrix#function-gcd)**(const [IntValueType](structmodel_1_1_lattice_transition_matrix#typedef-intvaluetype) & a, const [IntValueType](structmodel_1_1_lattice_transition_matrix#typedef-intvaluetype) & b) |
+| [RationalMatrix](classmodel_1_1_rational_matrix)< dim > | **[getTransitionMatrix](structmodel_1_1_lattice_transition_matrix#function-gettransitionmatrix)**(const [LatticeType](structmodel_1_1_lattice_transition_matrix#typedef-latticetype) & A, const [LatticeType](structmodel_1_1_lattice_transition_matrix#typedef-latticetype) & B) |
+| | **[LatticeTransitionMatrix](structmodel_1_1_lattice_transition_matrix#function-latticetransitionmatrix)**(const [LatticeType](structmodel_1_1_lattice_transition_matrix#typedef-latticetype) & A_in, const [LatticeType](structmodel_1_1_lattice_transition_matrix#typedef-latticetype) & B_in) |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::RationalMatrix< dim >](Classes/classmodel_1_1_rational_matrix.md)**
+**Public Functions inherited from [model::RationalMatrix< dim >](classmodel_1_1_rational_matrix)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimD & R) |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimD & R) |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimI & Rn, const IntScalarType & Rd) |
-| MatrixDimD | **[asMatrix](Classes/classmodel_1_1_rational_matrix.md#function-asmatrix)**() const |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimD & R) |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimD & R) |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimI & Rn, const IntScalarType & Rd) |
+| MatrixDimD | **[asMatrix](classmodel_1_1_rational_matrix#function-asmatrix)**() const |
 
-**Public Attributes inherited from [model::RationalMatrix< dim >](Classes/classmodel_1_1_rational_matrix.md)**
+**Public Attributes inherited from [model::RationalMatrix< dim >](classmodel_1_1_rational_matrix)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const MatrixInt & | **[integerMatrix](Classes/classmodel_1_1_rational_matrix.md#variable-integermatrix)**  |
-| const IntValueType & | **[sigma](Classes/classmodel_1_1_rational_matrix.md#variable-sigma)**  |
-| const MatrixDimI & | **[integerMatrix](Classes/classmodel_1_1_rational_matrix.md#variable-integermatrix)**  |
-| const IntScalarType & | **[mu](Classes/classmodel_1_1_rational_matrix.md#variable-mu)**  |
+| const MatrixInt & | **[integerMatrix](classmodel_1_1_rational_matrix#variable-integermatrix)**  |
+| const IntValueType & | **[sigma](classmodel_1_1_rational_matrix#variable-sigma)**  |
+| const MatrixDimI & | **[integerMatrix](classmodel_1_1_rational_matrix#variable-integermatrix)**  |
+| const IntScalarType & | **[mu](classmodel_1_1_rational_matrix#variable-mu)**  |
 
 
 ## Detailed Description
@@ -64,7 +64,7 @@ struct model::LatticeTransitionMatrix;
 ```
 
 
-Class template that computes the Coincident Site [Lattice](Classes/classmodel_1_1_lattice.md) ([CSL](Classes/classmodel_1_1_c_s_l.md)) of two parent lattices using the Smith decomposition method [1].
+Class template that computes the Coincident Site [Lattice](classmodel_1_1_lattice) ([CSL](classmodel_1_1_c_s_l)) of two parent lattices using the Smith decomposition method [1].
 
 [1] Coincidence Lattices and Associated Shear Transformations 
 
@@ -124,7 +124,7 @@ static IntValueType gcd(
 ```
 
 
-Class template that computes the Coincident Site [Lattice](Classes/classmodel_1_1_lattice.md) ([CSL](Classes/classmodel_1_1_c_s_l.md)) of two parent lattices using the Smith decomposition method [1].
+Class template that computes the Coincident Site [Lattice](classmodel_1_1_lattice) ([CSL](classmodel_1_1_c_s_l)) of two parent lattices using the Smith decomposition method [1].
 
 [1] Coincidence Lattices and Associated Shear Transformations 
 
@@ -151,4 +151,4 @@ LatticeTransitionMatrix(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

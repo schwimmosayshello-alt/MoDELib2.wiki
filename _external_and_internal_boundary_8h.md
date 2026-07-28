@@ -11,13 +11,13 @@ title: FEM/ExternalAndInternalBoundary.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::ExternalAndInternalBoundary](Classes/structmodel_1_1_external_and_internal_boundary.md)**  |
+| struct | **[model::ExternalAndInternalBoundary](structmodel_1_1_external_and_internal_boundary)**  |
 
 
 
@@ -93,4 +93,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

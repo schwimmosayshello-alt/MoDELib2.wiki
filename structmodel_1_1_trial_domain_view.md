@@ -16,14 +16,14 @@ title: model::TrialDomainView
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md#function-trialdomainview)**(const [EvalExpression](Classes/structmodel_1_1_eval_expression.md)< EvalType > & ee) |
-| | **[TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md#function-trialdomainview)**([EvalExpression](Classes/structmodel_1_1_eval_expression.md)< EvalType > && ee) |
+| | **[TrialDomainView](structmodel_1_1_trial_domain_view#function-trialdomainview)**(const [EvalExpression](structmodel_1_1_eval_expression)< EvalType > & ee) |
+| | **[TrialDomainView](structmodel_1_1_trial_domain_view#function-trialdomainview)**([EvalExpression](structmodel_1_1_eval_expression)< EvalType > && ee) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< [EvalExpression](Classes/structmodel_1_1_eval_expression.md)< EvalType > > | **[evalExp](Classes/structmodel_1_1_trial_domain_view.md#variable-evalexp)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< [EvalExpression](structmodel_1_1_eval_expression)< EvalType > > | **[evalExp](structmodel_1_1_trial_domain_view#variable-evalexp)**  |
 
 ## Detailed Description
 
@@ -64,4 +64,4 @@ ExpressionRef< EvalExpression< EvalType > > evalExp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

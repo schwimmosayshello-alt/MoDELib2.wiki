@@ -14,14 +14,14 @@ Documentation for a class.  [More...](#detailed-description)
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[__init__](Classes/classpyexample_1_1_py_class.md#function---init--)**(self self)<br>The constructor.  |
-| def | **[PyMethod](Classes/classpyexample_1_1_py_class.md#function-pymethod)**(self self)<br>Documentation for a method.  |
+| def | **[__init__](classpyexample_1_1_py_class#function---init--)**(self self)<br>The constructor.  |
+| def | **[PyMethod](classpyexample_1_1_py_class#function-pymethod)**(self self)<br>Documentation for a method.  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[classVar](Classes/classpyexample_1_1_py_class.md#variable-classvar)** <br>[A](Classes/class_a.md) class variable.  |
+| int | **[classVar](classpyexample_1_1_py_class#variable-classvar)** <br>[A](class_a) class variable.  |
 
 ## Detailed Description
 
@@ -68,8 +68,8 @@ Documentation for a method.
 static int classVar =  0;;
 ```
 
-[A](Classes/class_a.md) class variable. 
+[A](class_a) class variable. 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

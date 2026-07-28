@@ -16,34 +16,34 @@ title: model::SphericalInclusionIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_spherical_inclusion_i_o.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_spherical_inclusion_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_spherical_inclusion_i_o#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_spherical_inclusion_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename SphericalInclusionType \> <br>| **[SphericalInclusionIO](Classes/structmodel_1_1_spherical_inclusion_i_o.md#function-sphericalinclusionio)**(const SphericalInclusionType & ei) |
-| | **[SphericalInclusionIO](Classes/structmodel_1_1_spherical_inclusion_i_o.md#function-sphericalinclusionio)**(const size_t & inclusionID_in, const [VectorDim](Classes/structmodel_1_1_spherical_inclusion_i_o.md#typedef-vectordim) & C_in, const double & a_in, const [MatrixDim](Classes/structmodel_1_1_spherical_inclusion_i_o.md#typedef-matrixdim) & eT_in, const double & mobilityReduction_in, const int & phaseID_in) |
-| | **[SphericalInclusionIO](Classes/structmodel_1_1_spherical_inclusion_i_o.md#function-sphericalinclusionio)**() |
-| | **[SphericalInclusionIO](Classes/structmodel_1_1_spherical_inclusion_i_o.md#function-sphericalinclusionio)**(std::stringstream & ss) |
+| template <typename SphericalInclusionType \> <br>| **[SphericalInclusionIO](structmodel_1_1_spherical_inclusion_i_o#function-sphericalinclusionio)**(const SphericalInclusionType & ei) |
+| | **[SphericalInclusionIO](structmodel_1_1_spherical_inclusion_i_o#function-sphericalinclusionio)**(const size_t & inclusionID_in, const [VectorDim](structmodel_1_1_spherical_inclusion_i_o#typedef-vectordim) & C_in, const double & a_in, const [MatrixDim](structmodel_1_1_spherical_inclusion_i_o#typedef-matrixdim) & eT_in, const double & mobilityReduction_in, const int & phaseID_in) |
+| | **[SphericalInclusionIO](structmodel_1_1_spherical_inclusion_i_o#function-sphericalinclusionio)**() |
+| | **[SphericalInclusionIO](structmodel_1_1_spherical_inclusion_i_o#function-sphericalinclusionio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[inclusionID](Classes/structmodel_1_1_spherical_inclusion_i_o.md#variable-inclusionid)**  |
-| [VectorDim](Classes/structmodel_1_1_spherical_inclusion_i_o.md#typedef-vectordim) | **[C](Classes/structmodel_1_1_spherical_inclusion_i_o.md#variable-c)**  |
-| double | **[a](Classes/structmodel_1_1_spherical_inclusion_i_o.md#variable-a)**  |
-| [MatrixDim](Classes/structmodel_1_1_spherical_inclusion_i_o.md#typedef-matrixdim) | **[eT](Classes/structmodel_1_1_spherical_inclusion_i_o.md#variable-et)**  |
-| double | **[mobilityReduction](Classes/structmodel_1_1_spherical_inclusion_i_o.md#variable-mobilityreduction)**  |
-| int | **[phaseID](Classes/structmodel_1_1_spherical_inclusion_i_o.md#variable-phaseid)**  |
+| size_t | **[inclusionID](structmodel_1_1_spherical_inclusion_i_o#variable-inclusionid)**  |
+| [VectorDim](structmodel_1_1_spherical_inclusion_i_o#typedef-vectordim) | **[C](structmodel_1_1_spherical_inclusion_i_o#variable-c)**  |
+| double | **[a](structmodel_1_1_spherical_inclusion_i_o#variable-a)**  |
+| [MatrixDim](structmodel_1_1_spherical_inclusion_i_o#typedef-matrixdim) | **[eT](structmodel_1_1_spherical_inclusion_i_o#variable-et)**  |
+| double | **[mobilityReduction](structmodel_1_1_spherical_inclusion_i_o#variable-mobilityreduction)**  |
+| int | **[phaseID](structmodel_1_1_spherical_inclusion_i_o#variable-phaseid)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_spherical_inclusion_i_o.md#friend-operator<<)**(T & os, const [SphericalInclusionIO](Classes/structmodel_1_1_spherical_inclusion_i_o.md)< dim > & ei)  |
+| T & | **[operator<<](structmodel_1_1_spherical_inclusion_i_o#friend-operator<<)**(T & os, const [SphericalInclusionIO](structmodel_1_1_spherical_inclusion_i_o)< dim > & ei)  |
 
 ## Detailed Description
 
@@ -169,4 +169,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

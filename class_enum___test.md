@@ -16,8 +16,8 @@ title: Enum_Test
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[TEnum](Classes/class_enum___test.md#enum-tenum)** { Val1, Val2} |
-| enum| **[AnotherEnum](Classes/class_enum___test.md#enum-anotherenum)** { V1, V2} |
+| enum| **[TEnum](class_enum___test#enum-tenum)** { Val1, Val2} |
+| enum| **[AnotherEnum](class_enum___test#enum-anotherenum)** { V1, V2} |
 
 ## Detailed Description
 
@@ -40,7 +40,7 @@ The class description.
 
 
 
-[A](Classes/class_a.md) description of the enum type. 
+[A](class_a) description of the enum type. 
 
 
 ### enum AnotherEnum
@@ -58,4 +58,4 @@ Another enum, with inline docs
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

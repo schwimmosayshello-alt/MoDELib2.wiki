@@ -11,19 +11,19 @@ title: DislocationDynamics/DislocationNetworkTraits.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationNetworkTraitsBase](Classes/structmodel_1_1_dislocation_network_traits_base.md)**  |
-| struct | **[model::TypeTraits< DislocationNetwork< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_network_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationLoop< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_loop_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationLoopNode< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_loop_node_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationLoopLink< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_loop_link_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationNode< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_node_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationSegment< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_segment_3_01dim_01_4_01_4.md)**  |
+| struct | **[model::DislocationNetworkTraitsBase](structmodel_1_1_dislocation_network_traits_base)**  |
+| struct | **[model::TypeTraits< DislocationNetwork< dim > >](structmodel_1_1_type_traits_3_01_dislocation_network_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationLoop< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationLoopNode< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_node_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationLoopLink< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_link_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationNode< dim > >](structmodel_1_1_type_traits_3_01_dislocation_node_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationSegment< dim > >](structmodel_1_1_type_traits_3_01_dislocation_segment_3_01dim_01_4_01_4)**  |
 
 
 
@@ -154,4 +154,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

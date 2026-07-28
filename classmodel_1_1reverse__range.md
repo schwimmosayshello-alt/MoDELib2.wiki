@@ -16,9 +16,9 @@ title: model::reverse_range
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[reverse_range](Classes/classmodel_1_1reverse__range.md#function-reverse-range)**(T & x) |
-| auto | **[begin](Classes/classmodel_1_1reverse__range.md#function-begin)**() const |
-| auto | **[end](Classes/classmodel_1_1reverse__range.md#function-end)**() const |
+| | **[reverse_range](classmodel_1_1reverse__range#function-reverse-range)**(T & x) |
+| auto | **[begin](classmodel_1_1reverse__range#function-begin)**() const |
+| auto | **[end](classmodel_1_1reverse__range#function-end)**() const |
 
 ## Detailed Description
 
@@ -54,4 +54,4 @@ inline auto end() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

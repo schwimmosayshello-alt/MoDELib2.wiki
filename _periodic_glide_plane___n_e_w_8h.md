@@ -11,19 +11,19 @@ title: GlidePlanes/PeriodicGlidePlane_NEW.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)**  |
-| struct | **[model::NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md)**  |
-| class | **[model::PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)**  |
-| struct | **[model::PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)**  |
-| struct | **[model::PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)**  |
-| class | **[model::PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)**  |
-| struct | **[model::PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md)**  |
+| struct | **[model::PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)**  |
+| struct | **[model::NodalConnectivity](structmodel_1_1_nodal_connectivity)**  |
+| class | **[model::PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)**  |
+| struct | **[model::PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)**  |
+| struct | **[model::PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)**  |
+| class | **[model::PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)**  |
+| struct | **[model::PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o)**  |
 
 
 
@@ -958,4 +958,4 @@ void printIntersections(const T1& ppi,const T2& usedPatches,const T3& lastPatch,
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

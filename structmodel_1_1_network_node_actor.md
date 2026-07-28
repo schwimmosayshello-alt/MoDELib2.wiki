@@ -18,28 +18,28 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NetworkNodeActor](Classes/structmodel_1_1_network_node_actor.md#function-networknodeactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_network_node_actor.md#function-updateconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< 3 > & configIO) |
+| | **[NetworkNodeActor](structmodel_1_1_network_node_actor#function-networknodeactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer) |
+| void | **[updateConfiguration](structmodel_1_1_network_node_actor#function-updateconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< 3 > & configIO) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| vtkSmartPointer< vtkPolyData > | **[nodePolyData](Classes/structmodel_1_1_network_node_actor.md#variable-nodepolydata)**  |
-| vtkSmartPointer< vtkGlyph3D > | **[nodeGlyphs](Classes/structmodel_1_1_network_node_actor.md#variable-nodeglyphs)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[nodeMapper](Classes/structmodel_1_1_network_node_actor.md#variable-nodemapper)**  |
-| vtkSmartPointer< vtkActor > | **[nodeActor](Classes/structmodel_1_1_network_node_actor.md#variable-nodeactor)**  |
-| vtkSmartPointer< vtkPolyData > | **[labelPolyData](Classes/structmodel_1_1_network_node_actor.md#variable-labelpolydata)**  |
-| vtkSmartPointer< vtkLabeledDataMapper > | **[labelMapper](Classes/structmodel_1_1_network_node_actor.md#variable-labelmapper)**  |
-| vtkSmartPointer< vtkActor2D > | **[labelActor](Classes/structmodel_1_1_network_node_actor.md#variable-labelactor)**  |
-| vtkSmartPointer< vtkPolyData > | **[velocityPolyData](Classes/structmodel_1_1_network_node_actor.md#variable-velocitypolydata)**  |
-| vtkSmartPointer< vtkGlyph3D > | **[velocityGlyphs](Classes/structmodel_1_1_network_node_actor.md#variable-velocityglyphs)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[velocityMapper](Classes/structmodel_1_1_network_node_actor.md#variable-velocitymapper)**  |
-| vtkSmartPointer< vtkActor > | **[velocityActor](Classes/structmodel_1_1_network_node_actor.md#variable-velocityactor)**  |
-| vtkSmartPointer< vtkPolyData > | **[specificNodeLabelPolyData](Classes/structmodel_1_1_network_node_actor.md#variable-specificnodelabelpolydata)**  |
-| vtkSmartPointer< vtkLabeledDataMapper > | **[specificNodeLabelMapper](Classes/structmodel_1_1_network_node_actor.md#variable-specificnodelabelmapper)**  |
-| vtkSmartPointer< vtkActor2D > | **[specificNodeLabelActor](Classes/structmodel_1_1_network_node_actor.md#variable-specificnodelabelactor)**  |
-| unsigned char[4][3] | **[nodeClr](Classes/structmodel_1_1_network_node_actor.md#variable-nodeclr)**  |
+| vtkSmartPointer< vtkPolyData > | **[nodePolyData](structmodel_1_1_network_node_actor#variable-nodepolydata)**  |
+| vtkSmartPointer< vtkGlyph3D > | **[nodeGlyphs](structmodel_1_1_network_node_actor#variable-nodeglyphs)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[nodeMapper](structmodel_1_1_network_node_actor#variable-nodemapper)**  |
+| vtkSmartPointer< vtkActor > | **[nodeActor](structmodel_1_1_network_node_actor#variable-nodeactor)**  |
+| vtkSmartPointer< vtkPolyData > | **[labelPolyData](structmodel_1_1_network_node_actor#variable-labelpolydata)**  |
+| vtkSmartPointer< vtkLabeledDataMapper > | **[labelMapper](structmodel_1_1_network_node_actor#variable-labelmapper)**  |
+| vtkSmartPointer< vtkActor2D > | **[labelActor](structmodel_1_1_network_node_actor#variable-labelactor)**  |
+| vtkSmartPointer< vtkPolyData > | **[velocityPolyData](structmodel_1_1_network_node_actor#variable-velocitypolydata)**  |
+| vtkSmartPointer< vtkGlyph3D > | **[velocityGlyphs](structmodel_1_1_network_node_actor#variable-velocityglyphs)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[velocityMapper](structmodel_1_1_network_node_actor#variable-velocitymapper)**  |
+| vtkSmartPointer< vtkActor > | **[velocityActor](structmodel_1_1_network_node_actor#variable-velocityactor)**  |
+| vtkSmartPointer< vtkPolyData > | **[specificNodeLabelPolyData](structmodel_1_1_network_node_actor#variable-specificnodelabelpolydata)**  |
+| vtkSmartPointer< vtkLabeledDataMapper > | **[specificNodeLabelMapper](structmodel_1_1_network_node_actor#variable-specificnodelabelmapper)**  |
+| vtkSmartPointer< vtkActor2D > | **[specificNodeLabelActor](structmodel_1_1_network_node_actor#variable-specificnodelabelactor)**  |
+| unsigned char[4][3] | **[nodeClr](structmodel_1_1_network_node_actor#variable-nodeclr)**  |
 
 ## Public Functions Documentation
 
@@ -171,4 +171,4 @@ unsigned char[4][3] nodeClr;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

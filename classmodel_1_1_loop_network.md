@@ -12,146 +12,146 @@ title: model::LoopNetwork
 
 `#include <LoopNetwork.h>`
 
-Inherits from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](Classes/structmodel_1_1_weak_ptr_factory.md), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopNodeType >](Classes/structmodel_1_1_weak_ptr_factory.md), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkNodeType >](Classes/structmodel_1_1_weak_ptr_factory.md), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkLinkType >](Classes/structmodel_1_1_weak_ptr_factory.md), std::map< TypeTraits< Derived >::LoopLinkType::KeyType, TypeTraits< Derived >::LoopLinkType >
+Inherits from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](structmodel_1_1_weak_ptr_factory), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopNodeType >](structmodel_1_1_weak_ptr_factory), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkNodeType >](structmodel_1_1_weak_ptr_factory), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkLinkType >](structmodel_1_1_weak_ptr_factory), std::map< TypeTraits< Derived >::LoopLinkType::KeyType, TypeTraits< Derived >::LoopLinkType >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) | **[LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[NetworkNodeType](Classes/classmodel_1_1_loop_network.md#typedef-networknodetype) | **[NetworkNodeType](Classes/classmodel_1_1_loop_network.md#typedef-networknodetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopLinkType](Classes/classmodel_1_1_loop_network.md#typedef-looplinktype) | **[LoopLinkType](Classes/classmodel_1_1_loop_network.md#typedef-looplinktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[NetworkLinkType](Classes/classmodel_1_1_loop_network.md#typedef-networklinktype) | **[NetworkLinkType](Classes/classmodel_1_1_loop_network.md#typedef-networklinktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) | **[LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[FlowType](Classes/classmodel_1_1_loop_network.md#typedef-flowtype) | **[FlowType](Classes/classmodel_1_1_loop_network.md#typedef-flowtype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) > | **[LoopContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopcontainertype)**  |
-| typedef std::map< typename LoopLinkType::KeyType, [LoopLinkType](Classes/classmodel_1_1_loop_network.md#typedef-looplinktype) > | **[LoopLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-looplinkcontainertype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) > | **[LoopNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodecontainertype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [NetworkNodeType](Classes/classmodel_1_1_loop_network.md#typedef-networknodetype) > | **[NetworkNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networknodecontainertype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [NetworkLinkType](Classes/classmodel_1_1_loop_network.md#typedef-networklinktype) > | **[NetworkLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networklinkcontainertype)**  |
-| typedef [LoopNodeContainerType::SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype)**  |
-| typedef [NetworkNodeContainerType::SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) | **[LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[NetworkNodeType](classmodel_1_1_loop_network#typedef-networknodetype) | **[NetworkNodeType](classmodel_1_1_loop_network#typedef-networknodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopLinkType](classmodel_1_1_loop_network#typedef-looplinktype) | **[LoopLinkType](classmodel_1_1_loop_network#typedef-looplinktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[NetworkLinkType](classmodel_1_1_loop_network#typedef-networklinktype) | **[NetworkLinkType](classmodel_1_1_loop_network#typedef-networklinktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopType](classmodel_1_1_loop_network#typedef-looptype) | **[LoopType](classmodel_1_1_loop_network#typedef-looptype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[FlowType](classmodel_1_1_loop_network#typedef-flowtype) | **[FlowType](classmodel_1_1_loop_network#typedef-flowtype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [LoopType](classmodel_1_1_loop_network#typedef-looptype) > | **[LoopContainerType](classmodel_1_1_loop_network#typedef-loopcontainertype)**  |
+| typedef std::map< typename LoopLinkType::KeyType, [LoopLinkType](classmodel_1_1_loop_network#typedef-looplinktype) > | **[LoopLinkContainerType](classmodel_1_1_loop_network#typedef-looplinkcontainertype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) > | **[LoopNodeContainerType](classmodel_1_1_loop_network#typedef-loopnodecontainertype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [NetworkNodeType](classmodel_1_1_loop_network#typedef-networknodetype) > | **[NetworkNodeContainerType](classmodel_1_1_loop_network#typedef-networknodecontainertype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [NetworkLinkType](classmodel_1_1_loop_network#typedef-networklinktype) > | **[NetworkLinkContainerType](classmodel_1_1_loop_network#typedef-networklinkcontainertype)**  |
+| typedef [LoopNodeContainerType::SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype)**  |
+| typedef [NetworkNodeContainerType::SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [LoopContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopcontainertype) & | **[loops](Classes/classmodel_1_1_loop_network.md#function-loops)**() const |
-| [LoopContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopcontainertype) & | **[loops](Classes/classmodel_1_1_loop_network.md#function-loops)**() |
-| const [LoopNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodecontainertype) & | **[loopNodes](Classes/classmodel_1_1_loop_network.md#function-loopnodes)**() const |
-| [LoopNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodecontainertype) & | **[loopNodes](Classes/classmodel_1_1_loop_network.md#function-loopnodes)**() |
-| const [NetworkNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networknodecontainertype) & | **[networkNodes](Classes/classmodel_1_1_loop_network.md#function-networknodes)**() const |
-| [NetworkNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networknodecontainertype) & | **[networkNodes](Classes/classmodel_1_1_loop_network.md#function-networknodes)**() |
-| [LoopLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-looplinkcontainertype) & | **[loopLinks](Classes/classmodel_1_1_loop_network.md#function-looplinks)**() |
-| const [LoopLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-looplinkcontainertype) & | **[loopLinks](Classes/classmodel_1_1_loop_network.md#function-looplinks)**() const |
-| [NetworkLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networklinkcontainertype) & | **[networkLinks](Classes/classmodel_1_1_loop_network.md#function-networklinks)**() |
-| const [NetworkLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networklinkcontainertype) & | **[networkLinks](Classes/classmodel_1_1_loop_network.md#function-networklinks)**() const |
-| void | **[insertLoop](Classes/classmodel_1_1_loop_network.md#function-insertloop)**(const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) > & loop, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) >> nodes) |
-| void | **[insertLoop](Classes/classmodel_1_1_loop_network.md#function-insertloop)**(const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) > & loop, const std::deque< std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) >> nodes) |
-| void | **[deleteLoop](Classes/classmodel_1_1_loop_network.md#function-deleteloop)**(const size_t & loopID) |
-| [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) | **[expandNetworkLink](Classes/classmodel_1_1_loop_network.md#function-expandnetworklink)**(const std::shared_ptr< [NetworkLinkType](Classes/classmodel_1_1_loop_network.md#typedef-networklinktype) > & Lij, const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & networkNode) |
-| [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) | **[expandLoopLink](Classes/classmodel_1_1_loop_network.md#function-expandlooplink)**(const [LoopLinkType](Classes/classmodel_1_1_loop_network.md#typedef-looplinktype) & Lij, const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & loopNode) |
-| void | **[removeNetworkNode](Classes/classmodel_1_1_loop_network.md#function-removenetworknode)**(const size_t & nodeID) |
-| void | **[removeNetworkNode](Classes/classmodel_1_1_loop_network.md#function-removenetworknode)**(const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & node) |
-| void | **[removeLoopNode](Classes/classmodel_1_1_loop_network.md#function-removeloopnode)**(const size_t & nodeID) |
-| void | **[removeLoopNode](Classes/classmodel_1_1_loop_network.md#function-removeloopnode)**(const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & node) |
-| bool | **[contractLoopNodes](Classes/classmodel_1_1_loop_network.md#function-contractloopnodes)**(const [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) *const Ni, const [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) *const Nj) |
-| bool | **[contractLoopNodes](Classes/classmodel_1_1_loop_network.md#function-contractloopnodes)**(const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & Ni, const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & Nj) |
-| bool | **[contractNetworkNodes](Classes/classmodel_1_1_loop_network.md#function-contractnetworknodes)**(const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & Ni, const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & Nj) |
-| void | **[printLoops](Classes/classmodel_1_1_loop_network.md#function-printloops)**() const |
-| void | **[printLoopNodes](Classes/classmodel_1_1_loop_network.md#function-printloopnodes)**() const |
-| void | **[printNetworkNodes](Classes/classmodel_1_1_loop_network.md#function-printnetworknodes)**() const |
+| const [LoopContainerType](classmodel_1_1_loop_network#typedef-loopcontainertype) & | **[loops](classmodel_1_1_loop_network#function-loops)**() const |
+| [LoopContainerType](classmodel_1_1_loop_network#typedef-loopcontainertype) & | **[loops](classmodel_1_1_loop_network#function-loops)**() |
+| const [LoopNodeContainerType](classmodel_1_1_loop_network#typedef-loopnodecontainertype) & | **[loopNodes](classmodel_1_1_loop_network#function-loopnodes)**() const |
+| [LoopNodeContainerType](classmodel_1_1_loop_network#typedef-loopnodecontainertype) & | **[loopNodes](classmodel_1_1_loop_network#function-loopnodes)**() |
+| const [NetworkNodeContainerType](classmodel_1_1_loop_network#typedef-networknodecontainertype) & | **[networkNodes](classmodel_1_1_loop_network#function-networknodes)**() const |
+| [NetworkNodeContainerType](classmodel_1_1_loop_network#typedef-networknodecontainertype) & | **[networkNodes](classmodel_1_1_loop_network#function-networknodes)**() |
+| [LoopLinkContainerType](classmodel_1_1_loop_network#typedef-looplinkcontainertype) & | **[loopLinks](classmodel_1_1_loop_network#function-looplinks)**() |
+| const [LoopLinkContainerType](classmodel_1_1_loop_network#typedef-looplinkcontainertype) & | **[loopLinks](classmodel_1_1_loop_network#function-looplinks)**() const |
+| [NetworkLinkContainerType](classmodel_1_1_loop_network#typedef-networklinkcontainertype) & | **[networkLinks](classmodel_1_1_loop_network#function-networklinks)**() |
+| const [NetworkLinkContainerType](classmodel_1_1_loop_network#typedef-networklinkcontainertype) & | **[networkLinks](classmodel_1_1_loop_network#function-networklinks)**() const |
+| void | **[insertLoop](classmodel_1_1_loop_network#function-insertloop)**(const std::shared_ptr< [LoopType](classmodel_1_1_loop_network#typedef-looptype) > & loop, const [std::vector](infinite_displacement_8m#function-vector)< std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) >> nodes) |
+| void | **[insertLoop](classmodel_1_1_loop_network#function-insertloop)**(const std::shared_ptr< [LoopType](classmodel_1_1_loop_network#typedef-looptype) > & loop, const std::deque< std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) >> nodes) |
+| void | **[deleteLoop](classmodel_1_1_loop_network#function-deleteloop)**(const size_t & loopID) |
+| [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) | **[expandNetworkLink](classmodel_1_1_loop_network#function-expandnetworklink)**(const std::shared_ptr< [NetworkLinkType](classmodel_1_1_loop_network#typedef-networklinktype) > & Lij, const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & networkNode) |
+| [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) | **[expandLoopLink](classmodel_1_1_loop_network#function-expandlooplink)**(const [LoopLinkType](classmodel_1_1_loop_network#typedef-looplinktype) & Lij, const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & loopNode) |
+| void | **[removeNetworkNode](classmodel_1_1_loop_network#function-removenetworknode)**(const size_t & nodeID) |
+| void | **[removeNetworkNode](classmodel_1_1_loop_network#function-removenetworknode)**(const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & node) |
+| void | **[removeLoopNode](classmodel_1_1_loop_network#function-removeloopnode)**(const size_t & nodeID) |
+| void | **[removeLoopNode](classmodel_1_1_loop_network#function-removeloopnode)**(const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & node) |
+| bool | **[contractLoopNodes](classmodel_1_1_loop_network#function-contractloopnodes)**(const [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) *const Ni, const [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) *const Nj) |
+| bool | **[contractLoopNodes](classmodel_1_1_loop_network#function-contractloopnodes)**(const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & Ni, const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & Nj) |
+| bool | **[contractNetworkNodes](classmodel_1_1_loop_network#function-contractnetworknodes)**(const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & Ni, const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & Nj) |
+| void | **[printLoops](classmodel_1_1_loop_network#function-printloops)**() const |
+| void | **[printLoopNodes](classmodel_1_1_loop_network#function-printloopnodes)**() const |
+| void | **[printNetworkNodes](classmodel_1_1_loop_network#function-printnetworknodes)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[verboseLevel](Classes/classmodel_1_1_loop_network.md#variable-verboselevel)**  |
+| int | **[verboseLevel](classmodel_1_1_loop_network#variable-verboselevel)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
 
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
-
-**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
 
-**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[create](Classes/structmodel_1_1_weak_ptr_factory.md#function-create)**(const Args &... args) |
-| [SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_weak_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| const ValueType & | **[getRef](Classes/structmodel_1_1_weak_ptr_factory.md#function-getref)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[clone](Classes/structmodel_1_1_weak_ptr_factory.md#function-clone)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key, const Args &... args) |
-
-**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopNodeType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](structmodel_1_1_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype)**  |
 
-**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopNodeType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[create](Classes/structmodel_1_1_weak_ptr_factory.md#function-create)**(const Args &... args) |
-| [SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_weak_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| const ValueType & | **[getRef](Classes/structmodel_1_1_weak_ptr_factory.md#function-getref)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[clone](Classes/structmodel_1_1_weak_ptr_factory.md#function-clone)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key, const Args &... args) |
-
-**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkNodeType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](structmodel_1_1_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[create](structmodel_1_1_weak_ptr_factory#function-create)**(const Args &... args) |
+| [SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_weak_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| const ValueType & | **[getRef](structmodel_1_1_weak_ptr_factory#function-getref)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[clone](structmodel_1_1_weak_ptr_factory#function-clone)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key, const Args &... args) |
 
-**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkNodeType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[create](Classes/structmodel_1_1_weak_ptr_factory.md#function-create)**(const Args &... args) |
-| [SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_weak_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| const ValueType & | **[getRef](Classes/structmodel_1_1_weak_ptr_factory.md#function-getref)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[clone](Classes/structmodel_1_1_weak_ptr_factory.md#function-clone)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key, const Args &... args) |
-
-**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkLinkType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopNodeType >](structmodel_1_1_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype)**  |
 
-**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkLinkType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopNodeType >](structmodel_1_1_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[create](Classes/structmodel_1_1_weak_ptr_factory.md#function-create)**(const Args &... args) |
-| [SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_weak_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| const ValueType & | **[getRef](Classes/structmodel_1_1_weak_ptr_factory.md#function-getref)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[clone](Classes/structmodel_1_1_weak_ptr_factory.md#function-clone)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key, const Args &... args) |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[create](structmodel_1_1_weak_ptr_factory#function-create)**(const Args &... args) |
+| [SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_weak_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| const ValueType & | **[getRef](structmodel_1_1_weak_ptr_factory#function-getref)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[clone](structmodel_1_1_weak_ptr_factory#function-clone)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key, const Args &... args) |
+
+**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkNodeType >](structmodel_1_1_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype)**  |
+
+**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkNodeType >](structmodel_1_1_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[create](structmodel_1_1_weak_ptr_factory#function-create)**(const Args &... args) |
+| [SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_weak_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| const ValueType & | **[getRef](structmodel_1_1_weak_ptr_factory#function-getref)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[clone](structmodel_1_1_weak_ptr_factory#function-clone)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key, const Args &... args) |
+
+**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkLinkType >](structmodel_1_1_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype)**  |
+
+**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::NetworkLinkType >](structmodel_1_1_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[create](structmodel_1_1_weak_ptr_factory#function-create)**(const Args &... args) |
+| [SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_weak_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| const ValueType & | **[getRef](structmodel_1_1_weak_ptr_factory#function-getref)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[clone](structmodel_1_1_weak_ptr_factory#function-clone)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key, const Args &... args) |
 
 
 ## Detailed Description
@@ -338,10 +338,10 @@ inline void insertLoop(
 
 nodesin the loop 
 
-[loopInput][Loop](Classes/classmodel_1_1_loop.md) constructor arguments
+[loopInput][Loop](classmodel_1_1_loop) constructor arguments
 
 
-Inserts a [Loop](Classes/classmodel_1_1_loop.md) connecting the sequence of nodes, The loop constructor arguments loopInput are forwarded to the loop constructor.
+Inserts a [Loop](classmodel_1_1_loop) connecting the sequence of nodes, The loop constructor arguments loopInput are forwarded to the loop constructor.
 
 
 ### function insertLoop
@@ -356,10 +356,10 @@ inline void insertLoop(
 
 nodesin the loop 
 
-[loopInput][Loop](Classes/classmodel_1_1_loop.md) constructor arguments
+[loopInput][Loop](classmodel_1_1_loop) constructor arguments
 
 
-Inserts a [Loop](Classes/classmodel_1_1_loop.md) connecting the sequence of nodes, The loop constructor arguments loopInput are forwarded to the loop constructor.
+Inserts a [Loop](classmodel_1_1_loop) connecting the sequence of nodes, The loop constructor arguments loopInput are forwarded to the loop constructor.
 
 
 ### function deleteLoop
@@ -489,4 +489,4 @@ static int verboseLevel =0;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

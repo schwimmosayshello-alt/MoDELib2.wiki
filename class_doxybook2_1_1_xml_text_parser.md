@@ -16,22 +16,22 @@ title: Doxybook2::XmlTextParser
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[Node](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md)**  |
+| struct | **[Node](struct_doxybook2_1_1_xml_text_parser_1_1_node)**  |
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::unique_ptr< [Tag](Classes/class_tag.md) > | **[TagPtr](Classes/class_doxybook2_1_1_xml_text_parser.md#typedef-tagptr)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [TagPtr](Classes/class_doxybook2_1_1_xml_text_parser.md#typedef-tagptr) > | **[Children](Classes/class_doxybook2_1_1_xml_text_parser.md#typedef-children)**  |
+| typedef std::unique_ptr< [Tag](class_tag) > | **[TagPtr](class_doxybook2_1_1_xml_text_parser#typedef-tagptr)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [TagPtr](class_doxybook2_1_1_xml_text_parser#typedef-tagptr) > | **[Children](class_doxybook2_1_1_xml_text_parser#typedef-children)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [Node](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md) | **[parseParas](Classes/class_doxybook2_1_1_xml_text_parser.md#function-parseparas)**(const [Xml::Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) & element) |
-| [Node](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md) | **[parsePara](Classes/class_doxybook2_1_1_xml_text_parser.md#function-parsepara)**(const [Xml::Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) & element) |
-| [Node::Type](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#enum-type) | **[strToType](Classes/class_doxybook2_1_1_xml_text_parser.md#function-strtotype)**(const [std::string](Files/triangle_8cpp.md#variable-string) & str) |
+| [Node](struct_doxybook2_1_1_xml_text_parser_1_1_node) | **[parseParas](class_doxybook2_1_1_xml_text_parser#function-parseparas)**(const [Xml::Element](class_doxybook2_1_1_xml_1_1_element) & element) |
+| [Node](struct_doxybook2_1_1_xml_text_parser_1_1_node) | **[parsePara](class_doxybook2_1_1_xml_text_parser#function-parsepara)**(const [Xml::Element](class_doxybook2_1_1_xml_1_1_element) & element) |
+| [Node::Type](struct_doxybook2_1_1_xml_text_parser_1_1_node#enum-type) | **[strToType](class_doxybook2_1_1_xml_text_parser#function-strtotype)**(const [std::string](triangle_8cpp#variable-string) & str) |
 
 ## Public Types Documentation
 
@@ -80,4 +80,4 @@ static Node::Type strToType(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

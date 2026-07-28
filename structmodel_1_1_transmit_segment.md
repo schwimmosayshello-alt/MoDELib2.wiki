@@ -16,31 +16,31 @@ title: model::TransmitSegment
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef DislocationSegmentType::VectorDim | **[VectorDim](Classes/structmodel_1_1_transmit_segment.md#typedef-vectordim)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< DislocationSegmentType::dim > | **[LatticeVectorType](Classes/structmodel_1_1_transmit_segment.md#typedef-latticevectortype)**  |
-| typedef DislocationSegmentType::NodeType | **[NodeType](Classes/structmodel_1_1_transmit_segment.md#typedef-nodetype)**  |
-| typedef std::map< double, std::pair< [SlipSystem](Classes/structmodel_1_1_slip_system.md), const [GrainBoundary](Classes/classmodel_1_1_grain_boundary.md)< [dim](Classes/structmodel_1_1_transmit_segment.md#variable-dim) > *const  > > | **[MapType](Classes/structmodel_1_1_transmit_segment.md#typedef-maptype)**  |
+| typedef DislocationSegmentType::VectorDim | **[VectorDim](structmodel_1_1_transmit_segment#typedef-vectordim)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< DislocationSegmentType::dim > | **[LatticeVectorType](structmodel_1_1_transmit_segment#typedef-latticevectortype)**  |
+| typedef DislocationSegmentType::NodeType | **[NodeType](structmodel_1_1_transmit_segment#typedef-nodetype)**  |
+| typedef std::map< double, std::pair< [SlipSystem](structmodel_1_1_slip_system), const [GrainBoundary](classmodel_1_1_grain_boundary)< [dim](structmodel_1_1_transmit_segment#variable-dim) > *const  > > | **[MapType](structmodel_1_1_transmit_segment#typedef-maptype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TransmitSegment](Classes/structmodel_1_1_transmit_segment.md#function-transmitsegment)**(const DislocationSegmentType & ds) |
+| | **[TransmitSegment](structmodel_1_1_transmit_segment#function-transmitsegment)**(const DislocationSegmentType & ds) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_transmit_segment.md#variable-dim)**  |
-| const size_t | **[sourceID](Classes/structmodel_1_1_transmit_segment.md#variable-sourceid)**  |
-| const size_t | **[sinkID](Classes/structmodel_1_1_transmit_segment.md#variable-sinkid)**  |
-| const [LatticeVectorType](Classes/structmodel_1_1_transmit_segment.md#typedef-latticevectortype) | **[originalBurgers](Classes/structmodel_1_1_transmit_segment.md#variable-originalburgers)**  |
-| bool | **[isValidTransmission](Classes/structmodel_1_1_transmit_segment.md#variable-isvalidtransmission)**  |
-| [VectorDim](Classes/structmodel_1_1_transmit_segment.md#typedef-vectordim) | **[transmitSourceP](Classes/structmodel_1_1_transmit_segment.md#variable-transmitsourcep)**  |
-| [VectorDim](Classes/structmodel_1_1_transmit_segment.md#typedef-vectordim) | **[transmitSinkP](Classes/structmodel_1_1_transmit_segment.md#variable-transmitsinkp)**  |
-| const [Grain](Classes/classmodel_1_1_grain.md)< [dim](Classes/structmodel_1_1_transmit_segment.md#variable-dim) > * | **[transmitGrain](Classes/structmodel_1_1_transmit_segment.md#variable-transmitgrain)**  |
-| std::unique_ptr< [LatticeVectorType](Classes/structmodel_1_1_transmit_segment.md#typedef-latticevectortype) > | **[transmitBurgers](Classes/structmodel_1_1_transmit_segment.md#variable-transmitburgers)**  |
-| std::unique_ptr< [LatticeVectorType](Classes/structmodel_1_1_transmit_segment.md#typedef-latticevectortype) > | **[transmitMidpoint](Classes/structmodel_1_1_transmit_segment.md#variable-transmitmidpoint)**  |
+| constexpr int | **[dim](structmodel_1_1_transmit_segment#variable-dim)**  |
+| const size_t | **[sourceID](structmodel_1_1_transmit_segment#variable-sourceid)**  |
+| const size_t | **[sinkID](structmodel_1_1_transmit_segment#variable-sinkid)**  |
+| const [LatticeVectorType](structmodel_1_1_transmit_segment#typedef-latticevectortype) | **[originalBurgers](structmodel_1_1_transmit_segment#variable-originalburgers)**  |
+| bool | **[isValidTransmission](structmodel_1_1_transmit_segment#variable-isvalidtransmission)**  |
+| [VectorDim](structmodel_1_1_transmit_segment#typedef-vectordim) | **[transmitSourceP](structmodel_1_1_transmit_segment#variable-transmitsourcep)**  |
+| [VectorDim](structmodel_1_1_transmit_segment#typedef-vectordim) | **[transmitSinkP](structmodel_1_1_transmit_segment#variable-transmitsinkp)**  |
+| const [Grain](classmodel_1_1_grain)< [dim](structmodel_1_1_transmit_segment#variable-dim) > * | **[transmitGrain](structmodel_1_1_transmit_segment#variable-transmitgrain)**  |
+| std::unique_ptr< [LatticeVectorType](structmodel_1_1_transmit_segment#typedef-latticevectortype) > | **[transmitBurgers](structmodel_1_1_transmit_segment#variable-transmitburgers)**  |
+| std::unique_ptr< [LatticeVectorType](structmodel_1_1_transmit_segment#typedef-latticevectortype) > | **[transmitMidpoint](structmodel_1_1_transmit_segment#variable-transmitmidpoint)**  |
 
 ## Detailed Description
 
@@ -164,4 +164,4 @@ std::unique_ptr< LatticeVectorType > transmitMidpoint;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

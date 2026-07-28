@@ -11,7 +11,7 @@ title: examples/diagrams_b.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[B](Classes/class_b.md)**  |
+| class | **[B](class_b)**  |
 
 
 
@@ -29,4 +29,4 @@ class B { public: A *m_a; };
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

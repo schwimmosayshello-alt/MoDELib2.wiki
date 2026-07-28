@@ -11,13 +11,13 @@ title: Mesh/MeshRegionBoundary.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::MeshRegionBoundary](Classes/structmodel_1_1_mesh_region_boundary.md)**  |
+| struct | **[model::MeshRegionBoundary](structmodel_1_1_mesh_region_boundary)**  |
 
 
 
@@ -80,4 +80,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -11,14 +11,14 @@ title: FEM/JGNselector.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::JGNselector](Classes/structmodel_1_1_j_g_nselector.md)**  |
-| struct | **[model::JGNselector< 1 >](Classes/structmodel_1_1_j_g_nselector_3_011_01_4.md)**  |
+| struct | **[model::JGNselector](structmodel_1_1_j_g_nselector)**  |
+| struct | **[model::JGNselector< 1 >](structmodel_1_1_j_g_nselector_3_011_01_4)**  |
 
 
 
@@ -70,4 +70,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

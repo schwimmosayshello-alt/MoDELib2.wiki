@@ -14,25 +14,25 @@ summary: A test class.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[TEnum](Classes/class_q_tstyle___test.md#enum-tenum)** { TVal1, TVal2, TVal3}<br>An enum.  |
+| enum| **[TEnum](class_q_tstyle___test#enum-tenum)** { TVal1, TVal2, TVal3}<br>An enum.  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[QTstyle_Test](Classes/class_q_tstyle___test.md#function-qtstyle-test)**()<br>[A]() constructor.  |
-| | **[~QTstyle_Test](Classes/class_q_tstyle___test.md#function-~qtstyle-test)**()<br>[A]() destructor.  |
-| int | **[testMe](Classes/class_q_tstyle___test.md#function-testme)**(int a, const char * s)<br>[A]() normal member taking two arguments and returning an integer value.  |
-| virtual void | **[testMeToo](Classes/class_q_tstyle___test.md#function-testmetoo)**(char c1, char c2) =0<br>[A]() pure virtual member.  |
+| | **[QTstyle_Test](class_q_tstyle___test#function-qtstyle-test)**()<br>[A]() constructor.  |
+| | **[~QTstyle_Test](class_q_tstyle___test#function-~qtstyle-test)**()<br>[A]() destructor.  |
+| int | **[testMe](class_q_tstyle___test#function-testme)**(int a, const char * s)<br>[A]() normal member taking two arguments and returning an integer value.  |
+| virtual void | **[testMeToo](class_q_tstyle___test#function-testmetoo)**(char c1, char c2) =0<br>[A]() pure virtual member.  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| enum [QTstyle_Test::TEnum](Classes/class_q_tstyle___test.md#enum-tenum) * | **[enumPtr](Classes/class_q_tstyle___test.md#variable-enumptr)** <br>Enum pointer.  |
-| enum [QTstyle_Test::TEnum](Classes/class_q_tstyle___test.md#enum-tenum) | **[enumVar](Classes/class_q_tstyle___test.md#variable-enumvar)** <br>Enum variable.  |
-| int | **[publicVar](Classes/class_q_tstyle___test.md#variable-publicvar)** <br>[A]() public variable.  |
-| int(*)(int a, int b) | **[handler](Classes/class_q_tstyle___test.md#variable-handler)** <br>[A]() function variable.  |
+| enum [QTstyle_Test::TEnum](class_q_tstyle___test#enum-tenum) * | **[enumPtr](class_q_tstyle___test#variable-enumptr)** <br>Enum pointer.  |
+| enum [QTstyle_Test::TEnum](class_q_tstyle___test#enum-tenum) | **[enumVar](class_q_tstyle___test#variable-enumvar)** <br>Enum variable.  |
+| int | **[publicVar](class_q_tstyle___test#variable-publicvar)** <br>[A]() public variable.  |
+| int(*)(int a, int b) | **[handler](class_q_tstyle___test#variable-handler)** <br>[A]() function variable.  |
 
 ## Detailed Description
 
@@ -42,7 +42,7 @@ class QTstyle_Test;
 
 [A]() test class. 
 
-[A](Classes/class_a.md) more elaborate class description. 
+[A](class_a) more elaborate class description. 
 
 ## Public Types Documentation
 
@@ -71,7 +71,7 @@ QTstyle_Test()
 
 [A]() constructor. 
 
-[A](Classes/class_a.md) more elaborate description of the constructor. 
+[A](class_a) more elaborate description of the constructor. 
 
 
 ### function ~QTstyle_Test
@@ -82,7 +82,7 @@ QTstyle_Test()
 
 [A]() destructor. 
 
-[A](Classes/class_a.md) more elaborate description of the destructor. 
+[A](class_a) more elaborate description of the destructor. 
 
 
 ### function testMe
@@ -102,7 +102,7 @@ int testMe(
   * **s** a constant character pointer. 
 
 
-**See**: [QTstyle_Test()](Classes/class_q_tstyle___test.md#function-qtstyle-test), [~QTstyle_Test()](Classes/class_q_tstyle___test.md#function-~qtstyle-test), [testMeToo()](Classes/class_q_tstyle___test.md#function-testmetoo) and [publicVar()](Classes/class_q_tstyle___test.md#variable-publicvar)
+**See**: [QTstyle_Test()](class_q_tstyle___test#function-qtstyle-test), [~QTstyle_Test()](class_q_tstyle___test#function-~qtstyle-test), [testMeToo()](class_q_tstyle___test#function-testmetoo) and [publicVar()](class_q_tstyle___test#variable-publicvar)
 
 **Return**: The test results 
 
@@ -123,7 +123,7 @@ virtual void testMeToo(
   * **c2** the second argument. 
 
 
-**See**: [testMe()](Classes/class_q_tstyle___test.md#function-testme)
+**See**: [testMe()](class_q_tstyle___test#function-testme)
 
 ## Public Attributes Documentation
 
@@ -173,4 +173,4 @@ Details.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

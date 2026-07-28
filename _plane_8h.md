@@ -11,17 +11,17 @@ title: Geometry/Plane.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LocalToGlobal](Classes/structmodel_1_1_local_to_global.md)**  |
-| struct | **[model::LocalToGlobal< 1 >](Classes/structmodel_1_1_local_to_global_3_011_01_4.md)**  |
-| struct | **[model::LocalToGlobal< 2 >](Classes/structmodel_1_1_local_to_global_3_012_01_4.md)**  |
-| struct | **[model::LocalToGlobal< 3 >](Classes/structmodel_1_1_local_to_global_3_013_01_4.md)**  |
-| struct | **[model::Plane](Classes/structmodel_1_1_plane.md)**  |
+| struct | **[model::LocalToGlobal](structmodel_1_1_local_to_global)**  |
+| struct | **[model::LocalToGlobal< 1 >](structmodel_1_1_local_to_global_3_011_01_4)**  |
+| struct | **[model::LocalToGlobal< 2 >](structmodel_1_1_local_to_global_3_012_01_4)**  |
+| struct | **[model::LocalToGlobal< 3 >](structmodel_1_1_local_to_global_3_013_01_4)**  |
+| struct | **[model::Plane](structmodel_1_1_plane)**  |
 
 
 
@@ -112,4 +112,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

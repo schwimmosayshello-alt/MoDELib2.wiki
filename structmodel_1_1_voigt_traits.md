@@ -16,24 +16,24 @@ title: model::VoigtTraits
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< size_t, [voigtSize](Classes/structmodel_1_1_voigt_traits.md#variable-voigtsize), 2 > | **[VoigtStorageType](Classes/structmodel_1_1_voigt_traits.md#typedef-voigtstoragetype)**  |
-| typedef Eigen::Matrix< double, rows, cols > | **[TensorType](Classes/structmodel_1_1_voigt_traits.md#typedef-tensortype)**  |
-| typedef Eigen::Matrix< double, [voigtSize](Classes/structmodel_1_1_voigt_traits.md#variable-voigtsize), 1 > | **[VoigtVectorType](Classes/structmodel_1_1_voigt_traits.md#typedef-voigtvectortype)**  |
+| typedef Eigen::Matrix< size_t, [voigtSize](structmodel_1_1_voigt_traits#variable-voigtsize), 2 > | **[VoigtStorageType](structmodel_1_1_voigt_traits#typedef-voigtstoragetype)**  |
+| typedef Eigen::Matrix< double, rows, cols > | **[TensorType](structmodel_1_1_voigt_traits#typedef-tensortype)**  |
+| typedef Eigen::Matrix< double, [voigtSize](structmodel_1_1_voigt_traits#variable-voigtsize), 1 > | **[VoigtVectorType](structmodel_1_1_voigt_traits#typedef-voigtvectortype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[VoigtTraits](Classes/structmodel_1_1_voigt_traits.md#function-voigttraits)**(const [VoigtStorageType](Classes/structmodel_1_1_voigt_traits.md#typedef-voigtstoragetype) & voigtOrder_in) |
-| [TensorType](Classes/structmodel_1_1_voigt_traits.md#typedef-tensortype) | **[v2m](Classes/structmodel_1_1_voigt_traits.md#function-v2m)**(const [VoigtVectorType](Classes/structmodel_1_1_voigt_traits.md#typedef-voigtvectortype) & voigtvector) const |
-| [VoigtVectorType](Classes/structmodel_1_1_voigt_traits.md#typedef-voigtvectortype) | **[m2v](Classes/structmodel_1_1_voigt_traits.md#function-m2v)**(const [TensorType](Classes/structmodel_1_1_voigt_traits.md#typedef-tensortype) & input_matrix) const |
+| | **[VoigtTraits](structmodel_1_1_voigt_traits#function-voigttraits)**(const [VoigtStorageType](structmodel_1_1_voigt_traits#typedef-voigtstoragetype) & voigtOrder_in) |
+| [TensorType](structmodel_1_1_voigt_traits#typedef-tensortype) | **[v2m](structmodel_1_1_voigt_traits#function-v2m)**(const [VoigtVectorType](structmodel_1_1_voigt_traits#typedef-voigtvectortype) & voigtvector) const |
+| [VoigtVectorType](structmodel_1_1_voigt_traits#typedef-voigtvectortype) | **[m2v](structmodel_1_1_voigt_traits#function-m2v)**(const [TensorType](structmodel_1_1_voigt_traits#typedef-tensortype) & input_matrix) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[voigtSize](Classes/structmodel_1_1_voigt_traits.md#variable-voigtsize)**  |
-| const [VoigtStorageType](Classes/structmodel_1_1_voigt_traits.md#typedef-voigtstoragetype) | **[tensorIndex](Classes/structmodel_1_1_voigt_traits.md#variable-tensorindex)**  |
+| constexpr int | **[voigtSize](structmodel_1_1_voigt_traits#variable-voigtsize)**  |
+| const [VoigtStorageType](structmodel_1_1_voigt_traits#typedef-voigtstoragetype) | **[tensorIndex](structmodel_1_1_voigt_traits#variable-tensorindex)**  |
 
 ## Detailed Description
 
@@ -113,4 +113,4 @@ const VoigtStorageType tensorIndex;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

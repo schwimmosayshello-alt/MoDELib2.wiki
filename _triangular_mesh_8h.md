@@ -11,13 +11,13 @@ title: Mesh/TriangularMesh.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::TriangularMesh](Classes/classmodel_1_1_triangular_mesh.md)**  |
+| class | **[model::TriangularMesh](classmodel_1_1_triangular_mesh)**  |
 
 
 
@@ -77,4 +77,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

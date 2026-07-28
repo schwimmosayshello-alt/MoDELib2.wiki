@@ -11,13 +11,13 @@ title: ParticleInteraction/ParticleSystem.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::ParticleSystem](Classes/structmodel_1_1_particle_system.md)** <br>Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them.  |
+| struct | **[model::ParticleSystem](structmodel_1_1_particle_system)** <br>Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them.  |
 
 
 
@@ -92,4 +92,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

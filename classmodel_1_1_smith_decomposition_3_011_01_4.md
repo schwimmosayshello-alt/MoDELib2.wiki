@@ -16,12 +16,12 @@ title: model::SmithDecomposition< 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SmithDecomposition](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md#function-smithdecomposition)**(const MatrixNi & A) |
-| const MatrixNi & | **[matrixU](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md#function-matrixu)**() const |
-| const MatrixNi & | **[matrixD](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md#function-matrixd)**() const |
-| const MatrixNi & | **[matrixV](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md#function-matrixv)**() const |
-| const MatrixNi & | **[matrixX](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md#function-matrixx)**() const |
-| const MatrixNi & | **[matrixY](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md#function-matrixy)**() const |
+| | **[SmithDecomposition](classmodel_1_1_smith_decomposition_3_011_01_4#function-smithdecomposition)**(const MatrixNi & A) |
+| const MatrixNi & | **[matrixU](classmodel_1_1_smith_decomposition_3_011_01_4#function-matrixu)**() const |
+| const MatrixNi & | **[matrixD](classmodel_1_1_smith_decomposition_3_011_01_4#function-matrixd)**() const |
+| const MatrixNi & | **[matrixV](classmodel_1_1_smith_decomposition_3_011_01_4#function-matrixv)**() const |
+| const MatrixNi & | **[matrixX](classmodel_1_1_smith_decomposition_3_011_01_4#function-matrixx)**() const |
+| const MatrixNi & | **[matrixY](classmodel_1_1_smith_decomposition_3_011_01_4#function-matrixy)**() const |
 
 ## Public Functions Documentation
 
@@ -71,4 +71,4 @@ inline const MatrixNi & matrixY() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

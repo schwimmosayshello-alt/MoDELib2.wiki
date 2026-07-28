@@ -12,60 +12,60 @@ title: model::SlipSystem
 
 `#include <SlipSystem.h>`
 
-Inherits from [model::StaticID< SlipSystem >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::StaticID< SlipSystem >](classmodel_1_1_static_i_d)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](Classes/structmodel_1_1_slip_system.md#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_slip_system#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](structmodel_1_1_slip_system#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SlipSystem](Classes/structmodel_1_1_slip_system.md#function-slipsystem)**(const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) & n_in, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > & slip_in, const std::shared_ptr< [DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md) > & mobility_in, const std::shared_ptr< [GlidePlaneNoise](Classes/structmodel_1_1_glide_plane_noise.md) > & planeNoise_in) |
-| bool | **[isPartial](Classes/structmodel_1_1_slip_system.md#function-ispartial)**() const |
-| bool | **[isSameAs](Classes/structmodel_1_1_slip_system.md#function-issameas)**(const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > & s1, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< 3 > & n1) |
-| Eigen::Matrix< double, 2, 1 > | **[globalToLocal](Classes/structmodel_1_1_slip_system.md#function-globaltolocal)**(const [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) & x) const |
-| [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) | **[localToGlobal](Classes/structmodel_1_1_slip_system.md#function-localtoglobal)**(const Eigen::Matrix< double, 2, 1 > & x) const |
-| std::tuple< Eigen::Matrix< double, 3, 3 >, double, double > | **[gridInterp](Classes/structmodel_1_1_slip_system.md#function-gridinterp)**(const [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) & x) const |
-| std::tuple< Eigen::Matrix< double, 3, 3 >, double, double > | **[gridVal](Classes/structmodel_1_1_slip_system.md#function-gridval)**(const Eigen::Array< int, 2, 1 > & idx) const |
-| double | **[velocity](Classes/structmodel_1_1_slip_system.md#function-velocity)**(const [MatrixDim](Classes/structmodel_1_1_slip_system.md#typedef-matrixdim) & S, const [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) & xi, const double & T) const |
+| | **[SlipSystem](structmodel_1_1_slip_system#function-slipsystem)**(const [GlidePlaneBase](structmodel_1_1_glide_plane_base) & n_in, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > & slip_in, const std::shared_ptr< [DislocationMobility](structmodel_1_1_dislocation_mobility) > & mobility_in, const std::shared_ptr< [GlidePlaneNoise](structmodel_1_1_glide_plane_noise) > & planeNoise_in) |
+| bool | **[isPartial](structmodel_1_1_slip_system#function-ispartial)**() const |
+| bool | **[isSameAs](structmodel_1_1_slip_system#function-issameas)**(const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > & s1, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< 3 > & n1) |
+| Eigen::Matrix< double, 2, 1 > | **[globalToLocal](structmodel_1_1_slip_system#function-globaltolocal)**(const [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) & x) const |
+| [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) | **[localToGlobal](structmodel_1_1_slip_system#function-localtoglobal)**(const Eigen::Matrix< double, 2, 1 > & x) const |
+| std::tuple< Eigen::Matrix< double, 3, 3 >, double, double > | **[gridInterp](structmodel_1_1_slip_system#function-gridinterp)**(const [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) & x) const |
+| std::tuple< Eigen::Matrix< double, 3, 3 >, double, double > | **[gridVal](structmodel_1_1_slip_system#function-gridval)**(const Eigen::Array< int, 2, 1 > & idx) const |
+| double | **[velocity](structmodel_1_1_slip_system#function-velocity)**(const [MatrixDim](structmodel_1_1_slip_system#typedef-matrixdim) & S, const [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) & xi, const double & T) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) & | **[n](Classes/structmodel_1_1_slip_system.md#variable-n)**  |
-| const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > | **[s](Classes/structmodel_1_1_slip_system.md#variable-s)**  |
-| const [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) | **[unitNormal](Classes/structmodel_1_1_slip_system.md#variable-unitnormal)**  |
-| const [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) | **[unitSlip](Classes/structmodel_1_1_slip_system.md#variable-unitslip)**  |
-| const [VectorDim](Classes/structmodel_1_1_slip_system.md#typedef-vectordim) | **[unitSlipFull](Classes/structmodel_1_1_slip_system.md#variable-unitslipfull)**  |
-| const [MatrixDim](Classes/structmodel_1_1_slip_system.md#typedef-matrixdim) | **[G2Lfull](Classes/structmodel_1_1_slip_system.md#variable-g2lfull)**  |
-| const std::shared_ptr< [DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md) > | **[mobility](Classes/structmodel_1_1_slip_system.md#variable-mobility)**  |
-| const std::shared_ptr< [GlidePlaneNoise](Classes/structmodel_1_1_glide_plane_noise.md) > | **[planeNoise](Classes/structmodel_1_1_slip_system.md#variable-planenoise)**  |
+| const [GlidePlaneBase](structmodel_1_1_glide_plane_base) & | **[n](structmodel_1_1_slip_system#variable-n)**  |
+| const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > | **[s](structmodel_1_1_slip_system#variable-s)**  |
+| const [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) | **[unitNormal](structmodel_1_1_slip_system#variable-unitnormal)**  |
+| const [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) | **[unitSlip](structmodel_1_1_slip_system#variable-unitslip)**  |
+| const [VectorDim](structmodel_1_1_slip_system#typedef-vectordim) | **[unitSlipFull](structmodel_1_1_slip_system#variable-unitslipfull)**  |
+| const [MatrixDim](structmodel_1_1_slip_system#typedef-matrixdim) | **[G2Lfull](structmodel_1_1_slip_system#variable-g2lfull)**  |
+| const std::shared_ptr< [DislocationMobility](structmodel_1_1_dislocation_mobility) > | **[mobility](structmodel_1_1_slip_system#variable-mobility)**  |
+| const std::shared_ptr< [GlidePlaneNoise](structmodel_1_1_glide_plane_noise) > | **[planeNoise](structmodel_1_1_slip_system#variable-planenoise)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< SlipSystem >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< SlipSystem >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< SlipSystem >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::StaticID< SlipSystem >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Public Types Documentation
@@ -222,4 +222,4 @@ const std::shared_ptr< GlidePlaneNoise > planeNoise;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

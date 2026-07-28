@@ -16,30 +16,30 @@ title: model::DislocationSegmentIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_segment_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_dislocation_segment_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationSegmentIO](Classes/structmodel_1_1_dislocation_segment_i_o.md#function-dislocationsegmentio)**(const size_t & sourceID_in, const size_t & sinkID_in) |
+| | **[DislocationSegmentIO](structmodel_1_1_dislocation_segment_i_o#function-dislocationsegmentio)**(const size_t & sourceID_in, const size_t & sinkID_in) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sourceID](Classes/structmodel_1_1_dislocation_segment_i_o.md#variable-sourceid)**  |
-| const size_t | **[sinkID](Classes/structmodel_1_1_dislocation_segment_i_o.md#variable-sinkid)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_segment_i_o.md#typedef-vectordim) | **[b](Classes/structmodel_1_1_dislocation_segment_i_o.md#variable-b)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_segment_i_o.md#typedef-vectordim) | **[n](Classes/structmodel_1_1_dislocation_segment_i_o.md#variable-n)**  |
-| int | **[meshLocation](Classes/structmodel_1_1_dislocation_segment_i_o.md#variable-meshlocation)**  |
-| std::set< int > | **[grainIDs](Classes/structmodel_1_1_dislocation_segment_i_o.md#variable-grainids)**  |
+| const size_t | **[sourceID](structmodel_1_1_dislocation_segment_i_o#variable-sourceid)**  |
+| const size_t | **[sinkID](structmodel_1_1_dislocation_segment_i_o#variable-sinkid)**  |
+| [VectorDim](structmodel_1_1_dislocation_segment_i_o#typedef-vectordim) | **[b](structmodel_1_1_dislocation_segment_i_o#variable-b)**  |
+| [VectorDim](structmodel_1_1_dislocation_segment_i_o#typedef-vectordim) | **[n](structmodel_1_1_dislocation_segment_i_o#variable-n)**  |
+| int | **[meshLocation](structmodel_1_1_dislocation_segment_i_o#variable-meshlocation)**  |
+| std::set< int > | **[grainIDs](structmodel_1_1_dislocation_segment_i_o#variable-grainids)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_dislocation_segment_i_o.md#friend-operator<<)**(T & os, const [DislocationSegmentIO](Classes/structmodel_1_1_dislocation_segment_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_dislocation_segment_i_o#friend-operator<<)**(T & os, const [DislocationSegmentIO](structmodel_1_1_dislocation_segment_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -128,4 +128,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

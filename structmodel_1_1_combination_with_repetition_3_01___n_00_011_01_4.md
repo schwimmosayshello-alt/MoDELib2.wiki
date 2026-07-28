@@ -16,15 +16,15 @@ title: model::CombinationWithRepetition< _N, 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T \> <br>Eigen::Matrix< T, [value](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#variable-value), [k](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#variable-k) > | **[combine](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#function-combine)**(const Eigen::Matrix< T, 1, [N](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#variable-n) > & pool) |
+| template <typename T \> <br>Eigen::Matrix< T, [value](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#variable-value), [k](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#variable-k) > | **[combine](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#function-combine)**(const Eigen::Matrix< T, 1, [N](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#variable-n) > & pool) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[N](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#variable-n)**  |
-| constexpr int | **[k](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#variable-k)**  |
-| constexpr int | **[value](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md#variable-value)**  |
+| constexpr int | **[N](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#variable-n)**  |
+| constexpr int | **[k](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#variable-k)**  |
+| constexpr int | **[value](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4#variable-value)**  |
 
 ## Detailed Description
 
@@ -73,4 +73,4 @@ static constexpr int value =CTM::binomial(N+k-1,k);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

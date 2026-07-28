@@ -9,29 +9,29 @@ title: Truck
 
  [More...](#detailed-description)
 
-Inherits from [Vehicle](Classes/struct_vehicle.md), [Object](Classes/struct_object.md)
+Inherits from [Vehicle](struct_vehicle), [Object](struct_object)
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [Vehicle](Classes/struct_vehicle.md) | **[base](Classes/struct_truck.md#variable-base)** <br>Base class.  |
+| [Vehicle](struct_vehicle) | **[base](struct_truck#variable-base)** <br>Base class.  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [Vehicle](Classes/struct_vehicle.md)**
+**Public Functions inherited from [Vehicle](struct_vehicle)**
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[vehicleStart](Classes/struct_vehicle.md#function-vehiclestart)**([Vehicle](Classes/struct_vehicle.md) * obj) |
-| void | **[vehicleStop](Classes/struct_vehicle.md#function-vehiclestop)**([Vehicle](Classes/struct_vehicle.md) * obj) |
+| void | **[vehicleStart](struct_vehicle#function-vehiclestart)**([Vehicle](struct_vehicle) * obj) |
+| void | **[vehicleStop](struct_vehicle#function-vehiclestop)**([Vehicle](struct_vehicle) * obj) |
 
-**Public Functions inherited from [Object](Classes/struct_object.md)**
+**Public Functions inherited from [Object](struct_object)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [Object](Classes/struct_object.md) * | **[objRef](Classes/struct_object.md#function-objref)**([Object](Classes/struct_object.md) * obj) |
-| [Object](Classes/struct_object.md) * | **[objUnref](Classes/struct_object.md#function-objunref)**([Object](Classes/struct_object.md) * obj) |
+| [Object](struct_object) * | **[objRef](struct_object#function-objref)**([Object](struct_object) * obj) |
+| [Object](struct_object) * | **[objUnref](struct_object#function-objunref)**([Object](struct_object) * obj) |
 
 
 ## Detailed Description
@@ -41,7 +41,7 @@ struct Truck;
 ```
 
 
-[Truck](Classes/struct_truck.md) class. 
+[Truck](struct_truck) class. 
 
 ## Protected Attributes Documentation
 
@@ -55,4 +55,4 @@ Base class.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

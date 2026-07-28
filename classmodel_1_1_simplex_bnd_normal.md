@@ -16,19 +16,19 @@ title: model::SimplexBndNormal
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplex_bnd_normal.md#variable-dim), 1 > | **[VectorDim](Classes/classmodel_1_1_simplex_bnd_normal.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [dim](classmodel_1_1_simplex_bnd_normal#variable-dim), 1 > | **[VectorDim](classmodel_1_1_simplex_bnd_normal#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [VectorDim](Classes/classmodel_1_1_simplex_bnd_normal.md#typedef-vectordim) | **[get_boundaryNormal](Classes/classmodel_1_1_simplex_bnd_normal.md#function-get-boundarynormal)**(const [VectorDim](Classes/classmodel_1_1_simplex_bnd_normal.md#typedef-vectordim) & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplex_bnd_normal.md#variable-dim), [dim](Classes/classmodel_1_1_simplex_bnd_normal.md#variable-dim) > & simplex, const double & dmax) |
+| [VectorDim](classmodel_1_1_simplex_bnd_normal#typedef-vectordim) | **[get_boundaryNormal](classmodel_1_1_simplex_bnd_normal#function-get-boundarynormal)**(const [VectorDim](classmodel_1_1_simplex_bnd_normal#typedef-vectordim) & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplex_bnd_normal#variable-dim), [dim](classmodel_1_1_simplex_bnd_normal#variable-dim) > & simplex, const double & dmax) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/classmodel_1_1_simplex_bnd_normal.md#variable-dim)**  |
+| constexpr static int | **[dim](classmodel_1_1_simplex_bnd_normal#variable-dim)**  |
 
 ## Public Types Documentation
 
@@ -63,4 +63,4 @@ static constexpr static int dim =3;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

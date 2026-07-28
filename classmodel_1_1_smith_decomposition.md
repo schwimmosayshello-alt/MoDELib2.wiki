@@ -16,12 +16,12 @@ title: model::SmithDecomposition
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SmithDecomposition](Classes/classmodel_1_1_smith_decomposition.md#function-smithdecomposition)**(const MatrixNi & A) |
-| const MatrixNi & | **[matrixU](Classes/classmodel_1_1_smith_decomposition.md#function-matrixu)**() const |
-| const MatrixNi & | **[matrixD](Classes/classmodel_1_1_smith_decomposition.md#function-matrixd)**() const |
-| const MatrixNi & | **[matrixV](Classes/classmodel_1_1_smith_decomposition.md#function-matrixv)**() const |
-| const MatrixNi & | **[matrixX](Classes/classmodel_1_1_smith_decomposition.md#function-matrixx)**() const |
-| const MatrixNi & | **[matrixY](Classes/classmodel_1_1_smith_decomposition.md#function-matrixy)**() const |
+| | **[SmithDecomposition](classmodel_1_1_smith_decomposition#function-smithdecomposition)**(const MatrixNi & A) |
+| const MatrixNi & | **[matrixU](classmodel_1_1_smith_decomposition#function-matrixu)**() const |
+| const MatrixNi & | **[matrixD](classmodel_1_1_smith_decomposition#function-matrixd)**() const |
+| const MatrixNi & | **[matrixV](classmodel_1_1_smith_decomposition#function-matrixv)**() const |
+| const MatrixNi & | **[matrixX](classmodel_1_1_smith_decomposition#function-matrixx)**() const |
+| const MatrixNi & | **[matrixY](classmodel_1_1_smith_decomposition#function-matrixy)**() const |
 
 ## Detailed Description
 
@@ -31,9 +31,9 @@ class model::SmithDecomposition;
 ```
 
 
-Class template which computes the Smith normal (or canonical) form of a square matrix of integers [A](Classes/class_a.md).
+Class template which computes the Smith normal (or canonical) form of a square matrix of integers [A](class_a).
 
-The decomposition is: [A](Classes/class_a.md)=X*D*Y where X and Y are unimodular integers matrices [D](Classes/class_d.md) is a diagonal ingeter matrix such that [D(k,k)](Classes/class_d.md) divides [D](Classes/class_d.md)(k+1,k+1) The class also computes the matrices U and V such that [D](Classes/class_d.md)=U*A*V where U=inv(X) and V=inv(Y) are also unimodular integer matrices. 
+The decomposition is: [A](class_a)=X*D*Y where X and Y are unimodular integers matrices [D](class_d) is a diagonal ingeter matrix such that [D(k,k)](class_d) divides [D](class_d)(k+1,k+1) The class also computes the matrices U and V such that [D](class_d)=U*A*V where U=inv(X) and V=inv(Y) are also unimodular integer matrices. 
 
 ## Public Functions Documentation
 
@@ -86,4 +86,4 @@ inline const MatrixNi & matrixY() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -18,24 +18,24 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[ColorScheme](Classes/structmodel_1_1_network_link_actor.md#enum-colorscheme)** { colorBurgers =0, colorSessile =1, colorNormal =2, colorEdgeScrew =3, colorComponent =4} |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_network_link_actor.md#variable-dim), 1 > | **[VectorDim](Classes/structmodel_1_1_network_link_actor.md#typedef-vectordim)**  |
+| enum| **[ColorScheme](structmodel_1_1_network_link_actor#enum-colorscheme)** { colorBurgers =0, colorSessile =1, colorNormal =2, colorEdgeScrew =3, colorComponent =4} |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_network_link_actor#variable-dim), 1 > | **[VectorDim](structmodel_1_1_network_link_actor#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NetworkLinkActor](Classes/structmodel_1_1_network_link_actor.md#function-networklinkactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer, const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & defectiveCrystal_in) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_network_link_actor.md#function-updateconfiguration)**(vtkPolyData *const nodePolyData, const [SlipSystemTab::SlipSystemColorMapType](Classes/structmodel_1_1_slip_system_tab.md#typedef-slipsystemcolormaptype) & sscm) |
-| Eigen::Matrix< int, 3, 1 > | **[computeColor](Classes/structmodel_1_1_network_link_actor.md#function-computecolor)**(const [VectorDim](Classes/structmodel_1_1_network_link_actor.md#typedef-vectordim) & burgers, const [VectorDim](Classes/structmodel_1_1_network_link_actor.md#typedef-vectordim) & chord, const std::shared_ptr< [SlipSystem](Classes/structmodel_1_1_slip_system.md) > & slipSystem, const [SlipSystemTab::SlipSystemColorMapType](Classes/structmodel_1_1_slip_system_tab.md#typedef-slipsystemcolormaptype) & sscm) const |
+| | **[NetworkLinkActor](structmodel_1_1_network_link_actor#function-networklinkactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer, const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & defectiveCrystal_in) |
+| void | **[updateConfiguration](structmodel_1_1_network_link_actor#function-updateconfiguration)**(vtkPolyData *const nodePolyData, const [SlipSystemTab::SlipSystemColorMapType](structmodel_1_1_slip_system_tab#typedef-slipsystemcolormaptype) & sscm) |
+| Eigen::Matrix< int, 3, 1 > | **[computeColor](structmodel_1_1_network_link_actor#function-computecolor)**(const [VectorDim](structmodel_1_1_network_link_actor#typedef-vectordim) & burgers, const [VectorDim](structmodel_1_1_network_link_actor#typedef-vectordim) & chord, const std::shared_ptr< [SlipSystem](structmodel_1_1_slip_system) > & slipSystem, const [SlipSystemTab::SlipSystemColorMapType](structmodel_1_1_slip_system_tab#typedef-slipsystemcolormaptype) & sscm) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_network_link_actor.md#variable-dim)**  |
-| const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & | **[defectiveCrystal](Classes/structmodel_1_1_network_link_actor.md#variable-defectivecrystal)**  |
-| const std::shared_ptr< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< 3 > > | **[dislocationNetwork](Classes/structmodel_1_1_network_link_actor.md#variable-dislocationnetwork)**  |
+| constexpr int | **[dim](structmodel_1_1_network_link_actor#variable-dim)**  |
+| const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & | **[defectiveCrystal](structmodel_1_1_network_link_actor#variable-defectivecrystal)**  |
+| const std::shared_ptr< [DislocationNetwork](classmodel_1_1_dislocation_network)< 3 > > | **[dislocationNetwork](structmodel_1_1_network_link_actor#variable-dislocationnetwork)**  |
 
 ## Public Types Documentation
 
@@ -119,4 +119,4 @@ const std::shared_ptr< DislocationNetwork< 3 > > dislocationNetwork;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

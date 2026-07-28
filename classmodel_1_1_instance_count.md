@@ -8,21 +8,21 @@ summary: A class template that implements a counter of the number of instances o
 
 
 
-[A](Classes/class_a.md) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  [More...](#detailed-description)
+[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  [More...](#detailed-description)
 
 
 `#include <InstanceCount.h>`
 
-Inherited by [model::TrialFunction< 'd', mSize, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'z', dim, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'i', iSize, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'm', mSize, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'u', dim, FiniteElementType >](Classes/classmodel_1_1_trial_function.md)
+Inherited by [model::TrialFunction< 'd', mSize, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'z', dim, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'i', iSize, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'm', mSize, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'u', dim, FiniteElementType >](classmodel_1_1_trial_function)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InstanceCount](Classes/classmodel_1_1_instance_count.md#function-instancecount)**() |
-| | **[InstanceCount](Classes/classmodel_1_1_instance_count.md#function-instancecount)**(const [InstanceCount](Classes/classmodel_1_1_instance_count.md) & ) |
-| | **[~InstanceCount](Classes/classmodel_1_1_instance_count.md#function-~instancecount)**() |
-| size_t & | **[counter](Classes/classmodel_1_1_instance_count.md#function-counter)**() |
+| | **[InstanceCount](classmodel_1_1_instance_count#function-instancecount)**() |
+| | **[InstanceCount](classmodel_1_1_instance_count#function-instancecount)**(const [InstanceCount](classmodel_1_1_instance_count) & ) |
+| | **[~InstanceCount](classmodel_1_1_instance_count#function-~instancecount)**() |
+| size_t & | **[counter](classmodel_1_1_instance_count#function-counter)**() |
 
 ## Detailed Description
 
@@ -31,7 +31,7 @@ template <typename Derived >
 class model::InstanceCount;
 ```
 
-[A](Classes/class_a.md) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
+[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
 
 Example: ```cpp
 
@@ -79,4 +79,4 @@ static inline size_t & counter()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

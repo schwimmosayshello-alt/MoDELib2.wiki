@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/EshelbyInclusionBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md)**  |
+| class | **[model::EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base)**  |
 
 
 
@@ -111,4 +111,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

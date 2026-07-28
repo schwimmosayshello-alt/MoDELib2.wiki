@@ -16,24 +16,24 @@ title: model::TestExpression
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TestExpression](Classes/structmodel_1_1_test_expression.md)< TrialExpressionType > | **[TestExpressionType](Classes/structmodel_1_1_test_expression.md#typedef-testexpressiontype)**  |
-| typedef TrialExpressionType::ShapeFunctionMatrixType | **[ShapeFunctionMatrixType](Classes/structmodel_1_1_test_expression.md#typedef-shapefunctionmatrixtype)**  |
-| typedef TrialExpressionType::BaryType | **[BaryType](Classes/structmodel_1_1_test_expression.md#typedef-barytype)**  |
-| typedef TrialExpressionType::ElementType | **[ElementType](Classes/structmodel_1_1_test_expression.md#typedef-elementtype)**  |
+| typedef [TestExpression](structmodel_1_1_test_expression)< TrialExpressionType > | **[TestExpressionType](structmodel_1_1_test_expression#typedef-testexpressiontype)**  |
+| typedef TrialExpressionType::ShapeFunctionMatrixType | **[ShapeFunctionMatrixType](structmodel_1_1_test_expression#typedef-shapefunctionmatrixtype)**  |
+| typedef TrialExpressionType::BaryType | **[BaryType](structmodel_1_1_test_expression#typedef-barytype)**  |
+| typedef TrialExpressionType::ElementType | **[ElementType](structmodel_1_1_test_expression#typedef-elementtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TestExpression](Classes/structmodel_1_1_test_expression.md#function-testexpression)**(const TrialExpressionType & trialExp_in) |
-| | **[TestExpression](Classes/structmodel_1_1_test_expression.md#function-testexpression)**(TrialExpressionType && trialExp_in) |
-| [ShapeFunctionMatrixType](Classes/structmodel_1_1_test_expression.md#typedef-shapefunctionmatrixtype) | **[sfm](Classes/structmodel_1_1_test_expression.md#function-sfm)**(const [ElementType](Classes/structmodel_1_1_test_expression.md#typedef-elementtype) & ele, const [BaryType](Classes/structmodel_1_1_test_expression.md#typedef-barytype) & bary) const |
+| | **[TestExpression](structmodel_1_1_test_expression#function-testexpression)**(const TrialExpressionType & trialExp_in) |
+| | **[TestExpression](structmodel_1_1_test_expression#function-testexpression)**(TrialExpressionType && trialExp_in) |
+| [ShapeFunctionMatrixType](structmodel_1_1_test_expression#typedef-shapefunctionmatrixtype) | **[sfm](structmodel_1_1_test_expression#function-sfm)**(const [ElementType](structmodel_1_1_test_expression#typedef-elementtype) & ele, const [BaryType](structmodel_1_1_test_expression#typedef-barytype) & bary) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< TrialExpressionType > | **[trialExp](Classes/structmodel_1_1_test_expression.md#variable-trialexp)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< TrialExpressionType > | **[trialExp](structmodel_1_1_test_expression#variable-trialexp)**  |
 
 ## Detailed Description
 
@@ -120,4 +120,4 @@ ExpressionRef< TrialExpressionType > trialExp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

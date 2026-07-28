@@ -7,7 +7,7 @@ title: DDconverter
 
 
 
-DDconverter is a a simple utility tool that converts [Dislocation Vertex file](Pages/_d_d_vertex.md#page-dd-vertex) (s) and [Dislocation Edge file](Pages/_d_d_edge.md#page-dd-edge) (s) from binary to txt format. Using the Makefile in any of the Dislocation Dynamics tutorials, compile as: 
+DDconverter is a a simple utility tool that converts [Dislocation Vertex file](_d_d_vertex#page-dd-vertex) (s) and [Dislocation Edge file](_d_d_edge#page-dd-edge) (s) from binary to txt format. Using the Makefile in any of the Dislocation Dynamics tutorials, compile as: 
 
 ```
 make DDconverter
@@ -27,4 +27,4 @@ E/E_*.bin -> E/E_*.txt
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

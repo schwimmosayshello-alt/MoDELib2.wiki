@@ -10,10 +10,10 @@ title: N1
 ## Detailed Description
 
 
-**See**: [The first group](Modules/group__group1.md), [The Second Group](Modules/group__group2.md), [The Third Group](Modules/group__group3.md), [The Fourth Group](Modules/group__group4.md)
+**See**: [The first group](group__group1), [The Second Group](group__group2), [The Third Group](group__group3), [The Fourth Group](group__group4)
 
-namespace [N1](Namespaces/namespace_n1.md) is in four groups 
-Also see [This is another section in group 5](Modules/group__group5.md)
+namespace [N1](namespace_n1) is in four groups 
+Also see [This is another section in group 5](group__group5)
 
 
 
@@ -22,4 +22,4 @@ Also see [This is another section in group 5](Modules/group__group5.md)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

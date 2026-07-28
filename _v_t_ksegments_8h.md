@@ -11,13 +11,13 @@ title: DDvtk/VTKsegments.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::VTKsegments](Classes/classmodel_1_1_v_t_ksegments.md)**  |
+| class | **[model::VTKsegments](classmodel_1_1_v_t_ksegments)**  |
 
 
 
@@ -149,4 +149,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

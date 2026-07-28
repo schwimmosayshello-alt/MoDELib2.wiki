@@ -11,15 +11,15 @@ title: FEM/LinearWeakAssembler.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LinearWeakAssembler](Classes/structmodel_1_1_linear_weak_assembler.md)**  |
-| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 0 >](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_010_01_4.md)**  |
-| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 1 >](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md)**  |
+| struct | **[model::LinearWeakAssembler](structmodel_1_1_linear_weak_assembler)**  |
+| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 0 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_010_01_4)**  |
+| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 1 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4)**  |
 
 
 
@@ -229,4 +229,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

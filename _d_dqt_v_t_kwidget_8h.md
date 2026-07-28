@@ -11,13 +11,13 @@ title: include/DDqtVTKwidget.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DDqtVTKwidget](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md)**  |
+| struct | **[model::DDqtVTKwidget](structmodel_1_1_d_dqt_v_t_kwidget)**  |
 
 
 
@@ -102,4 +102,4 @@ public:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

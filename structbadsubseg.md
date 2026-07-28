@@ -13,9 +13,9 @@ title: badsubseg
 
 |                | Name           |
 | -------------- | -------------- |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) | **[encsubseg](Classes/structbadsubseg.md#variable-encsubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[subsegorg](Classes/structbadsubseg.md#variable-subsegorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[subsegdest](Classes/structbadsubseg.md#variable-subsegdest)**  |
+| [subseg](triangle_8cpp#typedef-subseg) | **[encsubseg](structbadsubseg#variable-encsubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[subsegorg](structbadsubseg#variable-subsegorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[subsegdest](structbadsubseg#variable-subsegdest)**  |
 
 ## Public Attributes Documentation
 
@@ -42,4 +42,4 @@ vertex subsegdest;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

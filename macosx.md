@@ -67,7 +67,7 @@ cmake . -DCMAKE_CXX_COMPILER=/usr/bin/g++ -DCMAKE_CC_COMPILER=/usr/bin/gcc
 make
 ```
 
-Make sure to complete these steps before installing [open-MPI](Pages/openmpi.md#page-openmpi).
+Make sure to complete these steps before installing [open-MPI](openmpi#page-openmpi).
 
 
 # Porting other Unix/Linux packages
@@ -79,4 +79,4 @@ Make sure to complete these steps before installing [open-MPI](Pages/openmpi.md#
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

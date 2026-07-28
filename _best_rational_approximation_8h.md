@@ -11,13 +11,13 @@ title: Math/BestRationalApproximation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::BestRationalApproximation](Classes/classmodel_1_1_best_rational_approximation.md)**  |
+| class | **[model::BestRationalApproximation](classmodel_1_1_best_rational_approximation)**  |
 
 
 
@@ -135,4 +135,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

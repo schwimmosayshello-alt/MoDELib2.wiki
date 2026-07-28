@@ -11,7 +11,7 @@ title: examples/strip_example.py
 
 | Name           |
 | -------------- |
-| **[strip_example](Namespaces/namespacestrip__example.md)**  |
+| **[strip_example](namespacestrip__example)**  |
 
 
 
@@ -33,4 +33,4 @@ for line in sys.stdin:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

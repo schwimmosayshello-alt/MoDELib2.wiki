@@ -11,27 +11,27 @@ title: Doxybook2::Utils
 
 | Name           |
 | -------------- |
-| **[Doxybook2::Utils::Detail](Namespaces/namespace_doxybook2_1_1_utils_1_1_detail.md)**  |
+| **[Doxybook2::Utils::Detail](namespace_doxybook2_1_1_utils_1_1_detail)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename... Args\> <br>[std::string](Files/triangle_8cpp.md#variable-string) | **[join](Namespaces/namespace_doxybook2_1_1_utils.md#function-join)**(const Args &... args) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[filename](Namespaces/namespace_doxybook2_1_1_utils.md#function-filename)**(const [std::string](Files/triangle_8cpp.md#variable-string) & path) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[escape](Namespaces/namespace_doxybook2_1_1_utils.md#function-escape)**([std::string](Files/triangle_8cpp.md#variable-string) str) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[title](Namespaces/namespace_doxybook2_1_1_utils.md#function-title)**([std::string](Files/triangle_8cpp.md#variable-string) str) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[toLower](Namespaces/namespace_doxybook2_1_1_utils.md#function-tolower)**([std::string](Files/triangle_8cpp.md#variable-string) str) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[safeAnchorId](Namespaces/namespace_doxybook2_1_1_utils.md#function-safeanchorid)**([std::string](Files/triangle_8cpp.md#variable-string) str, bool replaceUnderscores) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[namespaceToPackage](Namespaces/namespace_doxybook2_1_1_utils.md#function-namespacetopackage)**([std::string](Files/triangle_8cpp.md#variable-string) str) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[date](Namespaces/namespace_doxybook2_1_1_utils.md#function-date)**(const [std::string](Files/triangle_8cpp.md#variable-string) & format) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[stripNamespace](Namespaces/namespace_doxybook2_1_1_utils.md#function-stripnamespace)**(const [std::string](Files/triangle_8cpp.md#variable-string) & format) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[stripAnchor](Namespaces/namespace_doxybook2_1_1_utils.md#function-stripanchor)**(const [std::string](Files/triangle_8cpp.md#variable-string) & str) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[extractQualifiedNameFromFunctionDefinition](Namespaces/namespace_doxybook2_1_1_utils.md#function-extractqualifiednamefromfunctiondefinition)**(const [std::string](Files/triangle_8cpp.md#variable-string) & str) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[split](Namespaces/namespace_doxybook2_1_1_utils.md#function-split)**(const [std::string](Files/triangle_8cpp.md#variable-string) & str, const [std::string](Files/triangle_8cpp.md#variable-string) & delim) |
-| void | **[createDirectory](Namespaces/namespace_doxybook2_1_1_utils.md#function-createdirectory)**(const [std::string](Files/triangle_8cpp.md#variable-string) & path) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[normalizeLanguage](Namespaces/namespace_doxybook2_1_1_utils.md#function-normalizelanguage)**(const [std::string](Files/triangle_8cpp.md#variable-string) & language) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[replaceNewline](Namespaces/namespace_doxybook2_1_1_utils.md#function-replacenewline)**([std::string](Files/triangle_8cpp.md#variable-string) str) |
+| template <typename... Args\> <br>[std::string](triangle_8cpp#variable-string) | **[join](namespace_doxybook2_1_1_utils#function-join)**(const Args &... args) |
+| [std::string](triangle_8cpp#variable-string) | **[filename](namespace_doxybook2_1_1_utils#function-filename)**(const [std::string](triangle_8cpp#variable-string) & path) |
+| [std::string](triangle_8cpp#variable-string) | **[escape](namespace_doxybook2_1_1_utils#function-escape)**([std::string](triangle_8cpp#variable-string) str) |
+| [std::string](triangle_8cpp#variable-string) | **[title](namespace_doxybook2_1_1_utils#function-title)**([std::string](triangle_8cpp#variable-string) str) |
+| [std::string](triangle_8cpp#variable-string) | **[toLower](namespace_doxybook2_1_1_utils#function-tolower)**([std::string](triangle_8cpp#variable-string) str) |
+| [std::string](triangle_8cpp#variable-string) | **[safeAnchorId](namespace_doxybook2_1_1_utils#function-safeanchorid)**([std::string](triangle_8cpp#variable-string) str, bool replaceUnderscores) |
+| [std::string](triangle_8cpp#variable-string) | **[namespaceToPackage](namespace_doxybook2_1_1_utils#function-namespacetopackage)**([std::string](triangle_8cpp#variable-string) str) |
+| [std::string](triangle_8cpp#variable-string) | **[date](namespace_doxybook2_1_1_utils#function-date)**(const [std::string](triangle_8cpp#variable-string) & format) |
+| [std::string](triangle_8cpp#variable-string) | **[stripNamespace](namespace_doxybook2_1_1_utils#function-stripnamespace)**(const [std::string](triangle_8cpp#variable-string) & format) |
+| [std::string](triangle_8cpp#variable-string) | **[stripAnchor](namespace_doxybook2_1_1_utils#function-stripanchor)**(const [std::string](triangle_8cpp#variable-string) & str) |
+| [std::string](triangle_8cpp#variable-string) | **[extractQualifiedNameFromFunctionDefinition](namespace_doxybook2_1_1_utils#function-extractqualifiednamefromfunctiondefinition)**(const [std::string](triangle_8cpp#variable-string) & str) |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[split](namespace_doxybook2_1_1_utils#function-split)**(const [std::string](triangle_8cpp#variable-string) & str, const [std::string](triangle_8cpp#variable-string) & delim) |
+| void | **[createDirectory](namespace_doxybook2_1_1_utils#function-createdirectory)**(const [std::string](triangle_8cpp#variable-string) & path) |
+| [std::string](triangle_8cpp#variable-string) | **[normalizeLanguage](namespace_doxybook2_1_1_utils#function-normalizelanguage)**(const [std::string](triangle_8cpp#variable-string) & language) |
+| [std::string](triangle_8cpp#variable-string) | **[replaceNewline](namespace_doxybook2_1_1_utils#function-replacenewline)**([std::string](triangle_8cpp#variable-string) str) |
 
 
 ## Functions Documentation
@@ -180,4 +180,4 @@ std::string replaceNewline(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

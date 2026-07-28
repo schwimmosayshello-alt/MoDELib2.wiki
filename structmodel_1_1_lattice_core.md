@@ -16,24 +16,24 @@ title: model::LatticeCore
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_lattice_core.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](Classes/structmodel_1_1_lattice_core.md#typedef-matrixdimd)**  |
-| typedef long long int | **[IntScalarType](Classes/structmodel_1_1_lattice_core.md#typedef-intscalartype)**  |
-| typedef Eigen::Matrix< [IntScalarType](Classes/structmodel_1_1_lattice_core.md#typedef-intscalartype), dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_lattice_core.md#typedef-vectordimi)**  |
-| typedef Eigen::Matrix< [IntScalarType](Classes/structmodel_1_1_lattice_core.md#typedef-intscalartype), dim, dim > | **[MatrixDimI](Classes/structmodel_1_1_lattice_core.md#typedef-matrixdimi)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_lattice_core#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](structmodel_1_1_lattice_core#typedef-matrixdimd)**  |
+| typedef long long int | **[IntScalarType](structmodel_1_1_lattice_core#typedef-intscalartype)**  |
+| typedef Eigen::Matrix< [IntScalarType](structmodel_1_1_lattice_core#typedef-intscalartype), dim, 1 > | **[VectorDimI](structmodel_1_1_lattice_core#typedef-vectordimi)**  |
+| typedef Eigen::Matrix< [IntScalarType](structmodel_1_1_lattice_core#typedef-intscalartype), dim, dim > | **[MatrixDimI](structmodel_1_1_lattice_core#typedef-matrixdimi)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [VectorDimI](Classes/structmodel_1_1_lattice_core.md#typedef-vectordimi) | **[rationalApproximation](Classes/structmodel_1_1_lattice_core.md#function-rationalapproximation)**([VectorDimD](Classes/structmodel_1_1_lattice_core.md#typedef-vectordimd) v) |
-| [VectorDimI](Classes/structmodel_1_1_lattice_core.md#typedef-vectordimi) | **[integerCoordinates](Classes/structmodel_1_1_lattice_core.md#function-integercoordinates)**(const [VectorDimD](Classes/structmodel_1_1_lattice_core.md#typedef-vectordimd) & d, const [MatrixDimD](Classes/structmodel_1_1_lattice_core.md#typedef-matrixdimd) & invA) |
+| [VectorDimI](structmodel_1_1_lattice_core#typedef-vectordimi) | **[rationalApproximation](structmodel_1_1_lattice_core#function-rationalapproximation)**([VectorDimD](structmodel_1_1_lattice_core#typedef-vectordimd) v) |
+| [VectorDimI](structmodel_1_1_lattice_core#typedef-vectordimi) | **[integerCoordinates](structmodel_1_1_lattice_core#function-integercoordinates)**(const [VectorDimD](structmodel_1_1_lattice_core#typedef-vectordimd) & d, const [MatrixDimD](structmodel_1_1_lattice_core#typedef-matrixdimd) & invA) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[roundTol](Classes/structmodel_1_1_lattice_core.md#variable-roundtol)**  |
+| constexpr double | **[roundTol](structmodel_1_1_lattice_core#variable-roundtol)**  |
 
 ## Detailed Description
 
@@ -111,4 +111,4 @@ static constexpr double roundTol =FLT_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

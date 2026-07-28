@@ -12,22 +12,22 @@ title: Doxybook2::TextPrinter
 
 `#include <TextPrinter.hpp>`
 
-Inherited by [Doxybook2::TextMarkdownPrinter](Classes/class_doxybook2_1_1_text_markdown_printer.md), [Doxybook2::TextPlainPrinter](Classes/class_doxybook2_1_1_text_plain_printer.md)
+Inherited by [Doxybook2::TextMarkdownPrinter](class_doxybook2_1_1_text_markdown_printer), [Doxybook2::TextPlainPrinter](class_doxybook2_1_1_text_plain_printer)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TextPrinter](Classes/class_doxybook2_1_1_text_printer.md#function-textprinter)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config, const [Doxygen](Classes/class_doxybook2_1_1_doxygen.md) & doxygen) |
-| virtual | **[~TextPrinter](Classes/class_doxybook2_1_1_text_printer.md#function-~textprinter)**() =default |
-| virtual [std::string](Files/triangle_8cpp.md#variable-string) | **[print](Classes/class_doxybook2_1_1_text_printer.md#function-print)**(const [XmlTextParser::Node](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md) & node, const [std::string](Files/triangle_8cpp.md#variable-string) & language ="cpp") const =0 |
+| | **[TextPrinter](class_doxybook2_1_1_text_printer#function-textprinter)**(const [Config](struct_doxybook2_1_1_config) & config, const [Doxygen](class_doxybook2_1_1_doxygen) & doxygen) |
+| virtual | **[~TextPrinter](class_doxybook2_1_1_text_printer#function-~textprinter)**() =default |
+| virtual [std::string](triangle_8cpp#variable-string) | **[print](class_doxybook2_1_1_text_printer#function-print)**(const [XmlTextParser::Node](struct_doxybook2_1_1_xml_text_parser_1_1_node) & node, const [std::string](triangle_8cpp#variable-string) & language ="cpp") const =0 |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [Config](Classes/struct_doxybook2_1_1_config.md) & | **[config](Classes/class_doxybook2_1_1_text_printer.md#variable-config)**  |
-| const [Doxygen](Classes/class_doxybook2_1_1_doxygen.md) & | **[doxygen](Classes/class_doxybook2_1_1_text_printer.md#variable-doxygen)**  |
+| const [Config](struct_doxybook2_1_1_config) & | **[config](class_doxybook2_1_1_text_printer#variable-config)**  |
+| const [Doxygen](class_doxybook2_1_1_doxygen) & | **[doxygen](class_doxybook2_1_1_text_printer#variable-doxygen)**  |
 
 ## Public Functions Documentation
 
@@ -58,7 +58,7 @@ virtual std::string print(
 ```
 
 
-**Reimplemented by**: [Doxybook2::TextMarkdownPrinter::print](Classes/class_doxybook2_1_1_text_markdown_printer.md#function-print), [Doxybook2::TextPlainPrinter::print](Classes/class_doxybook2_1_1_text_plain_printer.md#function-print)
+**Reimplemented by**: [Doxybook2::TextMarkdownPrinter::print](class_doxybook2_1_1_text_markdown_printer#function-print), [Doxybook2::TextPlainPrinter::print](class_doxybook2_1_1_text_plain_printer#function-print)
 
 
 ## Protected Attributes Documentation
@@ -79,4 +79,4 @@ const Doxygen & doxygen;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

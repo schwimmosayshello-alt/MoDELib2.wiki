@@ -11,13 +11,13 @@ title: ClusterDynamics/SecondOrderReaction.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SecondOrderReaction](Classes/structmodel_1_1_second_order_reaction.md)**  |
+| struct | **[model::SecondOrderReaction](structmodel_1_1_second_order_reaction)**  |
 
 
 
@@ -159,4 +159,4 @@ struct SecondOrderReaction : public EvalFunction<SecondOrderReaction<TrialFuncti
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

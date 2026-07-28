@@ -12,111 +12,111 @@ title: model::NetworkNode
 
 `#include <NetworkNode.h>`
 
-Inherits from [model::StaticID< Derived >](Classes/classmodel_1_1_static_i_d.md), [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md), [model::NetworkBase< Derived, size_t >](Classes/classmodel_1_1_network_base.md), std::set< TypeTraits< Derived >::LoopNodeType * >, std::map< size_t, std::tuple< Derived *const, TypeTraits< Derived >::NetworkLinkType *const > >
+Inherits from [model::StaticID< Derived >](classmodel_1_1_static_i_d), [model::CRTP< Derived >](classmodel_1_1_c_r_t_p), [model::NetworkBase< Derived, size_t >](classmodel_1_1_network_base), std::set< TypeTraits< Derived >::LoopNodeType * >, std::map< size_t, std::tuple< Derived *const, TypeTraits< Derived >::NetworkLinkType *const > >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Derived | **[NetworkNodeType](Classes/classmodel_1_1_network_node.md#typedef-networknodetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopType](Classes/classmodel_1_1_network_node.md#typedef-looptype) | **[LoopType](Classes/classmodel_1_1_network_node.md#typedef-looptype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopLinkType](Classes/classmodel_1_1_network_node.md#typedef-looplinktype) | **[LoopLinkType](Classes/classmodel_1_1_network_node.md#typedef-looplinktype)**  |
-| typedef std::set< [LoopLinkType](Classes/classmodel_1_1_network_node.md#typedef-looplinktype) * > | **[LoopLinkContainerType](Classes/classmodel_1_1_network_node.md#typedef-looplinkcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[NetworkLinkType](Classes/classmodel_1_1_network_node.md#typedef-networklinktype) | **[NetworkLinkType](Classes/classmodel_1_1_network_node.md#typedef-networklinktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopNetworkType](Classes/classmodel_1_1_network_node.md#typedef-loopnetworktype) | **[LoopNetworkType](Classes/classmodel_1_1_network_node.md#typedef-loopnetworktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopNodeType](Classes/classmodel_1_1_network_node.md#typedef-loopnodetype) | **[LoopNodeType](Classes/classmodel_1_1_network_node.md#typedef-loopnodetype)**  |
-| typedef std::set< [LoopNodeType](Classes/classmodel_1_1_network_node.md#typedef-loopnodetype) * > | **[LoopNodeContainerType](Classes/classmodel_1_1_network_node.md#typedef-loopnodecontainertype)**  |
-| typedef [NetworkBase](Classes/classmodel_1_1_network_base.md)< Derived, size_t > | **[NetworkBaseType](Classes/classmodel_1_1_network_node.md#typedef-networkbasetype)**  |
-| typedef std::tuple< Derived *const,[NetworkLinkType](Classes/classmodel_1_1_network_node.md#typedef-networklinktype) *const  > | **[NeighborType](Classes/classmodel_1_1_network_node.md#typedef-neighbortype)**  |
-| typedef std::map< size_t, [NeighborType](Classes/classmodel_1_1_network_node.md#typedef-neighbortype) > | **[NeighborContainerType](Classes/classmodel_1_1_network_node.md#typedef-neighborcontainertype)**  |
+| typedef Derived | **[NetworkNodeType](classmodel_1_1_network_node#typedef-networknodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopType](classmodel_1_1_network_node#typedef-looptype) | **[LoopType](classmodel_1_1_network_node#typedef-looptype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopLinkType](classmodel_1_1_network_node#typedef-looplinktype) | **[LoopLinkType](classmodel_1_1_network_node#typedef-looplinktype)**  |
+| typedef std::set< [LoopLinkType](classmodel_1_1_network_node#typedef-looplinktype) * > | **[LoopLinkContainerType](classmodel_1_1_network_node#typedef-looplinkcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[NetworkLinkType](classmodel_1_1_network_node#typedef-networklinktype) | **[NetworkLinkType](classmodel_1_1_network_node#typedef-networklinktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopNetworkType](classmodel_1_1_network_node#typedef-loopnetworktype) | **[LoopNetworkType](classmodel_1_1_network_node#typedef-loopnetworktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopNodeType](classmodel_1_1_network_node#typedef-loopnodetype) | **[LoopNodeType](classmodel_1_1_network_node#typedef-loopnodetype)**  |
+| typedef std::set< [LoopNodeType](classmodel_1_1_network_node#typedef-loopnodetype) * > | **[LoopNodeContainerType](classmodel_1_1_network_node#typedef-loopnodecontainertype)**  |
+| typedef [NetworkBase](classmodel_1_1_network_base)< Derived, size_t > | **[NetworkBaseType](classmodel_1_1_network_node#typedef-networkbasetype)**  |
+| typedef std::tuple< Derived *const,[NetworkLinkType](classmodel_1_1_network_node#typedef-networklinktype) *const  > | **[NeighborType](classmodel_1_1_network_node#typedef-neighbortype)**  |
+| typedef std::map< size_t, [NeighborType](classmodel_1_1_network_node#typedef-neighbortype) > | **[NeighborContainerType](classmodel_1_1_network_node#typedef-neighborcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NetworkNode](Classes/classmodel_1_1_network_node.md#function-networknode)**([LoopNetworkType](Classes/classmodel_1_1_network_node.md#typedef-loopnetworktype) *const loopNetwork_in) |
-| | **[~NetworkNode](Classes/classmodel_1_1_network_node.md#function-~networknode)**() |
-| [LoopLinkContainerType](Classes/classmodel_1_1_network_node.md#typedef-looplinkcontainertype) | **[outLoopLinks](Classes/classmodel_1_1_network_node.md#function-outlooplinks)**() const |
-| [LoopLinkContainerType](Classes/classmodel_1_1_network_node.md#typedef-looplinkcontainertype) | **[inLoopLinks](Classes/classmodel_1_1_network_node.md#function-inlooplinks)**() const |
-| std::set< size_t > | **[loopIDs](Classes/classmodel_1_1_network_node.md#function-loopids)**() const |
-| std::set< [LoopType](Classes/classmodel_1_1_network_node.md#typedef-looptype) * > | **[loops](Classes/classmodel_1_1_network_node.md#function-loops)**() const |
-| const [LoopNodeContainerType](Classes/classmodel_1_1_network_node.md#typedef-loopnodecontainertype) & | **[loopNodes](Classes/classmodel_1_1_network_node.md#function-loopnodes)**() const |
-| [LoopNodeContainerType](Classes/classmodel_1_1_network_node.md#typedef-loopnodecontainertype) & | **[loopNodes](Classes/classmodel_1_1_network_node.md#function-loopnodes)**() |
-| void | **[addLoopNode](Classes/classmodel_1_1_network_node.md#function-addloopnode)**([LoopNodeType](Classes/classmodel_1_1_network_node.md#typedef-loopnodetype) *const pN) |
-| void | **[removeLoopNode](Classes/classmodel_1_1_network_node.md#function-removeloopnode)**([LoopNodeType](Classes/classmodel_1_1_network_node.md#typedef-loopnodetype) *const pN) |
-| bool | **[isContractableTo](Classes/classmodel_1_1_network_node.md#function-iscontractableto)**(const std::shared_ptr< Derived > & ) const |
-| size_t | **[gID](Classes/classmodel_1_1_network_node.md#function-gid)**() const |
-| const [NeighborContainerType](Classes/classmodel_1_1_network_node.md#typedef-neighborcontainertype) & | **[neighbors](Classes/classmodel_1_1_network_node.md#function-neighbors)**() const |
-| [NeighborContainerType](Classes/classmodel_1_1_network_node.md#typedef-neighborcontainertype) & | **[neighbors](Classes/classmodel_1_1_network_node.md#function-neighbors)**() |
-| void | **[addToNeighborhood](Classes/classmodel_1_1_network_node.md#function-addtoneighborhood)**([NetworkLinkType](Classes/classmodel_1_1_network_node.md#typedef-networklinktype) *const pL) |
-| void | **[removeFromNeighborhood](Classes/classmodel_1_1_network_node.md#function-removefromneighborhood)**([NetworkLinkType](Classes/classmodel_1_1_network_node.md#typedef-networklinktype) *const pL) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/classmodel_1_1_network_node.md#function-tag)**() const |
+| | **[NetworkNode](classmodel_1_1_network_node#function-networknode)**([LoopNetworkType](classmodel_1_1_network_node#typedef-loopnetworktype) *const loopNetwork_in) |
+| | **[~NetworkNode](classmodel_1_1_network_node#function-~networknode)**() |
+| [LoopLinkContainerType](classmodel_1_1_network_node#typedef-looplinkcontainertype) | **[outLoopLinks](classmodel_1_1_network_node#function-outlooplinks)**() const |
+| [LoopLinkContainerType](classmodel_1_1_network_node#typedef-looplinkcontainertype) | **[inLoopLinks](classmodel_1_1_network_node#function-inlooplinks)**() const |
+| std::set< size_t > | **[loopIDs](classmodel_1_1_network_node#function-loopids)**() const |
+| std::set< [LoopType](classmodel_1_1_network_node#typedef-looptype) * > | **[loops](classmodel_1_1_network_node#function-loops)**() const |
+| const [LoopNodeContainerType](classmodel_1_1_network_node#typedef-loopnodecontainertype) & | **[loopNodes](classmodel_1_1_network_node#function-loopnodes)**() const |
+| [LoopNodeContainerType](classmodel_1_1_network_node#typedef-loopnodecontainertype) & | **[loopNodes](classmodel_1_1_network_node#function-loopnodes)**() |
+| void | **[addLoopNode](classmodel_1_1_network_node#function-addloopnode)**([LoopNodeType](classmodel_1_1_network_node#typedef-loopnodetype) *const pN) |
+| void | **[removeLoopNode](classmodel_1_1_network_node#function-removeloopnode)**([LoopNodeType](classmodel_1_1_network_node#typedef-loopnodetype) *const pN) |
+| bool | **[isContractableTo](classmodel_1_1_network_node#function-iscontractableto)**(const std::shared_ptr< Derived > & ) const |
+| size_t | **[gID](classmodel_1_1_network_node#function-gid)**() const |
+| const [NeighborContainerType](classmodel_1_1_network_node#typedef-neighborcontainertype) & | **[neighbors](classmodel_1_1_network_node#function-neighbors)**() const |
+| [NeighborContainerType](classmodel_1_1_network_node#typedef-neighborcontainertype) & | **[neighbors](classmodel_1_1_network_node#function-neighbors)**() |
+| void | **[addToNeighborhood](classmodel_1_1_network_node#function-addtoneighborhood)**([NetworkLinkType](classmodel_1_1_network_node#typedef-networklinktype) *const pL) |
+| void | **[removeFromNeighborhood](classmodel_1_1_network_node#function-removefromneighborhood)**([NetworkLinkType](classmodel_1_1_network_node#typedef-networklinktype) *const pL) |
+| [std::string](triangle_8cpp#variable-string) | **[tag](classmodel_1_1_network_node#function-tag)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[verboseLevel](Classes/classmodel_1_1_network_node.md#variable-verboselevel)**  |
+| int | **[verboseLevel](classmodel_1_1_network_node#variable-verboselevel)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< Derived >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< Derived >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< Derived >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
-
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Public Attributes inherited from [model::StaticID< Derived >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
-
-**Public Types inherited from [model::NetworkBase< Derived, size_t >](Classes/classmodel_1_1_network_base.md)**
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _KeyType | **[KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype)**  |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
 
-**Public Functions inherited from [model::NetworkBase< Derived, size_t >](Classes/classmodel_1_1_network_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[NetworkBase](Classes/classmodel_1_1_network_base.md#function-networkbase)**(const [NetworkBase](Classes/classmodel_1_1_network_base.md)< LoopNetworkType, [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) > & ) =delete |
-| [NetworkBase](Classes/classmodel_1_1_network_base.md) & | **[operator=](Classes/classmodel_1_1_network_base.md#function-operator=)**(const [NetworkBase](Classes/classmodel_1_1_network_base.md)< LoopNetworkType, [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) > & other) =delete |
-| | **[NetworkBase](Classes/classmodel_1_1_network_base.md#function-networkbase)**(LoopNetworkType *const metwork_in, WeakPtrContainerType *const wpc, const [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) & key_in) |
-| | **[~NetworkBase](Classes/classmodel_1_1_network_base.md#function-~networkbase)**() |
-| const LoopNetworkType & | **[network](Classes/classmodel_1_1_network_base.md#function-network)**() const |
-| LoopNetworkType & | **[network](Classes/classmodel_1_1_network_base.md#function-network)**() |
-| LoopNetworkType * | **[p_network](Classes/classmodel_1_1_network_base.md#function-p-network)**() const |
-| size_t | **[networkID](Classes/classmodel_1_1_network_base.md#function-networkid)**() const |
-
-**Public Attributes inherited from [model::NetworkBase< Derived, size_t >](Classes/classmodel_1_1_network_base.md)**
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) | **[key](Classes/classmodel_1_1_network_base.md#variable-key)**  |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
+
+**Public Types inherited from [model::NetworkBase< Derived, size_t >](classmodel_1_1_network_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef _KeyType | **[KeyType](classmodel_1_1_network_base#typedef-keytype)**  |
+
+**Public Functions inherited from [model::NetworkBase< Derived, size_t >](classmodel_1_1_network_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[NetworkBase](classmodel_1_1_network_base#function-networkbase)**(const [NetworkBase](classmodel_1_1_network_base)< LoopNetworkType, [KeyType](classmodel_1_1_network_base#typedef-keytype) > & ) =delete |
+| [NetworkBase](classmodel_1_1_network_base) & | **[operator=](classmodel_1_1_network_base#function-operator=)**(const [NetworkBase](classmodel_1_1_network_base)< LoopNetworkType, [KeyType](classmodel_1_1_network_base#typedef-keytype) > & other) =delete |
+| | **[NetworkBase](classmodel_1_1_network_base#function-networkbase)**(LoopNetworkType *const metwork_in, WeakPtrContainerType *const wpc, const [KeyType](classmodel_1_1_network_base#typedef-keytype) & key_in) |
+| | **[~NetworkBase](classmodel_1_1_network_base#function-~networkbase)**() |
+| const LoopNetworkType & | **[network](classmodel_1_1_network_base#function-network)**() const |
+| LoopNetworkType & | **[network](classmodel_1_1_network_base#function-network)**() |
+| LoopNetworkType * | **[p_network](classmodel_1_1_network_base#function-p-network)**() const |
+| size_t | **[networkID](classmodel_1_1_network_base#function-networkid)**() const |
+
+**Public Attributes inherited from [model::NetworkBase< Derived, size_t >](classmodel_1_1_network_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [KeyType](classmodel_1_1_network_base#typedef-keytype) | **[key](classmodel_1_1_network_base#variable-key)**  |
 
 
 ## Detailed Description
@@ -358,4 +358,4 @@ static int verboseLevel =0;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

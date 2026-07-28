@@ -16,14 +16,14 @@ title: model::IDreaderKeySelector
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef long long int | **[SingleKeyType](Classes/structmodel_1_1_i_dreader_key_selector.md#typedef-singlekeytype)**  |
-| typedef std::array< [SingleKeyType](Classes/structmodel_1_1_i_dreader_key_selector.md#typedef-singlekeytype), keySize > | **[KeyType](Classes/structmodel_1_1_i_dreader_key_selector.md#typedef-keytype)**  |
+| typedef long long int | **[SingleKeyType](structmodel_1_1_i_dreader_key_selector#typedef-singlekeytype)**  |
+| typedef std::array< [SingleKeyType](structmodel_1_1_i_dreader_key_selector#typedef-singlekeytype), keySize > | **[KeyType](structmodel_1_1_i_dreader_key_selector#typedef-keytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [SingleKeyType](Classes/structmodel_1_1_i_dreader_key_selector.md#typedef-singlekeytype) & | **[keyElement](Classes/structmodel_1_1_i_dreader_key_selector.md#function-keyelement)**([KeyType](Classes/structmodel_1_1_i_dreader_key_selector.md#typedef-keytype) & key, const size_t & k) |
+| [SingleKeyType](structmodel_1_1_i_dreader_key_selector#typedef-singlekeytype) & | **[keyElement](structmodel_1_1_i_dreader_key_selector#function-keyelement)**([KeyType](structmodel_1_1_i_dreader_key_selector#typedef-keytype) & key, const size_t & k) |
 
 ## Detailed Description
 
@@ -62,4 +62,4 @@ static inline SingleKeyType & keyElement(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: FEM/WeakProblem.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::WeakProblem](Classes/classmodel_1_1_weak_problem.md)**  |
+| class | **[model::WeakProblem](classmodel_1_1_weak_problem)**  |
 
 
 
@@ -447,4 +447,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

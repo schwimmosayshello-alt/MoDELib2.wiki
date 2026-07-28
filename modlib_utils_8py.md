@@ -11,15 +11,15 @@ title: python/modlibUtils.py
 
 | Name           |
 | -------------- |
-| **[modlibUtils](Namespaces/namespacemodlib_utils.md)**  |
+| **[modlibUtils](namespacemodlib_utils)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[modlibUtils::EVL](Classes/classmodlib_utils_1_1_e_v_l.md)**  |
-| class | **[modlibUtils::AUX](Classes/classmodlib_utils_1_1_a_u_x.md)**  |
-| class | **[modlibUtils::PolyCrystalFile](Classes/classmodlib_utils_1_1_poly_crystal_file.md)**  |
+| class | **[modlibUtils::EVL](classmodlib_utils_1_1_e_v_l)**  |
+| class | **[modlibUtils::AUX](classmodlib_utils_1_1_a_u_x)**  |
+| class | **[modlibUtils::PolyCrystalFile](classmodlib_utils_1_1_poly_crystal_file)**  |
 
 
 
@@ -63,7 +63,7 @@ class PolyCrystalFile(dict):
     
     def __init__(self, materialFile):
         self.materialFilematerialFilematerialFile = materialFile
-        self.crystalStructurecrystalStructurecrystalStructure = getStringInFile('inputFiles/'+materialFile,'crystalStructure')
+        self.crystalStructurecrystalStructurecrystalStructure = getStringInFile('input'+materialFile,'crystalStructure')
         if self.crystalStructurecrystalStructurecrystalStructure == 'FCC':
             self.AA=np.array([[0.,1.,1.],[1.,0.,1.],[1.,1.,0.]])/np.sqrt(2.0)
         elif self.crystalStructurecrystalStructurecrystalStructure == 'BCC':
@@ -262,4 +262,4 @@ def angleAxis(theta,a):
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

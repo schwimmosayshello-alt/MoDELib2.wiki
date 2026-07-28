@@ -16,15 +16,15 @@ title: model::CombinationWithRepetition
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T \> <br>Eigen::Matrix< T, [value](Classes/structmodel_1_1_combination_with_repetition.md#variable-value), [k](Classes/structmodel_1_1_combination_with_repetition.md#variable-k) > | **[combine](Classes/structmodel_1_1_combination_with_repetition.md#function-combine)**(const Eigen::Matrix< T, 1, [N](Classes/structmodel_1_1_combination_with_repetition.md#variable-n) > & pool) |
+| template <typename T \> <br>Eigen::Matrix< T, [value](structmodel_1_1_combination_with_repetition#variable-value), [k](structmodel_1_1_combination_with_repetition#variable-k) > | **[combine](structmodel_1_1_combination_with_repetition#function-combine)**(const Eigen::Matrix< T, 1, [N](structmodel_1_1_combination_with_repetition#variable-n) > & pool) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[N](Classes/structmodel_1_1_combination_with_repetition.md#variable-n)**  |
-| constexpr int | **[k](Classes/structmodel_1_1_combination_with_repetition.md#variable-k)**  |
-| constexpr int | **[value](Classes/structmodel_1_1_combination_with_repetition.md#variable-value)**  |
+| constexpr int | **[N](structmodel_1_1_combination_with_repetition#variable-n)**  |
+| constexpr int | **[k](structmodel_1_1_combination_with_repetition#variable-k)**  |
+| constexpr int | **[value](structmodel_1_1_combination_with_repetition#variable-value)**  |
 
 ## Detailed Description
 
@@ -35,9 +35,9 @@ struct model::CombinationWithRepetition;
 ```
 
 
-Class template that computes [C(N,k)](Classes/class_c.md), the combination without repetition of k values taken from a pool of N values.
+Class template that computes [C(N,k)](class_c), the combination without repetition of k values taken from a pool of N values.
 
-[C(N,k)](Classes/class_c.md) represents the number of ways to form un-ordered sets of k objects taken from a pool of N objects if repetition is not allowed. 
+[C(N,k)](class_c) represents the number of ways to form un-ordered sets of k objects taken from a pool of N objects if repetition is not allowed. 
 
 ## Public Functions Documentation
 
@@ -81,4 +81,4 @@ static constexpr int value =CTM::binomial(N+k-1,k);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

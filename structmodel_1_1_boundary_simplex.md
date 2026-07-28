@@ -16,10 +16,10 @@ title: model::BoundarySimplex
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[isBoundarySimplex](Classes/structmodel_1_1_boundary_simplex.md#function-isboundarysimplex)**(const [SimplexChild](Classes/classmodel_1_1_simplex_child.md)< dim, dim-dmo > & simplexChild) |
-| bool | **[isRegionBoundarySimplex](Classes/structmodel_1_1_boundary_simplex.md#function-isregionboundarysimplex)**(const [SimplexChild](Classes/classmodel_1_1_simplex_child.md)< dim, dim-dmo > & simplexChild) |
-| Eigen::Matrix< double, dim, 1 > | **[outNormal](Classes/structmodel_1_1_boundary_simplex.md#function-outnormal)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim-dmo > & simplexChild) |
-| Eigen::Matrix< double, dim, 1 > | **[outNormal](Classes/structmodel_1_1_boundary_simplex.md#function-outnormal)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim-dmo > & simplexChild, const size_t & rID) |
+| bool | **[isBoundarySimplex](structmodel_1_1_boundary_simplex#function-isboundarysimplex)**(const [SimplexChild](classmodel_1_1_simplex_child)< dim, dim-dmo > & simplexChild) |
+| bool | **[isRegionBoundarySimplex](structmodel_1_1_boundary_simplex#function-isregionboundarysimplex)**(const [SimplexChild](classmodel_1_1_simplex_child)< dim, dim-dmo > & simplexChild) |
+| Eigen::Matrix< double, dim, 1 > | **[outNormal](structmodel_1_1_boundary_simplex#function-outnormal)**(const [Simplex](classmodel_1_1_simplex)< dim, dim-dmo > & simplexChild) |
+| Eigen::Matrix< double, dim, 1 > | **[outNormal](structmodel_1_1_boundary_simplex#function-outnormal)**(const [Simplex](classmodel_1_1_simplex)< dim, dim-dmo > & simplexChild, const size_t & rID) |
 
 ## Detailed Description
 
@@ -70,4 +70,4 @@ static inline Eigen::Matrix< double, dim, 1 > outNormal(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

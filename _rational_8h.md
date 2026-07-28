@@ -11,15 +11,15 @@ title: Math/Rational.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
-| **[Eigen](Namespaces/namespace_eigen.md)**  |
+| **[model](namespacemodel)**  |
+| **[Eigen](namespace_eigen)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::Rational](Classes/classmodel_1_1_rational.md)**  |
-| struct | **[Eigen::NumTraits< model::Rational >](Classes/struct_eigen_1_1_num_traits_3_01model_1_1_rational_01_4.md)**  |
+| struct | **[model::Rational](classmodel_1_1_rational)**  |
+| struct | **[Eigen::NumTraits< model::Rational >](struct_eigen_1_1_num_traits_3_01model_1_1_rational_01_4)**  |
 
 
 
@@ -203,4 +203,4 @@ namespace Eigen
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

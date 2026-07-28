@@ -11,16 +11,16 @@ title: Geometry/ConvexHull.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::reverse_range](Classes/classmodel_1_1reverse__range.md)**  |
-| struct | **[model::HullPoint](Classes/structmodel_1_1_hull_point.md)**  |
-| struct | **[model::ConvexHull](Classes/structmodel_1_1_convex_hull.md)**  |
-| struct | **[model::ConvexHull< 2, T >](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md)**  |
+| class | **[model::reverse_range](classmodel_1_1reverse__range)**  |
+| struct | **[model::HullPoint](structmodel_1_1_hull_point)**  |
+| struct | **[model::ConvexHull](structmodel_1_1_convex_hull)**  |
+| struct | **[model::ConvexHull< 2, T >](structmodel_1_1_convex_hull_3_012_00_01_t_01_4)**  |
 
 
 
@@ -174,4 +174,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

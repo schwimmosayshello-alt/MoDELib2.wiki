@@ -11,13 +11,13 @@ title: Lattices_NEW/Lattices_NEW/Lattice.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::Lattice](Classes/classmodel_1_1_lattice.md)**  |
+| class | **[model::Lattice](classmodel_1_1_lattice)**  |
 
 
 
@@ -87,4 +87,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

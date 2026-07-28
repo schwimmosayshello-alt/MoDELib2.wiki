@@ -13,8 +13,8 @@ title: docstring::PyClass
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[__init__](Classes/classdocstring_1_1_py_class.md#function---init--)**(self self) |
-| def | **[PyMethod](Classes/classdocstring_1_1_py_class.md#function-pymethod)**(self self) |
+| def | **[__init__](classdocstring_1_1_py_class#function---init--)**(self self) |
+| def | **[PyMethod](classdocstring_1_1_py_class#function-pymethod)**(self self) |
 
 ## Detailed Description
 
@@ -65,4 +65,4 @@ Documentation for a method.```
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

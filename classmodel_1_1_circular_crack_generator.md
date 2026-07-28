@@ -16,7 +16,7 @@ title: model::CircularCrackGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CircularCrackGenerator](Classes/classmodel_1_1_circular_crack_generator.md#function-circularcrackgenerator)**(const [CircularCrackIndividualSpecification](Classes/structmodel_1_1_circular_crack_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[CircularCrackGenerator](classmodel_1_1_circular_crack_generator#function-circularcrackgenerator)**(const [CircularCrackIndividualSpecification](structmodel_1_1_circular_crack_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ CircularCrackGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

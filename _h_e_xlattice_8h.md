@@ -11,14 +11,14 @@ title: PolycrystallineMaterials/HEXlattice.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::HEXlattice](Classes/structmodel_1_1_h_e_xlattice.md)**  |
-| struct | **[model::HEXlattice< 3 >](Classes/structmodel_1_1_h_e_xlattice_3_013_01_4.md)**  |
+| struct | **[model::HEXlattice](structmodel_1_1_h_e_xlattice)**  |
+| struct | **[model::HEXlattice< 3 >](structmodel_1_1_h_e_xlattice_3_013_01_4)**  |
 
 
 
@@ -83,4 +83,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -12,91 +12,91 @@ title: model::Lattice
 
 `#include <Lattice.h>`
 
-Inherits from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md), [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d), [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)
 
-Inherited by [model::CSL< dim >](Classes/classmodel_1_1_c_s_l.md), [model::DSCL< dim >](Classes/classmodel_1_1_d_s_c_l.md), [model::SingleCrystalBase< dim >](Classes/structmodel_1_1_single_crystal_base.md)
+Inherited by [model::CSL< dim >](classmodel_1_1_c_s_l), [model::DSCL< dim >](classmodel_1_1_d_s_c_l), [model::SingleCrystalBase< dim >](structmodel_1_1_single_crystal_base)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](Classes/classmodel_1_1_lattice.md#typedef-vectordimi)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[LatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-latticevectortype)**  |
-| typedef [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > | **[LatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-latticedirectiontype)**  |
-| typedef [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[RationalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-rationallatticedirectiontype)**  |
-| typedef [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[ReciprocalLatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticevectortype)**  |
-| typedef [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > | **[ReciprocalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticedirectiontype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](classmodel_1_1_lattice#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](classmodel_1_1_lattice#typedef-vectordimi)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[LatticeVectorType](classmodel_1_1_lattice#typedef-latticevectortype)**  |
+| typedef [LatticeDirection](structmodel_1_1_lattice_direction)< dim > | **[LatticeDirectionType](classmodel_1_1_lattice#typedef-latticedirectiontype)**  |
+| typedef [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[RationalLatticeDirectionType](classmodel_1_1_lattice#typedef-rationallatticedirectiontype)**  |
+| typedef [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[ReciprocalLatticeVectorType](classmodel_1_1_lattice#typedef-reciprocallatticevectortype)**  |
+| typedef [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > | **[ReciprocalLatticeDirectionType](classmodel_1_1_lattice#typedef-reciprocallatticedirectiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[getLatticeBasis](Classes/classmodel_1_1_lattice.md#function-getlatticebasis)**(const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & A, const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & Q) |
-| Eigen::Matrix< long int, dim, 1 > | **[rationalApproximation](Classes/classmodel_1_1_lattice.md#function-rationalapproximation)**([VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) nd) |
-| | **[Lattice](Classes/classmodel_1_1_lattice.md#function-lattice)**(const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & A, const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & Q) |
-| [LatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-latticevectortype) | **[snapToLattice](Classes/classmodel_1_1_lattice.md#function-snaptolattice)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [LatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-latticedirectiontype) | **[latticeDirection](Classes/classmodel_1_1_lattice.md#function-latticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [ReciprocalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticedirectiontype) | **[reciprocalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-reciprocallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [RationalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-rationallatticedirectiontype) | **[rationalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-rationallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & maxDen =1000) const |
-| [LatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-latticevectortype) | **[latticeVector](Classes/classmodel_1_1_lattice.md#function-latticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-| [ReciprocalLatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVector](Classes/classmodel_1_1_lattice.md#function-reciprocallatticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-| | **[Lattice](Classes/classmodel_1_1_lattice.md#function-lattice)**(const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & A, const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & Q =MatrixDimD::Identity()) |
-| [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > | **[latticeDirection](Classes/classmodel_1_1_lattice.md#function-latticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| template <typename OtherDerived \> <br>[LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > | **[latticeDirection](Classes/classmodel_1_1_lattice.md#function-latticedirection)**(const Eigen::MatrixBase< OtherDerived > & other) const |
-| [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > | **[reciprocalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-reciprocallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[rationalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-rationallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & maxDen =1000) const |
-| template <typename OtherDerived \> <br>[LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[latticeVector](Classes/classmodel_1_1_lattice.md#function-latticevector)**(const Eigen::MatrixBase< OtherDerived > & other) const |
-| [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[latticeVector](Classes/classmodel_1_1_lattice.md#function-latticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-| [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[reciprocalLatticeVector](Classes/classmodel_1_1_lattice.md#function-reciprocallatticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
+| [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[getLatticeBasis](classmodel_1_1_lattice#function-getlatticebasis)**(const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & A, const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & Q) |
+| Eigen::Matrix< long int, dim, 1 > | **[rationalApproximation](classmodel_1_1_lattice#function-rationalapproximation)**([VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) nd) |
+| | **[Lattice](classmodel_1_1_lattice#function-lattice)**(const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & A, const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & Q) |
+| [LatticeVectorType](classmodel_1_1_lattice#typedef-latticevectortype) | **[snapToLattice](classmodel_1_1_lattice#function-snaptolattice)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [LatticeDirectionType](classmodel_1_1_lattice#typedef-latticedirectiontype) | **[latticeDirection](classmodel_1_1_lattice#function-latticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [ReciprocalLatticeDirectionType](classmodel_1_1_lattice#typedef-reciprocallatticedirectiontype) | **[reciprocalLatticeDirection](classmodel_1_1_lattice#function-reciprocallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [RationalLatticeDirectionType](classmodel_1_1_lattice#typedef-rationallatticedirectiontype) | **[rationalLatticeDirection](classmodel_1_1_lattice#function-rationallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & maxDen =1000) const |
+| [LatticeVectorType](classmodel_1_1_lattice#typedef-latticevectortype) | **[latticeVector](classmodel_1_1_lattice#function-latticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+| [ReciprocalLatticeVectorType](classmodel_1_1_lattice#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVector](classmodel_1_1_lattice#function-reciprocallatticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+| | **[Lattice](classmodel_1_1_lattice#function-lattice)**(const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & A, const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & Q =MatrixDimD::Identity()) |
+| [LatticeDirection](structmodel_1_1_lattice_direction)< dim > | **[latticeDirection](classmodel_1_1_lattice#function-latticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| template <typename OtherDerived \> <br>[LatticeDirection](structmodel_1_1_lattice_direction)< dim > | **[latticeDirection](classmodel_1_1_lattice#function-latticedirection)**(const Eigen::MatrixBase< OtherDerived > & other) const |
+| [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > | **[reciprocalLatticeDirection](classmodel_1_1_lattice#function-reciprocallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[rationalLatticeDirection](classmodel_1_1_lattice#function-rationallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & maxDen =1000) const |
+| template <typename OtherDerived \> <br>[LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[latticeVector](classmodel_1_1_lattice#function-latticevector)**(const Eigen::MatrixBase< OtherDerived > & other) const |
+| [LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[latticeVector](classmodel_1_1_lattice#function-latticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+| [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[reciprocalLatticeVector](classmodel_1_1_lattice#function-reciprocallatticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[roundTol](Classes/classmodel_1_1_lattice.md#variable-roundtol)**  |
-| const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[latticeBasis](Classes/classmodel_1_1_lattice.md#variable-latticebasis)**  |
-| const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[reciprocalBasis](Classes/classmodel_1_1_lattice.md#variable-reciprocalbasis)**  |
-| const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[C2G](Classes/classmodel_1_1_lattice.md#variable-c2g)**  |
+| constexpr double | **[roundTol](classmodel_1_1_lattice#variable-roundtol)**  |
+| const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[latticeBasis](classmodel_1_1_lattice#variable-latticebasis)**  |
+| const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[reciprocalBasis](classmodel_1_1_lattice#variable-reciprocalbasis)**  |
+| const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[C2G](classmodel_1_1_lattice#variable-c2g)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
-
-**Public Functions inherited from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
-**Public Attributes inherited from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -358,4 +358,4 @@ const MatrixDimD C2G;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

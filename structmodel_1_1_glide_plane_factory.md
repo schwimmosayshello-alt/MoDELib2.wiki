@@ -12,54 +12,54 @@ title: model::GlidePlaneFactory
 
 `#include <GlidePlaneFactory.h>`
 
-Inherits from [model::KeyConstructableWeakPtrFactory< GlidePlaneFactory< dim >, GlidePlane< dim > >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md), std::map< std::pair< size_t, size_t >, PlanePlaneIntersection< dim > >
+Inherits from [model::KeyConstructableWeakPtrFactory< GlidePlaneFactory< dim >, GlidePlane< dim > >](structmodel_1_1_key_constructable_weak_ptr_factory), std::map< std::pair< size_t, size_t >, PlanePlaneIntersection< dim > >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim > | **[GlidePlaneFactoryType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanefactorytype)**  |
-| typedef [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim > | **[GlidePlaneType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanetype)**  |
-| typedef [MeshPlane](Classes/structmodel_1_1_mesh_plane.md)< dim > | **[MeshPlaneType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-meshplanetype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_glide_plane_factory.md#typedef-vectordimd)**  |
-| typedef [GlidePlaneType::GlidePlaneKeyType](Classes/structmodel_1_1_glide_plane.md#typedef-glideplanekeytype) | **[GlidePlaneKeyType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanekeytype)**  |
-| typedef [KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)< [GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim >, [GlidePlaneType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanetype) > | **[GlidePlaneMapType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanemaptype)**  |
-| typedef std::shared_ptr< [GlidePlaneType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanetype) > | **[GlidePlaneSharedPtrType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanesharedptrtype)**  |
-| typedef [PlanePlaneIntersection](Classes/structmodel_1_1_plane_plane_intersection.md)< dim > | **[PlanePlaneIntersectionType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-planeplaneintersectiontype)**  |
-| typedef std::map< std::pair< size_t, size_t >, [PlanePlaneIntersectionType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-planeplaneintersectiontype) > | **[MeshPlaneIntersectionContainerType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-meshplaneintersectioncontainertype)**  |
+| typedef [GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim > | **[GlidePlaneFactoryType](structmodel_1_1_glide_plane_factory#typedef-glideplanefactorytype)**  |
+| typedef [GlidePlane](structmodel_1_1_glide_plane)< dim > | **[GlidePlaneType](structmodel_1_1_glide_plane_factory#typedef-glideplanetype)**  |
+| typedef [MeshPlane](structmodel_1_1_mesh_plane)< dim > | **[MeshPlaneType](structmodel_1_1_glide_plane_factory#typedef-meshplanetype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_glide_plane_factory#typedef-vectordimd)**  |
+| typedef [GlidePlaneType::GlidePlaneKeyType](structmodel_1_1_glide_plane#typedef-glideplanekeytype) | **[GlidePlaneKeyType](structmodel_1_1_glide_plane_factory#typedef-glideplanekeytype)**  |
+| typedef [KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)< [GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim >, [GlidePlaneType](structmodel_1_1_glide_plane_factory#typedef-glideplanetype) > | **[GlidePlaneMapType](structmodel_1_1_glide_plane_factory#typedef-glideplanemaptype)**  |
+| typedef std::shared_ptr< [GlidePlaneType](structmodel_1_1_glide_plane_factory#typedef-glideplanetype) > | **[GlidePlaneSharedPtrType](structmodel_1_1_glide_plane_factory#typedef-glideplanesharedptrtype)**  |
+| typedef [PlanePlaneIntersection](structmodel_1_1_plane_plane_intersection)< dim > | **[PlanePlaneIntersectionType](structmodel_1_1_glide_plane_factory#typedef-planeplaneintersectiontype)**  |
+| typedef std::map< std::pair< size_t, size_t >, [PlanePlaneIntersectionType](structmodel_1_1_glide_plane_factory#typedef-planeplaneintersectiontype) > | **[MeshPlaneIntersectionContainerType](structmodel_1_1_glide_plane_factory#typedef-meshplaneintersectioncontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md#function-glideplanefactory)**(const [Polycrystal](Classes/classmodel_1_1_polycrystal.md)< dim > & poly_in) |
-| [MeshPlaneIntersectionContainerType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-meshplaneintersectioncontainertype) & | **[glidePlaneIntersections](Classes/structmodel_1_1_glide_plane_factory.md#function-glideplaneintersections)**() |
-| const [MeshPlaneIntersectionContainerType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-meshplaneintersectioncontainertype) & | **[glidePlaneIntersections](Classes/structmodel_1_1_glide_plane_factory.md#function-glideplaneintersections)**() const |
-| const [PlanePlaneIntersectionType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-planeplaneintersectiontype) & | **[glidePlaneIntersection](Classes/structmodel_1_1_glide_plane_factory.md#function-glideplaneintersection)**(const [MeshPlaneType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-meshplanetype) *const p1, const [MeshPlaneType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-meshplanetype) *const p2) |
-| [GlidePlaneMapType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanemaptype) & | **[glidePlanes](Classes/structmodel_1_1_glide_plane_factory.md#function-glideplanes)**() |
-| const [GlidePlaneMapType](Classes/structmodel_1_1_glide_plane_factory.md#typedef-glideplanemaptype) & | **[glidePlanes](Classes/structmodel_1_1_glide_plane_factory.md#function-glideplanes)**() const |
+| | **[GlidePlaneFactory](structmodel_1_1_glide_plane_factory#function-glideplanefactory)**(const [Polycrystal](classmodel_1_1_polycrystal)< dim > & poly_in) |
+| [MeshPlaneIntersectionContainerType](structmodel_1_1_glide_plane_factory#typedef-meshplaneintersectioncontainertype) & | **[glidePlaneIntersections](structmodel_1_1_glide_plane_factory#function-glideplaneintersections)**() |
+| const [MeshPlaneIntersectionContainerType](structmodel_1_1_glide_plane_factory#typedef-meshplaneintersectioncontainertype) & | **[glidePlaneIntersections](structmodel_1_1_glide_plane_factory#function-glideplaneintersections)**() const |
+| const [PlanePlaneIntersectionType](structmodel_1_1_glide_plane_factory#typedef-planeplaneintersectiontype) & | **[glidePlaneIntersection](structmodel_1_1_glide_plane_factory#function-glideplaneintersection)**(const [MeshPlaneType](structmodel_1_1_glide_plane_factory#typedef-meshplanetype) *const p1, const [MeshPlaneType](structmodel_1_1_glide_plane_factory#typedef-meshplanetype) *const p2) |
+| [GlidePlaneMapType](structmodel_1_1_glide_plane_factory#typedef-glideplanemaptype) & | **[glidePlanes](structmodel_1_1_glide_plane_factory#function-glideplanes)**() |
+| const [GlidePlaneMapType](structmodel_1_1_glide_plane_factory#typedef-glideplanemaptype) & | **[glidePlanes](structmodel_1_1_glide_plane_factory#function-glideplanes)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [Polycrystal](Classes/classmodel_1_1_polycrystal.md)< dim > & | **[poly](Classes/structmodel_1_1_glide_plane_factory.md#variable-poly)**  |
+| const [Polycrystal](classmodel_1_1_polycrystal)< dim > & | **[poly](structmodel_1_1_glide_plane_factory#variable-poly)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::KeyConstructableWeakPtrFactory< GlidePlaneFactory< dim >, GlidePlane< dim > >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Types inherited from [model::KeyConstructableWeakPtrFactory< GlidePlaneFactory< dim >, GlidePlane< dim > >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
 
-**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< GlidePlaneFactory< dim >, GlidePlane< dim > >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< GlidePlaneFactory< dim >, GlidePlane< dim > >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
 
 
 ## Detailed Description
@@ -194,4 +194,4 @@ const Polycrystal< dim > & poly;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

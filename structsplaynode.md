@@ -13,10 +13,10 @@ title: splaynode
 
 |                | Name           |
 | -------------- | -------------- |
-| struct [otri](Classes/structotri.md) | **[keyedge](Classes/structsplaynode.md#variable-keyedge)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[keydest](Classes/structsplaynode.md#variable-keydest)**  |
-| struct [splaynode](Classes/structsplaynode.md) * | **[lchild](Classes/structsplaynode.md#variable-lchild)**  |
-| struct [splaynode](Classes/structsplaynode.md) * | **[rchild](Classes/structsplaynode.md#variable-rchild)**  |
+| struct [otri](structotri) | **[keyedge](structsplaynode#variable-keyedge)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[keydest](structsplaynode#variable-keydest)**  |
+| struct [splaynode](structsplaynode) * | **[lchild](structsplaynode#variable-lchild)**  |
+| struct [splaynode](structsplaynode) * | **[rchild](structsplaynode#variable-rchild)**  |
 
 ## Public Attributes Documentation
 
@@ -50,4 +50,4 @@ struct splaynode * rchild;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

@@ -12,45 +12,45 @@ title: model::MeshLine
 
 `#include <MeshLine.h>`
 
-Inherits from [model::FiniteLineSegment< dim >](Classes/structmodel_1_1_finite_line_segment.md)
+Inherits from [model::FiniteLineSegment< dim >](structmodel_1_1_finite_line_segment)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_mesh_line.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_mesh_line.md#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_mesh_line#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_mesh_line#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)< dim > | **[getFiniteLineSegment](Classes/structmodel_1_1_mesh_line.md#function-getfinitelinesegment)**(const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > & mesh, const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & p, const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & d) |
-| | **[MeshLine](Classes/structmodel_1_1_mesh_line.md#function-meshline)**(const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > & mesh, const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & p, const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & d) |
-| | **[MeshLine](Classes/structmodel_1_1_mesh_line.md#function-meshline)**(const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > & mesh, const [Line](Classes/structmodel_1_1_line.md)< dim > & line) |
+| [FiniteLineSegment](structmodel_1_1_finite_line_segment)< dim > | **[getFiniteLineSegment](structmodel_1_1_mesh_line#function-getfinitelinesegment)**(const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > & mesh, const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & p, const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & d) |
+| | **[MeshLine](structmodel_1_1_mesh_line#function-meshline)**(const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > & mesh, const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & p, const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & d) |
+| | **[MeshLine](structmodel_1_1_mesh_line#function-meshline)**(const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > & mesh, const [Line](structmodel_1_1_line)< dim > & line) |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::FiniteLineSegment< dim >](Classes/structmodel_1_1_finite_line_segment.md)**
+**Public Functions inherited from [model::FiniteLineSegment< dim >](structmodel_1_1_finite_line_segment)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md#function-finitelinesegment)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & p0, const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & p1) |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[snap](Classes/structmodel_1_1_finite_line_segment.md#function-snap)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[snapToInfiniteLine](Classes/structmodel_1_1_finite_line_segment.md#function-snaptoinfiniteline)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| [SegmentSegmentDistance](Classes/structmodel_1_1_segment_segment_distance.md)< dim > | **[distanceTo](Classes/structmodel_1_1_finite_line_segment.md#function-distanceto)**(const [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)< dim > & other, const double & degeneracyValue =0.0) const |
-| double | **[distanceTo](Classes/structmodel_1_1_finite_line_segment.md#function-distanceto)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| bool | **[contains](Classes/structmodel_1_1_finite_line_segment.md#function-contains)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| double | **[length](Classes/structmodel_1_1_finite_line_segment.md#function-length)**() const |
-| bool | **[hasZeroLength](Classes/structmodel_1_1_finite_line_segment.md#function-haszerolength)**() const |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[center](Classes/structmodel_1_1_finite_line_segment.md#function-center)**() const |
+| | **[FiniteLineSegment](structmodel_1_1_finite_line_segment#function-finitelinesegment)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & p0, const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & p1) |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[snap](structmodel_1_1_finite_line_segment#function-snap)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[snapToInfiniteLine](structmodel_1_1_finite_line_segment#function-snaptoinfiniteline)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| [SegmentSegmentDistance](structmodel_1_1_segment_segment_distance)< dim > | **[distanceTo](structmodel_1_1_finite_line_segment#function-distanceto)**(const [FiniteLineSegment](structmodel_1_1_finite_line_segment)< dim > & other, const double & degeneracyValue =0.0) const |
+| double | **[distanceTo](structmodel_1_1_finite_line_segment#function-distanceto)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| bool | **[contains](structmodel_1_1_finite_line_segment#function-contains)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| double | **[length](structmodel_1_1_finite_line_segment#function-length)**() const |
+| bool | **[hasZeroLength](structmodel_1_1_finite_line_segment#function-haszerolength)**() const |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[center](structmodel_1_1_finite_line_segment#function-center)**() const |
 
-**Public Attributes inherited from [model::FiniteLineSegment< dim >](Classes/structmodel_1_1_finite_line_segment.md)**
+**Public Attributes inherited from [model::FiniteLineSegment< dim >](structmodel_1_1_finite_line_segment)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[P0](Classes/structmodel_1_1_finite_line_segment.md#variable-p0)**  |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[P1](Classes/structmodel_1_1_finite_line_segment.md#variable-p1)**  |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[P0](structmodel_1_1_finite_line_segment#variable-p0)**  |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[P1](structmodel_1_1_finite_line_segment#variable-p1)**  |
 
 
 ## Detailed Description
@@ -112,4 +112,4 @@ MeshLine(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,28 +11,28 @@ title: plotLoops
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[fig](Namespaces/namespaceplot_loops.md#variable-fig)**  |
-| | **[axs](Namespaces/namespaceplot_loops.md#variable-axs)**  |
-| | **[simulationDir](Namespaces/namespaceplot_loops.md#variable-simulationdir)**  |
-| | **[materialFile](Namespaces/namespaceplot_loops.md#variable-materialfile)**  |
-| | **[F](Namespaces/namespaceplot_loops.md#variable-f)**  |
-| | **[Flabels](Namespaces/namespaceplot_loops.md#variable-flabels)**  |
-| | **[ddBase](Namespaces/namespaceplot_loops.md#variable-ddbase)**  |
-| | **[b_SI](Namespaces/namespaceplot_loops.md#variable-b-si)**  |
-| | **[cs_SI](Namespaces/namespaceplot_loops.md#variable-cs-si)**  |
-| | **[configIO](Namespaces/namespaceplot_loops.md#variable-configio)**  |
-| | **[defectiveCrystal](Namespaces/namespaceplot_loops.md#variable-defectivecrystal)**  |
-| | **[dislocationNetwork](Namespaces/namespaceplot_loops.md#variable-dislocationnetwork)**  |
-| | **[runIDs](Namespaces/namespaceplot_loops.md#variable-runids)**  |
-| | **[times](Namespaces/namespaceplot_loops.md#variable-times)**  |
-| list | **[loopRaii](Namespaces/namespaceplot_loops.md#variable-loopraii)**  |
-| list | **[loopTimes](Namespaces/namespaceplot_loops.md#variable-looptimes)**  |
-| | **[runID](Namespaces/namespaceplot_loops.md#variable-runid)**  |
-| | **[time](Namespaces/namespaceplot_loops.md#variable-time)**  |
-| | **[loop](Namespaces/namespaceplot_loops.md#variable-loop)**  |
-| | **[color](Namespaces/namespaceplot_loops.md#variable-color)**  |
-| | **[bbox_inches](Namespaces/namespaceplot_loops.md#variable-bbox-inches)**  |
-| | **[format](Namespaces/namespaceplot_loops.md#variable-format)**  |
+| | **[fig](namespaceplot_loops#variable-fig)**  |
+| | **[axs](namespaceplot_loops#variable-axs)**  |
+| | **[simulationDir](namespaceplot_loops#variable-simulationdir)**  |
+| | **[materialFile](namespaceplot_loops#variable-materialfile)**  |
+| | **[F](namespaceplot_loops#variable-f)**  |
+| | **[Flabels](namespaceplot_loops#variable-flabels)**  |
+| | **[ddBase](namespaceplot_loops#variable-ddbase)**  |
+| | **[b_SI](namespaceplot_loops#variable-b-si)**  |
+| | **[cs_SI](namespaceplot_loops#variable-cs-si)**  |
+| | **[configIO](namespaceplot_loops#variable-configio)**  |
+| | **[defectiveCrystal](namespaceplot_loops#variable-defectivecrystal)**  |
+| | **[dislocationNetwork](namespaceplot_loops#variable-dislocationnetwork)**  |
+| | **[runIDs](namespaceplot_loops#variable-runids)**  |
+| | **[times](namespaceplot_loops#variable-times)**  |
+| list | **[loopRaii](namespaceplot_loops#variable-loopraii)**  |
+| list | **[loopTimes](namespaceplot_loops#variable-looptimes)**  |
+| | **[runID](namespaceplot_loops#variable-runid)**  |
+| | **[time](namespaceplot_loops#variable-time)**  |
+| | **[loop](namespaceplot_loops#variable-loop)**  |
+| | **[color](namespaceplot_loops#variable-color)**  |
+| | **[bbox_inches](namespaceplot_loops#variable-bbox-inches)**  |
+| | **[format](namespaceplot_loops#variable-format)**  |
 
 
 
@@ -62,7 +62,7 @@ simulationDir = os.path.abspath(".");
 ### variable materialFile
 
 ```python
-materialFile = getStringInFile('inputFiles/polycrystal.txt','materialFile');
+materialFile = getStringInFile('inputpolycrystal.txt','materialFile');
 ```
 
 
@@ -197,4 +197,4 @@ format;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

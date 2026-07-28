@@ -11,13 +11,13 @@ title: Mesh/SimplexChild.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SimplexChild](Classes/classmodel_1_1_simplex_child.md)**  |
+| class | **[model::SimplexChild](classmodel_1_1_simplex_child)**  |
 
 
 
@@ -166,4 +166,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

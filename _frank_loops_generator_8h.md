@@ -11,13 +11,13 @@ title: MicrostructureGeneration/FrankLoopsGenerator.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::FrankLoopsGenerator](Classes/classmodel_1_1_frank_loops_generator.md)**  |
+| class | **[model::FrankLoopsGenerator](classmodel_1_1_frank_loops_generator)**  |
 
 
 
@@ -92,4 +92,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

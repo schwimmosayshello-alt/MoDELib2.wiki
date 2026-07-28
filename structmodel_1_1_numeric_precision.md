@@ -16,7 +16,7 @@ title: model::NumericPrecision
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr T | **[epsilon](Classes/structmodel_1_1_numeric_precision.md#variable-epsilon)**  |
+| constexpr T | **[epsilon](structmodel_1_1_numeric_precision#variable-epsilon)**  |
 
 ## Detailed Description
 
@@ -36,4 +36,4 @@ static constexpr T epsilon =DBL_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

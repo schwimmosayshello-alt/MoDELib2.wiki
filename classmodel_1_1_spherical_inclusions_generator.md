@@ -16,8 +16,8 @@ title: model::SphericalInclusionsGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SphericalInclusionsGenerator](Classes/classmodel_1_1_spherical_inclusions_generator.md#function-sphericalinclusionsgenerator)**(const [SphericalInclusionDensitySpecification](Classes/structmodel_1_1_spherical_inclusion_density_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
-| | **[SphericalInclusionsGenerator](Classes/classmodel_1_1_spherical_inclusions_generator.md#function-sphericalinclusionsgenerator)**(const [SphericalInclusionIndividualSpecification](Classes/structmodel_1_1_spherical_inclusion_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[SphericalInclusionsGenerator](classmodel_1_1_spherical_inclusions_generator#function-sphericalinclusionsgenerator)**(const [SphericalInclusionDensitySpecification](structmodel_1_1_spherical_inclusion_density_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
+| | **[SphericalInclusionsGenerator](classmodel_1_1_spherical_inclusions_generator#function-sphericalinclusionsgenerator)**(const [SphericalInclusionIndividualSpecification](structmodel_1_1_spherical_inclusion_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ SphericalInclusionsGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

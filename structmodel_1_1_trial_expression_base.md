@@ -8,27 +8,27 @@ summary: A class template that provides the base for all the expressions involvi
 
 
 
-[A](Classes/class_a.md) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  [More...](#detailed-description)
+[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  [More...](#detailed-description)
 
 
 `#include <TrialExpressionBase.h>`
 
-Inherited by [model::TrialDef< TrialFunctionType >](Classes/structmodel_1_1_trial_def.md), [model::TrialFunction< 'd', mSize, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'z', dim, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'i', iSize, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'm', mSize, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialFunction< 'u', dim, FiniteElementType >](Classes/classmodel_1_1_trial_function.md), [model::TrialGrad< MobileTrialType >](Classes/classmodel_1_1_trial_grad.md), [model::TrialGrad< TrialFunctionType >](Classes/classmodel_1_1_trial_grad.md), [model::TrialProd< CconstantType, TrialDefType >](Classes/structmodel_1_1_trial_prod.md), [model::TrialProd< FluxMatrix< dim >, MobileGradType >](Classes/structmodel_1_1_trial_prod.md)
+Inherited by [model::TrialDef< TrialFunctionType >](structmodel_1_1_trial_def), [model::TrialFunction< 'd', mSize, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'z', dim, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'i', iSize, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'm', mSize, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialFunction< 'u', dim, FiniteElementType >](classmodel_1_1_trial_function), [model::TrialGrad< MobileTrialType >](classmodel_1_1_trial_grad), [model::TrialGrad< TrialFunctionType >](classmodel_1_1_trial_grad), [model::TrialProd< CconstantType, TrialDefType >](structmodel_1_1_trial_prod), [model::TrialProd< FluxMatrix< dim >, MobileGradType >](structmodel_1_1_trial_prod)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**() =default |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & other) =delete |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && other) =default |
-| Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_trial_expression_base.md#function-operator-const-derived-&)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 0 > | **[onDomain](Classes/structmodel_1_1_trial_expression_base.md#function-ondomain)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 1 > | **[onBoundary](Classes/structmodel_1_1_trial_expression_base.md#function-onboundary)**() const |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**() =default |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & other) =delete |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && other) =default |
+| Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_trial_expression_base#function-operator-const-derived-&)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 0 > | **[onDomain](structmodel_1_1_trial_expression_base#function-ondomain)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 1 > | **[onBoundary](structmodel_1_1_trial_expression_base#function-onboundary)**() const |
 
 ## Detailed Description
 
@@ -37,7 +37,7 @@ template <typename Derived >
 struct model::TrialExpressionBase;
 ```
 
-[A](Classes/class_a.md) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
+[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
 ## Public Functions Documentation
 
 ### function TrialExpressionBase
@@ -72,7 +72,7 @@ inline Derived & derived()
 ```
 
 
-[A](Classes/class_a.md) reference to the Derived object
+[A](class_a) reference to the Derived object
 
 
 ### function p_derived
@@ -82,7 +82,7 @@ inline Derived * p_derived()
 ```
 
 
-[A](Classes/class_a.md) pointer to the Derived object
+[A](class_a) pointer to the Derived object
 
 
 ### function derived
@@ -92,7 +92,7 @@ inline const Derived & derived() const
 ```
 
 
-[A](Classes/class_a.md) const reference to the Derived object
+[A](class_a) const reference to the Derived object
 
 
 ### function p_derived
@@ -102,7 +102,7 @@ inline const Derived * p_derived() const
 ```
 
 
-[A](Classes/class_a.md) pointer to the const Derived object
+[A](class_a) pointer to the const Derived object
 
 
 ### function operator const Derived &
@@ -131,4 +131,4 @@ inline TrialDomainView< Derived, 1 > onBoundary() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

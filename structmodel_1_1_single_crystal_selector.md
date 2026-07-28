@@ -16,20 +16,20 @@ title: model::SingleCrystalSelector
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[MatrixDim](Classes/structmodel_1_1_single_crystal_selector.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_single_crystal_selector.md#typedef-matrixdim)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[LatticeType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-latticetype) | **[LatticeType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-latticetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-planenormalcontainertype) | **[PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-planenormalcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[SlipSystemContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-slipsystemcontainertype) | **[SlipSystemContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-slipsystemcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[SecondPhaseContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-secondphasecontainertype) | **[SecondPhaseContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-secondphasecontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[MatrixDim](structmodel_1_1_single_crystal_selector#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_single_crystal_selector#typedef-matrixdim)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[LatticeType](structmodel_1_1_single_crystal_selector#typedef-latticetype) | **[LatticeType](structmodel_1_1_single_crystal_selector#typedef-latticetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[PlaneNormalContainerType](structmodel_1_1_single_crystal_selector#typedef-planenormalcontainertype) | **[PlaneNormalContainerType](structmodel_1_1_single_crystal_selector#typedef-planenormalcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[SlipSystemContainerType](structmodel_1_1_single_crystal_selector#typedef-slipsystemcontainertype) | **[SlipSystemContainerType](structmodel_1_1_single_crystal_selector#typedef-slipsystemcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[SecondPhaseContainerType](structmodel_1_1_single_crystal_selector#typedef-secondphasecontainertype) | **[SecondPhaseContainerType](structmodel_1_1_single_crystal_selector#typedef-secondphasecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [MatrixDim](Classes/structmodel_1_1_single_crystal_selector.md#typedef-matrixdim) | **[latticeBasis](Classes/structmodel_1_1_single_crystal_selector.md#function-latticebasis)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material) |
-| [PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-planenormalcontainertype) | **[planeNormals](Classes/structmodel_1_1_single_crystal_selector.md#function-planenormals)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [LatticeType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-latticetype) & lat) |
-| [SlipSystemContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-slipsystemcontainertype) | **[slipSystems](Classes/structmodel_1_1_single_crystal_selector.md#function-slipsystems)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [LatticeType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-latticetype) & lat, const [PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-planenormalcontainertype) & pnc) |
-| [SecondPhaseContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-secondphasecontainertype) | **[secondPhases](Classes/structmodel_1_1_single_crystal_selector.md#function-secondphases)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [LatticeType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-latticetype) & lat, const [PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_selector.md#typedef-planenormalcontainertype) & pnc) |
+| [MatrixDim](structmodel_1_1_single_crystal_selector#typedef-matrixdim) | **[latticeBasis](structmodel_1_1_single_crystal_selector#function-latticebasis)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material) |
+| [PlaneNormalContainerType](structmodel_1_1_single_crystal_selector#typedef-planenormalcontainertype) | **[planeNormals](structmodel_1_1_single_crystal_selector#function-planenormals)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [LatticeType](structmodel_1_1_single_crystal_selector#typedef-latticetype) & lat) |
+| [SlipSystemContainerType](structmodel_1_1_single_crystal_selector#typedef-slipsystemcontainertype) | **[slipSystems](structmodel_1_1_single_crystal_selector#function-slipsystems)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [LatticeType](structmodel_1_1_single_crystal_selector#typedef-latticetype) & lat, const [PlaneNormalContainerType](structmodel_1_1_single_crystal_selector#typedef-planenormalcontainertype) & pnc) |
+| [SecondPhaseContainerType](structmodel_1_1_single_crystal_selector#typedef-secondphasecontainertype) | **[secondPhases](structmodel_1_1_single_crystal_selector#function-secondphases)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [LatticeType](structmodel_1_1_single_crystal_selector#typedef-latticetype) & lat, const [PlaneNormalContainerType](structmodel_1_1_single_crystal_selector#typedef-planenormalcontainertype) & pnc) |
 
 ## Detailed Description
 
@@ -120,4 +120,4 @@ static SecondPhaseContainerType secondPhases(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

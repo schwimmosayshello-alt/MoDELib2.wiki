@@ -11,7 +11,7 @@ title: Math/InterpolantBase.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -168,4 +168,4 @@ typename InterpolantBase::MatrixType InterpolantBase::map2Matrix(const MapType& 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

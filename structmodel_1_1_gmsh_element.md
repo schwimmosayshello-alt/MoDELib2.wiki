@@ -16,10 +16,10 @@ title: model::GmshElement
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[ID](Classes/structmodel_1_1_gmsh_element.md#variable-id)**  |
-| int | **[type](Classes/structmodel_1_1_gmsh_element.md#variable-type)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< int > | **[tags](Classes/structmodel_1_1_gmsh_element.md#variable-tags)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t > | **[nodeIDs](Classes/structmodel_1_1_gmsh_element.md#variable-nodeids)**  |
+| int | **[ID](structmodel_1_1_gmsh_element#variable-id)**  |
+| int | **[type](structmodel_1_1_gmsh_element#variable-type)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< int > | **[tags](structmodel_1_1_gmsh_element#variable-tags)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< size_t > | **[nodeIDs](structmodel_1_1_gmsh_element#variable-nodeids)**  |
 
 ## Public Attributes Documentation
 
@@ -53,4 +53,4 @@ std::vector< size_t > nodeIDs;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

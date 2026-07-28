@@ -13,47 +13,47 @@ Serial Version (openMP only)  [More...](#detailed-description)
 
 `#include <ParticleSystemSerial.h>`
 
-Inherits from [model::ParticleSystemBase< _ParticleType >](Classes/classmodel_1_1_particle_system_base.md), std::deque< _ParticleType >
+Inherits from [model::ParticleSystemBase< _ParticleType >](classmodel_1_1_particle_system_base), std::deque< _ParticleType >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [ParticleSystemBaseType::SpatialCellType](Classes/classmodel_1_1_particle_system_base.md#typedef-spatialcelltype) | **[SpatialCellType](Classes/classmodel_1_1_particle_system_serial.md#typedef-spatialcelltype)**  |
-| typedef [ParticleSystemBaseType::ParticleContainerType](Classes/classmodel_1_1_particle_system_base.md#typedef-particlecontainertype) | **[ParticleContainerType](Classes/classmodel_1_1_particle_system_serial.md#typedef-particlecontainertype)**  |
+| typedef [ParticleSystemBaseType::SpatialCellType](classmodel_1_1_particle_system_base#typedef-spatialcelltype) | **[SpatialCellType](classmodel_1_1_particle_system_serial#typedef-spatialcelltype)**  |
+| typedef [ParticleSystemBaseType::ParticleContainerType](classmodel_1_1_particle_system_base#typedef-particlecontainertype) | **[ParticleContainerType](classmodel_1_1_particle_system_serial#typedef-particlecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeNeighborField](Classes/classmodel_1_1_particle_system_serial.md#function-computeneighborfield)**(const OtherSourceTypes &... otherSources) |
-| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](Classes/classmodel_1_1_particle_system_serial.md#function-computefield)**(std::deque< OtherParticleType > & fpDeq, const OtherSourceTypes &... otherSources) const |
-| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](Classes/classmodel_1_1_particle_system_serial.md#function-computefield)**(OtherParticleType & part, const OtherSourceTypes &... otherSources) const |
+| template <typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeNeighborField](classmodel_1_1_particle_system_serial#function-computeneighborfield)**(const OtherSourceTypes &... otherSources) |
+| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](classmodel_1_1_particle_system_serial#function-computefield)**(std::deque< OtherParticleType > & fpDeq, const OtherSourceTypes &... otherSources) const |
+| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](classmodel_1_1_particle_system_serial#function-computefield)**(OtherParticleType & part, const OtherSourceTypes &... otherSources) const |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/classmodel_1_1_particle_system_serial.md#friend-operator<<)**(T & os, const [ParticleContainerType](Classes/classmodel_1_1_particle_system_base.md#typedef-particlecontainertype) & pS)  |
+| T & | **[operator<<](classmodel_1_1_particle_system_serial#friend-operator<<)**(T & os, const [ParticleContainerType](classmodel_1_1_particle_system_base#typedef-particlecontainertype) & pS)  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::ParticleSystemBase< _ParticleType >](Classes/classmodel_1_1_particle_system_base.md)**
+**Public Types inherited from [model::ParticleSystemBase< _ParticleType >](classmodel_1_1_particle_system_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _ParticleType::PositionType | **[PositionType](Classes/classmodel_1_1_particle_system_base.md#typedef-positiontype)**  |
-| typedef SpatialCellObserver< _ParticleType, _ParticleType::dim > | **[SpatialCellObserverType](Classes/classmodel_1_1_particle_system_base.md#typedef-spatialcellobservertype)**  |
+| typedef _ParticleType::PositionType | **[PositionType](classmodel_1_1_particle_system_base#typedef-positiontype)**  |
+| typedef SpatialCellObserver< _ParticleType, _ParticleType::dim > | **[SpatialCellObserverType](classmodel_1_1_particle_system_base#typedef-spatialcellobservertype)**  |
 
-**Public Functions inherited from [model::ParticleSystemBase< _ParticleType >](Classes/classmodel_1_1_particle_system_base.md)**
+**Public Functions inherited from [model::ParticleSystemBase< _ParticleType >](classmodel_1_1_particle_system_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename ... AdditionalConstructorTypes\> <br>[ParticleType](Classes/classmodel_1_1_particle_system_base.md#typedef-particletype) * | **[addParticle](Classes/classmodel_1_1_particle_system_base.md#function-addparticle)**(const [PositionType](Classes/classmodel_1_1_particle_system_base.md#typedef-positiontype) & p, const AdditionalConstructorTypes &... args) |
-| void | **[clearParticles](Classes/classmodel_1_1_particle_system_base.md#function-clearparticles)**() |
-| const [ParticleContainerType](Classes/classmodel_1_1_particle_system_base.md#typedef-particlecontainertype) & | **[particles](Classes/classmodel_1_1_particle_system_base.md#function-particles)**() const |
-| const SpatialCellObserverType::CellMapType & | **[cells](Classes/classmodel_1_1_particle_system_base.md#function-cells)**() const |
-| void | **[setCellSize](Classes/classmodel_1_1_particle_system_base.md#function-setcellsize)**(const double & cellSize) |
+| template <typename ... AdditionalConstructorTypes\> <br>[ParticleType](classmodel_1_1_particle_system_base#typedef-particletype) * | **[addParticle](classmodel_1_1_particle_system_base#function-addparticle)**(const [PositionType](classmodel_1_1_particle_system_base#typedef-positiontype) & p, const AdditionalConstructorTypes &... args) |
+| void | **[clearParticles](classmodel_1_1_particle_system_base#function-clearparticles)**() |
+| const [ParticleContainerType](classmodel_1_1_particle_system_base#typedef-particlecontainertype) & | **[particles](classmodel_1_1_particle_system_base#function-particles)**() const |
+| const SpatialCellObserverType::CellMapType & | **[cells](classmodel_1_1_particle_system_base#function-cells)**() const |
+| void | **[setCellSize](classmodel_1_1_particle_system_base#function-setcellsize)**(const double & cellSize) |
 
 
 ## Detailed Description
@@ -93,7 +93,7 @@ inline void computeNeighborField(
 ```
 
 
--1 loop over all particles in the [ParticleSystem](Classes/structmodel_1_1_particle_system.md) (parallelized in OpenMP)
+-1 loop over all particles in the [ParticleSystem](structmodel_1_1_particle_system) (parallelized in OpenMP)
 
 -2 loop over neighbor cells of current particle
 
@@ -154,4 +154,4 @@ Operator<< use ParticleType-specific operator<<
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

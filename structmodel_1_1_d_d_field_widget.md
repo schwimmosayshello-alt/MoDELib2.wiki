@@ -18,44 +18,44 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< 3 >::[ElementType](Classes/structmodel_1_1_d_d_field_widget.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_d_d_field_widget.md#typedef-elementtype)**  |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_d_d_field_widget.md#typedef-vectordim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< 3 >::[ElementType](structmodel_1_1_d_d_field_widget#typedef-elementtype) | **[ElementType](structmodel_1_1_d_d_field_widget#typedef-elementtype)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_d_d_field_widget#typedef-vectordim)**  |
 
 ## Public Slots
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[compute](Classes/structmodel_1_1_d_d_field_widget.md#slot-compute)**() |
+| void | **[compute](structmodel_1_1_d_d_field_widget#slot-compute)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDFieldWidget](Classes/structmodel_1_1_d_d_field_widget.md#function-ddfieldwidget)**(vtkGenericOpenGLRenderWindow *const renWin_in, vtkRenderer *const renderer_in, const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & defectiveCrystal_in) |
+| | **[DDFieldWidget](structmodel_1_1_d_d_field_widget#function-ddfieldwidget)**(vtkGenericOpenGLRenderWindow *const renWin_in, vtkRenderer *const renderer_in, const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & defectiveCrystal_in) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| QGridLayout * | **[mainLayout](Classes/structmodel_1_1_d_d_field_widget.md#variable-mainlayout)**  |
-| QLabel * | **[boxLabel](Classes/structmodel_1_1_d_d_field_widget.md#variable-boxlabel)**  |
-| QSpinBox * | **[spinBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-spinbox)**  |
-| QGroupBox * | **[groupBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-groupbox)**  |
-| QLabel * | **[linesBoxLabel](Classes/structmodel_1_1_d_d_field_widget.md#variable-linesboxlabel)**  |
-| QSpinBox * | **[linesSpinBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-linesspinbox)**  |
-| QGroupBox * | **[linesGroupBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-linesgroupbox)**  |
-| QPushButton * | **[computeButton](Classes/structmodel_1_1_d_d_field_widget.md#variable-computebutton)**  |
-| QComboBox * | **[fieldComboBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-fieldcombobox)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< QCheckBox * > | **[microstructuresCheck](Classes/structmodel_1_1_d_d_field_widget.md#variable-microstructurescheck)**  |
-| QGroupBox * | **[customScaleBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-customscalebox)**  |
-| QLineEdit * | **[minScale](Classes/structmodel_1_1_d_d_field_widget.md#variable-minscale)**  |
-| QLineEdit * | **[maxScale](Classes/structmodel_1_1_d_d_field_widget.md#variable-maxscale)**  |
-| QGroupBox * | **[scaleBarBox](Classes/structmodel_1_1_d_d_field_widget.md#variable-scalebarbox)**  |
-| vtkSmartPointer< vtkLookupTable > | **[lut](Classes/structmodel_1_1_d_d_field_widget.md#variable-lut)**  |
-| vtkSmartPointer< vtkScalarBarActor > | **[scalarBar](Classes/structmodel_1_1_d_d_field_widget.md#variable-scalarbar)**  |
-| vtkGenericOpenGLRenderWindow *const | **[renWin](Classes/structmodel_1_1_d_d_field_widget.md#variable-renwin)**  |
-| vtkRenderer *const | **[renderer](Classes/structmodel_1_1_d_d_field_widget.md#variable-renderer)**  |
-| const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & | **[defectiveCrystal](Classes/structmodel_1_1_d_d_field_widget.md#variable-defectivecrystal)**  |
+| QGridLayout * | **[mainLayout](structmodel_1_1_d_d_field_widget#variable-mainlayout)**  |
+| QLabel * | **[boxLabel](structmodel_1_1_d_d_field_widget#variable-boxlabel)**  |
+| QSpinBox * | **[spinBox](structmodel_1_1_d_d_field_widget#variable-spinbox)**  |
+| QGroupBox * | **[groupBox](structmodel_1_1_d_d_field_widget#variable-groupbox)**  |
+| QLabel * | **[linesBoxLabel](structmodel_1_1_d_d_field_widget#variable-linesboxlabel)**  |
+| QSpinBox * | **[linesSpinBox](structmodel_1_1_d_d_field_widget#variable-linesspinbox)**  |
+| QGroupBox * | **[linesGroupBox](structmodel_1_1_d_d_field_widget#variable-linesgroupbox)**  |
+| QPushButton * | **[computeButton](structmodel_1_1_d_d_field_widget#variable-computebutton)**  |
+| QComboBox * | **[fieldComboBox](structmodel_1_1_d_d_field_widget#variable-fieldcombobox)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< QCheckBox * > | **[microstructuresCheck](structmodel_1_1_d_d_field_widget#variable-microstructurescheck)**  |
+| QGroupBox * | **[customScaleBox](structmodel_1_1_d_d_field_widget#variable-customscalebox)**  |
+| QLineEdit * | **[minScale](structmodel_1_1_d_d_field_widget#variable-minscale)**  |
+| QLineEdit * | **[maxScale](structmodel_1_1_d_d_field_widget#variable-maxscale)**  |
+| QGroupBox * | **[scaleBarBox](structmodel_1_1_d_d_field_widget#variable-scalebarbox)**  |
+| vtkSmartPointer< vtkLookupTable > | **[lut](structmodel_1_1_d_d_field_widget#variable-lut)**  |
+| vtkSmartPointer< vtkScalarBarActor > | **[scalarBar](structmodel_1_1_d_d_field_widget#variable-scalarbar)**  |
+| vtkGenericOpenGLRenderWindow *const | **[renWin](structmodel_1_1_d_d_field_widget#variable-renwin)**  |
+| vtkRenderer *const | **[renderer](structmodel_1_1_d_d_field_widget#variable-renderer)**  |
+| const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & | **[defectiveCrystal](structmodel_1_1_d_d_field_widget#variable-defectivecrystal)**  |
 
 ## Public Types Documentation
 
@@ -232,4 +232,4 @@ const DefectiveCrystal< 3 > & defectiveCrystal;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,137 +12,137 @@ title: model::SimplicialMesh
 
 `#include <SimplicialMesh.h>`
 
-Inherits from [model::SimplexObserver< _dim >](Classes/structmodel_1_1_simplex_observer.md), [model::MeshRegionObserver< MeshRegion< _dim > >](Classes/structmodel_1_1_mesh_region_observer.md), [model::SimplexReader< _dim >](Classes/structmodel_1_1_simplex_reader.md), std::map< SimplexTraits< _dim, _dim >::SimplexIDType, const Simplex< _dim, _dim > >, std::map< std::pair< size_t, size_t >, MeshRegionBoundary< _dim > >, [model::SimplexObserverRecursion< dim, dim >](Classes/structmodel_1_1_simplex_observer_recursion.md), [model::SimplexObserverBase< dim, order >](Classes/structmodel_1_1_simplex_observer_base.md), [model::SimplexReaderBase< dim >](Classes/structmodel_1_1_simplex_reader_base.md)
+Inherits from [model::SimplexObserver< _dim >](structmodel_1_1_simplex_observer), [model::MeshRegionObserver< MeshRegion< _dim > >](structmodel_1_1_mesh_region_observer), [model::SimplexReader< _dim >](structmodel_1_1_simplex_reader), std::map< SimplexTraits< _dim, _dim >::SimplexIDType, const Simplex< _dim, _dim > >, std::map< std::pair< size_t, size_t >, MeshRegionBoundary< _dim > >, [model::SimplexObserverRecursion< dim, dim >](structmodel_1_1_simplex_observer_recursion), [model::SimplexObserverBase< dim, order >](structmodel_1_1_simplex_observer_base), [model::SimplexReaderBase< dim >](structmodel_1_1_simplex_reader_base)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::map< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) >::[SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype), const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > > | **[SimplexMapType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-simplexmaptype)**  |
-| typedef [IDreader](Classes/classmodel_1_1_i_dreader.md)< 1, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim)+2, size_t > | **[ElementReaderType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-elementreadertype)**  |
-| typedef [MeshRegion](Classes/structmodel_1_1_mesh_region.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > | **[MeshRegionType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregiontype)**  |
-| typedef [MeshRegionObserver](Classes/structmodel_1_1_mesh_region_observer.md)< [MeshRegionType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregiontype) > | **[MeshRegionObserverType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionobservertype)**  |
-| typedef [MeshRegionBoundary](Classes/structmodel_1_1_mesh_region_boundary.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > | **[MeshRegionBoundaryType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionboundarytype)**  |
-| typedef std::pair< size_t, size_t > | **[MeshRegionIDType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionidtype)**  |
-| typedef std::map< [MeshRegionIDType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionidtype), [MeshRegionBoundaryType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionboundarytype) > | **[MeshRegionBoundaryContainerType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionboundarycontainertype)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), Eigen::Dynamic > | **[PeriodicBasisType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-periodicbasistype)**  |
+| typedef std::map< typename [SimplexTraits](structmodel_1_1_simplex_traits)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) >::[SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype), const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > > | **[SimplexMapType](classmodel_1_1_simplicial_mesh#typedef-simplexmaptype)**  |
+| typedef [IDreader](classmodel_1_1_i_dreader)< 1, [dim](classmodel_1_1_simplicial_mesh#variable-dim)+2, size_t > | **[ElementReaderType](classmodel_1_1_simplicial_mesh#typedef-elementreadertype)**  |
+| typedef [MeshRegion](structmodel_1_1_mesh_region)< [dim](classmodel_1_1_simplicial_mesh#variable-dim) > | **[MeshRegionType](classmodel_1_1_simplicial_mesh#typedef-meshregiontype)**  |
+| typedef [MeshRegionObserver](structmodel_1_1_mesh_region_observer)< [MeshRegionType](classmodel_1_1_simplicial_mesh#typedef-meshregiontype) > | **[MeshRegionObserverType](classmodel_1_1_simplicial_mesh#typedef-meshregionobservertype)**  |
+| typedef [MeshRegionBoundary](structmodel_1_1_mesh_region_boundary)< [dim](classmodel_1_1_simplicial_mesh#variable-dim) > | **[MeshRegionBoundaryType](classmodel_1_1_simplicial_mesh#typedef-meshregionboundarytype)**  |
+| typedef std::pair< size_t, size_t > | **[MeshRegionIDType](classmodel_1_1_simplicial_mesh#typedef-meshregionidtype)**  |
+| typedef std::map< [MeshRegionIDType](classmodel_1_1_simplicial_mesh#typedef-meshregionidtype), [MeshRegionBoundaryType](classmodel_1_1_simplicial_mesh#typedef-meshregionboundarytype) > | **[MeshRegionBoundaryContainerType](classmodel_1_1_simplicial_mesh#typedef-meshregionboundarycontainertype)**  |
+| typedef Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), Eigen::Dynamic > | **[PeriodicBasisType](classmodel_1_1_simplicial_mesh#typedef-periodicbasistype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md#function-simplicialmesh)**() |
-| | **[SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md#function-simplicialmesh)**(const [std::string](Files/triangle_8cpp.md#variable-string) & meshFileName, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > & A, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & x0, const std::set< int > & periodicFaceIDs) |
-| void | **[readMesh](Classes/classmodel_1_1_simplicial_mesh.md#function-readmesh)**(const [std::string](Files/triangle_8cpp.md#variable-string) & meshFileName, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > & A, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & x0, const std::set< int > & periodicFaceIDs) |
-| const [SimplexMapType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexmaptype) & | **[simplices](Classes/classmodel_1_1_simplicial_mesh.md#function-simplices)**() const |
-| [SimplexMapType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexmaptype) & | **[simplices](Classes/classmodel_1_1_simplicial_mesh.md#function-simplices)**() |
-| void | **[updateRegions](Classes/classmodel_1_1_simplicial_mesh.md#function-updateregions)**() |
-| void | **[updateRegionBoundaries](Classes/classmodel_1_1_simplicial_mesh.md#function-updateregionboundaries)**() |
-| void | **[identifyParallelFaces](Classes/classmodel_1_1_simplicial_mesh.md#function-identifyparallelfaces)**(const std::set< int > & periodicFaceIDs) |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), Eigen::Dynamic > | **[periodicBasis](Classes/classmodel_1_1_simplicial_mesh.md#function-periodicbasis)**() const |
-| void | **[insertSimplex](Classes/classmodel_1_1_simplicial_mesh.md#function-insertsimplex)**(const typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) >::[SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype) & xIN, const int & regionID) |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[search](Classes/classmodel_1_1_simplicial_mesh.md#function-search)**(const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P) const |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[searchWithGuess](Classes/classmodel_1_1_simplicial_mesh.md#function-searchwithguess)**(const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > *const guess) const |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[searchRegion](Classes/classmodel_1_1_simplicial_mesh.md#function-searchregion)**(const int & regionID, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P) const |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[searchRegionWithGuess](Classes/classmodel_1_1_simplicial_mesh.md#function-searchregionwithguess)**(const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > *const guess) const |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[searchWithGuess](Classes/classmodel_1_1_simplicial_mesh.md#function-searchwithguess)**(const bool & searchAllRegions, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > *const guess, std::set< const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > * > & searchSet) const |
-| void | **[checkSearch](Classes/classmodel_1_1_simplicial_mesh.md#function-checksearch)**(const bool & searchAllRegions, const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > *const guess, const std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > * > & lastSearched) const |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[isStrictlyInsideMesh](Classes/classmodel_1_1_simplicial_mesh.md#function-isstrictlyinsidemesh)**(const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > *const guess, const double & tol) const |
-| std::pair< bool, const [Simplex](Classes/classmodel_1_1_simplex.md)< _dim, _dim > * > | **[isOnMeshBoundary](Classes/classmodel_1_1_simplicial_mesh.md#function-isonmeshboundary)**(const Eigen::Matrix< double, [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), 1 > & P, const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim), [dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim) > *const guess, const double & tol) const |
-| const Eigen::Matrix< double, _dim, 1 > & | **[xMin](Classes/classmodel_1_1_simplicial_mesh.md#function-xmin)**() const |
-| const double & | **[xMin](Classes/classmodel_1_1_simplicial_mesh.md#function-xmin)**(const int & k) const |
-| const Eigen::Matrix< double, _dim, 1 > & | **[xMax](Classes/classmodel_1_1_simplicial_mesh.md#function-xmax)**() const |
-| const double & | **[xMax](Classes/classmodel_1_1_simplicial_mesh.md#function-xmax)**(const int & k) const |
-| const Eigen::Matrix< double, _dim, 1 > & | **[xCenter](Classes/classmodel_1_1_simplicial_mesh.md#function-xcenter)**() const |
-| const double & | **[volume](Classes/classmodel_1_1_simplicial_mesh.md#function-volume)**() const |
-| const [MeshRegionBoundaryContainerType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionboundarycontainertype) & | **[regionBoundaries](Classes/classmodel_1_1_simplicial_mesh.md#function-regionboundaries)**() const |
-| [MeshRegionBoundaryContainerType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionboundarycontainertype) & | **[regionBoundaries](Classes/classmodel_1_1_simplicial_mesh.md#function-regionboundaries)**() |
-| const [MeshRegionBoundaryType](Classes/classmodel_1_1_simplicial_mesh.md#typedef-meshregionboundarytype) & | **[regionBoundary](Classes/classmodel_1_1_simplicial_mesh.md#function-regionboundary)**(const int & i, const int & j) const |
+| | **[SimplicialMesh](classmodel_1_1_simplicial_mesh#function-simplicialmesh)**() |
+| | **[SimplicialMesh](classmodel_1_1_simplicial_mesh#function-simplicialmesh)**(const [std::string](triangle_8cpp#variable-string) & meshFileName, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > & A, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & x0, const std::set< int > & periodicFaceIDs) |
+| void | **[readMesh](classmodel_1_1_simplicial_mesh#function-readmesh)**(const [std::string](triangle_8cpp#variable-string) & meshFileName, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > & A, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & x0, const std::set< int > & periodicFaceIDs) |
+| const [SimplexMapType](structmodel_1_1_simplex_observer_base#typedef-simplexmaptype) & | **[simplices](classmodel_1_1_simplicial_mesh#function-simplices)**() const |
+| [SimplexMapType](structmodel_1_1_simplex_observer_base#typedef-simplexmaptype) & | **[simplices](classmodel_1_1_simplicial_mesh#function-simplices)**() |
+| void | **[updateRegions](classmodel_1_1_simplicial_mesh#function-updateregions)**() |
+| void | **[updateRegionBoundaries](classmodel_1_1_simplicial_mesh#function-updateregionboundaries)**() |
+| void | **[identifyParallelFaces](classmodel_1_1_simplicial_mesh#function-identifyparallelfaces)**(const std::set< int > & periodicFaceIDs) |
+| Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), Eigen::Dynamic > | **[periodicBasis](classmodel_1_1_simplicial_mesh#function-periodicbasis)**() const |
+| void | **[insertSimplex](classmodel_1_1_simplicial_mesh#function-insertsimplex)**(const typename [SimplexTraits](structmodel_1_1_simplex_traits)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) >::[SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype) & xIN, const int & regionID) |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[search](classmodel_1_1_simplicial_mesh#function-search)**(const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P) const |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[searchWithGuess](classmodel_1_1_simplicial_mesh#function-searchwithguess)**(const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > *const guess) const |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[searchRegion](classmodel_1_1_simplicial_mesh#function-searchregion)**(const int & regionID, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P) const |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[searchRegionWithGuess](classmodel_1_1_simplicial_mesh#function-searchregionwithguess)**(const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > *const guess) const |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[searchWithGuess](classmodel_1_1_simplicial_mesh#function-searchwithguess)**(const bool & searchAllRegions, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > *const guess, std::set< const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > * > & searchSet) const |
+| void | **[checkSearch](classmodel_1_1_simplicial_mesh#function-checksearch)**(const bool & searchAllRegions, const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > *const guess, const std::pair< bool, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > * > & lastSearched) const |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[isStrictlyInsideMesh](classmodel_1_1_simplicial_mesh#function-isstrictlyinsidemesh)**(const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > *const guess, const double & tol) const |
+| std::pair< bool, const [Simplex](classmodel_1_1_simplex)< _dim, _dim > * > | **[isOnMeshBoundary](classmodel_1_1_simplicial_mesh#function-isonmeshboundary)**(const Eigen::Matrix< double, [dim](classmodel_1_1_simplicial_mesh#variable-dim), 1 > & P, const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_simplicial_mesh#variable-dim), [dim](classmodel_1_1_simplicial_mesh#variable-dim) > *const guess, const double & tol) const |
+| const Eigen::Matrix< double, _dim, 1 > & | **[xMin](classmodel_1_1_simplicial_mesh#function-xmin)**() const |
+| const double & | **[xMin](classmodel_1_1_simplicial_mesh#function-xmin)**(const int & k) const |
+| const Eigen::Matrix< double, _dim, 1 > & | **[xMax](classmodel_1_1_simplicial_mesh#function-xmax)**() const |
+| const double & | **[xMax](classmodel_1_1_simplicial_mesh#function-xmax)**(const int & k) const |
+| const Eigen::Matrix< double, _dim, 1 > & | **[xCenter](classmodel_1_1_simplicial_mesh#function-xcenter)**() const |
+| const double & | **[volume](classmodel_1_1_simplicial_mesh#function-volume)**() const |
+| const [MeshRegionBoundaryContainerType](classmodel_1_1_simplicial_mesh#typedef-meshregionboundarycontainertype) & | **[regionBoundaries](classmodel_1_1_simplicial_mesh#function-regionboundaries)**() const |
+| [MeshRegionBoundaryContainerType](classmodel_1_1_simplicial_mesh#typedef-meshregionboundarycontainertype) & | **[regionBoundaries](classmodel_1_1_simplicial_mesh#function-regionboundaries)**() |
+| const [MeshRegionBoundaryType](classmodel_1_1_simplicial_mesh#typedef-meshregionboundarytype) & | **[regionBoundary](classmodel_1_1_simplicial_mesh#function-regionboundary)**(const int & i, const int & j) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/classmodel_1_1_simplicial_mesh.md#variable-dim)**  |
+| constexpr int | **[dim](classmodel_1_1_simplicial_mesh#variable-dim)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::SimplexObserver< _dim >](Classes/structmodel_1_1_simplex_observer.md)**
+**Public Functions inherited from [model::SimplexObserver< _dim >](structmodel_1_1_simplex_observer)**
 
 |                | Name           |
 | -------------- | -------------- |
-| template <short int o\> <br>[SimplexObserverBase](Classes/structmodel_1_1_simplex_observer_base.md)< dim, o > & | **[observer](Classes/structmodel_1_1_simplex_observer.md#function-observer)**() |
-| template <short int o\> <br>const [SimplexObserverBase](Classes/structmodel_1_1_simplex_observer_base.md)< dim, o > & | **[observer](Classes/structmodel_1_1_simplex_observer.md#function-observer)**() const |
-| void | **[info](Classes/structmodel_1_1_simplex_observer.md#function-info)**() const |
+| template <short int o\> <br>[SimplexObserverBase](structmodel_1_1_simplex_observer_base)< dim, o > & | **[observer](structmodel_1_1_simplex_observer#function-observer)**() |
+| template <short int o\> <br>const [SimplexObserverBase](structmodel_1_1_simplex_observer_base)< dim, o > & | **[observer](structmodel_1_1_simplex_observer#function-observer)**() const |
+| void | **[info](structmodel_1_1_simplex_observer#function-info)**() const |
 
-**Public Types inherited from [model::MeshRegionObserver< MeshRegion< _dim > >](Classes/structmodel_1_1_mesh_region_observer.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef RegionType::SimplexType | **[SimplexType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-simplextype)**  |
-| typedef std::map< size_t, RegionType *const  > | **[RegionMapType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-regionmaptype)**  |
-| typedef std::shared_ptr< RegionType > | **[SharedPtrType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-sharedptrtype)**  |
-
-**Public Functions inherited from [model::MeshRegionObserver< MeshRegion< _dim > >](Classes/structmodel_1_1_mesh_region_observer.md)**
+**Public Types inherited from [model::MeshRegionObserver< MeshRegion< _dim > >](structmodel_1_1_mesh_region_observer)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [RegionMapType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-regionmaptype) & | **[regions](Classes/structmodel_1_1_mesh_region_observer.md#function-regions)**() const |
-| [RegionMapType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-regionmaptype) & | **[regions](Classes/structmodel_1_1_mesh_region_observer.md#function-regions)**() |
-| RegionType * | **[region](Classes/structmodel_1_1_mesh_region_observer.md#function-region)**(const size_t & k) |
-| const RegionType * | **[region](Classes/structmodel_1_1_mesh_region_observer.md#function-region)**(const size_t & k) const |
-| [SharedPtrType](Classes/structmodel_1_1_mesh_region_observer.md#typedef-sharedptrtype) | **[getSharedRegion](Classes/structmodel_1_1_mesh_region_observer.md#function-getsharedregion)**(const size_t & k) |
+| typedef RegionType::SimplexType | **[SimplexType](structmodel_1_1_mesh_region_observer#typedef-simplextype)**  |
+| typedef std::map< size_t, RegionType *const  > | **[RegionMapType](structmodel_1_1_mesh_region_observer#typedef-regionmaptype)**  |
+| typedef std::shared_ptr< RegionType > | **[SharedPtrType](structmodel_1_1_mesh_region_observer#typedef-sharedptrtype)**  |
 
-**Public Functions inherited from [model::SimplexReader< _dim >](Classes/structmodel_1_1_simplex_reader.md)**
+**Public Functions inherited from [model::MeshRegionObserver< MeshRegion< _dim > >](structmodel_1_1_mesh_region_observer)**
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[read](Classes/structmodel_1_1_simplex_reader.md#function-read)**(const int & meshID) |
+| const [RegionMapType](structmodel_1_1_mesh_region_observer#typedef-regionmaptype) & | **[regions](structmodel_1_1_mesh_region_observer#function-regions)**() const |
+| [RegionMapType](structmodel_1_1_mesh_region_observer#typedef-regionmaptype) & | **[regions](structmodel_1_1_mesh_region_observer#function-regions)**() |
+| RegionType * | **[region](structmodel_1_1_mesh_region_observer#function-region)**(const size_t & k) |
+| const RegionType * | **[region](structmodel_1_1_mesh_region_observer#function-region)**(const size_t & k) const |
+| [SharedPtrType](structmodel_1_1_mesh_region_observer#typedef-sharedptrtype) | **[getSharedRegion](structmodel_1_1_mesh_region_observer#function-getsharedregion)**(const size_t & k) |
 
-**Public Functions inherited from [model::SimplexObserverRecursion< dim, dim >](Classes/structmodel_1_1_simplex_observer_recursion.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| void | **[info](Classes/structmodel_1_1_simplex_observer_recursion.md#function-info)**() const |
-
-**Public Types inherited from [model::SimplexObserverBase< dim, order >](Classes/structmodel_1_1_simplex_observer_base.md)**
+**Public Functions inherited from [model::SimplexReader< _dim >](structmodel_1_1_simplex_reader)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::[SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype) | **[SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype)**  |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order) > | **[SimplexType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplextype)**  |
-| typedef SimplexMapType::const_iterator | **[const_iterator](Classes/structmodel_1_1_simplex_observer_base.md#typedef-const-iterator)**  |
-| typedef SimplexMapType::iterator | **[iterator](Classes/structmodel_1_1_simplex_observer_base.md#typedef-iterator)**  |
-| typedef std::shared_ptr< [SimplexType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplextype) > | **[SharedPtrType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-sharedptrtype)**  |
+| void | **[read](structmodel_1_1_simplex_reader#function-read)**(const int & meshID) |
 
-**Public Functions inherited from [model::SimplexObserverBase< dim, order >](Classes/structmodel_1_1_simplex_observer_base.md)**
+**Public Functions inherited from [model::SimplexObserverRecursion< dim, dim >](structmodel_1_1_simplex_observer_recursion)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-sharedptrtype) | **[sharedSimplex](Classes/structmodel_1_1_simplex_observer_base.md#function-sharedsimplex)**([SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > *const mesh, const [SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype) & xID) |
-| const [SimplexType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplextype) & | **[simplex](Classes/structmodel_1_1_simplex_observer_base.md#function-simplex)**(const [SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype) & xID) const |
-| std::array< std::shared_ptr< [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 > >, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::nFaces > | **[faces](Classes/structmodel_1_1_simplex_observer_base.md#function-faces)**([SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > *const mesh, const [SimplexIDType](Classes/structmodel_1_1_simplex_observer_base.md#typedef-simplexidtype) & xID) |
-| void | **[removeSimplex](Classes/structmodel_1_1_simplex_observer_base.md#function-removesimplex)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order) > & s) |
+| void | **[info](structmodel_1_1_simplex_observer_recursion#function-info)**() const |
 
-**Public Types inherited from [model::SimplexReaderBase< dim >](Classes/structmodel_1_1_simplex_reader_base.md)**
+**Public Types inherited from [model::SimplexObserverBase< dim, order >](structmodel_1_1_simplex_observer_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::map< size_t, Eigen::Matrix< double, dim, 1 > > | **[NodeContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-nodecontainertype)**  |
-| typedef std::map< size_t, std::pair< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, dim >::SimplexIDType, size_t > > | **[ElementContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-elementcontainertype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::[SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype) | **[SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order) > | **[SimplexType](structmodel_1_1_simplex_observer_base#typedef-simplextype)**  |
+| typedef SimplexMapType::const_iterator | **[const_iterator](structmodel_1_1_simplex_observer_base#typedef-const-iterator)**  |
+| typedef SimplexMapType::iterator | **[iterator](structmodel_1_1_simplex_observer_base#typedef-iterator)**  |
+| typedef std::shared_ptr< [SimplexType](structmodel_1_1_simplex_observer_base#typedef-simplextype) > | **[SharedPtrType](structmodel_1_1_simplex_observer_base#typedef-sharedptrtype)**  |
 
-**Public Functions inherited from [model::SimplexReaderBase< dim >](Classes/structmodel_1_1_simplex_reader_base.md)**
+**Public Functions inherited from [model::SimplexObserverBase< dim, order >](structmodel_1_1_simplex_observer_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [NodeContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-nodecontainertype) & | **[nodes](Classes/structmodel_1_1_simplex_reader_base.md#function-nodes)**() const |
-| [NodeContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-nodecontainertype) & | **[nodes](Classes/structmodel_1_1_simplex_reader_base.md#function-nodes)**() |
-| const [ElementContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-elementcontainertype) & | **[elements](Classes/structmodel_1_1_simplex_reader_base.md#function-elements)**() const |
-| [ElementContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-elementcontainertype) & | **[elements](Classes/structmodel_1_1_simplex_reader_base.md#function-elements)**() |
-| void | **[clear](Classes/structmodel_1_1_simplex_reader_base.md#function-clear)**() |
-| [SimplexReaderBase](Classes/structmodel_1_1_simplex_reader_base.md)< dim > & | **[simplexReader](Classes/structmodel_1_1_simplex_reader_base.md#function-simplexreader)**() |
-| const [SimplexReaderBase](Classes/structmodel_1_1_simplex_reader_base.md)< dim > & | **[simplexReader](Classes/structmodel_1_1_simplex_reader_base.md#function-simplexreader)**() const |
-| const Eigen::Matrix< double, dim, 1 > & | **[get_P0](Classes/structmodel_1_1_simplex_reader_base.md#function-get-p0)**(const typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, 0 >::SimplexIDType & xID) |
+| [SharedPtrType](structmodel_1_1_simplex_observer_base#typedef-sharedptrtype) | **[sharedSimplex](structmodel_1_1_simplex_observer_base#function-sharedsimplex)**([SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > *const mesh, const [SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype) & xID) |
+| const [SimplexType](structmodel_1_1_simplex_observer_base#typedef-simplextype) & | **[simplex](structmodel_1_1_simplex_observer_base#function-simplex)**(const [SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype) & xID) const |
+| std::array< std::shared_ptr< [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order)-1 > >, [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::nFaces > | **[faces](structmodel_1_1_simplex_observer_base#function-faces)**([SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > *const mesh, const [SimplexIDType](structmodel_1_1_simplex_observer_base#typedef-simplexidtype) & xID) |
+| void | **[removeSimplex](structmodel_1_1_simplex_observer_base#function-removesimplex)**(const [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order) > & s) |
+
+**Public Types inherited from [model::SimplexReaderBase< dim >](structmodel_1_1_simplex_reader_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef std::map< size_t, Eigen::Matrix< double, dim, 1 > > | **[NodeContainerType](structmodel_1_1_simplex_reader_base#typedef-nodecontainertype)**  |
+| typedef std::map< size_t, std::pair< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, dim >::SimplexIDType, size_t > > | **[ElementContainerType](structmodel_1_1_simplex_reader_base#typedef-elementcontainertype)**  |
+
+**Public Functions inherited from [model::SimplexReaderBase< dim >](structmodel_1_1_simplex_reader_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [NodeContainerType](structmodel_1_1_simplex_reader_base#typedef-nodecontainertype) & | **[nodes](structmodel_1_1_simplex_reader_base#function-nodes)**() const |
+| [NodeContainerType](structmodel_1_1_simplex_reader_base#typedef-nodecontainertype) & | **[nodes](structmodel_1_1_simplex_reader_base#function-nodes)**() |
+| const [ElementContainerType](structmodel_1_1_simplex_reader_base#typedef-elementcontainertype) & | **[elements](structmodel_1_1_simplex_reader_base#function-elements)**() const |
+| [ElementContainerType](structmodel_1_1_simplex_reader_base#typedef-elementcontainertype) & | **[elements](structmodel_1_1_simplex_reader_base#function-elements)**() |
+| void | **[clear](structmodel_1_1_simplex_reader_base#function-clear)**() |
+| [SimplexReaderBase](structmodel_1_1_simplex_reader_base)< dim > & | **[simplexReader](structmodel_1_1_simplex_reader_base#function-simplexreader)**() |
+| const [SimplexReaderBase](structmodel_1_1_simplex_reader_base)< dim > & | **[simplexReader](structmodel_1_1_simplex_reader_base#function-simplexreader)**() const |
+| const Eigen::Matrix< double, dim, 1 > & | **[get_P0](structmodel_1_1_simplex_reader_base#function-get-p0)**(const typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, 0 >::SimplexIDType & xID) |
 
 
 ## Detailed Description
@@ -311,7 +311,7 @@ std::pair< bool, const Simplex< _dim, _dim > * > search(
 
 Pposition to search for 
 
-a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) searched.
+a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) searched.
 
 
 By default the search starts at this->begin()->second
@@ -331,7 +331,7 @@ Pposition to search for
 
 guessSimplex* where the search starts 
 
-a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) searched.
+a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) searched.
 
 
 ### function searchRegion
@@ -346,7 +346,7 @@ std::pair< bool, const Simplex< _dim, _dim > * > searchRegion(
 
 Pposition to search for 
 
-a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) searched.
+a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) searched.
 
 
 By default the search starts at this->begin()->second
@@ -366,7 +366,7 @@ Pposition to search for
 
 guessSimplex* where the search starts 
 
-a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) searched.
+a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) searched.
 
 
 ### function searchWithGuess
@@ -385,7 +385,7 @@ Pposition to search for
 
 guessSimplex* where the search starts. If searchAllRegions=false, only the region of guess is searched 
 
-a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md) searched.
+a pair, where: -pair.first is a boolean indicating whether the search succesfully found a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) which includes P. -pair.second is a pointer to the last [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4) searched.
 
 
 ### function checkSearch
@@ -503,4 +503,4 @@ static constexpr int dim =_dim;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

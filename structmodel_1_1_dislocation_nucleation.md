@@ -16,23 +16,23 @@ title: model::DislocationNucleation
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > | **[TraitsType](Classes/structmodel_1_1_dislocation_nucleation.md#typedef-traitstype)**  |
-| typedef [TraitsType::NetworkLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networklinktype) | **[NetworkLinkType](Classes/structmodel_1_1_dislocation_nucleation.md#typedef-networklinktype)**  |
-| typedef [TraitsType::NetworkNodeType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networknodetype) | **[NetworkNodeType](Classes/structmodel_1_1_dislocation_nucleation.md#typedef-networknodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > | **[TraitsType](structmodel_1_1_dislocation_nucleation#typedef-traitstype)**  |
+| typedef [TraitsType::NetworkLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-networklinktype) | **[NetworkLinkType](structmodel_1_1_dislocation_nucleation#typedef-networklinktype)**  |
+| typedef [TraitsType::NetworkNodeType](structmodel_1_1_dislocation_network_traits_base#typedef-networknodetype) | **[NetworkNodeType](structmodel_1_1_dislocation_nucleation#typedef-networknodetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationNucleation](Classes/structmodel_1_1_dislocation_nucleation.md#function-dislocationnucleation)**([DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > & DN_in) |
-| void | **[bulkNucleate](Classes/structmodel_1_1_dislocation_nucleation.md#function-bulknucleate)**(const int & bulkNucleationModel) |
-| void | **[surfaceNucleate](Classes/structmodel_1_1_dislocation_nucleation.md#function-surfacenucleate)**(const int & surfaceNucleationModel) |
+| | **[DislocationNucleation](structmodel_1_1_dislocation_nucleation#function-dislocationnucleation)**([DislocationNetwork](classmodel_1_1_dislocation_network)< dim > & DN_in) |
+| void | **[bulkNucleate](structmodel_1_1_dislocation_nucleation#function-bulknucleate)**(const int & bulkNucleationModel) |
+| void | **[surfaceNucleate](structmodel_1_1_dislocation_nucleation#function-surfacenucleate)**(const int & surfaceNucleationModel) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > & | **[DN](Classes/structmodel_1_1_dislocation_nucleation.md#variable-dn)**  |
+| [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > & | **[DN](structmodel_1_1_dislocation_nucleation#variable-dn)**  |
 
 ## Detailed Description
 
@@ -104,4 +104,4 @@ DislocationNetwork< dim > & DN;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

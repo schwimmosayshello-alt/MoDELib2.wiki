@@ -16,24 +16,24 @@ title: model::MPIcout
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::basic_ostream< char, std::char_traits< char > > | **[StlEndl_IO](Classes/structmodel_1_1_m_p_icout.md#typedef-stlendl-io)**  |
-| typedef [StlEndl_IO](Classes/structmodel_1_1_m_p_icout.md#typedef-stlendl-io) &(*)(StlEndl_IO &) | **[StlEndl](Classes/structmodel_1_1_m_p_icout.md#typedef-stlendl)**  |
+| typedef std::basic_ostream< char, std::char_traits< char > > | **[StlEndl_IO](structmodel_1_1_m_p_icout#typedef-stlendl-io)**  |
+| typedef [StlEndl_IO](structmodel_1_1_m_p_icout#typedef-stlendl-io) &(*)(StlEndl_IO &) | **[StlEndl](structmodel_1_1_m_p_icout#typedef-stlendl)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MPIcout](Classes/structmodel_1_1_m_p_icout.md#function-mpicout)**(const [MPIcout](Classes/structmodel_1_1_m_p_icout.md) & ) |
-| [MPIcout](Classes/structmodel_1_1_m_p_icout.md) & | **[operator=](Classes/structmodel_1_1_m_p_icout.md#function-operator=)**(const [MPIcout](Classes/structmodel_1_1_m_p_icout.md) & ) |
-| | **[MPIcout](Classes/structmodel_1_1_m_p_icout.md#function-mpicout)**() |
-| template <typename T \> <br>[MPIcout](Classes/structmodel_1_1_m_p_icout.md) & | **[operator<<](Classes/structmodel_1_1_m_p_icout.md#function-operator<<)**(const T & t) |
-| [MPIcout](Classes/structmodel_1_1_m_p_icout.md) & | **[operator<<](Classes/structmodel_1_1_m_p_icout.md#function-operator<<)**([StlEndl](Classes/structmodel_1_1_m_p_icout.md#typedef-stlendl) manip) |
+| | **[MPIcout](structmodel_1_1_m_p_icout#function-mpicout)**(const [MPIcout](structmodel_1_1_m_p_icout) & ) |
+| [MPIcout](structmodel_1_1_m_p_icout) & | **[operator=](structmodel_1_1_m_p_icout#function-operator=)**(const [MPIcout](structmodel_1_1_m_p_icout) & ) |
+| | **[MPIcout](structmodel_1_1_m_p_icout#function-mpicout)**() |
+| template <typename T \> <br>[MPIcout](structmodel_1_1_m_p_icout) & | **[operator<<](structmodel_1_1_m_p_icout#function-operator<<)**(const T & t) |
+| [MPIcout](structmodel_1_1_m_p_icout) & | **[operator<<](structmodel_1_1_m_p_icout#function-operator<<)**([StlEndl](structmodel_1_1_m_p_icout#typedef-stlendl) manip) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| std::ostream & | **[os](Classes/structmodel_1_1_m_p_icout.md#variable-os)**  |
+| std::ostream & | **[os](structmodel_1_1_m_p_icout#variable-os)**  |
 
 ## Public Types Documentation
 
@@ -117,4 +117,4 @@ std::ostream & os;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

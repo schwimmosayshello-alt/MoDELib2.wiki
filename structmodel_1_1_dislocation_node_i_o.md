@@ -16,34 +16,34 @@ title: model::DislocationNodeIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-vectordim)**  |
-| typedef Eigen::Array< double, 1, [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim >::mSize > | **[ClimbVelocityScalarType](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-climbvelocityscalartype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_dislocation_node_i_o#typedef-vectordim)**  |
+| typedef Eigen::Array< double, 1, [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim >::mSize > | **[ClimbVelocityScalarType](structmodel_1_1_dislocation_node_i_o#typedef-climbvelocityscalartype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename DislocationNodeType \> <br>| **[DislocationNodeIO](Classes/structmodel_1_1_dislocation_node_i_o.md#function-dislocationnodeio)**(const DislocationNodeType & dn) |
-| | **[DislocationNodeIO](Classes/structmodel_1_1_dislocation_node_i_o.md#function-dislocationnodeio)**(const size_t & sID_in, const [VectorDim](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-vectordim) & P_in, const [VectorDim](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-vectordim) & V_in, const [ClimbVelocityScalarType](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-climbvelocityscalartype) & climbVelocityScalar_in, const double & velocityReduction_in, const int & meshLocation_in) |
-| | **[DislocationNodeIO](Classes/structmodel_1_1_dislocation_node_i_o.md#function-dislocationnodeio)**() |
-| | **[DislocationNodeIO](Classes/structmodel_1_1_dislocation_node_i_o.md#function-dislocationnodeio)**(std::stringstream & ss) |
+| template <typename DislocationNodeType \> <br>| **[DislocationNodeIO](structmodel_1_1_dislocation_node_i_o#function-dislocationnodeio)**(const DislocationNodeType & dn) |
+| | **[DislocationNodeIO](structmodel_1_1_dislocation_node_i_o#function-dislocationnodeio)**(const size_t & sID_in, const [VectorDim](structmodel_1_1_dislocation_node_i_o#typedef-vectordim) & P_in, const [VectorDim](structmodel_1_1_dislocation_node_i_o#typedef-vectordim) & V_in, const [ClimbVelocityScalarType](structmodel_1_1_dislocation_node_i_o#typedef-climbvelocityscalartype) & climbVelocityScalar_in, const double & velocityReduction_in, const int & meshLocation_in) |
+| | **[DislocationNodeIO](structmodel_1_1_dislocation_node_i_o#function-dislocationnodeio)**() |
+| | **[DislocationNodeIO](structmodel_1_1_dislocation_node_i_o#function-dislocationnodeio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[sID](Classes/structmodel_1_1_dislocation_node_i_o.md#variable-sid)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_dislocation_node_i_o.md#variable-p)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-vectordim) | **[V](Classes/structmodel_1_1_dislocation_node_i_o.md#variable-v)**  |
-| [ClimbVelocityScalarType](Classes/structmodel_1_1_dislocation_node_i_o.md#typedef-climbvelocityscalartype) | **[climbVelocityScalar](Classes/structmodel_1_1_dislocation_node_i_o.md#variable-climbvelocityscalar)**  |
-| double | **[velocityReduction](Classes/structmodel_1_1_dislocation_node_i_o.md#variable-velocityreduction)**  |
-| int | **[meshLocation](Classes/structmodel_1_1_dislocation_node_i_o.md#variable-meshlocation)**  |
+| size_t | **[sID](structmodel_1_1_dislocation_node_i_o#variable-sid)**  |
+| [VectorDim](structmodel_1_1_dislocation_node_i_o#typedef-vectordim) | **[P](structmodel_1_1_dislocation_node_i_o#variable-p)**  |
+| [VectorDim](structmodel_1_1_dislocation_node_i_o#typedef-vectordim) | **[V](structmodel_1_1_dislocation_node_i_o#variable-v)**  |
+| [ClimbVelocityScalarType](structmodel_1_1_dislocation_node_i_o#typedef-climbvelocityscalartype) | **[climbVelocityScalar](structmodel_1_1_dislocation_node_i_o#variable-climbvelocityscalar)**  |
+| double | **[velocityReduction](structmodel_1_1_dislocation_node_i_o#variable-velocityreduction)**  |
+| int | **[meshLocation](structmodel_1_1_dislocation_node_i_o#variable-meshlocation)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_dislocation_node_i_o.md#friend-operator<<)**(T & os, const [DislocationNodeIO](Classes/structmodel_1_1_dislocation_node_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_dislocation_node_i_o#friend-operator<<)**(T & os, const [DislocationNodeIO](structmodel_1_1_dislocation_node_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -169,4 +169,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

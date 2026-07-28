@@ -16,7 +16,7 @@ title: model::CrackMeshGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CrackMeshGenerator](Classes/classmodel_1_1_crack_mesh_generator.md#function-crackmeshgenerator)**(const [CrackMeshIndividualSpecification](Classes/structmodel_1_1_crack_mesh_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[CrackMeshGenerator](classmodel_1_1_crack_mesh_generator#function-crackmeshgenerator)**(const [CrackMeshIndividualSpecification](structmodel_1_1_crack_mesh_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ CrackMeshGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

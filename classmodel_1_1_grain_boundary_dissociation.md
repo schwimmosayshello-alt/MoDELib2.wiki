@@ -18,14 +18,14 @@ Inherits from std::deque< DissociateSegment< DislocationNetworkType::LinkType > 
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GrainBoundaryDissociation](Classes/classmodel_1_1_grain_boundary_dissociation.md#function-grainboundarydissociation)**([DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| void | **[dissociate](Classes/classmodel_1_1_grain_boundary_dissociation.md#function-dissociate)**() |
+| | **[GrainBoundaryDissociation](classmodel_1_1_grain_boundary_dissociation#function-grainboundarydissociation)**([DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| void | **[dissociate](classmodel_1_1_grain_boundary_dissociation#function-dissociate)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[use_GBdissociation](Classes/classmodel_1_1_grain_boundary_dissociation.md#variable-use-gbdissociation)**  |
+| bool | **[use_GBdissociation](classmodel_1_1_grain_boundary_dissociation#variable-use-gbdissociation)**  |
 
 ## Detailed Description
 
@@ -63,4 +63,4 @@ static bool use_GBdissociation =false;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

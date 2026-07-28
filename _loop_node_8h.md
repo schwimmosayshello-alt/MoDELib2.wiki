@@ -11,13 +11,13 @@ title: LoopNetwork/LoopNode.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::LoopNode](Classes/classmodel_1_1_loop_node.md)**  |
+| class | **[model::LoopNode](classmodel_1_1_loop_node)**  |
 
 
 
@@ -278,4 +278,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

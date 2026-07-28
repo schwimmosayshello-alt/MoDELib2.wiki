@@ -16,11 +16,11 @@ title: Doxybook2::Node::ClassReference
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md#variable-name)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[refid](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md#variable-refid)**  |
-| [Visibility](Namespaces/namespace_doxybook2.md#enum-visibility) | **[prot](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md#variable-prot)**  |
-| [Virtual](Namespaces/namespace_doxybook2.md#enum-virtual) | **[virt](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md#variable-virt)**  |
-| const [Node](Classes/class_doxybook2_1_1_node.md) * | **[ptr](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md#variable-ptr)**  |
+| [std::string](triangle_8cpp#variable-string) | **[name](struct_doxybook2_1_1_node_1_1_class_reference#variable-name)**  |
+| [std::string](triangle_8cpp#variable-string) | **[refid](struct_doxybook2_1_1_node_1_1_class_reference#variable-refid)**  |
+| [Visibility](namespace_doxybook2#enum-visibility) | **[prot](struct_doxybook2_1_1_node_1_1_class_reference#variable-prot)**  |
+| [Virtual](namespace_doxybook2#enum-virtual) | **[virt](struct_doxybook2_1_1_node_1_1_class_reference#variable-virt)**  |
+| const [Node](class_doxybook2_1_1_node) * | **[ptr](struct_doxybook2_1_1_node_1_1_class_reference#variable-ptr)**  |
 
 ## Public Attributes Documentation
 
@@ -61,4 +61,4 @@ const Node * ptr {nullptr};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

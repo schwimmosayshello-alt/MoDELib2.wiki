@@ -11,14 +11,14 @@ title: include/SlipSystemTab.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SlipSystemButton](Classes/classmodel_1_1_slip_system_button.md)**  |
-| struct | **[model::SlipSystemTab](Classes/structmodel_1_1_slip_system_tab.md)**  |
+| class | **[model::SlipSystemButton](classmodel_1_1_slip_system_button)**  |
+| struct | **[model::SlipSystemTab](structmodel_1_1_slip_system_tab)**  |
 
 
 
@@ -109,4 +109,4 @@ class SlipSystemButton : public QPushButton
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

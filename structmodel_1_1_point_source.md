@@ -8,7 +8,7 @@ summary: A class template that...
 
 
 
-[A](Classes/class_a.md) class template that...  [More...](#detailed-description)
+[A](class_a) class template that...  [More...](#detailed-description)
 
 ## Detailed Description
 
@@ -19,7 +19,7 @@ typename ... FieldTypes>
 struct model::PointSource;
 ```
 
-[A](Classes/class_a.md) class template that... 
+[A](class_a) class template that... 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

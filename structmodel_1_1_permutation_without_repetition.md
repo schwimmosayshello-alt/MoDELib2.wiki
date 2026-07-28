@@ -16,12 +16,12 @@ title: model::PermutationWithoutRepetition
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[value](Classes/structmodel_1_1_permutation_without_repetition.md#function-value)**(int N) |
-| template <typename T ,int M\> <br>Eigen::Matrix< T, 1, M-1 > | **[reducePool](Classes/structmodel_1_1_permutation_without_repetition.md#function-reducepool)**(const Eigen::Matrix< T, 1, M > & pool, const int & p) |
-| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](Files/triangle_8cpp.md#variable-k), [value](Classes/structmodel_1_1_permutation_without_repetition.md#function-value)([N](Files/test_straight_exp_8m.md#variable-n))> | **[permute](Classes/structmodel_1_1_permutation_without_repetition.md#function-permute)**(const Eigen::Matrix< T, [N](Files/test_straight_exp_8m.md#variable-n), 1 > & pool) |
-| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](Files/triangle_8cpp.md#variable-k), [value](Classes/structmodel_1_1_permutation_without_repetition.md#function-value)([N](Files/test_straight_exp_8m.md#variable-n))> | **[permute](Classes/structmodel_1_1_permutation_without_repetition.md#function-permute)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & pool) |
-| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](Files/triangle_8cpp.md#variable-k), [value](Classes/structmodel_1_1_permutation_without_repetition.md#function-value)([N](Files/test_straight_exp_8m.md#variable-n)) *[CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, [k](Files/triangle_8cpp.md#variable-k))> | **[permuteWithPlusMinusSign](Classes/structmodel_1_1_permutation_without_repetition.md#function-permutewithplusminussign)**(const Eigen::Matrix< T, [N](Files/test_straight_exp_8m.md#variable-n), 1 > & pool) |
-| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](Files/triangle_8cpp.md#variable-k), [value](Classes/structmodel_1_1_permutation_without_repetition.md#function-value)([N](Files/test_straight_exp_8m.md#variable-n)) *[CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)(2, [k](Files/triangle_8cpp.md#variable-k))> | **[permuteWithPlusMinusSign](Classes/structmodel_1_1_permutation_without_repetition.md#function-permutewithplusminussign)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & pool) |
+| constexpr int | **[value](structmodel_1_1_permutation_without_repetition#function-value)**(int N) |
+| template <typename T ,int M\> <br>Eigen::Matrix< T, 1, M-1 > | **[reducePool](structmodel_1_1_permutation_without_repetition#function-reducepool)**(const Eigen::Matrix< T, 1, M > & pool, const int & p) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](triangle_8cpp#variable-k), [value](structmodel_1_1_permutation_without_repetition#function-value)([N](test_straight_exp_8m#variable-n))> | **[permute](structmodel_1_1_permutation_without_repetition#function-permute)**(const Eigen::Matrix< T, [N](test_straight_exp_8m#variable-n), 1 > & pool) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](triangle_8cpp#variable-k), [value](structmodel_1_1_permutation_without_repetition#function-value)([N](test_straight_exp_8m#variable-n))> | **[permute](structmodel_1_1_permutation_without_repetition#function-permute)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & pool) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](triangle_8cpp#variable-k), [value](structmodel_1_1_permutation_without_repetition#function-value)([N](test_straight_exp_8m#variable-n)) *[CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, [k](triangle_8cpp#variable-k))> | **[permuteWithPlusMinusSign](structmodel_1_1_permutation_without_repetition#function-permutewithplusminussign)**(const Eigen::Matrix< T, [N](test_straight_exp_8m#variable-n), 1 > & pool) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](triangle_8cpp#variable-k), [value](structmodel_1_1_permutation_without_repetition#function-value)([N](test_straight_exp_8m#variable-n)) *[CTM::pow](structmodel_1_1_c_t_m#function-pow)(2, [k](triangle_8cpp#variable-k))> | **[permuteWithPlusMinusSign](structmodel_1_1_permutation_without_repetition#function-permutewithplusminussign)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & pool) |
 
 ## Detailed Description
 
@@ -99,4 +99,4 @@ static inline Eigen::Matrix< T, k, value(N) *CTM::pow(2, k)> permuteWithPlusMinu
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

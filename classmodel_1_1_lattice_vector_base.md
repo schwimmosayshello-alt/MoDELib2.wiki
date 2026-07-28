@@ -14,42 +14,42 @@ title: model::LatticeVectorBase
 
 Inherits from Eigen::Matrix< LatticeCore< dim >::IntScalarType, dim, 1 >
 
-Inherited by [model::LatticeVector< DislocationSegmentType::dim >](Classes/classmodel_1_1_lattice_vector.md), [model::LatticeVector< dim >](Classes/classmodel_1_1_lattice_vector.md)
+Inherited by [model::LatticeVector< DislocationSegmentType::dim >](classmodel_1_1_lattice_vector), [model::LatticeVector< dim >](classmodel_1_1_lattice_vector)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[IntScalarType](Classes/classmodel_1_1_lattice_vector_base.md#typedef-intscalartype) | **[IntScalarType](Classes/classmodel_1_1_lattice_vector_base.md#typedef-intscalartype)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[VectorDimD](Classes/classmodel_1_1_lattice_vector_base.md#typedef-vectordimd) | **[VectorDimD](Classes/classmodel_1_1_lattice_vector_base.md#typedef-vectordimd)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[MatrixDimD](Classes/classmodel_1_1_lattice_vector_base.md#typedef-matrixdimd) | **[MatrixDimD](Classes/classmodel_1_1_lattice_vector_base.md#typedef-matrixdimd)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[VectorDimI](Classes/classmodel_1_1_lattice_vector_base.md#typedef-vectordimi) | **[VectorDimI](Classes/classmodel_1_1_lattice_vector_base.md#typedef-vectordimi)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[MatrixDimI](Classes/classmodel_1_1_lattice_vector_base.md#typedef-matrixdimi) | **[MatrixDimI](Classes/classmodel_1_1_lattice_vector_base.md#typedef-matrixdimi)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[IntScalarType](classmodel_1_1_lattice_vector_base#typedef-intscalartype) | **[IntScalarType](classmodel_1_1_lattice_vector_base#typedef-intscalartype)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[VectorDimD](classmodel_1_1_lattice_vector_base#typedef-vectordimd) | **[VectorDimD](classmodel_1_1_lattice_vector_base#typedef-vectordimd)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[MatrixDimD](classmodel_1_1_lattice_vector_base#typedef-matrixdimd) | **[MatrixDimD](classmodel_1_1_lattice_vector_base#typedef-matrixdimd)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[VectorDimI](classmodel_1_1_lattice_vector_base#typedef-vectordimi) | **[VectorDimI](classmodel_1_1_lattice_vector_base#typedef-vectordimi)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[MatrixDimI](classmodel_1_1_lattice_vector_base#typedef-matrixdimi) | **[MatrixDimI](classmodel_1_1_lattice_vector_base#typedef-matrixdimi)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md#function-latticevectorbase)**(const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & lat) |
-| | **[LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md#function-latticevectorbase)**(const [VectorDimD](Classes/classmodel_1_1_lattice_vector_base.md#typedef-vectordimd) & d, const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & lat) |
-| template <typename OtherDerived \> <br>| **[LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md#function-latticevectorbase)**(const Eigen::MatrixBase< OtherDerived > & other, const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & lat) |
-| | **[LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md#function-latticevectorbase)**(const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & other) =default |
-| | **[LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md#function-latticevectorbase)**([LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > && other) =default |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & | **[operator=](Classes/classmodel_1_1_lattice_vector_base.md#function-operator=)**(const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & other) |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & | **[operator=](Classes/classmodel_1_1_lattice_vector_base.md#function-operator=)**([LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > && other) |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > | **[operator+](Classes/classmodel_1_1_lattice_vector_base.md#function-operator+)**(const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & other) const |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & | **[operator+=](Classes/classmodel_1_1_lattice_vector_base.md#function-operator+=)**(const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & other) |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > | **[operator-](Classes/classmodel_1_1_lattice_vector_base.md#function-operator-)**(const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & other) const |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & | **[operator-=](Classes/classmodel_1_1_lattice_vector_base.md#function-operator-=)**(const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & other) |
-| [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > | **[operator*](Classes/classmodel_1_1_lattice_vector_base.md#function-operator*)**(const [IntScalarType](Classes/classmodel_1_1_lattice_vector_base.md#typedef-intscalartype) & scalar) const |
-| [IntScalarType](Classes/classmodel_1_1_lattice_vector_base.md#typedef-intscalartype) | **[dot](Classes/classmodel_1_1_lattice_vector_base.md#function-dot)**(const [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< dim > & other) const |
-| [VectorDimD](Classes/classmodel_1_1_lattice_vector_base.md#typedef-vectordimd) | **[cartesian](Classes/classmodel_1_1_lattice_vector_base.md#function-cartesian)**() const |
+| | **[LatticeVectorBase](classmodel_1_1_lattice_vector_base#function-latticevectorbase)**(const [Lattice](classmodel_1_1_lattice)< dim > & lat) |
+| | **[LatticeVectorBase](classmodel_1_1_lattice_vector_base#function-latticevectorbase)**(const [VectorDimD](classmodel_1_1_lattice_vector_base#typedef-vectordimd) & d, const [Lattice](classmodel_1_1_lattice)< dim > & lat) |
+| template <typename OtherDerived \> <br>| **[LatticeVectorBase](classmodel_1_1_lattice_vector_base#function-latticevectorbase)**(const Eigen::MatrixBase< OtherDerived > & other, const [Lattice](classmodel_1_1_lattice)< dim > & lat) |
+| | **[LatticeVectorBase](classmodel_1_1_lattice_vector_base#function-latticevectorbase)**(const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & other) =default |
+| | **[LatticeVectorBase](classmodel_1_1_lattice_vector_base#function-latticevectorbase)**([LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > && other) =default |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & | **[operator=](classmodel_1_1_lattice_vector_base#function-operator=)**(const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & other) |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & | **[operator=](classmodel_1_1_lattice_vector_base#function-operator=)**([LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > && other) |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > | **[operator+](classmodel_1_1_lattice_vector_base#function-operator+)**(const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & other) const |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & | **[operator+=](classmodel_1_1_lattice_vector_base#function-operator+=)**(const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & other) |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > | **[operator-](classmodel_1_1_lattice_vector_base#function-operator-)**(const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & other) const |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & | **[operator-=](classmodel_1_1_lattice_vector_base#function-operator-=)**(const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & other) |
+| [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > | **[operator*](classmodel_1_1_lattice_vector_base#function-operator*)**(const [IntScalarType](classmodel_1_1_lattice_vector_base#typedef-intscalartype) & scalar) const |
+| [IntScalarType](classmodel_1_1_lattice_vector_base#typedef-intscalartype) | **[dot](classmodel_1_1_lattice_vector_base#function-dot)**(const [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< dim > & other) const |
+| [VectorDimD](classmodel_1_1_lattice_vector_base#typedef-vectordimd) | **[cartesian](classmodel_1_1_lattice_vector_base#function-cartesian)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & | **[lattice](Classes/classmodel_1_1_lattice_vector_base.md#variable-lattice)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > & | **[lattice](classmodel_1_1_lattice_vector_base#variable-lattice)**  |
 
 ## Detailed Description
 
@@ -244,4 +244,4 @@ const Lattice< dim > & lattice;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

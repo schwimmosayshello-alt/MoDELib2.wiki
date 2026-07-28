@@ -11,15 +11,15 @@ title: GlidePlanes/NoiseTraits.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::NoiseTraitsBase](Classes/structmodel_1_1_noise_traits_base.md)**  |
-| struct | **[model::NoiseTraits](Classes/structmodel_1_1_noise_traits.md)**  |
-| struct | **[model::NoiseTraits< 1 >](Classes/structmodel_1_1_noise_traits_3_011_01_4.md)**  |
+| struct | **[model::NoiseTraitsBase](structmodel_1_1_noise_traits_base)**  |
+| struct | **[model::NoiseTraits](structmodel_1_1_noise_traits)**  |
+| struct | **[model::NoiseTraits< 1 >](structmodel_1_1_noise_traits_3_011_01_4)**  |
 
 
 
@@ -87,4 +87,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

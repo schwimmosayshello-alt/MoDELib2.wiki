@@ -12,54 +12,54 @@ title: model::BilinearWeakForm
 
 `#include <BilinearWeakForm.h>`
 
-Inherits from [model::BilinearWeakExpression< BilinearWeakForm< _BilinearFormType, _IntegrationDomainType > >](Classes/structmodel_1_1_bilinear_weak_expression.md)
+Inherits from [model::BilinearWeakExpression< BilinearWeakForm< _BilinearFormType, _IntegrationDomainType > >](structmodel_1_1_bilinear_weak_expression)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _BilinearFormType | **[BilinearFormType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-bilinearformtype)**  |
-| typedef _IntegrationDomainType | **[IntegrationDomainType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-integrationdomaintype)**  |
-| typedef [BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md)< [BilinearFormType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-bilinearformtype), [IntegrationDomainType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-integrationdomaintype) > | **[BilinearWeakFormType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-bilinearweakformtype)**  |
-| typedef BilinearFormType::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-trialfunctiontype)**  |
-| typedef BilinearFormType::TestExpressionType | **[TestExpressionType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-testexpressiontype)**  |
-| typedef BilinearFormType::TrialExpressionType | **[TrialExpressionType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-trialexpressiontype)**  |
-| typedef TrialFunctionType::ElementType | **[ElementType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-elementtype)**  |
-| typedef IntegrationDomainType::QuadratureType | **[QuadratureType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-quadraturetype)**  |
-| typedef [QuadratureType::VectorDim](Files/py_mo_d_e_lib_8cxx.md#typedef-vectordim) | **[AbscissaType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-abscissatype)**  |
-| typedef Eigen::Matrix< double, [dofPerElement](Classes/structmodel_1_1_bilinear_weak_form.md#variable-dofperelement), [dofPerElement](Classes/structmodel_1_1_bilinear_weak_form.md#variable-dofperelement) > | **[ElementMatrixType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-elementmatrixtype)**  |
+| typedef _BilinearFormType | **[BilinearFormType](structmodel_1_1_bilinear_weak_form#typedef-bilinearformtype)**  |
+| typedef _IntegrationDomainType | **[IntegrationDomainType](structmodel_1_1_bilinear_weak_form#typedef-integrationdomaintype)**  |
+| typedef [BilinearWeakForm](structmodel_1_1_bilinear_weak_form)< [BilinearFormType](structmodel_1_1_bilinear_weak_form#typedef-bilinearformtype), [IntegrationDomainType](structmodel_1_1_bilinear_weak_form#typedef-integrationdomaintype) > | **[BilinearWeakFormType](structmodel_1_1_bilinear_weak_form#typedef-bilinearweakformtype)**  |
+| typedef BilinearFormType::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_bilinear_weak_form#typedef-trialfunctiontype)**  |
+| typedef BilinearFormType::TestExpressionType | **[TestExpressionType](structmodel_1_1_bilinear_weak_form#typedef-testexpressiontype)**  |
+| typedef BilinearFormType::TrialExpressionType | **[TrialExpressionType](structmodel_1_1_bilinear_weak_form#typedef-trialexpressiontype)**  |
+| typedef TrialFunctionType::ElementType | **[ElementType](structmodel_1_1_bilinear_weak_form#typedef-elementtype)**  |
+| typedef IntegrationDomainType::QuadratureType | **[QuadratureType](structmodel_1_1_bilinear_weak_form#typedef-quadraturetype)**  |
+| typedef [QuadratureType::VectorDim](py_mo_d_e_lib_8cxx#typedef-vectordim) | **[AbscissaType](structmodel_1_1_bilinear_weak_form#typedef-abscissatype)**  |
+| typedef Eigen::Matrix< double, [dofPerElement](structmodel_1_1_bilinear_weak_form#variable-dofperelement), [dofPerElement](structmodel_1_1_bilinear_weak_form#variable-dofperelement) > | **[ElementMatrixType](structmodel_1_1_bilinear_weak_form#typedef-elementmatrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md#function-bilinearweakform)**(const [BilinearFormType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-bilinearformtype) & bf, const [IntegrationDomainType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-integrationdomaintype) & dom) |
-| | **[BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md#function-bilinearweakform)**([BilinearFormType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-bilinearformtype) && bf, const [IntegrationDomainType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-integrationdomaintype) & dom) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Triplet< double > > | **[globalTriplets](Classes/structmodel_1_1_bilinear_weak_form.md#function-globaltriplets)**() const |
-| template <typename AbscissaType \> <br>[ElementMatrixType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-elementmatrixtype) | **[elementAssemblyKernel](Classes/structmodel_1_1_bilinear_weak_form.md#function-elementassemblykernel)**(const [AbscissaType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-abscissatype) & a, const [ElementType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-elementtype) & ele) const |
+| | **[BilinearWeakForm](structmodel_1_1_bilinear_weak_form#function-bilinearweakform)**(const [BilinearFormType](structmodel_1_1_bilinear_weak_form#typedef-bilinearformtype) & bf, const [IntegrationDomainType](structmodel_1_1_bilinear_weak_form#typedef-integrationdomaintype) & dom) |
+| | **[BilinearWeakForm](structmodel_1_1_bilinear_weak_form#function-bilinearweakform)**([BilinearFormType](structmodel_1_1_bilinear_weak_form#typedef-bilinearformtype) && bf, const [IntegrationDomainType](structmodel_1_1_bilinear_weak_form#typedef-integrationdomaintype) & dom) |
+| [std::vector](infinite_displacement_8m#function-vector)< Eigen::Triplet< double > > | **[globalTriplets](structmodel_1_1_bilinear_weak_form#function-globaltriplets)**() const |
+| template <typename AbscissaType \> <br>[ElementMatrixType](structmodel_1_1_bilinear_weak_form#typedef-elementmatrixtype) | **[elementAssemblyKernel](structmodel_1_1_bilinear_weak_form#function-elementassemblykernel)**(const [AbscissaType](structmodel_1_1_bilinear_weak_form#typedef-abscissatype) & a, const [ElementType](structmodel_1_1_bilinear_weak_form#typedef-elementtype) & ele) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_bilinear_weak_form.md#variable-dim)**  |
-| constexpr static int | **[nodesPerElement](Classes/structmodel_1_1_bilinear_weak_form.md#variable-nodesperelement)**  |
-| constexpr static int | **[dofPerNode](Classes/structmodel_1_1_bilinear_weak_form.md#variable-dofpernode)**  |
-| constexpr static int | **[dofPerElement](Classes/structmodel_1_1_bilinear_weak_form.md#variable-dofperelement)**  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< [BilinearFormType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-bilinearformtype) > | **[bilinearForm](Classes/structmodel_1_1_bilinear_weak_form.md#variable-bilinearform)**  |
-| const [IntegrationDomainType](Classes/structmodel_1_1_bilinear_weak_form.md#typedef-integrationdomaintype) & | **[domain](Classes/structmodel_1_1_bilinear_weak_form.md#variable-domain)**  |
+| constexpr static int | **[dim](structmodel_1_1_bilinear_weak_form#variable-dim)**  |
+| constexpr static int | **[nodesPerElement](structmodel_1_1_bilinear_weak_form#variable-nodesperelement)**  |
+| constexpr static int | **[dofPerNode](structmodel_1_1_bilinear_weak_form#variable-dofpernode)**  |
+| constexpr static int | **[dofPerElement](structmodel_1_1_bilinear_weak_form#variable-dofperelement)**  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< [BilinearFormType](structmodel_1_1_bilinear_weak_form#typedef-bilinearformtype) > | **[bilinearForm](structmodel_1_1_bilinear_weak_form#variable-bilinearform)**  |
+| const [IntegrationDomainType](structmodel_1_1_bilinear_weak_form#typedef-integrationdomaintype) & | **[domain](structmodel_1_1_bilinear_weak_form#variable-domain)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::BilinearWeakExpression< BilinearWeakForm< _BilinearFormType, _IntegrationDomainType > >](Classes/structmodel_1_1_bilinear_weak_expression.md)**
+**Public Functions inherited from [model::BilinearWeakExpression< BilinearWeakForm< _BilinearFormType, _IntegrationDomainType > >](structmodel_1_1_bilinear_weak_expression)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_bilinear_weak_expression.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_bilinear_weak_expression.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_bilinear_weak_expression.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_bilinear_weak_expression.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_bilinear_weak_expression.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_bilinear_weak_expression#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_bilinear_weak_expression#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_bilinear_weak_expression#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_bilinear_weak_expression#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_bilinear_weak_expression#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -228,4 +228,4 @@ const IntegrationDomainType & domain;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: Lattices/Lattices/RLLL.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::RLLL](Classes/classmodel_1_1_r_l_l_l.md)**  |
+| class | **[model::RLLL](classmodel_1_1_r_l_l_l)**  |
 
 
 
@@ -93,4 +93,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

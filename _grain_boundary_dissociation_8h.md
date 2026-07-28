@@ -11,13 +11,13 @@ title: Polycrystals/GrainBoundaryDissociation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::GrainBoundaryDissociation](Classes/classmodel_1_1_grain_boundary_dissociation.md)**  |
+| class | **[model::GrainBoundaryDissociation](classmodel_1_1_grain_boundary_dissociation)**  |
 
 
 
@@ -119,4 +119,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

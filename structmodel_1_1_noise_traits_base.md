@@ -16,18 +16,18 @@ title: model::NoiseTraitsBase
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef double | **[REAL_SCALAR](Classes/structmodel_1_1_noise_traits_base.md#typedef-real-scalar)**  |
-| typedef std::complex< double > | **[COMPLEX](Classes/structmodel_1_1_noise_traits_base.md#typedef-complex)**  |
-| typedef Eigen::Array< int, 3, 1 > | **[GridSizeType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridsizetype)**  |
-| typedef Eigen::Array< double, 3, 1 > | **[GridSpacingType](Classes/structmodel_1_1_noise_traits_base.md#typedef-gridspacingtype)**  |
+| typedef double | **[REAL_SCALAR](structmodel_1_1_noise_traits_base#typedef-real-scalar)**  |
+| typedef std::complex< double > | **[COMPLEX](structmodel_1_1_noise_traits_base#typedef-complex)**  |
+| typedef Eigen::Array< int, 3, 1 > | **[GridSizeType](structmodel_1_1_noise_traits_base#typedef-gridsizetype)**  |
+| typedef Eigen::Array< double, 3, 1 > | **[GridSpacingType](structmodel_1_1_noise_traits_base#typedef-gridspacingtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[LittleEndian](Classes/structmodel_1_1_noise_traits_base.md#function-littleendian)**() |
-| float | **[ReverseFloat](Classes/structmodel_1_1_noise_traits_base.md#function-reversefloat)**(const float & inFloat) |
-| double | **[ReverseDouble](Classes/structmodel_1_1_noise_traits_base.md#function-reversedouble)**(const double & inDouble) |
+| int | **[LittleEndian](structmodel_1_1_noise_traits_base#function-littleendian)**() |
+| float | **[ReverseFloat](structmodel_1_1_noise_traits_base#function-reversefloat)**(const float & inFloat) |
+| double | **[ReverseDouble](structmodel_1_1_noise_traits_base#function-reversedouble)**(const double & inDouble) |
 
 ## Public Types Documentation
 
@@ -88,4 +88,4 @@ static double ReverseDouble(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

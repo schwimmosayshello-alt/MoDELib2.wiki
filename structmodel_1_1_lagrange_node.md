@@ -18,23 +18,23 @@ Inherits from std::set< const ElementType * >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_lagrange_node.md#variable-dim), 1 > | **[PositionType](Classes/structmodel_1_1_lagrange_node.md#typedef-positiontype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_lagrange_node#variable-dim), 1 > | **[PositionType](structmodel_1_1_lagrange_node#typedef-positiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LagrangeNode](Classes/structmodel_1_1_lagrange_node.md#function-lagrangenode)**(const [PositionType](Classes/structmodel_1_1_lagrange_node.md#typedef-positiontype) & p, const size_t & gid) |
-| Eigen::Matrix< double, [dim](Classes/structmodel_1_1_lagrange_node.md#variable-dim), 1 > | **[outNormal](Classes/structmodel_1_1_lagrange_node.md#function-outnormal)**() const |
-| Eigen::Matrix< double, [dim](Classes/structmodel_1_1_lagrange_node.md#variable-dim), [dim](Classes/structmodel_1_1_lagrange_node.md#variable-dim) > | **[normalTensor](Classes/structmodel_1_1_lagrange_node.md#function-normaltensor)**() const |
+| | **[LagrangeNode](structmodel_1_1_lagrange_node#function-lagrangenode)**(const [PositionType](structmodel_1_1_lagrange_node#typedef-positiontype) & p, const size_t & gid) |
+| Eigen::Matrix< double, [dim](structmodel_1_1_lagrange_node#variable-dim), 1 > | **[outNormal](structmodel_1_1_lagrange_node#function-outnormal)**() const |
+| Eigen::Matrix< double, [dim](structmodel_1_1_lagrange_node#variable-dim), [dim](structmodel_1_1_lagrange_node#variable-dim) > | **[normalTensor](structmodel_1_1_lagrange_node#function-normaltensor)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_lagrange_node.md#variable-dim)**  |
-| const [PositionType](Classes/structmodel_1_1_lagrange_node.md#typedef-positiontype) | **[P0](Classes/structmodel_1_1_lagrange_node.md#variable-p0)**  |
-| const size_t | **[gID](Classes/structmodel_1_1_lagrange_node.md#variable-gid)**  |
+| constexpr int | **[dim](structmodel_1_1_lagrange_node#variable-dim)**  |
+| const [PositionType](structmodel_1_1_lagrange_node#typedef-positiontype) | **[P0](structmodel_1_1_lagrange_node#variable-p0)**  |
+| const size_t | **[gID](structmodel_1_1_lagrange_node#variable-gid)**  |
 
 ## Detailed Description
 
@@ -103,4 +103,4 @@ const size_t gID;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

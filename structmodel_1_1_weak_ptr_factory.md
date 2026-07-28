@@ -14,24 +14,24 @@ title: model::WeakPtrFactory
 
 Inherits from std::map< ValueType::KeyType, const std::weak_ptr< ValueType > >
 
-Inherited by [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md), [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md), [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md), [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md)
+Inherited by [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network), [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network), [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network), [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[create](Classes/structmodel_1_1_weak_ptr_factory.md#function-create)**(const Args &... args) |
-| [SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_weak_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| const ValueType & | **[getRef](Classes/structmodel_1_1_weak_ptr_factory.md#function-getref)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[clone](Classes/structmodel_1_1_weak_ptr_factory.md#function-clone)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key, const Args &... args) |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[create](structmodel_1_1_weak_ptr_factory#function-create)**(const Args &... args) |
+| [SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_weak_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| const ValueType & | **[getRef](structmodel_1_1_weak_ptr_factory#function-getref)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[clone](structmodel_1_1_weak_ptr_factory#function-clone)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key, const Args &... args) |
 
 ## Detailed Description
 
@@ -108,4 +108,4 @@ inline SharedPtrType clone(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,93 +12,93 @@ title: model::DislocationLoopLink
 
 `#include <DislocationLoopLink.h>`
 
-Inherits from [model::LoopLink< DislocationLoopLink< dim > >](Classes/classmodel_1_1_loop_link.md), [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)
+Inherits from [model::LoopLink< DislocationLoopLink< dim > >](classmodel_1_1_loop_link), [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationLoopLink](Classes/classmodel_1_1_dislocation_loop_link.md)< dim > > | **[TraitsType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-traitstype)**  |
-| typedef [TraitsType::LoopNetworkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-loopnetworktype) | **[LoopNetworkType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-loopnetworktype)**  |
-| typedef TraitsType::LoopType | **[LoopType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-looptype)**  |
-| typedef TraitsType::LoopNodeType | **[LoopNodeType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-loopnodetype)**  |
-| typedef [TraitsType::LoopLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-looplinktype) | **[LoopLinkType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-looplinktype)**  |
-| typedef [TraitsType::NetworkNodeType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networknodetype) | **[NetworkNodeType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-networknodetype)**  |
-| typedef [TraitsType::NetworkLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networklinktype) | **[NetworkLinkType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-networklinktype)**  |
-| typedef [TraitsType::FlowType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-flowtype) | **[FlowType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-flowtype)**  |
-| typedef [TraitsType::VectorDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-vectordim) | **[VectorDim](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-vectordim)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationLoopLink](classmodel_1_1_dislocation_loop_link)< dim > > | **[TraitsType](classmodel_1_1_dislocation_loop_link#typedef-traitstype)**  |
+| typedef [TraitsType::LoopNetworkType](structmodel_1_1_dislocation_network_traits_base#typedef-loopnetworktype) | **[LoopNetworkType](classmodel_1_1_dislocation_loop_link#typedef-loopnetworktype)**  |
+| typedef TraitsType::LoopType | **[LoopType](classmodel_1_1_dislocation_loop_link#typedef-looptype)**  |
+| typedef TraitsType::LoopNodeType | **[LoopNodeType](classmodel_1_1_dislocation_loop_link#typedef-loopnodetype)**  |
+| typedef [TraitsType::LoopLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-looplinktype) | **[LoopLinkType](classmodel_1_1_dislocation_loop_link#typedef-looplinktype)**  |
+| typedef [TraitsType::NetworkNodeType](structmodel_1_1_dislocation_network_traits_base#typedef-networknodetype) | **[NetworkNodeType](classmodel_1_1_dislocation_loop_link#typedef-networknodetype)**  |
+| typedef [TraitsType::NetworkLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-networklinktype) | **[NetworkLinkType](classmodel_1_1_dislocation_loop_link#typedef-networklinktype)**  |
+| typedef [TraitsType::FlowType](structmodel_1_1_dislocation_network_traits_base#typedef-flowtype) | **[FlowType](classmodel_1_1_dislocation_loop_link#typedef-flowtype)**  |
+| typedef [TraitsType::VectorDim](structmodel_1_1_dislocation_network_traits_base#typedef-vectordim) | **[VectorDim](classmodel_1_1_dislocation_loop_link#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationLoopLink](Classes/classmodel_1_1_dislocation_loop_link.md#function-dislocationlooplink)**(const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-loopnodetype) > & so, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-loopnodetype) > & si, const std::shared_ptr< [LoopType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-looptype) > & pL) |
-| bool | **[hasNetworkLink](Classes/classmodel_1_1_dislocation_loop_link.md#function-hasnetworklink)**() const |
-| std::shared_ptr< [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > > | **[periodicPlanePatch](Classes/classmodel_1_1_dislocation_loop_link.md#function-periodicplanepatch)**() const |
-| [CatmullRomSplineSegment](Classes/classmodel_1_1_catmull_rom_spline_segment.md)< dim > | **[spline](Classes/classmodel_1_1_dislocation_loop_link.md#function-spline)**() const |
-| const [LoopLinkType](Classes/classmodel_1_1_dislocation_loop_link.md#typedef-looplinktype) * | **[twinnedLink](Classes/classmodel_1_1_dislocation_loop_link.md#function-twinnedlink)**() const |
-| void | **[initFromFile](Classes/classmodel_1_1_dislocation_loop_link.md#function-initfromfile)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
+| | **[DislocationLoopLink](classmodel_1_1_dislocation_loop_link#function-dislocationlooplink)**(const std::shared_ptr< [LoopNodeType](classmodel_1_1_dislocation_loop_link#typedef-loopnodetype) > & so, const std::shared_ptr< [LoopNodeType](classmodel_1_1_dislocation_loop_link#typedef-loopnodetype) > & si, const std::shared_ptr< [LoopType](classmodel_1_1_dislocation_loop_link#typedef-looptype) > & pL) |
+| bool | **[hasNetworkLink](classmodel_1_1_dislocation_loop_link#function-hasnetworklink)**() const |
+| std::shared_ptr< [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > > | **[periodicPlanePatch](classmodel_1_1_dislocation_loop_link#function-periodicplanepatch)**() const |
+| [CatmullRomSplineSegment](classmodel_1_1_catmull_rom_spline_segment)< dim > | **[spline](classmodel_1_1_dislocation_loop_link#function-spline)**() const |
+| const [LoopLinkType](classmodel_1_1_dislocation_loop_link#typedef-looplinktype) * | **[twinnedLink](classmodel_1_1_dislocation_loop_link#function-twinnedlink)**() const |
+| void | **[initFromFile](classmodel_1_1_dislocation_loop_link#function-initfromfile)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[verboseDislocationLoopLink](Classes/classmodel_1_1_dislocation_loop_link.md#variable-verbosedislocationlooplink)**  |
+| int | **[verboseDislocationLoopLink](classmodel_1_1_dislocation_loop_link#variable-verbosedislocationlooplink)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::LoopLink< DislocationLoopLink< dim > >](Classes/classmodel_1_1_loop_link.md)**
+**Public Types inherited from [model::LoopLink< DislocationLoopLink< dim > >](classmodel_1_1_loop_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::array< size_t, 3 > | **[KeyType](Classes/classmodel_1_1_loop_link.md#typedef-keytype)**  |
+| typedef std::array< size_t, 3 > | **[KeyType](classmodel_1_1_loop_link#typedef-keytype)**  |
 
-**Public Functions inherited from [model::LoopLink< DislocationLoopLink< dim > >](Classes/classmodel_1_1_loop_link.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| [KeyType](Classes/classmodel_1_1_loop_link.md#typedef-keytype) | **[loopLinkKey](Classes/classmodel_1_1_loop_link.md#function-looplinkkey)**(const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) > & loop, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & Ni, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & Nj) |
-| | **[LoopLink](Classes/classmodel_1_1_loop_link.md#function-looplink)**(const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & so, const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > & si, const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) > & pL) |
-| | **[~LoopLink](Classes/classmodel_1_1_loop_link.md#function-~looplink)**() |
-| const std::shared_ptr< [NetworkLinkType](Classes/classmodel_1_1_loop_link.md#typedef-networklinktype) > & | **[networkLink](Classes/classmodel_1_1_loop_link.md#function-networklink)**() const |
-| Derived * | **[twin](Classes/classmodel_1_1_loop_link.md#function-twin)**() const |
-| std::shared_ptr< [NetworkLinkType](Classes/classmodel_1_1_loop_link.md#typedef-networklinktype) > | **[getNetworkLink](Classes/classmodel_1_1_loop_link.md#function-getnetworklink)**() |
-| void | **[resetNetworkLink](Classes/classmodel_1_1_loop_link.md#function-resetnetworklink)**() |
-| const [FlowType](Classes/classmodel_1_1_loop_link.md#typedef-flowtype) & | **[flow](Classes/classmodel_1_1_loop_link.md#function-flow)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/classmodel_1_1_loop_link.md#function-tag)**() const |
-
-**Public Attributes inherited from [model::LoopLink< DislocationLoopLink< dim > >](Classes/classmodel_1_1_loop_link.md)**
+**Public Functions inherited from [model::LoopLink< DislocationLoopLink< dim > >](classmodel_1_1_loop_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[verboseLevel](Classes/classmodel_1_1_loop_link.md#variable-verboselevel)**  |
-| const [KeyType](Classes/classmodel_1_1_loop_link.md#typedef-keytype) | **[key](Classes/classmodel_1_1_loop_link.md#variable-key)**  |
-| const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > | **[source](Classes/classmodel_1_1_loop_link.md#variable-source)**  |
-| const std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_link.md#typedef-loopnodetype) > | **[sink](Classes/classmodel_1_1_loop_link.md#variable-sink)**  |
-| const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_link.md#typedef-looptype) > | **[loop](Classes/classmodel_1_1_loop_link.md#variable-loop)**  |
-| Derived * | **[prev](Classes/classmodel_1_1_loop_link.md#variable-prev)**  |
-| Derived * | **[next](Classes/classmodel_1_1_loop_link.md#variable-next)**  |
+| [KeyType](classmodel_1_1_loop_link#typedef-keytype) | **[loopLinkKey](classmodel_1_1_loop_link#function-looplinkkey)**(const std::shared_ptr< [LoopType](classmodel_1_1_loop_link#typedef-looptype) > & loop, const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & Ni, const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & Nj) |
+| | **[LoopLink](classmodel_1_1_loop_link#function-looplink)**(const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & so, const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > & si, const std::shared_ptr< [LoopType](classmodel_1_1_loop_link#typedef-looptype) > & pL) |
+| | **[~LoopLink](classmodel_1_1_loop_link#function-~looplink)**() |
+| const std::shared_ptr< [NetworkLinkType](classmodel_1_1_loop_link#typedef-networklinktype) > & | **[networkLink](classmodel_1_1_loop_link#function-networklink)**() const |
+| Derived * | **[twin](classmodel_1_1_loop_link#function-twin)**() const |
+| std::shared_ptr< [NetworkLinkType](classmodel_1_1_loop_link#typedef-networklinktype) > | **[getNetworkLink](classmodel_1_1_loop_link#function-getnetworklink)**() |
+| void | **[resetNetworkLink](classmodel_1_1_loop_link#function-resetnetworklink)**() |
+| const [FlowType](classmodel_1_1_loop_link#typedef-flowtype) & | **[flow](classmodel_1_1_loop_link#function-flow)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[tag](classmodel_1_1_loop_link#function-tag)**() const |
 
-**Friends inherited from [model::LoopLink< DislocationLoopLink< dim > >](Classes/classmodel_1_1_loop_link.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| T & | **[operator<<](Classes/classmodel_1_1_loop_link.md#friend-operator<<)**(T & os, const [LoopLink](Classes/classmodel_1_1_loop_link.md)< Derived > & ll)  |
-
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Public Attributes inherited from [model::LoopLink< DislocationLoopLink< dim > >](classmodel_1_1_loop_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
+| int | **[verboseLevel](classmodel_1_1_loop_link#variable-verboselevel)**  |
+| const [KeyType](classmodel_1_1_loop_link#typedef-keytype) | **[key](classmodel_1_1_loop_link#variable-key)**  |
+| const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > | **[source](classmodel_1_1_loop_link#variable-source)**  |
+| const std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_link#typedef-loopnodetype) > | **[sink](classmodel_1_1_loop_link#variable-sink)**  |
+| const std::shared_ptr< [LoopType](classmodel_1_1_loop_link#typedef-looptype) > | **[loop](classmodel_1_1_loop_link#variable-loop)**  |
+| Derived * | **[prev](classmodel_1_1_loop_link#variable-prev)**  |
+| Derived * | **[next](classmodel_1_1_loop_link#variable-next)**  |
 
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Friends inherited from [model::LoopLink< DislocationLoopLink< dim > >](classmodel_1_1_loop_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
+| T & | **[operator<<](classmodel_1_1_loop_link#friend-operator<<)**(T & os, const [LoopLink](classmodel_1_1_loop_link)< Derived > & ll)  |
+
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
+
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
+
+|                | Name           |
+| -------------- | -------------- |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
 
 
 ## Detailed Description
@@ -234,4 +234,4 @@ static int verboseDislocationLoopLink =0;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

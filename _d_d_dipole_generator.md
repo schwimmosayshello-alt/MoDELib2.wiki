@@ -7,7 +7,7 @@ title: dipoleGenerator
 
 
 
-dipoleGenerator is a a simple utility that generates an initial microstructure made of prismatic loops, and writes the corresponding [Dislocation Vertex file](Pages/_d_d_vertex.md#page-dd-vertex) and [Dislocation Edge file](Pages/_d_d_edge.md#page-dd-edge).
+dipoleGenerator is a a simple utility that generates an initial microstructure made of prismatic loops, and writes the corresponding [Dislocation Vertex file](_d_d_vertex#page-dd-vertex) and [Dislocation Edge file](_d_d_edge#page-dd-edge).
 
 Using the Makefile in any of the Dislocation Dynamics tutorials, compile as: 
 
@@ -19,4 +19,4 @@ The dipoleGenerator reads input parameters from the file “microstructureInput.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

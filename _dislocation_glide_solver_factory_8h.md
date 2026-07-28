@@ -11,14 +11,14 @@ title: DislocationDynamics/DislocationGlideSolverFactory.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationGlideSolverBase](Classes/structmodel_1_1_dislocation_glide_solver_base.md)**  |
-| struct | **[model::DislocationGlideSolverFactory](Classes/structmodel_1_1_dislocation_glide_solver_factory.md)**  |
+| struct | **[model::DislocationGlideSolverBase](structmodel_1_1_dislocation_glide_solver_base)**  |
+| struct | **[model::DislocationGlideSolverFactory](structmodel_1_1_dislocation_glide_solver_factory)**  |
 
 
 
@@ -64,4 +64,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -10,10 +10,10 @@ title: Bug List
 
 
 
-Class [SomeNiceClass](Classes/class_some_nice_class.md)
+Class [SomeNiceClass](class_some_nice_class)
 
 * Not all memory is freed when deleting an object of this class. 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -16,7 +16,7 @@ title: model::PlanarLoopGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PlanarLoopGenerator](Classes/classmodel_1_1_planar_loop_generator.md#function-planarloopgenerator)**(const [PlanarLoopIndividualSpecification](Classes/structmodel_1_1_planar_loop_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[PlanarLoopGenerator](classmodel_1_1_planar_loop_generator#function-planarloopgenerator)**(const [PlanarLoopIndividualSpecification](structmodel_1_1_planar_loop_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ PlanarLoopGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

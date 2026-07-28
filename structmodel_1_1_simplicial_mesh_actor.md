@@ -18,58 +18,58 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SimplicialMeshActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#function-simplicialmeshactor)**(vtkSmartPointer< vtkGenericOpenGLRenderWindow > renderWindow_in, vtkRenderer *const renderer_in, const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< 3 > & mesh_in) |
-| void | **[modifyPts](Classes/structmodel_1_1_simplicial_mesh_actor.md#function-modifypts)**() |
+| | **[SimplicialMeshActor](structmodel_1_1_simplicial_mesh_actor#function-simplicialmeshactor)**(vtkSmartPointer< vtkGenericOpenGLRenderWindow > renderWindow_in, vtkRenderer *const renderer_in, const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< 3 > & mesh_in) |
+| void | **[modifyPts](structmodel_1_1_simplicial_mesh_actor#function-modifypts)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| QGridLayout * | **[mainLayout](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-mainlayout)**  |
-| QCheckBox * | **[showMesh](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showmesh)**  |
-| QCheckBox * | **[showExternalFaceIDs](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showexternalfaceids)**  |
-| QCheckBox * | **[showFaceBoundaries](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showfaceboundaries)**  |
-| QCheckBox * | **[showPeriodicFaces](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showperiodicfaces)**  |
-| QCheckBox * | **[showRegionBoundaries](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showregionboundaries)**  |
-| QSlider * | **[sliderRegionBoundaries](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-sliderregionboundaries)**  |
-| QCheckBox * | **[showClipPlane](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showclipplane)**  |
-| QSlider * | **[sliderClipPlane](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-sliderclipplane)**  |
-| QCheckBox * | **[showAxes](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showaxes)**  |
-| QCheckBox * | **[showPeriodicityVectors](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-showperiodicityvectors)**  |
-| vtkSmartPointer< vtkPolyData > | **[labelPolyData](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-labelpolydata)**  |
-| vtkSmartPointer< vtkLabeledDataMapper > | **[labelMapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-labelmapper)**  |
-| vtkSmartPointer< vtkActor2D > | **[labelActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-labelactor)**  |
-| vtkSmartPointer< vtkGenericOpenGLRenderWindow > | **[renderWindow](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-renderwindow)**  |
-| vtkRenderer *const | **[renderer](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-renderer)**  |
-| const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< 3 > & | **[mesh](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-mesh)**  |
-| double | **[dispCorr](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-dispcorr)**  |
-| std::map< size_t, std::pair< size_t, Eigen::Matrix< double, 3, 1 > > > | **[sIDtoVtkPointsMap](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-sidtovtkpointsmap)**  |
-| vtkSmartPointer< vtkPoints > | **[pts](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-pts)**  |
-| vtkSmartPointer< vtkPolyData > | **[polydata](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-polydata)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[mapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-mapper)**  |
-| vtkSmartPointer< vtkActor > | **[actor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-actor)**  |
-| vtkSmartPointer< vtkPoints > | **[facePts](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-facepts)**  |
-| vtkSmartPointer< vtkPolyData > | **[facePolydata](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-facepolydata)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[faceMapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-facemapper)**  |
-| vtkSmartPointer< vtkActor > | **[faceActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-faceactor)**  |
-| vtkSmartPointer< vtkUnsignedCharArray > | **[gbColors](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-gbcolors)**  |
-| vtkSmartPointer< vtkPoints > | **[gbPoints](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-gbpoints)**  |
-| vtkSmartPointer< vtkCellArray > | **[gbTriangles](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-gbtriangles)**  |
-| vtkSmartPointer< vtkPolyData > | **[gbTrianglePolyData](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-gbtrianglepolydata)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[gbMapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-gbmapper)**  |
-| vtkSmartPointer< vtkActor > | **[gbActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-gbactor)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[pfMapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-pfmapper)**  |
-| vtkSmartPointer< vtkActor > | **[pfActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-pfactor)**  |
-| vtkSmartPointer< vtkPlane > | **[clipPlane](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-clipplane)**  |
-| vtkSmartPointer< vtkClipPolyData > | **[clipper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-clipper)**  |
-| vtkSmartPointer< vtkPolyData > | **[clippedPolyData](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-clippedpolydata)**  |
-| vtkSmartPointer< vtkDataSetMapper > | **[clipMapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-clipmapper)**  |
-| vtkSmartPointer< vtkActor > | **[clipActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-clipactor)**  |
-| vtkSmartPointer< vtkCubeAxesActor > | **[cubeAxesActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-cubeaxesactor)**  |
-| vtkSmartPointer< vtkPolyData > | **[periodicityPolydata](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-periodicitypolydata)**  |
-| vtkSmartPointer< vtkGlyph3D > | **[periodicityGlyphs](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-periodicityglyphs)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[periodicityMapper](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-periodicitymapper)**  |
-| vtkSmartPointer< vtkActor > | **[periodicityActor](Classes/structmodel_1_1_simplicial_mesh_actor.md#variable-periodicityactor)**  |
+| QGridLayout * | **[mainLayout](structmodel_1_1_simplicial_mesh_actor#variable-mainlayout)**  |
+| QCheckBox * | **[showMesh](structmodel_1_1_simplicial_mesh_actor#variable-showmesh)**  |
+| QCheckBox * | **[showExternalFaceIDs](structmodel_1_1_simplicial_mesh_actor#variable-showexternalfaceids)**  |
+| QCheckBox * | **[showFaceBoundaries](structmodel_1_1_simplicial_mesh_actor#variable-showfaceboundaries)**  |
+| QCheckBox * | **[showPeriodicFaces](structmodel_1_1_simplicial_mesh_actor#variable-showperiodicfaces)**  |
+| QCheckBox * | **[showRegionBoundaries](structmodel_1_1_simplicial_mesh_actor#variable-showregionboundaries)**  |
+| QSlider * | **[sliderRegionBoundaries](structmodel_1_1_simplicial_mesh_actor#variable-sliderregionboundaries)**  |
+| QCheckBox * | **[showClipPlane](structmodel_1_1_simplicial_mesh_actor#variable-showclipplane)**  |
+| QSlider * | **[sliderClipPlane](structmodel_1_1_simplicial_mesh_actor#variable-sliderclipplane)**  |
+| QCheckBox * | **[showAxes](structmodel_1_1_simplicial_mesh_actor#variable-showaxes)**  |
+| QCheckBox * | **[showPeriodicityVectors](structmodel_1_1_simplicial_mesh_actor#variable-showperiodicityvectors)**  |
+| vtkSmartPointer< vtkPolyData > | **[labelPolyData](structmodel_1_1_simplicial_mesh_actor#variable-labelpolydata)**  |
+| vtkSmartPointer< vtkLabeledDataMapper > | **[labelMapper](structmodel_1_1_simplicial_mesh_actor#variable-labelmapper)**  |
+| vtkSmartPointer< vtkActor2D > | **[labelActor](structmodel_1_1_simplicial_mesh_actor#variable-labelactor)**  |
+| vtkSmartPointer< vtkGenericOpenGLRenderWindow > | **[renderWindow](structmodel_1_1_simplicial_mesh_actor#variable-renderwindow)**  |
+| vtkRenderer *const | **[renderer](structmodel_1_1_simplicial_mesh_actor#variable-renderer)**  |
+| const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< 3 > & | **[mesh](structmodel_1_1_simplicial_mesh_actor#variable-mesh)**  |
+| double | **[dispCorr](structmodel_1_1_simplicial_mesh_actor#variable-dispcorr)**  |
+| std::map< size_t, std::pair< size_t, Eigen::Matrix< double, 3, 1 > > > | **[sIDtoVtkPointsMap](structmodel_1_1_simplicial_mesh_actor#variable-sidtovtkpointsmap)**  |
+| vtkSmartPointer< vtkPoints > | **[pts](structmodel_1_1_simplicial_mesh_actor#variable-pts)**  |
+| vtkSmartPointer< vtkPolyData > | **[polydata](structmodel_1_1_simplicial_mesh_actor#variable-polydata)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[mapper](structmodel_1_1_simplicial_mesh_actor#variable-mapper)**  |
+| vtkSmartPointer< vtkActor > | **[actor](structmodel_1_1_simplicial_mesh_actor#variable-actor)**  |
+| vtkSmartPointer< vtkPoints > | **[facePts](structmodel_1_1_simplicial_mesh_actor#variable-facepts)**  |
+| vtkSmartPointer< vtkPolyData > | **[facePolydata](structmodel_1_1_simplicial_mesh_actor#variable-facepolydata)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[faceMapper](structmodel_1_1_simplicial_mesh_actor#variable-facemapper)**  |
+| vtkSmartPointer< vtkActor > | **[faceActor](structmodel_1_1_simplicial_mesh_actor#variable-faceactor)**  |
+| vtkSmartPointer< vtkUnsignedCharArray > | **[gbColors](structmodel_1_1_simplicial_mesh_actor#variable-gbcolors)**  |
+| vtkSmartPointer< vtkPoints > | **[gbPoints](structmodel_1_1_simplicial_mesh_actor#variable-gbpoints)**  |
+| vtkSmartPointer< vtkCellArray > | **[gbTriangles](structmodel_1_1_simplicial_mesh_actor#variable-gbtriangles)**  |
+| vtkSmartPointer< vtkPolyData > | **[gbTrianglePolyData](structmodel_1_1_simplicial_mesh_actor#variable-gbtrianglepolydata)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[gbMapper](structmodel_1_1_simplicial_mesh_actor#variable-gbmapper)**  |
+| vtkSmartPointer< vtkActor > | **[gbActor](structmodel_1_1_simplicial_mesh_actor#variable-gbactor)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[pfMapper](structmodel_1_1_simplicial_mesh_actor#variable-pfmapper)**  |
+| vtkSmartPointer< vtkActor > | **[pfActor](structmodel_1_1_simplicial_mesh_actor#variable-pfactor)**  |
+| vtkSmartPointer< vtkPlane > | **[clipPlane](structmodel_1_1_simplicial_mesh_actor#variable-clipplane)**  |
+| vtkSmartPointer< vtkClipPolyData > | **[clipper](structmodel_1_1_simplicial_mesh_actor#variable-clipper)**  |
+| vtkSmartPointer< vtkPolyData > | **[clippedPolyData](structmodel_1_1_simplicial_mesh_actor#variable-clippedpolydata)**  |
+| vtkSmartPointer< vtkDataSetMapper > | **[clipMapper](structmodel_1_1_simplicial_mesh_actor#variable-clipmapper)**  |
+| vtkSmartPointer< vtkActor > | **[clipActor](structmodel_1_1_simplicial_mesh_actor#variable-clipactor)**  |
+| vtkSmartPointer< vtkCubeAxesActor > | **[cubeAxesActor](structmodel_1_1_simplicial_mesh_actor#variable-cubeaxesactor)**  |
+| vtkSmartPointer< vtkPolyData > | **[periodicityPolydata](structmodel_1_1_simplicial_mesh_actor#variable-periodicitypolydata)**  |
+| vtkSmartPointer< vtkGlyph3D > | **[periodicityGlyphs](structmodel_1_1_simplicial_mesh_actor#variable-periodicityglyphs)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[periodicityMapper](structmodel_1_1_simplicial_mesh_actor#variable-periodicitymapper)**  |
+| vtkSmartPointer< vtkActor > | **[periodicityActor](structmodel_1_1_simplicial_mesh_actor#variable-periodicityactor)**  |
 
 ## Public Functions Documentation
 
@@ -410,4 +410,4 @@ vtkSmartPointer< vtkActor > periodicityActor;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

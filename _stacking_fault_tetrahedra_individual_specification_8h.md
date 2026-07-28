@@ -11,13 +11,13 @@ title: MicrostructureGeneration/StackingFaultTetrahedraIndividualSpecification.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::StackingFaultTetrahedraIndividualSpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_individual_specification.md)**  |
+| struct | **[model::StackingFaultTetrahedraIndividualSpecification](structmodel_1_1_stacking_fault_tetrahedra_individual_specification)**  |
 
 
 
@@ -63,4 +63,4 @@ struct StackingFaultTetrahedraIndividualSpecification : public MicrostructureSpe
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

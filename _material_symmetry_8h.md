@@ -11,13 +11,13 @@ title: PolycrystallineMaterials/MaterialSymmetry.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::Isotropic](Classes/classmodel_1_1_isotropic.md)**  |
+| class | **[model::Isotropic](classmodel_1_1_isotropic)**  |
 
 
 
@@ -48,4 +48,4 @@ class Isotropic{ };
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

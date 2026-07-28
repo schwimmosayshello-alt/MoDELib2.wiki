@@ -11,13 +11,13 @@ title: examples/memgrp.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Memgrp_Test](Classes/class_memgrp___test.md)**  |
+| class | **[Memgrp_Test](class_memgrp___test)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[glob_func](Files/memgrp_8cpp.md#function-glob-func)**() |
+| void | **[glob_func](memgrp_8cpp#function-glob-func)**() |
 
 ## Detailed Description
 
@@ -68,4 +68,4 @@ void glob_func();
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

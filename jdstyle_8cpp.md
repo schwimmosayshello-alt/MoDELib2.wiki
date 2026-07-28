@@ -11,7 +11,7 @@ title: examples/jdstyle.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Javadoc_Test](Classes/class_javadoc___test.md)**  |
+| class | **[Javadoc_Test](class_javadoc___test)**  |
 
 
 
@@ -48,4 +48,4 @@ class Javadoc_Test
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

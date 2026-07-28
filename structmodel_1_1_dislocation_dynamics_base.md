@@ -16,37 +16,37 @@ title: model::DislocationDynamicsBase
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim), 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim), [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim) > | **[MatrixDim](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-matrixdim)**  |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim) > | **[DislocationDynamicsBaseType](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-dislocationdynamicsbasetype)**  |
-| typedef [LagrangeElement](Classes/classmodel_1_1_lagrange_element.md)< 3, 2 > | **[ElementType](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-elementtype)**  |
-| typedef [ElementType::BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) | **[BaryType](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-barytype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim), 1 > | **[VectorDim](structmodel_1_1_dislocation_dynamics_base#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim), [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim) > | **[MatrixDim](structmodel_1_1_dislocation_dynamics_base#typedef-matrixdim)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim) > | **[DislocationDynamicsBaseType](structmodel_1_1_dislocation_dynamics_base#typedef-dislocationdynamicsbasetype)**  |
+| typedef [LagrangeElement](classmodel_1_1_lagrange_element)< 3, 2 > | **[ElementType](structmodel_1_1_dislocation_dynamics_base#typedef-elementtype)**  |
+| typedef [ElementType::BaryType](classmodel_1_1_lagrange_element#typedef-barytype) | **[BaryType](structmodel_1_1_dislocation_dynamics_base#typedef-barytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md#function-dislocationdynamicsbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & folderName) |
-| Eigen::VectorXd | **[periodicCoordinates](Classes/structmodel_1_1_dislocation_dynamics_base.md#function-periodiccoordinates)**(const [VectorDim](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-vectordim) & x) const |
+| | **[DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base#function-dislocationdynamicsbase)**(const [std::string](triangle_8cpp#variable-string) & folderName) |
+| Eigen::VectorXd | **[periodicCoordinates](structmodel_1_1_dislocation_dynamics_base#function-periodiccoordinates)**(const [VectorDim](structmodel_1_1_dislocation_dynamics_base#typedef-vectordim) & x) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim)**  |
-| [DefectiveCrystalParameters](Classes/structmodel_1_1_defective_crystal_parameters.md) | **[simulationParameters](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-simulationparameters)**  |
-| const [SymmetricVoigtTraits](Classes/structmodel_1_1_symmetric_voigt_traits.md)< [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim) > | **[voigtTraits](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-voigttraits)**  |
-| const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim) > | **[mesh](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-mesh)**  |
-| const bool | **[isPeriodicDomain](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-isperiodicdomain)**  |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< int > | **[periodicImageSize](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-periodicimagesize)**  |
-| const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim), Eigen::Dynamic > | **[periodicLatticeBasis](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-periodiclatticebasis)**  |
-| const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim), Eigen::Dynamic > | **[periodicLatticeReciprocalBasis](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-periodiclatticereciprocalbasis)**  |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-vectordim) > | **[periodicShifts](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-periodicshifts)**  |
-| const [Polycrystal](Classes/classmodel_1_1_polycrystal.md)< [dim](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-dim) > | **[poly](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-poly)**  |
-| std::shared_ptr< [FiniteElement](Classes/classmodel_1_1_finite_element.md)< [ElementType](Classes/structmodel_1_1_dislocation_dynamics_base.md#typedef-elementtype) > > | **[fe](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-fe)**  |
-| [GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< 3 > | **[glidePlaneFactory](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-glideplanefactory)**  |
-| [PeriodicGlidePlaneFactory](Classes/structmodel_1_1_periodic_glide_plane_factory.md)< 3 > | **[periodicGlidePlaneFactory](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-periodicglideplanefactory)**  |
-| const double | **[EwaldLength](Classes/structmodel_1_1_dislocation_dynamics_base.md#variable-ewaldlength)**  |
+| constexpr int | **[dim](structmodel_1_1_dislocation_dynamics_base#variable-dim)**  |
+| [DefectiveCrystalParameters](structmodel_1_1_defective_crystal_parameters) | **[simulationParameters](structmodel_1_1_dislocation_dynamics_base#variable-simulationparameters)**  |
+| const [SymmetricVoigtTraits](structmodel_1_1_symmetric_voigt_traits)< [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim) > | **[voigtTraits](structmodel_1_1_dislocation_dynamics_base#variable-voigttraits)**  |
+| const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim) > | **[mesh](structmodel_1_1_dislocation_dynamics_base#variable-mesh)**  |
+| const bool | **[isPeriodicDomain](structmodel_1_1_dislocation_dynamics_base#variable-isperiodicdomain)**  |
+| const [std::vector](infinite_displacement_8m#function-vector)< int > | **[periodicImageSize](structmodel_1_1_dislocation_dynamics_base#variable-periodicimagesize)**  |
+| const Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim), Eigen::Dynamic > | **[periodicLatticeBasis](structmodel_1_1_dislocation_dynamics_base#variable-periodiclatticebasis)**  |
+| const Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim), Eigen::Dynamic > | **[periodicLatticeReciprocalBasis](structmodel_1_1_dislocation_dynamics_base#variable-periodiclatticereciprocalbasis)**  |
+| const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_dislocation_dynamics_base#typedef-vectordim) > | **[periodicShifts](structmodel_1_1_dislocation_dynamics_base#variable-periodicshifts)**  |
+| const [Polycrystal](classmodel_1_1_polycrystal)< [dim](structmodel_1_1_dislocation_dynamics_base#variable-dim) > | **[poly](structmodel_1_1_dislocation_dynamics_base#variable-poly)**  |
+| std::shared_ptr< [FiniteElement](classmodel_1_1_finite_element)< [ElementType](structmodel_1_1_dislocation_dynamics_base#typedef-elementtype) > > | **[fe](structmodel_1_1_dislocation_dynamics_base#variable-fe)**  |
+| [GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< 3 > | **[glidePlaneFactory](structmodel_1_1_dislocation_dynamics_base#variable-glideplanefactory)**  |
+| [PeriodicGlidePlaneFactory](structmodel_1_1_periodic_glide_plane_factory)< 3 > | **[periodicGlidePlaneFactory](structmodel_1_1_dislocation_dynamics_base#variable-periodicglideplanefactory)**  |
+| const double | **[EwaldLength](structmodel_1_1_dislocation_dynamics_base#variable-ewaldlength)**  |
 
 ## Detailed Description
 
@@ -214,4 +214,4 @@ const double EwaldLength;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

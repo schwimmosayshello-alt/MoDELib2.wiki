@@ -11,14 +11,14 @@ title: Quadrature/GaussLegendre.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md)** <br>Class template defining the [GaussLegendre]() rules for determination of quadrature abscissas and weights.  |
-| struct | **[model::GaussLegendre< 1, qOrder >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01q_order_01_4.md)**  |
+| struct | **[model::GaussLegendre](structmodel_1_1_gauss_legendre)** <br>Class template defining the [GaussLegendre]() rules for determination of quadrature abscissas and weights.  |
+| struct | **[model::GaussLegendre< 1, qOrder >](structmodel_1_1_gauss_legendre_3_011_00_01q_order_01_4)**  |
 
 
 
@@ -77,4 +77,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

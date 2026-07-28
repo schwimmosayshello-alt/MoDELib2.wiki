@@ -12,66 +12,66 @@ title: model::SphericalInclusionDensitySpecification
 
 `#include <SphericalInclusionDensitySpecification.h>`
 
-Inherits from [model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md), [model::StaticID< MicrostructureSpecificationBase >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base), [model::StaticID< MicrostructureSpecificationBase >](classmodel_1_1_static_i_d)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SphericalInclusionDensitySpecification](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#function-sphericalinclusiondensityspecification)**() |
-| | **[SphericalInclusionDensitySpecification](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#function-sphericalinclusiondensityspecification)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
+| | **[SphericalInclusionDensitySpecification](structmodel_1_1_spherical_inclusion_density_specification#function-sphericalinclusiondensityspecification)**() |
+| | **[SphericalInclusionDensitySpecification](structmodel_1_1_spherical_inclusion_density_specification#function-sphericalinclusiondensityspecification)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-dim)**  |
-| double | **[targetDensity](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-targetdensity)**  |
-| double | **[diameterLognormalDistribution_M](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-diameterlognormaldistribution-m)**  |
-| double | **[diameterLognormalDistribution_S](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-diameterlognormaldistribution-s)**  |
-| double | **[diameterLognormalDistribution_A](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-diameterlognormaldistribution-a)**  |
-| Eigen::Matrix< double, 1, [dim](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-dim) *[dim](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-dim) > | **[transformationEigenDistortion](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-transformationeigendistortion)**  |
-| Eigen::Matrix< double, 1, [dim](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-dim) > | **[patternVector_SI](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-patternvector-si)**  |
-| bool | **[allowOverlap](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-allowoverlap)**  |
-| bool | **[allowOutside](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-allowoutside)**  |
-| double | **[velocityReductionFactor](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-velocityreductionfactor)**  |
-| int | **[phaseID](Classes/structmodel_1_1_spherical_inclusion_density_specification.md#variable-phaseid)**  |
+| constexpr int | **[dim](structmodel_1_1_spherical_inclusion_density_specification#variable-dim)**  |
+| double | **[targetDensity](structmodel_1_1_spherical_inclusion_density_specification#variable-targetdensity)**  |
+| double | **[diameterLognormalDistribution_M](structmodel_1_1_spherical_inclusion_density_specification#variable-diameterlognormaldistribution-m)**  |
+| double | **[diameterLognormalDistribution_S](structmodel_1_1_spherical_inclusion_density_specification#variable-diameterlognormaldistribution-s)**  |
+| double | **[diameterLognormalDistribution_A](structmodel_1_1_spherical_inclusion_density_specification#variable-diameterlognormaldistribution-a)**  |
+| Eigen::Matrix< double, 1, [dim](structmodel_1_1_spherical_inclusion_density_specification#variable-dim) *[dim](structmodel_1_1_spherical_inclusion_density_specification#variable-dim) > | **[transformationEigenDistortion](structmodel_1_1_spherical_inclusion_density_specification#variable-transformationeigendistortion)**  |
+| Eigen::Matrix< double, 1, [dim](structmodel_1_1_spherical_inclusion_density_specification#variable-dim) > | **[patternVector_SI](structmodel_1_1_spherical_inclusion_density_specification#variable-patternvector-si)**  |
+| bool | **[allowOverlap](structmodel_1_1_spherical_inclusion_density_specification#variable-allowoverlap)**  |
+| bool | **[allowOutside](structmodel_1_1_spherical_inclusion_density_specification#variable-allowoutside)**  |
+| double | **[velocityReductionFactor](structmodel_1_1_spherical_inclusion_density_specification#variable-velocityreductionfactor)**  |
+| int | **[phaseID](structmodel_1_1_spherical_inclusion_density_specification#variable-phaseid)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md)**
+**Public Functions inherited from [model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md#function-microstructurespecificationbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & type_in, const [std::string](Files/triangle_8cpp.md#variable-string) & style_in) |
-| | **[MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md#function-microstructurespecificationbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & type_in, const [std::string](Files/triangle_8cpp.md#variable-string) & style_in, const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
+| | **[MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base#function-microstructurespecificationbase)**(const [std::string](triangle_8cpp#variable-string) & type_in, const [std::string](triangle_8cpp#variable-string) & style_in) |
+| | **[MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base#function-microstructurespecificationbase)**(const [std::string](triangle_8cpp#variable-string) & type_in, const [std::string](triangle_8cpp#variable-string) & style_in, const [std::string](triangle_8cpp#variable-string) & fileName) |
 
-**Public Attributes inherited from [model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[type](Classes/structmodel_1_1_microstructure_specification_base.md#variable-type)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[style](Classes/structmodel_1_1_microstructure_specification_base.md#variable-style)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_microstructure_specification_base.md#variable-tag)**  |
-| const std::unique_ptr< [TextFileParser](Classes/classmodel_1_1_text_file_parser.md) > | **[parser](Classes/structmodel_1_1_microstructure_specification_base.md#variable-parser)**  |
-
-**Public Functions inherited from [model::StaticID< MicrostructureSpecificationBase >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| const [std::string](triangle_8cpp#variable-string) | **[type](structmodel_1_1_microstructure_specification_base#variable-type)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[style](structmodel_1_1_microstructure_specification_base#variable-style)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_microstructure_specification_base#variable-tag)**  |
+| const std::unique_ptr< [TextFileParser](classmodel_1_1_text_file_parser) > | **[parser](structmodel_1_1_microstructure_specification_base#variable-parser)**  |
 
-**Public Attributes inherited from [model::StaticID< MicrostructureSpecificationBase >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< MicrostructureSpecificationBase >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< MicrostructureSpecificationBase >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Public Functions Documentation
@@ -173,4 +173,4 @@ int phaseID;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

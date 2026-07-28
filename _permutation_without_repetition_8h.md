@@ -11,14 +11,14 @@ title: Math/PermutationWithoutRepetition.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PermutationWithoutRepetition](Classes/structmodel_1_1_permutation_without_repetition.md)**  |
-| struct | **[model::PermutationWithoutRepetition< 1 >](Classes/structmodel_1_1_permutation_without_repetition_3_011_01_4.md)**  |
+| struct | **[model::PermutationWithoutRepetition](structmodel_1_1_permutation_without_repetition)**  |
+| struct | **[model::PermutationWithoutRepetition< 1 >](structmodel_1_1_permutation_without_repetition_3_011_01_4)**  |
 
 
 
@@ -163,4 +163,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -12,33 +12,33 @@ title: model::PointSource< Derived, _dim, FieldType, MoreFieldTypes... >
 
 `#include <PointSource.h>`
 
-Inherits from [model::PointSource< Derived, _dim, MoreFieldTypes... >](Classes/structmodel_1_1_point_source.md), [model::SingleSourcePoint< Derived, FieldType >](Classes/structmodel_1_1_single_source_point.md)
+Inherits from [model::PointSource< Derived, _dim, MoreFieldTypes... >](structmodel_1_1_point_source), [model::SingleSourcePoint< Derived, FieldType >](structmodel_1_1_single_source_point)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [PointSource](Classes/structmodel_1_1_point_source.md)< Derived, _dim, MoreFieldTypes... >::[VectorDimD](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md#typedef-vectordimd) | **[VectorDimD](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md#typedef-vectordimd)**  |
+| typedef [PointSource](structmodel_1_1_point_source)< Derived, _dim, MoreFieldTypes... >::[VectorDimD](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4#typedef-vectordimd) | **[VectorDimD](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4#typedef-vectordimd)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename... T\> <br>| **[PointSource](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md#function-pointsource)**(const [VectorDimD](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md#typedef-vectordimd) & Pin, const bool & enb, const T &... moreEnb) |
+| template <typename... T\> <br>| **[PointSource](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4#function-pointsource)**(const [VectorDimD](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4#typedef-vectordimd) & Pin, const bool & enb, const T &... moreEnb) |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::SingleSourcePoint< Derived, FieldType >](Classes/structmodel_1_1_single_source_point.md)**
+**Public Functions inherited from [model::SingleSourcePoint< Derived, FieldType >](structmodel_1_1_single_source_point)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SingleSourcePoint](Classes/structmodel_1_1_single_source_point.md#function-singlesourcepoint)**(const bool & enb) |
+| | **[SingleSourcePoint](structmodel_1_1_single_source_point#function-singlesourcepoint)**(const bool & enb) |
 
-**Public Attributes inherited from [model::SingleSourcePoint< Derived, FieldType >](Classes/structmodel_1_1_single_source_point.md)**
+**Public Attributes inherited from [model::SingleSourcePoint< Derived, FieldType >](structmodel_1_1_single_source_point)**
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[enabled](Classes/structmodel_1_1_single_source_point.md#variable-enabled)**  |
+| bool | **[enabled](structmodel_1_1_single_source_point#variable-enabled)**  |
 
 
 ## Detailed Description
@@ -74,9 +74,9 @@ inline PointSource(
 ```
 
 
-Pinthe position of this [PointSource](Classes/structmodel_1_1_point_source.md) Constructor initializes SpatialCellParticle
+Pinthe position of this [PointSource](structmodel_1_1_point_source) Constructor initializes SpatialCellParticle
 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

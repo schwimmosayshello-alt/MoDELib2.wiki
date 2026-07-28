@@ -11,7 +11,7 @@ title: MicrostructureGeneration/PlanarLoopIndividualSpecification.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -56,4 +56,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,22 +16,22 @@ title: model::NodalConnectivity
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > | **[PeriodicPlaneEdgeType](Classes/structmodel_1_1_nodal_connectivity.md#typedef-periodicplaneedgetype)**  |
-| typedef [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > | **[PeriodicPlaneEdgeType](Classes/structmodel_1_1_nodal_connectivity.md#typedef-periodicplaneedgetype)**  |
+| typedef [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > | **[PeriodicPlaneEdgeType](structmodel_1_1_nodal_connectivity#typedef-periodicplaneedgetype)**  |
+| typedef [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > | **[PeriodicPlaneEdgeType](structmodel_1_1_nodal_connectivity#typedef-periodicplaneedgetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md#function-nodalconnectivity)**() |
-| | **[NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md#function-nodalconnectivity)**() |
+| | **[NodalConnectivity](structmodel_1_1_nodal_connectivity#function-nodalconnectivity)**() |
+| | **[NodalConnectivity](structmodel_1_1_nodal_connectivity#function-nodalconnectivity)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [PeriodicPlaneEdgeType](Classes/structmodel_1_1_nodal_connectivity.md#typedef-periodicplaneedgetype) * | **[inEdge](Classes/structmodel_1_1_nodal_connectivity.md#variable-inedge)**  |
-| [PeriodicPlaneEdgeType](Classes/structmodel_1_1_nodal_connectivity.md#typedef-periodicplaneedgetype) * | **[outEdge](Classes/structmodel_1_1_nodal_connectivity.md#variable-outedge)**  |
+| [PeriodicPlaneEdgeType](structmodel_1_1_nodal_connectivity#typedef-periodicplaneedgetype) * | **[inEdge](structmodel_1_1_nodal_connectivity#variable-inedge)**  |
+| [PeriodicPlaneEdgeType](structmodel_1_1_nodal_connectivity#typedef-periodicplaneedgetype) * | **[outEdge](structmodel_1_1_nodal_connectivity#variable-outedge)**  |
 
 ## Detailed Description
 
@@ -90,4 +90,4 @@ PeriodicPlaneEdgeType * outEdge;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

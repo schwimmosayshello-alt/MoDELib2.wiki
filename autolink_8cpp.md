@@ -11,43 +11,43 @@ title: examples/autolink.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Autolink_Test](Classes/class_autolink___test.md)**  |
+| class | **[Autolink_Test](class_autolink___test)**  |
 
 ## Types
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[GlobEnum](Files/autolink_8cpp.md#enum-globenum)** { GVal1, GVal2} |
-| typedef [Autolink_Test](Classes/class_autolink___test.md) | **[B](Files/autolink_8cpp.md#typedef-b)**  |
+| enum| **[GlobEnum](autolink_8cpp#enum-globenum)** { GVal1, GVal2} |
+| typedef [Autolink_Test](class_autolink___test) | **[B](autolink_8cpp#typedef-b)**  |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[globVar](Files/autolink_8cpp.md#variable-globvar)**  |
+| int | **[globVar](autolink_8cpp#variable-globvar)**  |
 
 ## Detailed Description
 
 
 Testing automatic link generation.
 
-[A](Classes/class_a.md) link to a member of the [Autolink_Test](Classes/class_autolink___test.md) class: [Autolink_Test::member](Classes/class_autolink___test.md#function-member),
+[A](class_a) link to a member of the [Autolink_Test](class_autolink___test) class: [Autolink_Test::member](class_autolink___test#function-member),
 
-More specific links to the each of the overloaded members: [Autolink_Test::member(int)](Classes/class_autolink___test.md#function-member) and [Autolink_Test::member(int,int)](Classes/class_autolink___test.md#function-member)
+More specific links to the each of the overloaded members: [Autolink_Test::member(int)](class_autolink___test#function-member) and [Autolink_Test::member(int,int)](class_autolink___test#function-member)
 
-[A](Classes/class_a.md) link to a protected member variable of [Autolink_Test](Classes/class_autolink___test.md): [Autolink_Test::var](Classes/class_autolink___test.md#variable-var),
+[A](class_a) link to a protected member variable of [Autolink_Test](class_autolink___test): [Autolink_Test::var](class_autolink___test#variable-var),
 
-[A](Classes/class_a.md) link to the global enumeration type [GlobEnum](Files/autolink_8cpp.md#enum-globenum).
+[A](class_a) link to the global enumeration type [GlobEnum](autolink_8cpp#enum-globenum).
 
-[A](Classes/class_a.md) link to the define #ABS(x).
+[A](class_a) link to the define #ABS(x).
 
-[A](Classes/class_a.md) link to the destructor of the [Autolink_Test](Classes/class_autolink___test.md) class: [Autolink_Test::~Autolink_Test](Classes/class_autolink___test.md#function-~autolink-test),
+[A](class_a) link to the destructor of the [Autolink_Test](class_autolink___test) class: [Autolink_Test::~Autolink_Test](class_autolink___test#function-~autolink-test),
 
-[A](Classes/class_a.md) link to the typedef [B](Classes/class_b.md).
+[A](class_a) link to the typedef [B](class_b).
 
-[A](Classes/class_a.md) link to the enumeration type [Autolink_Test::EType](Classes/class_autolink___test.md#enum-etype)
+[A](class_a) link to the enumeration type [Autolink_Test::EType](class_autolink___test#enum-etype)
 
-[A](Classes/class_a.md) link to some enumeration values [Autolink_Test::Val1](Classes/class_autolink___test.md#enumvalue-val1) and [GVal2](Files/autolink_8cpp.md#enumvalue-gval2)
+[A](class_a) link to some enumeration values [Autolink_Test::Val1](class_autolink___test#enumvalue-val1) and [GVal2](autolink_8cpp#enumvalue-gval2)
 
 ## Types Documentation
 
@@ -61,7 +61,7 @@ More specific links to the each of the overloaded members: [Autolink_Test::membe
 
 
 
-[A](Classes/class_a.md) global enum. 
+[A](class_a) global enum. 
 
 
 ### typedef B
@@ -71,7 +71,7 @@ typedef Autolink_Test B;
 ```
 
 
-[A](Classes/class_a.md) type definition. 
+[A](class_a) type definition. 
 
 
 
@@ -85,7 +85,7 @@ int globVar;
 ```
 
 
-[A](Classes/class_a.md) global variable. 
+[A](class_a) global variable. 
 
 
 
@@ -128,4 +128,4 @@ typedef Autolink_Test B;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

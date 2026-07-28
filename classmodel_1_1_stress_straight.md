@@ -16,31 +16,31 @@ title: model::StressStraight
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< Scalar, dim, dim > | **[MatrixDim](Classes/classmodel_1_1_stress_straight.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< Scalar, dim, 1 > | **[VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< Scalar, dim, dim > | **[MatrixDim](classmodel_1_1_stress_straight#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< Scalar, dim, 1 > | **[VectorDim](classmodel_1_1_stress_straight#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StressStraight](Classes/classmodel_1_1_stress_straight.md#function-stressstraight)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material_in, const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) & _P0, const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) & _P1, const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) & _b, const double & EwaldLength_in) |
-| [MatrixDim](Classes/classmodel_1_1_stress_straight.md#typedef-matrixdim) | **[nonSymmStress](Classes/classmodel_1_1_stress_straight.md#function-nonsymmstress)**(const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) & x) const |
-| [MatrixDim](Classes/classmodel_1_1_stress_straight.md#typedef-matrixdim) | **[stress](Classes/classmodel_1_1_stress_straight.md#function-stress)**(const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) & x) const |
-| [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[displacement](Classes/classmodel_1_1_stress_straight.md#function-displacement)**(const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) & x) const |
+| | **[StressStraight](classmodel_1_1_stress_straight#function-stressstraight)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material_in, const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) & _P0, const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) & _P1, const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) & _b, const double & EwaldLength_in) |
+| [MatrixDim](classmodel_1_1_stress_straight#typedef-matrixdim) | **[nonSymmStress](classmodel_1_1_stress_straight#function-nonsymmstress)**(const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) & x) const |
+| [MatrixDim](classmodel_1_1_stress_straight#typedef-matrixdim) | **[stress](classmodel_1_1_stress_straight#function-stress)**(const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) & x) const |
+| [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[displacement](classmodel_1_1_stress_straight#function-displacement)**(const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) & x) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & | **[material](Classes/classmodel_1_1_stress_straight.md#variable-material)**  |
-| const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[P0](Classes/classmodel_1_1_stress_straight.md#variable-p0)**  |
-| const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[P1](Classes/classmodel_1_1_stress_straight.md#variable-p1)**  |
-| const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[b](Classes/classmodel_1_1_stress_straight.md#variable-b)**  |
-| const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[chord](Classes/classmodel_1_1_stress_straight.md#variable-chord)**  |
-| const double | **[length](Classes/classmodel_1_1_stress_straight.md#variable-length)**  |
-| const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[t](Classes/classmodel_1_1_stress_straight.md#variable-t)**  |
-| const double | **[EwaldLength](Classes/classmodel_1_1_stress_straight.md#variable-ewaldlength)**  |
-| const [VectorDim](Classes/classmodel_1_1_stress_straight.md#typedef-vectordim) | **[bCt](Classes/classmodel_1_1_stress_straight.md#variable-bct)**  |
+| const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & | **[material](classmodel_1_1_stress_straight#variable-material)**  |
+| const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[P0](classmodel_1_1_stress_straight#variable-p0)**  |
+| const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[P1](classmodel_1_1_stress_straight#variable-p1)**  |
+| const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[b](classmodel_1_1_stress_straight#variable-b)**  |
+| const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[chord](classmodel_1_1_stress_straight#variable-chord)**  |
+| const double | **[length](classmodel_1_1_stress_straight#variable-length)**  |
+| const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[t](classmodel_1_1_stress_straight#variable-t)**  |
+| const double | **[EwaldLength](classmodel_1_1_stress_straight#variable-ewaldlength)**  |
+| const [VectorDim](classmodel_1_1_stress_straight#typedef-vectordim) | **[bCt](classmodel_1_1_stress_straight#variable-bct)**  |
 
 ## Detailed Description
 
@@ -185,4 +185,4 @@ const VectorDim bCt;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

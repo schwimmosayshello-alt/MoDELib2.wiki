@@ -16,23 +16,23 @@ title: model::PlanesIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, Eigen::Dynamic, Eigen::Dynamic > | **[MatrixDimDynamic](Classes/structmodel_1_1_planes_intersection.md#typedef-matrixdimdynamic)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_planes_intersection.md#typedef-vectordim)**  |
-| typedef Eigen::JacobiSVD< [MatrixDimDynamic](Classes/structmodel_1_1_planes_intersection.md#typedef-matrixdimdynamic) > | **[SVDsolverType](Classes/structmodel_1_1_planes_intersection.md#typedef-svdsolvertype)**  |
+| typedef Eigen::Matrix< double, Eigen::Dynamic, Eigen::Dynamic > | **[MatrixDimDynamic](structmodel_1_1_planes_intersection#typedef-matrixdimdynamic)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_planes_intersection#typedef-vectordim)**  |
+| typedef Eigen::JacobiSVD< [MatrixDimDynamic](structmodel_1_1_planes_intersection#typedef-matrixdimdynamic) > | **[SVDsolverType](structmodel_1_1_planes_intersection#typedef-svdsolvertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PlanesIntersection](Classes/structmodel_1_1_planes_intersection.md#function-planesintersection)**(const [MatrixDimDynamic](Classes/structmodel_1_1_planes_intersection.md#typedef-matrixdimdynamic) & N, const [MatrixDimDynamic](Classes/structmodel_1_1_planes_intersection.md#typedef-matrixdimdynamic) & P, const double & tol =FLT_EPSILON) |
-| std::pair< bool, [VectorDim](Classes/structmodel_1_1_planes_intersection.md#typedef-vectordim) > | **[snap](Classes/structmodel_1_1_planes_intersection.md#function-snap)**(const [VectorDim](Classes/structmodel_1_1_planes_intersection.md#typedef-vectordim) & x) const |
+| | **[PlanesIntersection](structmodel_1_1_planes_intersection#function-planesintersection)**(const [MatrixDimDynamic](structmodel_1_1_planes_intersection#typedef-matrixdimdynamic) & N, const [MatrixDimDynamic](structmodel_1_1_planes_intersection#typedef-matrixdimdynamic) & P, const double & tol =FLT_EPSILON) |
+| std::pair< bool, [VectorDim](structmodel_1_1_planes_intersection#typedef-vectordim) > | **[snap](structmodel_1_1_planes_intersection#function-snap)**(const [VectorDim](structmodel_1_1_planes_intersection#typedef-vectordim) & x) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::pair< [MatrixDimDynamic](Classes/structmodel_1_1_planes_intersection.md#typedef-matrixdimdynamic), [MatrixDimDynamic](Classes/structmodel_1_1_planes_intersection.md#typedef-matrixdimdynamic) > | **[NP](Classes/structmodel_1_1_planes_intersection.md#variable-np)**  |
-| const [SVDsolverType](Classes/structmodel_1_1_planes_intersection.md#typedef-svdsolvertype) | **[svd](Classes/structmodel_1_1_planes_intersection.md#variable-svd)**  |
+| const std::pair< [MatrixDimDynamic](structmodel_1_1_planes_intersection#typedef-matrixdimdynamic), [MatrixDimDynamic](structmodel_1_1_planes_intersection#typedef-matrixdimdynamic) > | **[NP](structmodel_1_1_planes_intersection#variable-np)**  |
+| const [SVDsolverType](structmodel_1_1_planes_intersection#typedef-svdsolvertype) | **[svd](structmodel_1_1_planes_intersection#variable-svd)**  |
 
 ## Detailed Description
 
@@ -112,4 +112,4 @@ const SVDsolverType svd;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

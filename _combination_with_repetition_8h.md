@@ -11,18 +11,18 @@ title: Math/CombinationWithRepetition.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::CombinationWithRepetition](Classes/structmodel_1_1_combination_with_repetition.md)**  |
-| struct | **[model::CombinationWithRepetition< 1, k >](Classes/structmodel_1_1_combination_with_repetition_3_011_00_01k_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< _N, 1 >](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< 1, 1 >](Classes/structmodel_1_1_combination_with_repetition_3_011_00_011_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< _N, 0 >](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_010_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< 1, 0 >](Classes/structmodel_1_1_combination_with_repetition_3_011_00_010_01_4.md)**  |
+| struct | **[model::CombinationWithRepetition](structmodel_1_1_combination_with_repetition)**  |
+| struct | **[model::CombinationWithRepetition< 1, k >](structmodel_1_1_combination_with_repetition_3_011_00_01k_01_4)**  |
+| struct | **[model::CombinationWithRepetition< _N, 1 >](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4)**  |
+| struct | **[model::CombinationWithRepetition< 1, 1 >](structmodel_1_1_combination_with_repetition_3_011_00_011_01_4)**  |
+| struct | **[model::CombinationWithRepetition< _N, 0 >](structmodel_1_1_combination_with_repetition_3_01___n_00_010_01_4)**  |
+| struct | **[model::CombinationWithRepetition< 1, 0 >](structmodel_1_1_combination_with_repetition_3_011_00_010_01_4)**  |
 
 
 
@@ -179,4 +179,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

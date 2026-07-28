@@ -11,9 +11,9 @@ title: manual_beta
 
 | Name           |
 | -------------- |
-| **[manual_beta/infiniteDisplacement.m](Files/infinite_displacement_8m.md#file-infinitedisplacement.m)**  |
-| **[manual_beta/int_R.m](Files/int___r_8m.md#file-int-r.m)**  |
-| **[manual_beta/testStraightExp.m](Files/test_straight_exp_8m.md#file-teststraightexp.m)**  |
+| **[manual_beta/infiniteDisplacement.m](infinite_displacement_8m#file-infinitedisplacement.m)**  |
+| **[manual_beta/int_R.m](int___r_8m#file-int-r.m)**  |
+| **[manual_beta/testStraightExp.m](test_straight_exp_8m#file-teststraightexp.m)**  |
 
 
 
@@ -22,4 +22,4 @@ title: manual_beta
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,27 +16,27 @@ title: model::PeriodicPlanePatchIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_plane_patch_i_o#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_plane_patch_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#function-periodicplanepatchio)**() |
-| | **[PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#function-periodicplanepatchio)**(const [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > & patch) |
-| | **[PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#function-periodicplanepatchio)**(std::stringstream & ss) |
-| | **[PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#function-periodicplanepatchio)**() |
-| | **[PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#function-periodicplanepatchio)**(const [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > & patch) |
-| | **[PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#function-periodicplanepatchio)**(std::stringstream & ss) |
+| | **[PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o#function-periodicplanepatchio)**() |
+| | **[PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o#function-periodicplanepatchio)**(const [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > & patch) |
+| | **[PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o#function-periodicplanepatchio)**(std::stringstream & ss) |
+| | **[PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o#function-periodicplanepatchio)**() |
+| | **[PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o#function-periodicplanepatchio)**(const [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > & patch) |
+| | **[PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o#function-periodicplanepatchio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[glidePlaneID](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#variable-glideplaneid)**  |
-| size_t | **[patchBoundaryID](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#variable-patchboundaryid)**  |
-| [VectorDim](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#typedef-vectordim) | **[shift](Classes/structmodel_1_1_periodic_plane_patch_i_o.md#variable-shift)**  |
+| size_t | **[glidePlaneID](structmodel_1_1_periodic_plane_patch_i_o#variable-glideplaneid)**  |
+| size_t | **[patchBoundaryID](structmodel_1_1_periodic_plane_patch_i_o#variable-patchboundaryid)**  |
+| [VectorDim](structmodel_1_1_periodic_plane_patch_i_o#typedef-vectordim) | **[shift](structmodel_1_1_periodic_plane_patch_i_o#variable-shift)**  |
 
 ## Detailed Description
 
@@ -138,4 +138,4 @@ VectorDim shift;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

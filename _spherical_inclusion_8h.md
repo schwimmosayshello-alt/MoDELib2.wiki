@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/SphericalInclusion.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SphericalInclusion](Classes/classmodel_1_1_spherical_inclusion.md)**  |
+| class | **[model::SphericalInclusion](classmodel_1_1_spherical_inclusion)**  |
 
 
 
@@ -109,4 +109,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

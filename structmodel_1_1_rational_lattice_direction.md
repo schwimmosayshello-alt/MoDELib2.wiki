@@ -16,53 +16,53 @@ title: model::RationalLatticeDirection
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[ReciprocalLatticeVectorType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-reciprocallatticevectortype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimi)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) | **[IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[VectorDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimd) | **[VectorDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimd)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[MatrixDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-matrixdimd) | **[MatrixDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-matrixdimd)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[VectorDimI](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimi) | **[VectorDimI](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimi)**  |
-| typedef [LatticeCore](Classes/structmodel_1_1_lattice_core.md)< dim >::[MatrixDimI](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-matrixdimi) | **[MatrixDimI](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-matrixdimi)**  |
+| typedef [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[ReciprocalLatticeVectorType](structmodel_1_1_rational_lattice_direction#typedef-reciprocallatticevectortype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_rational_lattice_direction#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< long int, dim, 1 > | **[VectorDimI](structmodel_1_1_rational_lattice_direction#typedef-vectordimi)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) | **[IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[VectorDimD](structmodel_1_1_rational_lattice_direction#typedef-vectordimd) | **[VectorDimD](structmodel_1_1_rational_lattice_direction#typedef-vectordimd)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[MatrixDimD](structmodel_1_1_rational_lattice_direction#typedef-matrixdimd) | **[MatrixDimD](structmodel_1_1_rational_lattice_direction#typedef-matrixdimd)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[VectorDimI](structmodel_1_1_rational_lattice_direction#typedef-vectordimi) | **[VectorDimI](structmodel_1_1_rational_lattice_direction#typedef-vectordimi)**  |
+| typedef [LatticeCore](structmodel_1_1_lattice_core)< dim >::[MatrixDimI](structmodel_1_1_rational_lattice_direction#typedef-matrixdimi) | **[MatrixDimI](structmodel_1_1_rational_lattice_direction#typedef-matrixdimi)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [Rational](Classes/classmodel_1_1_rational.md) & _rat, const [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > & _dir) |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [Rational](Classes/classmodel_1_1_rational.md) & _rat, const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & v) |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & v) |
-| [VectorDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimd) | **[cartesian](Classes/structmodel_1_1_rational_lattice_direction.md#function-cartesian)**() const |
-| [Rational](Classes/classmodel_1_1_rational.md) | **[dot](Classes/structmodel_1_1_rational_lattice_direction.md#function-dot)**(const [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator*](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator*)**(const long int & scalar) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator/](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator/)**(const long int & scalar) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator+](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator+)**(const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator-](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator-)**(const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator+](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator+)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator-](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator-)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & other) const |
-| double | **[squaredNorm](Classes/structmodel_1_1_rational_lattice_direction.md#function-squarednorm)**() const |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [Rational](Classes/classmodel_1_1_rational.md)< [IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) > & _rat, const [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > & _dir) |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [Rational](Classes/classmodel_1_1_rational.md)< [IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) > & _rat, const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & v) |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & v) |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**(const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & other) =default |
-| | **[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md#function-rationallatticedirection)**([RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > && other) =default |
-| [VectorDimD](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-vectordimd) | **[cartesian](Classes/structmodel_1_1_rational_lattice_direction.md#function-cartesian)**() const |
-| [Rational](Classes/classmodel_1_1_rational.md)< [IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) > | **[dot](Classes/structmodel_1_1_rational_lattice_direction.md#function-dot)**(const [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator*](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator*)**(const [IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) & scalar) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator/](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator/)**(const [IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) & scalar) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator+](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator+)**(const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator-](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator-)**(const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator+](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator+)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & other) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator-](Classes/structmodel_1_1_rational_lattice_direction.md#function-operator-)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & other) const |
-| double | **[squaredNorm](Classes/structmodel_1_1_rational_lattice_direction.md#function-squarednorm)**() const |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [Rational](classmodel_1_1_rational) & _rat, const [LatticeDirection](structmodel_1_1_lattice_direction)< dim > & _dir) |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [Rational](classmodel_1_1_rational) & _rat, const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & v) |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & v) |
+| [VectorDimD](structmodel_1_1_rational_lattice_direction#typedef-vectordimd) | **[cartesian](structmodel_1_1_rational_lattice_direction#function-cartesian)**() const |
+| [Rational](classmodel_1_1_rational) | **[dot](structmodel_1_1_rational_lattice_direction#function-dot)**(const [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator*](structmodel_1_1_rational_lattice_direction#function-operator*)**(const long int & scalar) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator/](structmodel_1_1_rational_lattice_direction#function-operator/)**(const long int & scalar) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator+](structmodel_1_1_rational_lattice_direction#function-operator+)**(const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator-](structmodel_1_1_rational_lattice_direction#function-operator-)**(const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator+](structmodel_1_1_rational_lattice_direction#function-operator+)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator-](structmodel_1_1_rational_lattice_direction#function-operator-)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & other) const |
+| double | **[squaredNorm](structmodel_1_1_rational_lattice_direction#function-squarednorm)**() const |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [Rational](classmodel_1_1_rational)< [IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) > & _rat, const [LatticeDirection](structmodel_1_1_lattice_direction)< dim > & _dir) |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [Rational](classmodel_1_1_rational)< [IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) > & _rat, const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & v) |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & v) |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**(const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & other) =default |
+| | **[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction#function-rationallatticedirection)**([RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > && other) =default |
+| [VectorDimD](structmodel_1_1_rational_lattice_direction#typedef-vectordimd) | **[cartesian](structmodel_1_1_rational_lattice_direction#function-cartesian)**() const |
+| [Rational](classmodel_1_1_rational)< [IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) > | **[dot](structmodel_1_1_rational_lattice_direction#function-dot)**(const [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator*](structmodel_1_1_rational_lattice_direction#function-operator*)**(const [IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) & scalar) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator/](structmodel_1_1_rational_lattice_direction#function-operator/)**(const [IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) & scalar) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator+](structmodel_1_1_rational_lattice_direction#function-operator+)**(const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator-](structmodel_1_1_rational_lattice_direction#function-operator-)**(const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator+](structmodel_1_1_rational_lattice_direction#function-operator+)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & other) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator-](structmodel_1_1_rational_lattice_direction#function-operator-)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & other) const |
+| double | **[squaredNorm](structmodel_1_1_rational_lattice_direction#function-squarednorm)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [Rational](Classes/classmodel_1_1_rational.md) | **[rat](Classes/structmodel_1_1_rational_lattice_direction.md#variable-rat)**  |
-| const [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > | **[dir](Classes/structmodel_1_1_rational_lattice_direction.md#variable-dir)**  |
-| const [Rational](Classes/classmodel_1_1_rational.md)< [IntScalarType](Classes/structmodel_1_1_rational_lattice_direction.md#typedef-intscalartype) > | **[rat](Classes/structmodel_1_1_rational_lattice_direction.md#variable-rat)**  |
+| const [Rational](classmodel_1_1_rational) | **[rat](structmodel_1_1_rational_lattice_direction#variable-rat)**  |
+| const [LatticeDirection](structmodel_1_1_lattice_direction)< dim > | **[dir](structmodel_1_1_rational_lattice_direction#variable-dir)**  |
+| const [Rational](classmodel_1_1_rational)< [IntScalarType](structmodel_1_1_rational_lattice_direction#typedef-intscalartype) > | **[rat](structmodel_1_1_rational_lattice_direction#variable-rat)**  |
 
 ## Detailed Description
 
@@ -386,4 +386,4 @@ const Rational< IntScalarType > rat;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

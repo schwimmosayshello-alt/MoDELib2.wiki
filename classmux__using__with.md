@@ -14,12 +14,12 @@ Mux entity brief description Detailed description of this mux design element.
 
 |                | Name           |
 | -------------- | -------------- |
-| [in](Files/triangle_8cpp.md#variable-in)std_logic | **[din_0](Classes/classmux__using__with.md#variable-din-0)** <br>Mux first input.  |
-| [in](Files/triangle_8cpp.md#variable-in)std_logic | **[din_1](Classes/classmux__using__with.md#variable-din-1)** <br>Mux Second input.  |
-| [in](Files/triangle_8cpp.md#variable-in)std_logic | **[sel](Classes/classmux__using__with.md#variable-sel)** <br>Select input.  |
-| [out](Files/triangle_8cpp.md#variable-out)std_logic | **[mux_out](Classes/classmux__using__with.md#variable-mux-out)** <br>Mux output.  |
-| _library_ieee | **[ieee](Classes/classmux__using__with.md#variable-ieee)** <br>Use standard library.  |
-| _use_std_logic_1164 | **[std_logic_1164](Classes/classmux__using__with.md#variable-std-logic-1164)** <br>Use logic elements.  |
+| [in](triangle_8cpp#variable-in)std_logic | **[din_0](classmux__using__with#variable-din-0)** <br>Mux first input.  |
+| [in](triangle_8cpp#variable-in)std_logic | **[din_1](classmux__using__with#variable-din-1)** <br>Mux Second input.  |
+| [in](triangle_8cpp#variable-in)std_logic | **[sel](classmux__using__with#variable-sel)** <br>Select input.  |
+| [out](triangle_8cpp#variable-out)std_logic | **[mux_out](classmux__using__with#variable-mux-out)** <br>Mux output.  |
+| _library_ieee | **[ieee](classmux__using__with#variable-ieee)** <br>Use standard library.  |
+| _use_std_logic_1164 | **[std_logic_1164](classmux__using__with#variable-std-logic-1164)** <br>Use logic elements.  |
 
 ## Public Attributes Documentation
 
@@ -73,4 +73,4 @@ Use logic elements.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

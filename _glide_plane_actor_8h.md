@@ -11,14 +11,14 @@ title: include/GlidePlaneActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SingleGlidePlaneActor](Classes/structmodel_1_1_single_glide_plane_actor.md)**  |
-| struct | **[model::GlidePlaneActor](Classes/structmodel_1_1_glide_plane_actor.md)**  |
+| struct | **[model::SingleGlidePlaneActor](structmodel_1_1_single_glide_plane_actor)**  |
+| struct | **[model::GlidePlaneActor](structmodel_1_1_glide_plane_actor)**  |
 
 
 
@@ -174,4 +174,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

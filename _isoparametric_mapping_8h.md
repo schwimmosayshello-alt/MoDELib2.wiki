@@ -11,13 +11,13 @@ title: FEM/IsoparametricMapping.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::IsoparametricMapping](Classes/classmodel_1_1_isoparametric_mapping.md)** <br>Class template that defines the isoparametric coordinate transformation between actual and standared domain.  |
+| class | **[model::IsoparametricMapping](classmodel_1_1_isoparametric_mapping)** <br>Class template that defines the isoparametric coordinate transformation between actual and standared domain.  |
 
 
 
@@ -107,4 +107,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -9,13 +9,13 @@ title: Example_Test
 
  [More...](#detailed-description)
 
-Inherited by [Tag](Classes/class_tag.md)
+Inherited by [Tag](class_tag)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[example](Classes/class_example___test.md#function-example)**() |
+| void | **[example](class_example___test#function-example)**() |
 
 ## Detailed Description
 
@@ -24,7 +24,7 @@ class Example_Test;
 ```
 
 
-[A](Classes/class_a.md)[Example_Test](Classes/class_example___test.md) class. More details about this class. 
+[A](class_a)[Example_Test](class_example___test) class. More details about this class. 
 
 ## Public Functions Documentation
 
@@ -40,4 +40,4 @@ An example member function. More details about this function.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

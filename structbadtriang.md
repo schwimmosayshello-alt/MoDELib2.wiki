@@ -13,12 +13,12 @@ title: badtriang
 
 |                | Name           |
 | -------------- | -------------- |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) | **[poortri](Classes/structbadtriang.md#variable-poortri)**  |
-| REAL | **[key](Classes/structbadtriang.md#variable-key)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[triangorg](Classes/structbadtriang.md#variable-triangorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[triangdest](Classes/structbadtriang.md#variable-triangdest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[triangapex](Classes/structbadtriang.md#variable-triangapex)**  |
-| struct [badtriang](Classes/structbadtriang.md) * | **[nexttriang](Classes/structbadtriang.md#variable-nexttriang)**  |
+| [triangle](triangle_8cpp#typedef-triangle) | **[poortri](structbadtriang#variable-poortri)**  |
+| REAL | **[key](structbadtriang#variable-key)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[triangorg](structbadtriang#variable-triangorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[triangdest](structbadtriang#variable-triangdest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[triangapex](structbadtriang#variable-triangapex)**  |
+| struct [badtriang](structbadtriang) * | **[nexttriang](structbadtriang#variable-nexttriang)**  |
 
 ## Public Attributes Documentation
 
@@ -66,4 +66,4 @@ struct badtriang * nexttriang;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

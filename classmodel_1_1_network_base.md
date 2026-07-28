@@ -12,32 +12,32 @@ title: model::NetworkBase
 
 `#include <NetworkBase.h>`
 
-Inherited by [model::Loop< DislocationLoop< _dim > >](Classes/classmodel_1_1_loop.md), [model::LoopNode< DislocationLoopNode< dim > >](Classes/classmodel_1_1_loop_node.md), [model::NetworkLink< DislocationSegment< dim > >](Classes/classmodel_1_1_network_link.md), [model::NetworkNode< DislocationNode< dim > >](Classes/classmodel_1_1_network_node.md)
+Inherited by [model::Loop< DislocationLoop< _dim > >](classmodel_1_1_loop), [model::LoopNode< DislocationLoopNode< dim > >](classmodel_1_1_loop_node), [model::NetworkLink< DislocationSegment< dim > >](classmodel_1_1_network_link), [model::NetworkNode< DislocationNode< dim > >](classmodel_1_1_network_node)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _KeyType | **[KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype)**  |
+| typedef _KeyType | **[KeyType](classmodel_1_1_network_base#typedef-keytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NetworkBase](Classes/classmodel_1_1_network_base.md#function-networkbase)**(const [NetworkBase](Classes/classmodel_1_1_network_base.md)< LoopNetworkType, [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) > & ) =delete |
-| [NetworkBase](Classes/classmodel_1_1_network_base.md) & | **[operator=](Classes/classmodel_1_1_network_base.md#function-operator=)**(const [NetworkBase](Classes/classmodel_1_1_network_base.md)< LoopNetworkType, [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) > & other) =delete |
-| | **[NetworkBase](Classes/classmodel_1_1_network_base.md#function-networkbase)**(LoopNetworkType *const metwork_in, WeakPtrContainerType *const wpc, const [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) & key_in) |
-| | **[~NetworkBase](Classes/classmodel_1_1_network_base.md#function-~networkbase)**() |
-| const LoopNetworkType & | **[network](Classes/classmodel_1_1_network_base.md#function-network)**() const |
-| LoopNetworkType & | **[network](Classes/classmodel_1_1_network_base.md#function-network)**() |
-| LoopNetworkType * | **[p_network](Classes/classmodel_1_1_network_base.md#function-p-network)**() const |
-| size_t | **[networkID](Classes/classmodel_1_1_network_base.md#function-networkid)**() const |
+| | **[NetworkBase](classmodel_1_1_network_base#function-networkbase)**(const [NetworkBase](classmodel_1_1_network_base)< LoopNetworkType, [KeyType](classmodel_1_1_network_base#typedef-keytype) > & ) =delete |
+| [NetworkBase](classmodel_1_1_network_base) & | **[operator=](classmodel_1_1_network_base#function-operator=)**(const [NetworkBase](classmodel_1_1_network_base)< LoopNetworkType, [KeyType](classmodel_1_1_network_base#typedef-keytype) > & other) =delete |
+| | **[NetworkBase](classmodel_1_1_network_base#function-networkbase)**(LoopNetworkType *const metwork_in, WeakPtrContainerType *const wpc, const [KeyType](classmodel_1_1_network_base#typedef-keytype) & key_in) |
+| | **[~NetworkBase](classmodel_1_1_network_base#function-~networkbase)**() |
+| const LoopNetworkType & | **[network](classmodel_1_1_network_base#function-network)**() const |
+| LoopNetworkType & | **[network](classmodel_1_1_network_base#function-network)**() |
+| LoopNetworkType * | **[p_network](classmodel_1_1_network_base#function-p-network)**() const |
+| size_t | **[networkID](classmodel_1_1_network_base#function-networkid)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) | **[key](Classes/classmodel_1_1_network_base.md#variable-key)**  |
+| const [KeyType](classmodel_1_1_network_base#typedef-keytype) | **[key](classmodel_1_1_network_base#variable-key)**  |
 
 ## Detailed Description
 
@@ -133,4 +133,4 @@ const KeyType key;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,8 +16,8 @@ title: model::StackingFaultTetrahedraGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StackingFaultTetrahedraGenerator](Classes/classmodel_1_1_stacking_fault_tetrahedra_generator.md#function-stackingfaulttetrahedragenerator)**(const [StackingFaultTetrahedraDensitySpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_density_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
-| | **[StackingFaultTetrahedraGenerator](Classes/classmodel_1_1_stacking_fault_tetrahedra_generator.md#function-stackingfaulttetrahedragenerator)**(const [StackingFaultTetrahedraIndividualSpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[StackingFaultTetrahedraGenerator](classmodel_1_1_stacking_fault_tetrahedra_generator#function-stackingfaulttetrahedragenerator)**(const [StackingFaultTetrahedraDensitySpecification](structmodel_1_1_stacking_fault_tetrahedra_density_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
+| | **[StackingFaultTetrahedraGenerator](classmodel_1_1_stacking_fault_tetrahedra_generator#function-stackingfaulttetrahedragenerator)**(const [StackingFaultTetrahedraIndividualSpecification](structmodel_1_1_stacking_fault_tetrahedra_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ StackingFaultTetrahedraGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

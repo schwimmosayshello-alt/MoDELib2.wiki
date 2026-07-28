@@ -16,25 +16,25 @@ title: model::LineSegmentIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[IntersectionType](Classes/classmodel_1_1_line_segment_intersection.md#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT, SKEW, OUTSIDE} |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd)**  |
-| typedef std::tuple< [IntersectionType](Classes/classmodel_1_1_line_segment_intersection.md#enum-intersectiontype), [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd), [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd), double, double > | **[SolutionType](Classes/classmodel_1_1_line_segment_intersection.md#typedef-solutiontype)**  |
+| enum| **[IntersectionType](classmodel_1_1_line_segment_intersection#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT, SKEW, OUTSIDE} |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd)**  |
+| typedef std::tuple< [IntersectionType](classmodel_1_1_line_segment_intersection#enum-intersectiontype), [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd), [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd), double, double > | **[SolutionType](classmodel_1_1_line_segment_intersection#typedef-solutiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LineSegmentIntersection](Classes/classmodel_1_1_line_segment_intersection.md#function-linesegmentintersection)**(const [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd) & A0, const [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd) & D0, const [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd) & P0, const [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd) & P1) |
+| | **[LineSegmentIntersection](classmodel_1_1_line_segment_intersection#function-linesegmentintersection)**(const [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd) & A0, const [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd) & D0, const [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd) & P0, const [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd) & P1) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [IntersectionType](Classes/classmodel_1_1_line_segment_intersection.md#enum-intersectiontype) & | **[type](Classes/classmodel_1_1_line_segment_intersection.md#variable-type)**  |
-| const [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd) & | **[x0](Classes/classmodel_1_1_line_segment_intersection.md#variable-x0)**  |
-| const [VectorDimD](Classes/classmodel_1_1_line_segment_intersection.md#typedef-vectordimd) & | **[x1](Classes/classmodel_1_1_line_segment_intersection.md#variable-x1)**  |
-| const double & | **[u0](Classes/classmodel_1_1_line_segment_intersection.md#variable-u0)**  |
-| const double & | **[u1](Classes/classmodel_1_1_line_segment_intersection.md#variable-u1)**  |
+| const [IntersectionType](classmodel_1_1_line_segment_intersection#enum-intersectiontype) & | **[type](classmodel_1_1_line_segment_intersection#variable-type)**  |
+| const [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd) & | **[x0](classmodel_1_1_line_segment_intersection#variable-x0)**  |
+| const [VectorDimD](classmodel_1_1_line_segment_intersection#typedef-vectordimd) & | **[x1](classmodel_1_1_line_segment_intersection#variable-x1)**  |
+| const double & | **[u0](classmodel_1_1_line_segment_intersection#variable-u0)**  |
+| const double & | **[u1](classmodel_1_1_line_segment_intersection#variable-u1)**  |
 
 ## Detailed Description
 
@@ -125,4 +125,4 @@ const double & u1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

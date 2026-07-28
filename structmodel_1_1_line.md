@@ -16,23 +16,23 @@ title: model::Line
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_line#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Line](Classes/structmodel_1_1_line.md#function-line)**(const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) & P_in, const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) & d_in) |
-| bool | **[contains](Classes/structmodel_1_1_line.md#function-contains)**(const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) & P0, const double & tol =std::numeric_limits< float >::[epsilon](Files/triangle_8cpp.md#variable-epsilon)()) const |
-| [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) | **[snap](Classes/structmodel_1_1_line.md#function-snap)**(const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) & P0) const |
-| double | **[distanceToPoint](Classes/structmodel_1_1_line.md#function-distancetopoint)**(const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) & P0) const |
+| | **[Line](structmodel_1_1_line#function-line)**(const [VectorDim](structmodel_1_1_line#typedef-vectordim) & P_in, const [VectorDim](structmodel_1_1_line#typedef-vectordim) & d_in) |
+| bool | **[contains](structmodel_1_1_line#function-contains)**(const [VectorDim](structmodel_1_1_line#typedef-vectordim) & P0, const double & tol =std::numeric_limits< float >::[epsilon](triangle_8cpp#variable-epsilon)()) const |
+| [VectorDim](structmodel_1_1_line#typedef-vectordim) | **[snap](structmodel_1_1_line#function-snap)**(const [VectorDim](structmodel_1_1_line#typedef-vectordim) & P0) const |
+| double | **[distanceToPoint](structmodel_1_1_line#function-distancetopoint)**(const [VectorDim](structmodel_1_1_line#typedef-vectordim) & P0) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_line.md#variable-p)**  |
-| const [VectorDim](Classes/structmodel_1_1_line.md#typedef-vectordim) | **[d](Classes/structmodel_1_1_line.md#variable-d)**  |
+| const [VectorDim](structmodel_1_1_line#typedef-vectordim) | **[P](structmodel_1_1_line#variable-p)**  |
+| const [VectorDim](structmodel_1_1_line#typedef-vectordim) | **[d](structmodel_1_1_line#variable-d)**  |
 
 ## Detailed Description
 
@@ -108,4 +108,4 @@ const VectorDim d;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

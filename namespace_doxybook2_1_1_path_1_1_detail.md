@@ -11,8 +11,8 @@ title: Doxybook2::Path::Detail
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[join](Namespaces/namespace_doxybook2_1_1_path_1_1_detail.md#function-join)**(std::stringstream & ss, const [std::string](Files/triangle_8cpp.md#variable-string) & first) |
-| template <typename... Args\> <br>void | **[join](Namespaces/namespace_doxybook2_1_1_path_1_1_detail.md#function-join)**(std::stringstream & ss, const [std::string](Files/triangle_8cpp.md#variable-string) & first, const Args &... args) |
+| void | **[join](namespace_doxybook2_1_1_path_1_1_detail#function-join)**(std::stringstream & ss, const [std::string](triangle_8cpp#variable-string) & first) |
+| template <typename... Args\> <br>void | **[join](namespace_doxybook2_1_1_path_1_1_detail#function-join)**(std::stringstream & ss, const [std::string](triangle_8cpp#variable-string) & first, const Args &... args) |
 
 
 ## Functions Documentation
@@ -45,4 +45,4 @@ inline void join(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

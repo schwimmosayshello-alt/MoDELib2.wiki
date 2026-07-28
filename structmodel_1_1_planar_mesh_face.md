@@ -12,58 +12,58 @@ title: model::PlanarMeshFace
 
 `#include <PlanarMeshFace.h>`
 
-Inherits from [model::StaticID< PlanarMeshFace< dim > >](Classes/classmodel_1_1_static_i_d.md), std::set< const Simplex< dim, dim-1 > * >
+Inherits from [model::StaticID< PlanarMeshFace< dim > >](classmodel_1_1_static_i_d), std::set< const Simplex< dim, dim-1 > * >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_planar_mesh_face.md#typedef-vectordim)**  |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim-1 > | **[SimplexType](Classes/structmodel_1_1_planar_mesh_face.md#typedef-simplextype)**  |
-| typedef std::set< const [SimplexType](Classes/structmodel_1_1_planar_mesh_face.md#typedef-simplextype) * > | **[SimplexContainerType](Classes/structmodel_1_1_planar_mesh_face.md#typedef-simplexcontainertype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_planar_mesh_face#typedef-vectordim)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, dim-1 > | **[SimplexType](structmodel_1_1_planar_mesh_face#typedef-simplextype)**  |
+| typedef std::set< const [SimplexType](structmodel_1_1_planar_mesh_face#typedef-simplextype) * > | **[SimplexContainerType](structmodel_1_1_planar_mesh_face#typedef-simplexcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PlanarMeshFace](Classes/structmodel_1_1_planar_mesh_face.md#function-planarmeshface)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim-1 > *const pS) |
-| const std::set< const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim-1 > * > & | **[internalSimplices](Classes/structmodel_1_1_planar_mesh_face.md#function-internalsimplices)**() const |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, 0 > * > & | **[convexHull](Classes/structmodel_1_1_planar_mesh_face.md#function-convexhull)**() const |
-| void | **[finalize](Classes/structmodel_1_1_planar_mesh_face.md#function-finalize)**() |
-| const [SimplexContainerType](Classes/structmodel_1_1_planar_mesh_face.md#typedef-simplexcontainertype) & | **[simplices](Classes/structmodel_1_1_planar_mesh_face.md#function-simplices)**() const |
-| [SimplexContainerType](Classes/structmodel_1_1_planar_mesh_face.md#typedef-simplexcontainertype) & | **[simplices](Classes/structmodel_1_1_planar_mesh_face.md#function-simplices)**() |
-| bool | **[isExternal](Classes/structmodel_1_1_planar_mesh_face.md#function-isexternal)**() const |
-| Eigen::Matrix< double, dim, 1 > | **[outNormal](Classes/structmodel_1_1_planar_mesh_face.md#function-outnormal)**() const |
-| Eigen::Matrix< double, dim, 1 > | **[outNormal](Classes/structmodel_1_1_planar_mesh_face.md#function-outnormal)**(const int & k) const |
-| const Eigen::Matrix< double, dim, 1 > & | **[center](Classes/structmodel_1_1_planar_mesh_face.md#function-center)**() const |
-| [Plane](Classes/structmodel_1_1_plane.md)< dim > | **[asPlane](Classes/structmodel_1_1_planar_mesh_face.md#function-asplane)**() const |
+| | **[PlanarMeshFace](structmodel_1_1_planar_mesh_face#function-planarmeshface)**(const [Simplex](classmodel_1_1_simplex)< dim, dim-1 > *const pS) |
+| const std::set< const [Simplex](classmodel_1_1_simplex)< dim, dim-1 > * > & | **[internalSimplices](structmodel_1_1_planar_mesh_face#function-internalsimplices)**() const |
+| const [std::vector](infinite_displacement_8m#function-vector)< const [Simplex](classmodel_1_1_simplex)< dim, 0 > * > & | **[convexHull](structmodel_1_1_planar_mesh_face#function-convexhull)**() const |
+| void | **[finalize](structmodel_1_1_planar_mesh_face#function-finalize)**() |
+| const [SimplexContainerType](structmodel_1_1_planar_mesh_face#typedef-simplexcontainertype) & | **[simplices](structmodel_1_1_planar_mesh_face#function-simplices)**() const |
+| [SimplexContainerType](structmodel_1_1_planar_mesh_face#typedef-simplexcontainertype) & | **[simplices](structmodel_1_1_planar_mesh_face#function-simplices)**() |
+| bool | **[isExternal](structmodel_1_1_planar_mesh_face#function-isexternal)**() const |
+| Eigen::Matrix< double, dim, 1 > | **[outNormal](structmodel_1_1_planar_mesh_face#function-outnormal)**() const |
+| Eigen::Matrix< double, dim, 1 > | **[outNormal](structmodel_1_1_planar_mesh_face#function-outnormal)**(const int & k) const |
+| const Eigen::Matrix< double, dim, 1 > & | **[center](structmodel_1_1_planar_mesh_face#function-center)**() const |
+| [Plane](structmodel_1_1_plane)< dim > | **[asPlane](structmodel_1_1_planar_mesh_face#function-asplane)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::pair< int, int > | **[regionIDs](Classes/structmodel_1_1_planar_mesh_face.md#variable-regionids)**  |
-| std::pair< [VectorDim](Classes/structmodel_1_1_planar_mesh_face.md#typedef-vectordim), const [PlanarMeshFace](Classes/structmodel_1_1_planar_mesh_face.md)< dim > * > | **[periodicFacePair](Classes/structmodel_1_1_planar_mesh_face.md#variable-periodicfacepair)**  |
+| const std::pair< int, int > | **[regionIDs](structmodel_1_1_planar_mesh_face#variable-regionids)**  |
+| std::pair< [VectorDim](structmodel_1_1_planar_mesh_face#typedef-vectordim), const [PlanarMeshFace](structmodel_1_1_planar_mesh_face)< dim > * > | **[periodicFacePair](structmodel_1_1_planar_mesh_face#variable-periodicfacepair)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< PlanarMeshFace< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< PlanarMeshFace< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< PlanarMeshFace< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::StaticID< PlanarMeshFace< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -128,7 +128,7 @@ void finalize()
 ```
 
 
-TodoThis function uses [ConvexHull](Classes/structmodel_1_1_convex_hull.md) and therefore will yield a wrong face boundary for non-convex faces. In order to support non-convex faces we need to have a structure with face edges. 
+TodoThis function uses [ConvexHull](structmodel_1_1_convex_hull) and therefore will yield a wrong face boundary for non-convex faces. In order to support non-convex faces we need to have a structure with face edges. 
 
 
 ### function simplices
@@ -200,4 +200,4 @@ std::pair< VectorDim, const PlanarMeshFace< dim > * > periodicFacePair;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: Geometry/SutherlandHodgman.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SutherlandHodgman](Classes/classmodel_1_1_sutherland_hodgman.md)**  |
+| class | **[model::SutherlandHodgman](classmodel_1_1_sutherland_hodgman)**  |
 
 
 
@@ -199,4 +199,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

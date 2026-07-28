@@ -11,7 +11,7 @@ title: Mesh/TriangularMesh.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -454,4 +454,4 @@ void TriangularMesh::reMesh(const std::vector<Eigen::Matrix<double,2,1>>& points
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

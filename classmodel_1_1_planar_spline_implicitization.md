@@ -17,19 +17,19 @@ Class template that determines the implicit equation det \(\left(\mathbf{M}_xX+\
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PlanarSplineImplicitization](Classes/classmodel_1_1_planar_spline_implicitization.md#function-planarsplineimplicitization)**(const Eigen::Matrix< double, 2, polyCoeff > & coeffs_in) |
-| template <short unsigned int otherPolyDegree\> <br>std::set< std::pair< double, double > > | **[intersectWith](Classes/classmodel_1_1_planar_spline_implicitization.md#function-intersectwith)**(const Eigen::Matrix< double, 2, otherPolyDegree+1 > & otherCoeffs) const |
+| | **[PlanarSplineImplicitization](classmodel_1_1_planar_spline_implicitization#function-planarsplineimplicitization)**(const Eigen::Matrix< double, 2, polyCoeff > & coeffs_in) |
+| template <short unsigned int otherPolyDegree\> <br>std::set< std::pair< double, double > > | **[intersectWith](classmodel_1_1_planar_spline_implicitization#function-intersectwith)**(const Eigen::Matrix< double, 2, otherPolyDegree+1 > & otherCoeffs) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, 2, polyCoeff > | **[coeffs](Classes/classmodel_1_1_planar_spline_implicitization.md#variable-coeffs)**  |
-| const MatrixPolyDeg | **[Mx](Classes/classmodel_1_1_planar_spline_implicitization.md#variable-mx)**  |
-| const MatrixPolyDeg | **[My](Classes/classmodel_1_1_planar_spline_implicitization.md#variable-my)**  |
-| const MatrixPolyDeg | **[Mc](Classes/classmodel_1_1_planar_spline_implicitization.md#variable-mc)**  |
-| double | **[compTol](Classes/classmodel_1_1_planar_spline_implicitization.md#variable-comptol)**  |
-| double | **[physTol](Classes/classmodel_1_1_planar_spline_implicitization.md#variable-phystol)**  |
+| const Eigen::Matrix< double, 2, polyCoeff > | **[coeffs](classmodel_1_1_planar_spline_implicitization#variable-coeffs)**  |
+| const MatrixPolyDeg | **[Mx](classmodel_1_1_planar_spline_implicitization#variable-mx)**  |
+| const MatrixPolyDeg | **[My](classmodel_1_1_planar_spline_implicitization#variable-my)**  |
+| const MatrixPolyDeg | **[Mc](classmodel_1_1_planar_spline_implicitization#variable-mc)**  |
+| double | **[compTol](classmodel_1_1_planar_spline_implicitization#variable-comptol)**  |
+| double | **[physTol](classmodel_1_1_planar_spline_implicitization#variable-phystol)**  |
 
 ## Detailed Description
 
@@ -61,7 +61,7 @@ We show that \(P(t,s)\frac{F(t)G(s)-F(s)G(t)}{t-s}=s^i\left(M_{xij}X+M_{yij}Y+M_
 
 \[ P(t,s)=s^i\left(M_{xij}X+M_{yij}Y+M_{0ij}\right)t^j \]We now give explicit expression for the matrices \[ \mathbf{M}_x= \left[\begin{array}{llll} b_1&b_2&\ldots&b_n\\ b_2&\ddots&b_n&0\\ \vdots&b_n&0&0\\ b_n&0&0&0 \end{array}\right] \hspace{2cm} M_{xij}= \left\{\begin{array}{ll} b_{i+j+1}& i+j+1\le N\\ 0& i+j+1 > N \end{array}\right. \]\[ \mathbf{M}_y=- \left[\begin{array}{llll} a_1&a_2&\ldots&a_n\\ a_2&\ddots&a_n&0\\ \vdots&a_n&0&0\\ a_n&0&0&0 \end{array}\right] \hspace{2cm} M_{yij}= \left\{\begin{array}{ll} -a_{i+j+1}& i+j+1\le N\\ 0& i+j+1 > N \end{array}\right. \]\[ \mathbf{M}_c=-a_0 \left[\begin{array}{llll} b_1&b_2&\ldots&b_n\\ b_2&\ddots&b_n&0\\ \vdots&b_n&0&0\\ b_n&0&0&0 \end{array}\right] +b_0 \left[\begin{array}{llll} a_1&a_2&\ldots&a_n\\ a_2&\ddots&a_n&0\\ \vdots&a_n&0&0\\ a_n&0&0&0 \end{array}\right] \]
 
-[PlanarSplineImplicitization](Classes/classmodel_1_1_planar_spline_implicitization.md): HERE WE SHOULD ASSER THAT THIS SPLINE IS NOT DEGENERATE !!!!!!
+[PlanarSplineImplicitization](classmodel_1_1_planar_spline_implicitization): HERE WE SHOULD ASSER THAT THIS SPLINE IS NOT DEGENERATE !!!!!!
 
 
 ### function intersectWith
@@ -132,4 +132,4 @@ static double physTol =DBL_MAX;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

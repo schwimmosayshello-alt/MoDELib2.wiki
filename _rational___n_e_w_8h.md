@@ -11,15 +11,15 @@ title: Math/Rational_NEW.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
-| **[Eigen](Namespaces/namespace_eigen.md)**  |
+| **[model](namespacemodel)**  |
+| **[Eigen](namespace_eigen)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::Rational](Classes/classmodel_1_1_rational.md)**  |
-| struct | **[Eigen::NumTraits< model::Rational< IntScalarType > >](Classes/struct_eigen_1_1_num_traits_3_01model_1_1_rational_3_01_int_scalar_type_01_4_01_4.md)**  |
+| struct | **[model::Rational](classmodel_1_1_rational)**  |
+| struct | **[Eigen::NumTraits< model::Rational< IntScalarType > >](struct_eigen_1_1_num_traits_3_01model_1_1_rational_3_01_int_scalar_type_01_4_01_4)**  |
 
 
 
@@ -182,4 +182,4 @@ namespace Eigen
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

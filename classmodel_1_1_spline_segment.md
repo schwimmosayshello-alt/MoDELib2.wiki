@@ -12,79 +12,79 @@ title: model::SplineSegment
 
 `#include <SplineSegment.h>`
 
-Inherits from [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](Classes/classmodel_1_1_parametric_curve.md)
+Inherits from [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](classmodel_1_1_parametric_curve)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[RowNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeff)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff)-1 > | **[RowNcoeffu](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeffu)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff)-2 > | **[RowNcoeffuu](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeffuu)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[MatrixNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeff)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[MatrixNcoeffDim](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeffdim)**  |
-| typedef Eigen::Matrix< double, [Ndof](Classes/classmodel_1_1_spline_segment.md#variable-ndof), 1 > | **[VectorNdof](Classes/classmodel_1_1_spline_segment.md#typedef-vectorndof)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[MatrixDim](Classes/classmodel_1_1_spline_segment.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), 1 > | **[VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [Ndof](Classes/classmodel_1_1_spline_segment.md#variable-ndof) > | **[MatrixDimNdof](Classes/classmodel_1_1_spline_segment.md#typedef-matrixdimndof)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), 1 > | **[VectorNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-vectorncoeff)**  |
-| typedef Eigen::Matrix< double, [Ndof](Classes/classmodel_1_1_spline_segment.md#variable-ndof), [Ndof](Classes/classmodel_1_1_spline_segment.md#variable-ndof) > | **[MatrixNdof](Classes/classmodel_1_1_spline_segment.md#typedef-matrixndof)**  |
-| typedef [SplineSegmentBase](Classes/classmodel_1_1_spline_segment_base.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), corder > | **[SplineSegmentBaseType](Classes/classmodel_1_1_spline_segment.md#typedef-splinesegmentbasetype)**  |
-| typedef [ParametricCurve](Classes/classmodel_1_1_parametric_curve.md)< [SplineSegment](Classes/classmodel_1_1_spline_segment.md)< _dim, corder >, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[ParametricCurveType](Classes/classmodel_1_1_spline_segment.md#typedef-parametriccurvetype)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[RowNcoeff](classmodel_1_1_spline_segment#typedef-rowncoeff)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff)-1 > | **[RowNcoeffu](classmodel_1_1_spline_segment#typedef-rowncoeffu)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff)-2 > | **[RowNcoeffuu](classmodel_1_1_spline_segment#typedef-rowncoeffuu)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[MatrixNcoeff](classmodel_1_1_spline_segment#typedef-matrixncoeff)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), [dim](classmodel_1_1_spline_segment#variable-dim) > | **[MatrixNcoeffDim](classmodel_1_1_spline_segment#typedef-matrixncoeffdim)**  |
+| typedef Eigen::Matrix< double, [Ndof](classmodel_1_1_spline_segment#variable-ndof), 1 > | **[VectorNdof](classmodel_1_1_spline_segment#typedef-vectorndof)**  |
+| typedef Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [dim](classmodel_1_1_spline_segment#variable-dim) > | **[MatrixDim](classmodel_1_1_spline_segment#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), 1 > | **[VectorDim](classmodel_1_1_spline_segment#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [Ndof](classmodel_1_1_spline_segment#variable-ndof) > | **[MatrixDimNdof](classmodel_1_1_spline_segment#typedef-matrixdimndof)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), 1 > | **[VectorNcoeff](classmodel_1_1_spline_segment#typedef-vectorncoeff)**  |
+| typedef Eigen::Matrix< double, [Ndof](classmodel_1_1_spline_segment#variable-ndof), [Ndof](classmodel_1_1_spline_segment#variable-ndof) > | **[MatrixNdof](classmodel_1_1_spline_segment#typedef-matrixndof)**  |
+| typedef [SplineSegmentBase](classmodel_1_1_spline_segment_base)< [dim](classmodel_1_1_spline_segment#variable-dim), corder > | **[SplineSegmentBaseType](classmodel_1_1_spline_segment#typedef-splinesegmentbasetype)**  |
+| typedef [ParametricCurve](classmodel_1_1_parametric_curve)< [SplineSegment](classmodel_1_1_spline_segment)< _dim, corder >, [dim](classmodel_1_1_spline_segment#variable-dim) > | **[ParametricCurveType](classmodel_1_1_spline_segment#typedef-parametriccurvetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SplineSegment](Classes/classmodel_1_1_spline_segment.md#function-splinesegment)**(const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & sourceP_in, const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & sinkP_in) |
-| void | **[updateGeometry](Classes/classmodel_1_1_spline_segment.md#function-updategeometry)**() |
-| [MatrixNcoeffDim](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeffdim) | **[hermiteDofs](Classes/classmodel_1_1_spline_segment.md#function-hermitedofs)**() const |
-| std::pair< Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), Eigen::Dynamic >, Eigen::Matrix< double, Eigen::Dynamic, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > > | **[hermite2posMatrix](Classes/classmodel_1_1_spline_segment.md#function-hermite2posmatrix)**() const |
-| SplineSegmentBaseType::H2PmapType | **[hermite2posMap](Classes/classmodel_1_1_spline_segment.md#function-hermite2posmap)**() const |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[hermiteCoefficients](Classes/classmodel_1_1_spline_segment.md#function-hermitecoefficients)**() const |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[polynomialCoeff](Classes/classmodel_1_1_spline_segment.md#function-polynomialcoeff)**() const |
-| [MatrixNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeff) | **[sfCoeffs](Classes/classmodel_1_1_spline_segment.md#function-sfcoeffs)**() const |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[chord](Classes/classmodel_1_1_spline_segment.md#function-chord)**() const |
-| const double & | **[chordLength](Classes/classmodel_1_1_spline_segment.md#function-chordlength)**() const |
-| const double & | **[chordLengthSquared](Classes/classmodel_1_1_spline_segment.md#function-chordlengthsquared)**() const |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[unitDirection](Classes/classmodel_1_1_spline_segment.md#function-unitdirection)**() const |
-| double | **[parametricChordLength](Classes/classmodel_1_1_spline_segment.md#function-parametricchordlength)**() const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_r](Classes/classmodel_1_1_spline_segment.md#function-get-r)**(const double & u) const |
-| [RowNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeff) | **[sf](Classes/classmodel_1_1_spline_segment.md#function-sf)**(const double & u) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_ru](Classes/classmodel_1_1_spline_segment.md#function-get-ru)**(const double & uin) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_rmu](Classes/classmodel_1_1_spline_segment.md#function-get-rmu)**(const double & uin) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_ruu](Classes/classmodel_1_1_spline_segment.md#function-get-ruu)**(const double & uin) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_rmumu](Classes/classmodel_1_1_spline_segment.md#function-get-rmumu)**(const double & uin) const |
-| std::pair< double, std::pair< double, [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) > > | **[closestPoint](Classes/classmodel_1_1_spline_segment.md#function-closestpoint)**(const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & P0) const |
+| | **[SplineSegment](classmodel_1_1_spline_segment#function-splinesegment)**(const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & sourceP_in, const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & sinkP_in) |
+| void | **[updateGeometry](classmodel_1_1_spline_segment#function-updategeometry)**() |
+| [MatrixNcoeffDim](classmodel_1_1_spline_segment#typedef-matrixncoeffdim) | **[hermiteDofs](classmodel_1_1_spline_segment#function-hermitedofs)**() const |
+| std::pair< Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), Eigen::Dynamic >, Eigen::Matrix< double, Eigen::Dynamic, [dim](classmodel_1_1_spline_segment#variable-dim) > > | **[hermite2posMatrix](classmodel_1_1_spline_segment#function-hermite2posmatrix)**() const |
+| SplineSegmentBaseType::H2PmapType | **[hermite2posMap](classmodel_1_1_spline_segment#function-hermite2posmap)**() const |
+| Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[hermiteCoefficients](classmodel_1_1_spline_segment#function-hermitecoefficients)**() const |
+| Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[polynomialCoeff](classmodel_1_1_spline_segment#function-polynomialcoeff)**() const |
+| [MatrixNcoeff](classmodel_1_1_spline_segment#typedef-matrixncoeff) | **[sfCoeffs](classmodel_1_1_spline_segment#function-sfcoeffs)**() const |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[chord](classmodel_1_1_spline_segment#function-chord)**() const |
+| const double & | **[chordLength](classmodel_1_1_spline_segment#function-chordlength)**() const |
+| const double & | **[chordLengthSquared](classmodel_1_1_spline_segment#function-chordlengthsquared)**() const |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[unitDirection](classmodel_1_1_spline_segment#function-unitdirection)**() const |
+| double | **[parametricChordLength](classmodel_1_1_spline_segment#function-parametricchordlength)**() const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_r](classmodel_1_1_spline_segment#function-get-r)**(const double & u) const |
+| [RowNcoeff](classmodel_1_1_spline_segment#typedef-rowncoeff) | **[sf](classmodel_1_1_spline_segment#function-sf)**(const double & u) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_ru](classmodel_1_1_spline_segment#function-get-ru)**(const double & uin) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_rmu](classmodel_1_1_spline_segment#function-get-rmu)**(const double & uin) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_ruu](classmodel_1_1_spline_segment#function-get-ruu)**(const double & uin) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_rmumu](classmodel_1_1_spline_segment#function-get-rmumu)**(const double & uin) const |
+| std::pair< double, std::pair< double, [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) > > | **[closestPoint](classmodel_1_1_spline_segment#function-closestpoint)**(const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & P0) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/classmodel_1_1_spline_segment.md#variable-dim)**  |
-| constexpr int | **[Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff)**  |
-| constexpr int | **[pOrder](Classes/classmodel_1_1_spline_segment.md#variable-porder)**  |
-| constexpr int | **[Ndof](Classes/classmodel_1_1_spline_segment.md#variable-ndof)**  |
-| constexpr int | **[eigenSize](Classes/classmodel_1_1_spline_segment.md#variable-eigensize)**  |
-| double | **[alpha](Classes/classmodel_1_1_spline_segment.md#variable-alpha)**  |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[sourceP](Classes/classmodel_1_1_spline_segment.md#variable-sourcep)**  |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[sinkP](Classes/classmodel_1_1_spline_segment.md#variable-sinkp)**  |
+| constexpr int | **[dim](classmodel_1_1_spline_segment#variable-dim)**  |
+| constexpr int | **[Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff)**  |
+| constexpr int | **[pOrder](classmodel_1_1_spline_segment#variable-porder)**  |
+| constexpr int | **[Ndof](classmodel_1_1_spline_segment#variable-ndof)**  |
+| constexpr int | **[eigenSize](classmodel_1_1_spline_segment#variable-eigensize)**  |
+| double | **[alpha](classmodel_1_1_spline_segment#variable-alpha)**  |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[sourceP](classmodel_1_1_spline_segment#variable-sourcep)**  |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[sinkP](classmodel_1_1_spline_segment#variable-sinkp)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](Classes/classmodel_1_1_parametric_curve.md)**
+**Public Functions inherited from [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](classmodel_1_1_parametric_curve)**
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[get_j](Classes/classmodel_1_1_parametric_curve.md#function-get-j)**(const double & u) const |
-| double | **[get_jSquare](Classes/classmodel_1_1_parametric_curve.md#function-get-jsquare)**(const double & u) const |
-| VectorDim | **[get_rl](Classes/classmodel_1_1_parametric_curve.md#function-get-rl)**(const double & u) const |
-| double | **[get_ju](Classes/classmodel_1_1_parametric_curve.md#function-get-ju)**(const double & u) const |
-| VectorDim | **[get_rll](Classes/classmodel_1_1_parametric_curve.md#function-get-rll)**(const double & u) const |
-| double | **[get_kappa](Classes/classmodel_1_1_parametric_curve.md#function-get-kappa)**(const double & u) const<br>the scalar curvature  |
-| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>double | **[arcLength](Classes/classmodel_1_1_parametric_curve.md#function-arclength)**() const |
-| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>VectorDim | **[rm](Classes/classmodel_1_1_parametric_curve.md#function-rm)**() const |
-| VectorDim | **[rm_integrand](Classes/classmodel_1_1_parametric_curve.md#function-rm-integrand)**(const double & u) const |
+| double | **[get_j](classmodel_1_1_parametric_curve#function-get-j)**(const double & u) const |
+| double | **[get_jSquare](classmodel_1_1_parametric_curve#function-get-jsquare)**(const double & u) const |
+| VectorDim | **[get_rl](classmodel_1_1_parametric_curve#function-get-rl)**(const double & u) const |
+| double | **[get_ju](classmodel_1_1_parametric_curve#function-get-ju)**(const double & u) const |
+| VectorDim | **[get_rll](classmodel_1_1_parametric_curve#function-get-rll)**(const double & u) const |
+| double | **[get_kappa](classmodel_1_1_parametric_curve#function-get-kappa)**(const double & u) const<br>the scalar curvature  |
+| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>double | **[arcLength](classmodel_1_1_parametric_curve#function-arclength)**() const |
+| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>VectorDim | **[rm](classmodel_1_1_parametric_curve#function-rm)**() const |
+| VectorDim | **[rm_integrand](classmodel_1_1_parametric_curve#function-rm-integrand)**(const double & u) const |
 
 
 ## Detailed Description
@@ -96,7 +96,7 @@ class model::SplineSegment;
 ```
 
 
-[A](Classes/class_a.md)[SplineSegment](Classes/classmodel_1_1_spline_segment.md) is a special kind of parametric curve where the position vector can be written as: 
+[A](class_a)[SplineSegment](classmodel_1_1_spline_segment) is a special kind of parametric curve where the position vector can be written as: 
 
 ```
 r(u)=N(u)*q
@@ -116,7 +116,7 @@ Each shape function is a porder:
 [N1 ... Nn]= [1 u ... n^porder] * SFC
 ```
 
- where SFC is a n x n matrix of shape function coefficients that in general dependes on the knot vector. It's posible to take advantage of this particular form of shape functions to calculate ruu and ru therefore these functions are redefined here (virtual in [ParametricCurve](Classes/classmodel_1_1_parametric_curve.md)) and the flow chart of their implementation is shown below: 
+ where SFC is a n x n matrix of shape function coefficients that in general dependes on the knot vector. It's posible to take advantage of this particular form of shape functions to calculate ruu and ru therefore these functions are redefined here (virtual in [ParametricCurve](classmodel_1_1_parametric_curve)) and the flow chart of their implementation is shown below: 
 
 ```
 make_UPOWuu()     make_UPOWu()  make_UPOW()
@@ -281,7 +281,7 @@ inline Eigen::Matrix< double, dim, Ncoeff > polynomialCoeff() const
 ```
 
 
-The matrix of coefficients of the polynomial associated to this [SplineSegmentBase](Classes/classmodel_1_1_spline_segment_base.md). If [C](Classes/class_c.md)=[polynomialCoeff()](Classes/classmodel_1_1_spline_segment.md#function-polynomialcoeff) then the polynomial is: P(u)=C.col(0)+u*C.col(1)+u^2*C.col(2)+...
+The matrix of coefficients of the polynomial associated to this [SplineSegmentBase](classmodel_1_1_spline_segment_base). If [C](class_c)=[polynomialCoeff()](classmodel_1_1_spline_segment#function-polynomialcoeff) then the polynomial is: P(u)=C.col(0)+u*C.col(1)+u^2*C.col(2)+...
 
 
 ### function sfCoeffs
@@ -474,4 +474,4 @@ const VectorDim & sinkP;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

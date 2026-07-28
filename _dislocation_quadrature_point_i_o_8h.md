@@ -11,13 +11,13 @@ title: DislocationDynamicsIO/DislocationQuadraturePointIO.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationQuadraturePointIO](Classes/structmodel_1_1_dislocation_quadrature_point_i_o.md)**  |
+| struct | **[model::DislocationQuadraturePointIO](structmodel_1_1_dislocation_quadrature_point_i_o)**  |
 
 
 
@@ -209,4 +209,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

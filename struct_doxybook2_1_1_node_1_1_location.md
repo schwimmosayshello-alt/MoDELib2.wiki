@@ -16,12 +16,12 @@ title: Doxybook2::Node::Location
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[file](Classes/struct_doxybook2_1_1_node_1_1_location.md#variable-file)**  |
-| int | **[line](Classes/struct_doxybook2_1_1_node_1_1_location.md#variable-line)**  |
-| int | **[column](Classes/struct_doxybook2_1_1_node_1_1_location.md#variable-column)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[bodyFile](Classes/struct_doxybook2_1_1_node_1_1_location.md#variable-bodyfile)**  |
-| int | **[bodyStart](Classes/struct_doxybook2_1_1_node_1_1_location.md#variable-bodystart)**  |
-| int | **[bodyEnd](Classes/struct_doxybook2_1_1_node_1_1_location.md#variable-bodyend)**  |
+| [std::string](triangle_8cpp#variable-string) | **[file](struct_doxybook2_1_1_node_1_1_location#variable-file)**  |
+| int | **[line](struct_doxybook2_1_1_node_1_1_location#variable-line)**  |
+| int | **[column](struct_doxybook2_1_1_node_1_1_location#variable-column)**  |
+| [std::string](triangle_8cpp#variable-string) | **[bodyFile](struct_doxybook2_1_1_node_1_1_location#variable-bodyfile)**  |
+| int | **[bodyStart](struct_doxybook2_1_1_node_1_1_location#variable-bodystart)**  |
+| int | **[bodyEnd](struct_doxybook2_1_1_node_1_1_location#variable-bodyend)**  |
 
 ## Public Attributes Documentation
 
@@ -69,4 +69,4 @@ int bodyEnd {0};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

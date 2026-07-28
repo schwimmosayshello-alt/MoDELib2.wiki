@@ -16,12 +16,12 @@ title: model::RLLL
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RLLL](Classes/classmodel_1_1_r_l_l_l.md#function-rlll)**(const MatrixType & B0, const double & delta) |
-| const MatrixType & | **[reducedBasis](Classes/classmodel_1_1_r_l_l_l.md#function-reducedbasis)**() const |
-| const Eigen::Matrix< long int, Eigen::Dynamic, Eigen::Dynamic > & | **[unimodularMatrix](Classes/classmodel_1_1_r_l_l_l.md#function-unimodularmatrix)**() const |
-| | **[RLLL](Classes/classmodel_1_1_r_l_l_l.md#function-rlll)**(const MatrixType & B0, const double & delta) |
-| const MatrixType & | **[reducedBasis](Classes/classmodel_1_1_r_l_l_l.md#function-reducedbasis)**() const |
-| const Eigen::Matrix< long int, Eigen::Dynamic, Eigen::Dynamic > & | **[unimodularMatrix](Classes/classmodel_1_1_r_l_l_l.md#function-unimodularmatrix)**() const |
+| | **[RLLL](classmodel_1_1_r_l_l_l#function-rlll)**(const MatrixType & B0, const double & delta) |
+| const MatrixType & | **[reducedBasis](classmodel_1_1_r_l_l_l#function-reducedbasis)**() const |
+| const Eigen::Matrix< long int, Eigen::Dynamic, Eigen::Dynamic > & | **[unimodularMatrix](classmodel_1_1_r_l_l_l#function-unimodularmatrix)**() const |
+| | **[RLLL](classmodel_1_1_r_l_l_l#function-rlll)**(const MatrixType & B0, const double & delta) |
+| const MatrixType & | **[reducedBasis](classmodel_1_1_r_l_l_l#function-reducedbasis)**() const |
+| const Eigen::Matrix< long int, Eigen::Dynamic, Eigen::Dynamic > & | **[unimodularMatrix](classmodel_1_1_r_l_l_l#function-unimodularmatrix)**() const |
 
 ## Public Functions Documentation
 
@@ -75,4 +75,4 @@ const Eigen::Matrix< long int, Eigen::Dynamic, Eigen::Dynamic > & unimodularMatr
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

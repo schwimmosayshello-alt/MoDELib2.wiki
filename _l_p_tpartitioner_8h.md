@@ -11,13 +11,13 @@ title: MPI/LPTpartitioner.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::LPTpartitioner](Classes/classmodel_1_1_l_p_tpartitioner.md)** <br>Template implementation of the Longest Processing Time (LPT) algorithm for task partiotioning.  |
+| class | **[model::LPTpartitioner](classmodel_1_1_l_p_tpartitioner)** <br>Template implementation of the Longest Processing Time (LPT) algorithm for task partiotioning.  |
 
 
 
@@ -173,4 +173,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

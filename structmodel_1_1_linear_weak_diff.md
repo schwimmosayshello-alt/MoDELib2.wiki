@@ -8,47 +8,47 @@ summary: A class template that performs the sum of two TrialExpressionBase.
 
 
 
-[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase]().  [More...](#detailed-description)
+[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  [More...](#detailed-description)
 
 
 `#include <LinearWeakDiff.h>`
 
-Inherits from [model::LinearWeakExpression< LinearWeakDiff< T1, T2 > >](Classes/structmodel_1_1_linear_weak_expression.md)
+Inherits from [model::LinearWeakExpression< LinearWeakDiff< T1, T2 > >](structmodel_1_1_linear_weak_expression)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef T1::TrialFunctionType | **[TrialFunctionType](Classes/structmodel_1_1_linear_weak_diff.md#typedef-trialfunctiontype)**  |
+| typedef T1::TrialFunctionType | **[TrialFunctionType](structmodel_1_1_linear_weak_diff#typedef-trialfunctiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md#function-linearweakdiff)**(const T1 & x, const T2 & y) |
-| | **[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md#function-linearweakdiff)**(T1 && x, const T2 & y) |
-| | **[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md#function-linearweakdiff)**(const T1 & x, T2 && y) |
-| | **[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md#function-linearweakdiff)**(T1 && x, T2 && y) |
-| Eigen::Matrix< double, Eigen::Dynamic, 1 > | **[globalVector](Classes/structmodel_1_1_linear_weak_diff.md#function-globalvector)**() const |
+| | **[LinearWeakDiff](structmodel_1_1_linear_weak_diff#function-linearweakdiff)**(const T1 & x, const T2 & y) |
+| | **[LinearWeakDiff](structmodel_1_1_linear_weak_diff#function-linearweakdiff)**(T1 && x, const T2 & y) |
+| | **[LinearWeakDiff](structmodel_1_1_linear_weak_diff#function-linearweakdiff)**(const T1 & x, T2 && y) |
+| | **[LinearWeakDiff](structmodel_1_1_linear_weak_diff#function-linearweakdiff)**(T1 && x, T2 && y) |
+| Eigen::Matrix< double, Eigen::Dynamic, 1 > | **[globalVector](structmodel_1_1_linear_weak_diff#function-globalvector)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< T1 > | **[op1](Classes/structmodel_1_1_linear_weak_diff.md#variable-op1)** <br>first operand  |
-| [ExpressionRef](Classes/classmodel_1_1_expression_ref.md)< T2 > | **[op2](Classes/structmodel_1_1_linear_weak_diff.md#variable-op2)** <br>second operand  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< T1 > | **[op1](structmodel_1_1_linear_weak_diff#variable-op1)** <br>first operand  |
+| [ExpressionRef](classmodel_1_1_expression_ref)< T2 > | **[op2](structmodel_1_1_linear_weak_diff#variable-op2)** <br>second operand  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::LinearWeakExpression< LinearWeakDiff< T1, T2 > >](Classes/structmodel_1_1_linear_weak_expression.md)**
+**Public Functions inherited from [model::LinearWeakExpression< LinearWeakDiff< T1, T2 > >](structmodel_1_1_linear_weak_expression)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_linear_weak_expression.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_linear_weak_expression.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_linear_weak_expression.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_linear_weak_expression.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_linear_weak_expression.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_linear_weak_expression#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_linear_weak_expression#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_linear_weak_expression#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_linear_weak_expression#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_linear_weak_expression#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -59,7 +59,7 @@ typename T2 >
 struct model::LinearWeakDiff;
 ```
 
-[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase](). 
+[A](class_a) class template that performs the sum of two [TrialExpressionBase](). 
 ## Public Types Documentation
 
 ### typedef TrialFunctionType
@@ -138,4 +138,4 @@ second operand
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

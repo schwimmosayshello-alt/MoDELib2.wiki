@@ -11,13 +11,13 @@ title: DislocationDynamics/MeshedDislocationLoop.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::MeshedDislocationLoop](Classes/structmodel_1_1_meshed_dislocation_loop.md)**  |
+| struct | **[model::MeshedDislocationLoop](structmodel_1_1_meshed_dislocation_loop)**  |
 
 
 
@@ -100,4 +100,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

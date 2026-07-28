@@ -11,13 +11,13 @@ title: include/SimplicialMeshActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SimplicialMeshActor](Classes/structmodel_1_1_simplicial_mesh_actor.md)**  |
+| struct | **[model::SimplicialMeshActor](structmodel_1_1_simplicial_mesh_actor)**  |
 
 
 
@@ -104,7 +104,7 @@ title: include/SimplicialMeshActor.h
 //#include <VertexReader.h>
 
 // See this for plane interactor
-// https://www.vtk.org/Wiki/VTK/Examples/Cxx/Widgets/ImplicitPlaneWidget2
+// https://www.vtk.org/Wiki/VTK/Cxx/Widgets/ImplicitPlaneWidget2
 
 // camera
 // https://www.vtk.org/pipermail/vtkusers/2014-January/082864.html
@@ -239,4 +239,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

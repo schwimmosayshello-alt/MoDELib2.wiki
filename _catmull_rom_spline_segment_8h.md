@@ -11,13 +11,13 @@ title: Geometry/CatmullRomSplineSegment.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::CatmullRomSplineSegment](Classes/classmodel_1_1_catmull_rom_spline_segment.md)**  |
+| class | **[model::CatmullRomSplineSegment](classmodel_1_1_catmull_rom_spline_segment)**  |
 
 
 
@@ -105,4 +105,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

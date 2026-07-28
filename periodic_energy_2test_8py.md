@@ -11,7 +11,7 @@ title: periodicEnergy/periodicEnergy/test.py
 
 | Name           |
 | -------------- |
-| **[test](Namespaces/namespacetest.md)**  |
+| **[test](namespacetest)**  |
 
 
 
@@ -36,9 +36,9 @@ EwaldLengthDivisions=2
 
 if compute:
     curDir=os.getcwd()
-    microstrucureFile=getStringInFile('inputFiles/initialMicrostructure.txt','microstructureFile')
-    microstrucureFileName=curDir+'/inputFiles/'+microstrucureFile
-    ddFileName=curDir+'/inputFiles/DD.txt'
+    microstrucureFile=getStringInFile('inputinitialMicrostructure.txt','microstructureFile')
+    microstrucureFileName=curDir+'/input'+microstrucureFile
+    ddFileName=curDir+'/inputDD.txt'
     
     for k in range(0,np.size(periodicImageMatrix,0)):
         periodicImageSize=periodicImageMatrix[k]
@@ -158,4 +158,4 @@ for k in range(0,len(fields)):
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

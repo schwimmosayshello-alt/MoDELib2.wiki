@@ -16,14 +16,14 @@ title: model::DislocationNodeContraction
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationNodeContraction](Classes/classmodel_1_1_dislocation_node_contraction.md#function-dislocationnodecontraction)**([DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| bool | **[contract](Classes/classmodel_1_1_dislocation_node_contraction.md#function-contract)**(std::shared_ptr< NetworkNodeType > nA, std::shared_ptr< NetworkNodeType > nB) |
+| | **[DislocationNodeContraction](classmodel_1_1_dislocation_node_contraction#function-dislocationnodecontraction)**([DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| bool | **[contract](classmodel_1_1_dislocation_node_contraction#function-contract)**(std::shared_ptr< NetworkNodeType > nA, std::shared_ptr< NetworkNodeType > nB) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const int | **[verboseNodeContraction](Classes/classmodel_1_1_dislocation_node_contraction.md#variable-verbosenodecontraction)**  |
+| const int | **[verboseNodeContraction](classmodel_1_1_dislocation_node_contraction#variable-verbosenodecontraction)**  |
 
 ## Detailed Description
 
@@ -64,4 +64,4 @@ const int verboseNodeContraction;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

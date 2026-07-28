@@ -13,61 +13,61 @@ Parallel Version (openMPI + openMP)  [More...](#detailed-description)
 
 `#include <ParticleSystemParallel.h>`
 
-Inherits from [model::ParticleSystemBase< _ParticleType >](Classes/classmodel_1_1_particle_system_base.md), [model::ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md), std::deque< _ParticleType >
+Inherits from [model::ParticleSystemBase< _ParticleType >](classmodel_1_1_particle_system_base), [model::ModelMPIbase](classmodel_1_1_model_m_p_ibase), std::deque< _ParticleType >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [ParticleSystemBaseType::SpatialCellType](Classes/classmodel_1_1_particle_system_base.md#typedef-spatialcelltype) | **[SpatialCellType](Classes/classmodel_1_1_particle_system_parallel.md#typedef-spatialcelltype)**  |
-| typedef [ParticleSystemBaseType::ParticleContainerType](Classes/classmodel_1_1_particle_system_base.md#typedef-particlecontainertype) | **[ParticleContainerType](Classes/classmodel_1_1_particle_system_parallel.md#typedef-particlecontainertype)**  |
+| typedef [ParticleSystemBaseType::SpatialCellType](classmodel_1_1_particle_system_base#typedef-spatialcelltype) | **[SpatialCellType](classmodel_1_1_particle_system_parallel#typedef-spatialcelltype)**  |
+| typedef [ParticleSystemBaseType::ParticleContainerType](classmodel_1_1_particle_system_base#typedef-particlecontainertype) | **[ParticleContainerType](classmodel_1_1_particle_system_parallel#typedef-particlecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ParticleSystemParallel](Classes/classmodel_1_1_particle_system_parallel.md#function-particlesystemparallel)**(int argc, char * argv[]) |
-| | **[ParticleSystemParallel](Classes/classmodel_1_1_particle_system_parallel.md#function-particlesystemparallel)**() |
-| template <typename ... AdditionalConstructorTypes\> <br>[ParticleType](Classes/classmodel_1_1_particle_system_base.md#typedef-particletype) * | **[addParticle](Classes/classmodel_1_1_particle_system_parallel.md#function-addparticle)**(const typename [ParticleSystemBaseType::PositionType](Classes/classmodel_1_1_particle_system_base.md#typedef-positiontype) & p, const AdditionalConstructorTypes &... args) |
-| template <typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeNeighborField](Classes/classmodel_1_1_particle_system_parallel.md#function-computeneighborfield)**(const OtherSourceTypes &... otherSources) |
-| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](Classes/classmodel_1_1_particle_system_parallel.md#function-computefield)**(std::deque< OtherParticleType > & fpDeq, const OtherSourceTypes &... otherSources) const |
-| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](Classes/classmodel_1_1_particle_system_parallel.md#function-computefield)**(OtherParticleType & part, const OtherSourceTypes &... otherSources) const |
+| | **[ParticleSystemParallel](classmodel_1_1_particle_system_parallel#function-particlesystemparallel)**(int argc, char * argv[]) |
+| | **[ParticleSystemParallel](classmodel_1_1_particle_system_parallel#function-particlesystemparallel)**() |
+| template <typename ... AdditionalConstructorTypes\> <br>[ParticleType](classmodel_1_1_particle_system_base#typedef-particletype) * | **[addParticle](classmodel_1_1_particle_system_parallel#function-addparticle)**(const typename [ParticleSystemBaseType::PositionType](classmodel_1_1_particle_system_base#typedef-positiontype) & p, const AdditionalConstructorTypes &... args) |
+| template <typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeNeighborField](classmodel_1_1_particle_system_parallel#function-computeneighborfield)**(const OtherSourceTypes &... otherSources) |
+| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](classmodel_1_1_particle_system_parallel#function-computefield)**(std::deque< OtherParticleType > & fpDeq, const OtherSourceTypes &... otherSources) const |
+| template <typename OtherParticleType ,typename FieldType ,typename... OtherSourceTypes\> <br>void | **[computeField](classmodel_1_1_particle_system_parallel#function-computefield)**(OtherParticleType & part, const OtherSourceTypes &... otherSources) const |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/classmodel_1_1_particle_system_parallel.md#friend-operator<<)**(T & os, const [ParticleContainerType](Classes/classmodel_1_1_particle_system_base.md#typedef-particlecontainertype) & pS)  |
+| T & | **[operator<<](classmodel_1_1_particle_system_parallel#friend-operator<<)**(T & os, const [ParticleContainerType](classmodel_1_1_particle_system_base#typedef-particlecontainertype) & pS)  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::ParticleSystemBase< _ParticleType >](Classes/classmodel_1_1_particle_system_base.md)**
+**Public Types inherited from [model::ParticleSystemBase< _ParticleType >](classmodel_1_1_particle_system_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _ParticleType::PositionType | **[PositionType](Classes/classmodel_1_1_particle_system_base.md#typedef-positiontype)**  |
+| typedef _ParticleType::PositionType | **[PositionType](classmodel_1_1_particle_system_base#typedef-positiontype)**  |
 
-**Public Functions inherited from [model::ParticleSystemBase< _ParticleType >](Classes/classmodel_1_1_particle_system_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| void | **[clearParticles](Classes/classmodel_1_1_particle_system_base.md#function-clearparticles)**() |
-| const [ParticleContainerType](Classes/classmodel_1_1_particle_system_base.md#typedef-particlecontainertype) & | **[particles](Classes/classmodel_1_1_particle_system_base.md#function-particles)**() const |
-| const SpatialCellObserverType::CellMapType & | **[cells](Classes/classmodel_1_1_particle_system_base.md#function-cells)**() const |
-| void | **[setCellSize](Classes/classmodel_1_1_particle_system_base.md#function-setcellsize)**(const double & cellSize) |
-
-**Public Functions inherited from [model::ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md)**
+**Public Functions inherited from [model::ParticleSystemBase< _ParticleType >](classmodel_1_1_particle_system_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md#function-modelmpibase)**(int argc, char * argv[]) |
-| | **[ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md#function-modelmpibase)**() |
-| | **[~ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md#function-~modelmpibase)**() |
-| void | **[initMPI](Classes/classmodel_1_1_model_m_p_ibase.md#function-initmpi)**(int argc, char * argv[]) |
-| const int & | **[mpiRank](Classes/classmodel_1_1_model_m_p_ibase.md#function-mpirank)**() |
-| const int & | **[mpiProcs](Classes/classmodel_1_1_model_m_p_ibase.md#function-mpiprocs)**() |
-| const int & | **[mpiInitialized](Classes/classmodel_1_1_model_m_p_ibase.md#function-mpiinitialized)**() |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[processorName](Classes/classmodel_1_1_model_m_p_ibase.md#function-processorname)**() |
+| void | **[clearParticles](classmodel_1_1_particle_system_base#function-clearparticles)**() |
+| const [ParticleContainerType](classmodel_1_1_particle_system_base#typedef-particlecontainertype) & | **[particles](classmodel_1_1_particle_system_base#function-particles)**() const |
+| const SpatialCellObserverType::CellMapType & | **[cells](classmodel_1_1_particle_system_base#function-cells)**() const |
+| void | **[setCellSize](classmodel_1_1_particle_system_base#function-setcellsize)**(const double & cellSize) |
+
+**Public Functions inherited from [model::ModelMPIbase](classmodel_1_1_model_m_p_ibase)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[ModelMPIbase](classmodel_1_1_model_m_p_ibase#function-modelmpibase)**(int argc, char * argv[]) |
+| | **[ModelMPIbase](classmodel_1_1_model_m_p_ibase#function-modelmpibase)**() |
+| | **[~ModelMPIbase](classmodel_1_1_model_m_p_ibase#function-~modelmpibase)**() |
+| void | **[initMPI](classmodel_1_1_model_m_p_ibase#function-initmpi)**(int argc, char * argv[]) |
+| const int & | **[mpiRank](classmodel_1_1_model_m_p_ibase#function-mpirank)**() |
+| const int & | **[mpiProcs](classmodel_1_1_model_m_p_ibase#function-mpiprocs)**() |
+| const int & | **[mpiInitialized](classmodel_1_1_model_m_p_ibase#function-mpiinitialized)**() |
+| const [std::string](triangle_8cpp#variable-string) & | **[processorName](classmodel_1_1_model_m_p_ibase#function-processorname)**() |
 
 
 ## Detailed Description
@@ -143,9 +143,9 @@ Compute nearest-neighbor particle interaction according to FieldType the number 
 
 This member function performs the following operations:
 
--1 Partitioning: -1.1 creates a [LPTpartitioner](Classes/classmodel_1_1_l_p_tpartitioner.md)
+-1 Partitioning: -1.1 creates a [LPTpartitioner](classmodel_1_1_l_p_tpartitioner)
 
--1.2 populate the [LPTpartitioner](Classes/classmodel_1_1_l_p_tpartitioner.md) using the particles stored in *this
+-1.2 populate the [LPTpartitioner](classmodel_1_1_l_p_tpartitioner) using the particles stored in *this
 
 -1.3 partition particles among MPI processes
 
@@ -207,4 +207,4 @@ Operator << use ParticleType specific << operator
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

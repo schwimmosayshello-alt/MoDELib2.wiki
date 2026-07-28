@@ -12,21 +12,21 @@ title: model::DislocationVelocitySolverBase
 
 `#include <DislocationVelocitySolverBase.h>`
 
-Inherited by [model::DislocationClimbSolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_climb_solver_base.md), [model::DislocationGlideSolverBase< DislocationNetworkType >](Classes/structmodel_1_1_dislocation_glide_solver_base.md)
+Inherited by [model::DislocationClimbSolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_climb_solver_base), [model::DislocationGlideSolverBase< DislocationNetworkType >](structmodel_1_1_dislocation_glide_solver_base)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-dislocationvelocitysolverbase)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| virtual | **[~DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-~dislocationvelocitysolverbase)**() =default |
-| virtual Eigen::VectorXd | **[getNodeVelocities](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#function-getnodevelocities)**() const =0 |
+| | **[DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base#function-dislocationvelocitysolverbase)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| virtual | **[~DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base#function-~dislocationvelocitysolverbase)**() =default |
+| virtual Eigen::VectorXd | **[getNodeVelocities](structmodel_1_1_dislocation_velocity_solver_base#function-getnodevelocities)**() const =0 |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & | **[DN](Classes/structmodel_1_1_dislocation_velocity_solver_base.md#variable-dn)**  |
+| const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & | **[DN](structmodel_1_1_dislocation_velocity_solver_base#variable-dn)**  |
 
 ## Detailed Description
 
@@ -60,7 +60,7 @@ virtual Eigen::VectorXd getNodeVelocities() const =0
 ```
 
 
-**Reimplemented by**: [model::GalerkinClimbSolver::getNodeVelocities](Classes/classmodel_1_1_galerkin_climb_solver.md#function-getnodevelocities), [model::GalerkinGlideSolver::getNodeVelocities](Classes/classmodel_1_1_galerkin_glide_solver.md#function-getnodevelocities), [model::PyGlideSolver::getNodeVelocities](Classes/classmodel_1_1_py_glide_solver.md#function-getnodevelocities)
+**Reimplemented by**: [model::GalerkinClimbSolver::getNodeVelocities](classmodel_1_1_galerkin_climb_solver#function-getnodevelocities), [model::GalerkinGlideSolver::getNodeVelocities](classmodel_1_1_galerkin_glide_solver#function-getnodevelocities), [model::PyGlideSolver::getNodeVelocities](classmodel_1_1_py_glide_solver#function-getnodevelocities)
 
 
 ## Public Attributes Documentation
@@ -74,4 +74,4 @@ const DislocationNetworkType & DN;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

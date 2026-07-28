@@ -13,8 +13,8 @@ title: osub
 
 |                | Name           |
 | -------------- | -------------- |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) * | **[ss](Classes/structosub.md#variable-ss)**  |
-| int | **[ssorient](Classes/structosub.md#variable-ssorient)**  |
+| [subseg](triangle_8cpp#typedef-subseg) * | **[ss](structosub#variable-ss)**  |
+| int | **[ssorient](structosub#variable-ssorient)**  |
 
 ## Public Attributes Documentation
 
@@ -34,4 +34,4 @@ int ssorient;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

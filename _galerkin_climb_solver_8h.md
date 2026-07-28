@@ -11,13 +11,13 @@ title: DislocationDynamics/GalerkinClimbSolver.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::GalerkinClimbSolver](Classes/classmodel_1_1_galerkin_climb_solver.md)**  |
+| class | **[model::GalerkinClimbSolver](classmodel_1_1_galerkin_climb_solver)**  |
 
 
 
@@ -100,4 +100,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

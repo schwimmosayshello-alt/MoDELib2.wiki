@@ -11,7 +11,7 @@ title: MicrostructureGeneration/src/MicrostructureGeneration/MicrostructureGener
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -633,4 +633,4 @@ bool MicrostructureGenerator::allPointsInMesh(const std::vector<VectorDimD>& poi
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

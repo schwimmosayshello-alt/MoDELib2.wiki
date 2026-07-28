@@ -16,24 +16,24 @@ title: model::StraightDislocationSegment
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StraightDislocationSegment](Classes/classmodel_1_1_straight_dislocation_segment.md#function-straightdislocationsegment)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & mat, const VectorDim & _P0, const VectorDim & _P1, const VectorDim & _b, const double & _length, const VectorDim & _t, const double & EwaldLength_in) |
-| void | **[updateGeometry](Classes/classmodel_1_1_straight_dislocation_segment.md#function-updategeometry)**() |
-| MatrixDim | **[nonSymmStress](Classes/classmodel_1_1_straight_dislocation_segment.md#function-nonsymmstress)**(const VectorDim & x) const |
-| MatrixDim | **[stress](Classes/classmodel_1_1_straight_dislocation_segment.md#function-stress)**(const VectorDim & x) const |
-| VectorDim | **[displacement](Classes/classmodel_1_1_straight_dislocation_segment.md#function-displacement)**(const VectorDim & x) const |
-| double | **[elasticInteractionEnergy](Classes/classmodel_1_1_straight_dislocation_segment.md#function-elasticinteractionenergy)**(const VectorDim & xA, const VectorDim & tA, const VectorDim & bA) const |
+| | **[StraightDislocationSegment](classmodel_1_1_straight_dislocation_segment#function-straightdislocationsegment)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & mat, const VectorDim & _P0, const VectorDim & _P1, const VectorDim & _b, const double & _length, const VectorDim & _t, const double & EwaldLength_in) |
+| void | **[updateGeometry](classmodel_1_1_straight_dislocation_segment#function-updategeometry)**() |
+| MatrixDim | **[nonSymmStress](classmodel_1_1_straight_dislocation_segment#function-nonsymmstress)**(const VectorDim & x) const |
+| MatrixDim | **[stress](classmodel_1_1_straight_dislocation_segment#function-stress)**(const VectorDim & x) const |
+| VectorDim | **[displacement](classmodel_1_1_straight_dislocation_segment#function-displacement)**(const VectorDim & x) const |
+| double | **[elasticInteractionEnergy](classmodel_1_1_straight_dislocation_segment#function-elasticinteractionenergy)**(const VectorDim & xA, const VectorDim & tA, const VectorDim & bA) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & | **[material](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-material)**  |
-| const VectorDim & | **[P0](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-p0)**  |
-| const VectorDim & | **[P1](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-p1)**  |
-| const VectorDim & | **[b](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-b)**  |
-| const double & | **[length](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-length)**  |
-| const VectorDim & | **[t](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-t)**  |
-| const double & | **[EwaldLength](Classes/classmodel_1_1_straight_dislocation_segment.md#variable-ewaldlength)**  |
+| const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & | **[material](classmodel_1_1_straight_dislocation_segment#variable-material)**  |
+| const VectorDim & | **[P0](classmodel_1_1_straight_dislocation_segment#variable-p0)**  |
+| const VectorDim & | **[P1](classmodel_1_1_straight_dislocation_segment#variable-p1)**  |
+| const VectorDim & | **[b](classmodel_1_1_straight_dislocation_segment#variable-b)**  |
+| const double & | **[length](classmodel_1_1_straight_dislocation_segment#variable-length)**  |
+| const VectorDim & | **[t](classmodel_1_1_straight_dislocation_segment#variable-t)**  |
+| const double & | **[EwaldLength](classmodel_1_1_straight_dislocation_segment#variable-ewaldlength)**  |
 
 ## Detailed Description
 
@@ -167,4 +167,4 @@ const double & EwaldLength;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,43 +12,43 @@ title: model::FluxMatrix
 
 `#include <ClusterDynamicsFEM.h>`
 
-Inherits from [model::EvalFunction< FluxMatrix< dim > >](Classes/structmodel_1_1_eval_function.md)
+Inherits from [model::EvalFunction< FluxMatrix< dim > >](structmodel_1_1_eval_function)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[ElementType](Classes/structmodel_1_1_flux_matrix.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_flux_matrix.md#typedef-elementtype)**  |
-| typedef Eigen::Matrix< double, dim+1, 1 > | **[BaryType](Classes/structmodel_1_1_flux_matrix.md#typedef-barytype)**  |
-| typedef Eigen::Matrix< double, [rows](Classes/structmodel_1_1_flux_matrix.md#variable-rows), [cols](Classes/structmodel_1_1_flux_matrix.md#variable-cols) > | **[MatrixType](Classes/structmodel_1_1_flux_matrix.md#typedef-matrixtype)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[ElementType](structmodel_1_1_flux_matrix#typedef-elementtype) | **[ElementType](structmodel_1_1_flux_matrix#typedef-elementtype)**  |
+| typedef Eigen::Matrix< double, dim+1, 1 > | **[BaryType](structmodel_1_1_flux_matrix#typedef-barytype)**  |
+| typedef Eigen::Matrix< double, [rows](structmodel_1_1_flux_matrix#variable-rows), [cols](structmodel_1_1_flux_matrix#variable-cols) > | **[MatrixType](structmodel_1_1_flux_matrix#typedef-matrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FluxMatrix](Classes/structmodel_1_1_flux_matrix.md#function-fluxmatrix)**(const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim > & cdp_in) |
-| const [MatrixType](Classes/structmodel_1_1_flux_matrix.md#typedef-matrixtype) | **[operator()](Classes/structmodel_1_1_flux_matrix.md#function-operator())**(const [ElementType](Classes/structmodel_1_1_flux_matrix.md#typedef-elementtype) & elem, const [BaryType](Classes/structmodel_1_1_flux_matrix.md#typedef-barytype) & bary) const |
+| | **[FluxMatrix](structmodel_1_1_flux_matrix#function-fluxmatrix)**(const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim > & cdp_in) |
+| const [MatrixType](structmodel_1_1_flux_matrix#typedef-matrixtype) | **[operator()](structmodel_1_1_flux_matrix#function-operator())**(const [ElementType](structmodel_1_1_flux_matrix#typedef-elementtype) & elem, const [BaryType](structmodel_1_1_flux_matrix#typedef-barytype) & bary) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[mSize](Classes/structmodel_1_1_flux_matrix.md#variable-msize)**  |
-| constexpr static int | **[rows](Classes/structmodel_1_1_flux_matrix.md#variable-rows)**  |
-| constexpr static int | **[cols](Classes/structmodel_1_1_flux_matrix.md#variable-cols)**  |
-| const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim > & | **[cdp](Classes/structmodel_1_1_flux_matrix.md#variable-cdp)**  |
+| constexpr static int | **[mSize](structmodel_1_1_flux_matrix#variable-msize)**  |
+| constexpr static int | **[rows](structmodel_1_1_flux_matrix#variable-rows)**  |
+| constexpr static int | **[cols](structmodel_1_1_flux_matrix#variable-cols)**  |
+| const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim > & | **[cdp](structmodel_1_1_flux_matrix#variable-cdp)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::EvalFunction< FluxMatrix< dim > >](Classes/structmodel_1_1_eval_function.md)**
+**Public Functions inherited from [model::EvalFunction< FluxMatrix< dim > >](structmodel_1_1_eval_function)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_eval_function.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_eval_function#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -134,4 +134,4 @@ const ClusterDynamicsParameters< dim > & cdp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

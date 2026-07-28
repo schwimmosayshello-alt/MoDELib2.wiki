@@ -12,63 +12,63 @@ title: model::DDPlaneField
 
 `#include <DDFieldWidget.h>`
 
-Inherits from QWidget, [model::TriangularMesh](Classes/classmodel_1_1_triangular_mesh.md), std::deque< FieldDataPnt >
+Inherits from QWidget, [model::TriangularMesh](classmodel_1_1_triangular_mesh), std::deque< FieldDataPnt >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< 3 >::[ElementType](Classes/structmodel_1_1_d_d_plane_field.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_d_d_plane_field.md#typedef-elementtype)**  |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_d_d_plane_field.md#typedef-vectordim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< 3 >::[ElementType](structmodel_1_1_d_d_plane_field#typedef-elementtype) | **[ElementType](structmodel_1_1_d_d_plane_field#typedef-elementtype)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_d_d_plane_field#typedef-vectordim)**  |
 
 ## Public Slots
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[resetPlane](Classes/structmodel_1_1_d_d_plane_field.md#slot-resetplane)**() |
-| void | **[modify](Classes/structmodel_1_1_d_d_plane_field.md#slot-modify)**() |
+| void | **[resetPlane](structmodel_1_1_d_d_plane_field#slot-resetplane)**() |
+| void | **[modify](structmodel_1_1_d_d_plane_field#slot-modify)**() |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDPlaneField](Classes/structmodel_1_1_d_d_plane_field.md#function-ddplanefield)**(vtkGenericOpenGLRenderWindow *const renWin_in, vtkRenderer *const renderer_in, const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & defectiveCrystal_in) |
-| | **[~DDPlaneField](Classes/structmodel_1_1_d_d_plane_field.md#function-~ddplanefield)**() |
-| const std::deque< [FieldDataPnt](Classes/structmodel_1_1_field_data_pnt.md) > & | **[dataPnts](Classes/structmodel_1_1_d_d_plane_field.md#function-datapnts)**() const |
-| std::deque< [FieldDataPnt](Classes/structmodel_1_1_field_data_pnt.md) > & | **[dataPnts](Classes/structmodel_1_1_d_d_plane_field.md#function-datapnts)**() |
-| void | **[compute](Classes/structmodel_1_1_d_d_plane_field.md#function-compute)**(const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & defectiveCrystal) |
-| void | **[plotField](Classes/structmodel_1_1_d_d_plane_field.md#function-plotfield)**(const int & valID, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< QCheckBox * > & microstructuresCheck, const vtkSmartPointer< vtkLookupTable > & lut) |
+| | **[DDPlaneField](structmodel_1_1_d_d_plane_field#function-ddplanefield)**(vtkGenericOpenGLRenderWindow *const renWin_in, vtkRenderer *const renderer_in, const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & defectiveCrystal_in) |
+| | **[~DDPlaneField](structmodel_1_1_d_d_plane_field#function-~ddplanefield)**() |
+| const std::deque< [FieldDataPnt](structmodel_1_1_field_data_pnt) > & | **[dataPnts](structmodel_1_1_d_d_plane_field#function-datapnts)**() const |
+| std::deque< [FieldDataPnt](structmodel_1_1_field_data_pnt) > & | **[dataPnts](structmodel_1_1_d_d_plane_field#function-datapnts)**() |
+| void | **[compute](structmodel_1_1_d_d_plane_field#function-compute)**(const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & defectiveCrystal) |
+| void | **[plotField](structmodel_1_1_d_d_plane_field#function-plotfield)**(const int & valID, const [std::vector](infinite_displacement_8m#function-vector)< QCheckBox * > & microstructuresCheck, const vtkSmartPointer< vtkLookupTable > & lut) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| QGridLayout * | **[mainLayout](Classes/structmodel_1_1_d_d_plane_field.md#variable-mainlayout)**  |
-| QGroupBox * | **[groupBox](Classes/structmodel_1_1_d_d_plane_field.md#variable-groupbox)**  |
-| QLineEdit * | **[posEdit](Classes/structmodel_1_1_d_d_plane_field.md#variable-posedit)**  |
-| QLineEdit * | **[normalEdit](Classes/structmodel_1_1_d_d_plane_field.md#variable-normaledit)**  |
-| QLineEdit * | **[meshSizeEdit](Classes/structmodel_1_1_d_d_plane_field.md#variable-meshsizeedit)**  |
-| vtkSmartPointer< vtkPolyData > | **[meshPolydata](Classes/structmodel_1_1_d_d_plane_field.md#variable-meshpolydata)**  |
-| vtkSmartPointer< vtkPolyDataMapper > | **[meshMapper](Classes/structmodel_1_1_d_d_plane_field.md#variable-meshmapper)**  |
-| vtkSmartPointer< vtkActor > | **[meshActor](Classes/structmodel_1_1_d_d_plane_field.md#variable-meshactor)**  |
-| vtkGenericOpenGLRenderWindow *const | **[renWin](Classes/structmodel_1_1_d_d_plane_field.md#variable-renwin)**  |
-| vtkRenderer *const | **[renderer](Classes/structmodel_1_1_d_d_plane_field.md#variable-renderer)**  |
-| const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & | **[defectiveCrystal](Classes/structmodel_1_1_d_d_plane_field.md#variable-defectivecrystal)**  |
-| std::shared_ptr< [MeshPlane](Classes/structmodel_1_1_mesh_plane.md)< 3 > > | **[plane](Classes/structmodel_1_1_d_d_plane_field.md#variable-plane)**  |
+| QGridLayout * | **[mainLayout](structmodel_1_1_d_d_plane_field#variable-mainlayout)**  |
+| QGroupBox * | **[groupBox](structmodel_1_1_d_d_plane_field#variable-groupbox)**  |
+| QLineEdit * | **[posEdit](structmodel_1_1_d_d_plane_field#variable-posedit)**  |
+| QLineEdit * | **[normalEdit](structmodel_1_1_d_d_plane_field#variable-normaledit)**  |
+| QLineEdit * | **[meshSizeEdit](structmodel_1_1_d_d_plane_field#variable-meshsizeedit)**  |
+| vtkSmartPointer< vtkPolyData > | **[meshPolydata](structmodel_1_1_d_d_plane_field#variable-meshpolydata)**  |
+| vtkSmartPointer< vtkPolyDataMapper > | **[meshMapper](structmodel_1_1_d_d_plane_field#variable-meshmapper)**  |
+| vtkSmartPointer< vtkActor > | **[meshActor](structmodel_1_1_d_d_plane_field#variable-meshactor)**  |
+| vtkGenericOpenGLRenderWindow *const | **[renWin](structmodel_1_1_d_d_plane_field#variable-renwin)**  |
+| vtkRenderer *const | **[renderer](structmodel_1_1_d_d_plane_field#variable-renderer)**  |
+| const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & | **[defectiveCrystal](structmodel_1_1_d_d_plane_field#variable-defectivecrystal)**  |
+| std::shared_ptr< [MeshPlane](structmodel_1_1_mesh_plane)< 3 > > | **[plane](structmodel_1_1_d_d_plane_field#variable-plane)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::TriangularMesh](Classes/classmodel_1_1_triangular_mesh.md)**
+**Public Functions inherited from [model::TriangularMesh](classmodel_1_1_triangular_mesh)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Vector2d & | **[vertex](Classes/classmodel_1_1_triangular_mesh.md#function-vertex)**(const size_t & vID) |
-| std::deque< Eigen::Vector2d > & | **[vertices](Classes/classmodel_1_1_triangular_mesh.md#function-vertices)**() |
-| const std::deque< Eigen::Vector2d > & | **[vertices](Classes/classmodel_1_1_triangular_mesh.md#function-vertices)**() const |
-| std::deque< Eigen::Vector3i > & | **[triangles](Classes/classmodel_1_1_triangular_mesh.md#function-triangles)**() |
-| const std::deque< Eigen::Vector3i > & | **[triangles](Classes/classmodel_1_1_triangular_mesh.md#function-triangles)**() const |
-| void | **[reMesh](Classes/classmodel_1_1_triangular_mesh.md#function-remesh)**(const std::deque< Eigen::Matrix< double, 2, 1 >> & boundaryPts, const std::deque< Eigen::Matrix< double, 2, 1 >> & internalPts, const double & meshSize, const [std::string](Files/triangle_8cpp.md#variable-string) & flags) |
-| void | **[reMesh](Classes/classmodel_1_1_triangular_mesh.md#function-remesh)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, 2, 1 >> & points, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< int, 2, 1 >> & segments, const double & meshSize, const [std::string](Files/triangle_8cpp.md#variable-string) & flags) |
+| const Eigen::Vector2d & | **[vertex](classmodel_1_1_triangular_mesh#function-vertex)**(const size_t & vID) |
+| std::deque< Eigen::Vector2d > & | **[vertices](classmodel_1_1_triangular_mesh#function-vertices)**() |
+| const std::deque< Eigen::Vector2d > & | **[vertices](classmodel_1_1_triangular_mesh#function-vertices)**() const |
+| std::deque< Eigen::Vector3i > & | **[triangles](classmodel_1_1_triangular_mesh#function-triangles)**() |
+| const std::deque< Eigen::Vector3i > & | **[triangles](classmodel_1_1_triangular_mesh#function-triangles)**() const |
+| void | **[reMesh](classmodel_1_1_triangular_mesh#function-remesh)**(const std::deque< Eigen::Matrix< double, 2, 1 >> & boundaryPts, const std::deque< Eigen::Matrix< double, 2, 1 >> & internalPts, const double & meshSize, const [std::string](triangle_8cpp#variable-string) & flags) |
+| void | **[reMesh](classmodel_1_1_triangular_mesh#function-remesh)**(const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, 2, 1 >> & points, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< int, 2, 1 >> & segments, const double & meshSize, const [std::string](triangle_8cpp#variable-string) & flags) |
 
 
 ## Public Types Documentation
@@ -245,4 +245,4 @@ std::shared_ptr< MeshPlane< 3 > > plane;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

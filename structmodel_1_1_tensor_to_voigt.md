@@ -16,7 +16,7 @@ title: model::TensorToVoigt
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[t2v](Classes/structmodel_1_1_tensor_to_voigt.md#function-t2v)**(const int & i, const int & j) |
+| int | **[t2v](structmodel_1_1_tensor_to_voigt#function-t2v)**(const int & i, const int & j) |
 
 ## Detailed Description
 
@@ -40,4 +40,4 @@ static inline int t2v(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

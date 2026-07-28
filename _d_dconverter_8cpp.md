@@ -11,7 +11,7 @@ title: DDconverter/DDconverter.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[main](Files/_d_dconverter_8cpp.md#function-main)**(int argc, char ** argv) |
+| int | **[main](_d_dconverter_8cpp#function-main)**(int argc, char ** argv) |
 
 
 ## Functions Documentation
@@ -82,4 +82,4 @@ int main(int argc, char** argv)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

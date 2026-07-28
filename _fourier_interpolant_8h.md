@@ -11,13 +11,13 @@ title: Math/FourierInterpolant.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::FourierInterpolant](Classes/structmodel_1_1_fourier_interpolant.md)**  |
+| struct | **[model::FourierInterpolant](structmodel_1_1_fourier_interpolant)**  |
 
 
 
@@ -64,4 +64,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

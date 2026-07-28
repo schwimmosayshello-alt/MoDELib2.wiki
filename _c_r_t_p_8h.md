@@ -11,13 +11,13 @@ title: Utilities/CRTP.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::CRTP](Classes/classmodel_1_1_c_r_t_p.md)** <br>Implementation of the Curiously Recurring Template Pattern ([CRTP]()). [CRTP]() achieves static polyphormism by offerings access to the derived class within the base class.  |
+| class | **[model::CRTP](classmodel_1_1_c_r_t_p)** <br>Implementation of the Curiously Recurring Template Pattern ([CRTP]()). [CRTP]() achieves static polyphormism by offerings access to the derived class within the base class.  |
 
 
 
@@ -64,4 +64,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

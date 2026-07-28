@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/StressStraight.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::StressStraight](Classes/classmodel_1_1_stress_straight.md)**  |
+| class | **[model::StressStraight](classmodel_1_1_stress_straight)**  |
 
 
 
@@ -90,4 +90,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

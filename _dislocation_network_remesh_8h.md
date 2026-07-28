@@ -11,13 +11,13 @@ title: DislocationDynamics/DislocationNetworkRemesh.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::DislocationNetworkRemesh](Classes/classmodel_1_1_dislocation_network_remesh.md)** <br>Class template that handles the nodal remesh of the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md).  |
+| class | **[model::DislocationNetworkRemesh](classmodel_1_1_dislocation_network_remesh)** <br>Class template that handles the nodal remesh of the [DislocationNetwork](classmodel_1_1_dislocation_network).  |
 
 
 
@@ -78,4 +78,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,7 +16,7 @@ title: model::GaussLegendre< 2, 16 >
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< double, 3, 16 > | **[abcsissasAndWeights](Classes/structmodel_1_1_gauss_legendre_3_012_00_0116_01_4.md#function-abcsissasandweights)**() |
+| Eigen::Matrix< double, 3, 16 > | **[abcsissasAndWeights](structmodel_1_1_gauss_legendre_3_012_00_0116_01_4#function-abcsissasandweights)**() |
 
 ## Public Functions Documentation
 
@@ -29,4 +29,4 @@ static inline Eigen::Matrix< double, 3, 16 > abcsissasAndWeights()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

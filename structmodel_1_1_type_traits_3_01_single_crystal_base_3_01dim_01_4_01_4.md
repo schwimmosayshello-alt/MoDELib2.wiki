@@ -16,11 +16,11 @@ title: model::TypeTraits< SingleCrystalBase< dim > >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [Lattice](Classes/classmodel_1_1_lattice.md)< dim > | **[LatticeType](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md#typedef-latticetype)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md#typedef-matrixdim)**  |
-| typedef std::map< size_t, std::shared_ptr< [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) > > | **[PlaneNormalContainerType](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md#typedef-planenormalcontainertype)**  |
-| typedef std::map< size_t, std::shared_ptr< [SlipSystem](Classes/structmodel_1_1_slip_system.md) > > | **[SlipSystemContainerType](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md#typedef-slipsystemcontainertype)**  |
-| typedef std::map< size_t, std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim > > > | **[SecondPhaseContainerType](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md#typedef-secondphasecontainertype)**  |
+| typedef [Lattice](classmodel_1_1_lattice)< dim > | **[LatticeType](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4#typedef-latticetype)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4#typedef-matrixdim)**  |
+| typedef std::map< size_t, std::shared_ptr< [GlidePlaneBase](structmodel_1_1_glide_plane_base) > > | **[PlaneNormalContainerType](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4#typedef-planenormalcontainertype)**  |
+| typedef std::map< size_t, std::shared_ptr< [SlipSystem](structmodel_1_1_slip_system) > > | **[SlipSystemContainerType](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4#typedef-slipsystemcontainertype)**  |
+| typedef std::map< size_t, std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim > > > | **[SecondPhaseContainerType](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4#typedef-secondphasecontainertype)**  |
 
 ## Detailed Description
 
@@ -68,4 +68,4 @@ typedef std::map<size_t,std::shared_ptr<SecondPhase<dim> > > model::TypeTraits< 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

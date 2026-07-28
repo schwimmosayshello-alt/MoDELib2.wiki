@@ -13,14 +13,14 @@ title: Doxybook2::TextMarkdownPrinter::PrintData
 
 |                | Name           |
 | -------------- | -------------- |
-| std::stringstream | **[ss](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-ss)**  |
-| int | **[indent](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-indent)**  |
-| std::list< ListData > | **[lists](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-lists)**  |
-| bool | **[quote](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-quote)**  |
-| bool | **[eol](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-eol)**  |
-| bool | **[tableHeader](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-tableheader)**  |
-| bool | **[inComputerOutput](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-incomputeroutput)**  |
-| bool | **[validLink](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_print_data.md#variable-validlink)**  |
+| std::stringstream | **[ss](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-ss)**  |
+| int | **[indent](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-indent)**  |
+| std::list< ListData > | **[lists](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-lists)**  |
+| bool | **[quote](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-quote)**  |
+| bool | **[eol](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-eol)**  |
+| bool | **[tableHeader](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-tableheader)**  |
+| bool | **[inComputerOutput](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-incomputeroutput)**  |
+| bool | **[validLink](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data#variable-validlink)**  |
 
 ## Public Attributes Documentation
 
@@ -82,4 +82,4 @@ bool validLink {false};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

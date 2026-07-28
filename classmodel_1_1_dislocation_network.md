@@ -12,205 +12,205 @@ title: model::DislocationNetwork
 
 `#include <DislocationNetwork.h>`
 
-Inherits from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md), [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md), [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](Classes/structmodel_1_1_weak_ptr_factory.md), std::map< TypeTraits< Derived >::LoopLinkType::KeyType, TypeTraits< Derived >::LoopLinkType >
+Inherits from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base), [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network), [model::CRTP< Derived >](classmodel_1_1_c_r_t_p), [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](structmodel_1_1_weak_ptr_factory), std::map< TypeTraits< Derived >::LoopLinkType::KeyType, TypeTraits< Derived >::LoopLinkType >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > | **[TraitsType](Classes/classmodel_1_1_dislocation_network.md#typedef-traitstype)**  |
-| typedef [TraitsType::LoopNetworkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-loopnetworktype) | **[LoopNetworkType](Classes/classmodel_1_1_dislocation_network.md#typedef-loopnetworktype)**  |
-| typedef [TraitsType::LoopType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-looptype) | **[LoopType](Classes/classmodel_1_1_dislocation_network.md#typedef-looptype)**  |
-| typedef [TraitsType::LoopNodeType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-loopnodetype) | **[LoopNodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-loopnodetype)**  |
-| typedef [TraitsType::LoopLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-looplinktype) | **[LoopLinkType](Classes/classmodel_1_1_dislocation_network.md#typedef-looplinktype)**  |
-| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-networknodetype)**  |
-| typedef [TraitsType::NetworkLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networklinktype) | **[NetworkLinkType](Classes/classmodel_1_1_dislocation_network.md#typedef-networklinktype)**  |
-| typedef [TraitsType::FlowType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-flowtype) | **[FlowType](Classes/classmodel_1_1_dislocation_network.md#typedef-flowtype)**  |
-| typedef TraitsType::VectorDim | **[VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim)**  |
-| typedef [TraitsType::VectorLowerDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-vectorlowerdim) | **[VectorLowerDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectorlowerdim)**  |
-| typedef [TraitsType::MatrixDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-matrixdim) | **[MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim)**  |
-| typedef [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > | **[MicrostructureContainerType](Classes/classmodel_1_1_dislocation_network.md#typedef-microstructurecontainertype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[ElementType](Classes/classmodel_1_1_dislocation_network.md#typedef-elementtype) | **[ElementType](Classes/classmodel_1_1_dislocation_network.md#typedef-elementtype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[NodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-nodetype) | **[NodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-nodetype)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[SimplexDim](Classes/classmodel_1_1_dislocation_network.md#typedef-simplexdim) | **[SimplexDim](Classes/classmodel_1_1_dislocation_network.md#typedef-simplexdim)**  |
-| typedef [MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)< dim >::[VectorMSize](Classes/classmodel_1_1_dislocation_network.md#typedef-vectormsize) | **[VectorMSize](Classes/classmodel_1_1_dislocation_network.md#typedef-vectormsize)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > | **[TraitsType](classmodel_1_1_dislocation_network#typedef-traitstype)**  |
+| typedef [TraitsType::LoopNetworkType](structmodel_1_1_dislocation_network_traits_base#typedef-loopnetworktype) | **[LoopNetworkType](classmodel_1_1_dislocation_network#typedef-loopnetworktype)**  |
+| typedef [TraitsType::LoopType](structmodel_1_1_dislocation_network_traits_base#typedef-looptype) | **[LoopType](classmodel_1_1_dislocation_network#typedef-looptype)**  |
+| typedef [TraitsType::LoopNodeType](structmodel_1_1_dislocation_network_traits_base#typedef-loopnodetype) | **[LoopNodeType](classmodel_1_1_dislocation_network#typedef-loopnodetype)**  |
+| typedef [TraitsType::LoopLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-looplinktype) | **[LoopLinkType](classmodel_1_1_dislocation_network#typedef-looplinktype)**  |
+| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](classmodel_1_1_dislocation_network#typedef-networknodetype)**  |
+| typedef [TraitsType::NetworkLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-networklinktype) | **[NetworkLinkType](classmodel_1_1_dislocation_network#typedef-networklinktype)**  |
+| typedef [TraitsType::FlowType](structmodel_1_1_dislocation_network_traits_base#typedef-flowtype) | **[FlowType](classmodel_1_1_dislocation_network#typedef-flowtype)**  |
+| typedef TraitsType::VectorDim | **[VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim)**  |
+| typedef [TraitsType::VectorLowerDim](structmodel_1_1_dislocation_network_traits_base#typedef-vectorlowerdim) | **[VectorLowerDim](classmodel_1_1_dislocation_network#typedef-vectorlowerdim)**  |
+| typedef [TraitsType::MatrixDim](structmodel_1_1_dislocation_network_traits_base#typedef-matrixdim) | **[MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim)**  |
+| typedef [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > | **[MicrostructureContainerType](classmodel_1_1_dislocation_network#typedef-microstructurecontainertype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[ElementType](classmodel_1_1_dislocation_network#typedef-elementtype) | **[ElementType](classmodel_1_1_dislocation_network#typedef-elementtype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[NodeType](classmodel_1_1_dislocation_network#typedef-nodetype) | **[NodeType](classmodel_1_1_dislocation_network#typedef-nodetype)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[SimplexDim](classmodel_1_1_dislocation_network#typedef-simplexdim) | **[SimplexDim](classmodel_1_1_dislocation_network#typedef-simplexdim)**  |
+| typedef [MicrostructureBase](structmodel_1_1_microstructure_base)< dim >::[VectorMSize](classmodel_1_1_dislocation_network#typedef-vectormsize) | **[VectorMSize](classmodel_1_1_dislocation_network#typedef-vectormsize)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[moveNodes](Classes/classmodel_1_1_dislocation_network.md#function-movenodes)**(const double & dt_in) |
-| void | **[storeSingleGlideStepDiscreteEvents](Classes/classmodel_1_1_dislocation_network.md#function-storesingleglidestepdiscreteevents)**(const long int & runID) |
-| void | **[executeSingleGlideStepDiscreteEvents](Classes/classmodel_1_1_dislocation_network.md#function-executesingleglidestepdiscreteevents)**(const long int & runID) |
-| void | **[updateBoundaryNodes](Classes/classmodel_1_1_dislocation_network.md#function-updateboundarynodes)**() |
-| bool | **[contract](Classes/classmodel_1_1_dislocation_network.md#function-contract)**(std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-networknodetype) > nA, std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-networknodetype) > nB) |
-| | **[DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md#function-dislocationnetwork)**([MicrostructureContainerType](Classes/classmodel_1_1_dislocation_network.md#typedef-microstructurecontainertype) & mc) |
-| virtual void | **[initializeConfiguration](Classes/classmodel_1_1_dislocation_network.md#function-initializeconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) override |
-| virtual void | **[solve](Classes/classmodel_1_1_dislocation_network.md#function-solve)**() override |
-| virtual void | **[reSolve](Classes/classmodel_1_1_dislocation_network.md#function-resolve)**() override |
-| virtual double | **[getDt](Classes/classmodel_1_1_dislocation_network.md#function-getdt)**() const override |
-| virtual void | **[output](Classes/classmodel_1_1_dislocation_network.md#function-output)**([DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const override |
-| virtual void | **[updateConfiguration](Classes/classmodel_1_1_dislocation_network.md#function-updateconfiguration)**() override |
-| virtual [MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim) | **[averagePlasticDistortion](Classes/classmodel_1_1_dislocation_network.md#function-averageplasticdistortion)**() const override |
-| virtual [MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim) | **[averagePlasticDistortionRate](Classes/classmodel_1_1_dislocation_network.md#function-averageplasticdistortionrate)**() const override |
-| [VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim) | **[displacement](Classes/classmodel_1_1_dislocation_network.md#function-displacement)**(const [VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim) & x, const [NodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-nodetype) * const , const [ElementType](Classes/classmodel_1_1_dislocation_network.md#typedef-elementtype) * const , const [SimplexDim](Classes/classmodel_1_1_dislocation_network.md#typedef-simplexdim) * const ) const override |
-| [MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim) | **[stress](Classes/classmodel_1_1_dislocation_network.md#function-stress)**(const [VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim) & x, const [NodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-nodetype) * const , const [ElementType](Classes/classmodel_1_1_dislocation_network.md#typedef-elementtype) *const ele, const [SimplexDim](Classes/classmodel_1_1_dislocation_network.md#typedef-simplexdim) *const guess) const override |
-| virtual [MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim) | **[averageStress](Classes/classmodel_1_1_dislocation_network.md#function-averagestress)**() const override |
-| [VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim) | **[inelasticDisplacementRate](Classes/classmodel_1_1_dislocation_network.md#function-inelasticdisplacementrate)**(const [VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim) & , const [NodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-nodetype) * const , const [ElementType](Classes/classmodel_1_1_dislocation_network.md#typedef-elementtype) * const , const [SimplexDim](Classes/classmodel_1_1_dislocation_network.md#typedef-simplexdim) * const ) const override |
-| [VectorMSize](Classes/classmodel_1_1_dislocation_network.md#typedef-vectormsize) | **[mobileConcentration](Classes/classmodel_1_1_dislocation_network.md#function-mobileconcentration)**(const [VectorDim](Classes/classmodel_1_1_dislocation_network.md#typedef-vectordim) & x, const [NodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-nodetype) * const node, const [ElementType](Classes/classmodel_1_1_dislocation_network.md#typedef-elementtype) * const ele, const [SimplexDim](Classes/classmodel_1_1_dislocation_network.md#typedef-simplexdim) * const guess) const override |
-| void | **[setConfiguration](Classes/classmodel_1_1_dislocation_network.md#function-setconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & evl) |
-| void | **[addConfiguration](Classes/classmodel_1_1_dislocation_network.md#function-addconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & evl) |
-| [MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim) | **[averagePlasticStrain](Classes/classmodel_1_1_dislocation_network.md#function-averageplasticstrain)**() const |
-| std::map< std::pair< int, int >, double > | **[slipSystemAveragePlasticDistortion](Classes/classmodel_1_1_dislocation_network.md#function-slipsystemaverageplasticdistortion)**() const |
-| [MatrixDim](Classes/classmodel_1_1_dislocation_network.md#typedef-matrixdim) | **[averagePlasticStrainRate](Classes/classmodel_1_1_dislocation_network.md#function-averageplasticstrainrate)**() const |
-| void | **[updateGeometry](Classes/classmodel_1_1_dislocation_network.md#function-updategeometry)**() |
-| std::tuple< double, double, double, double > | **[networkLength](Classes/classmodel_1_1_dislocation_network.md#function-networklength)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::tuple< double, double, double, double > > | **[networkLengthPerSlipSystem](Classes/classmodel_1_1_dislocation_network.md#function-networklengthperslipsystem)**() const |
-| bool | **[isClimbStep](Classes/classmodel_1_1_dislocation_network.md#function-isclimbstep)**() const |
-| const std::shared_ptr< [InclusionMicrostructure](Classes/structmodel_1_1_inclusion_microstructure.md)< dim > > & | **[inclusions](Classes/classmodel_1_1_dislocation_network.md#function-inclusions)**() const |
+| void | **[moveNodes](classmodel_1_1_dislocation_network#function-movenodes)**(const double & dt_in) |
+| void | **[storeSingleGlideStepDiscreteEvents](classmodel_1_1_dislocation_network#function-storesingleglidestepdiscreteevents)**(const long int & runID) |
+| void | **[executeSingleGlideStepDiscreteEvents](classmodel_1_1_dislocation_network#function-executesingleglidestepdiscreteevents)**(const long int & runID) |
+| void | **[updateBoundaryNodes](classmodel_1_1_dislocation_network#function-updateboundarynodes)**() |
+| bool | **[contract](classmodel_1_1_dislocation_network#function-contract)**(std::shared_ptr< [NetworkNodeType](classmodel_1_1_dislocation_network#typedef-networknodetype) > nA, std::shared_ptr< [NetworkNodeType](classmodel_1_1_dislocation_network#typedef-networknodetype) > nB) |
+| | **[DislocationNetwork](classmodel_1_1_dislocation_network#function-dislocationnetwork)**([MicrostructureContainerType](classmodel_1_1_dislocation_network#typedef-microstructurecontainertype) & mc) |
+| virtual void | **[initializeConfiguration](classmodel_1_1_dislocation_network#function-initializeconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) override |
+| virtual void | **[solve](classmodel_1_1_dislocation_network#function-solve)**() override |
+| virtual void | **[reSolve](classmodel_1_1_dislocation_network#function-resolve)**() override |
+| virtual double | **[getDt](classmodel_1_1_dislocation_network#function-getdt)**() const override |
+| virtual void | **[output](classmodel_1_1_dislocation_network#function-output)**([DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, [DDauxIO](structmodel_1_1_d_daux_i_o)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const override |
+| virtual void | **[updateConfiguration](classmodel_1_1_dislocation_network#function-updateconfiguration)**() override |
+| virtual [MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim) | **[averagePlasticDistortion](classmodel_1_1_dislocation_network#function-averageplasticdistortion)**() const override |
+| virtual [MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim) | **[averagePlasticDistortionRate](classmodel_1_1_dislocation_network#function-averageplasticdistortionrate)**() const override |
+| [VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim) | **[displacement](classmodel_1_1_dislocation_network#function-displacement)**(const [VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim) & x, const [NodeType](classmodel_1_1_dislocation_network#typedef-nodetype) * const , const [ElementType](classmodel_1_1_dislocation_network#typedef-elementtype) * const , const [SimplexDim](classmodel_1_1_dislocation_network#typedef-simplexdim) * const ) const override |
+| [MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim) | **[stress](classmodel_1_1_dislocation_network#function-stress)**(const [VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim) & x, const [NodeType](classmodel_1_1_dislocation_network#typedef-nodetype) * const , const [ElementType](classmodel_1_1_dislocation_network#typedef-elementtype) *const ele, const [SimplexDim](classmodel_1_1_dislocation_network#typedef-simplexdim) *const guess) const override |
+| virtual [MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim) | **[averageStress](classmodel_1_1_dislocation_network#function-averagestress)**() const override |
+| [VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim) | **[inelasticDisplacementRate](classmodel_1_1_dislocation_network#function-inelasticdisplacementrate)**(const [VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim) & , const [NodeType](classmodel_1_1_dislocation_network#typedef-nodetype) * const , const [ElementType](classmodel_1_1_dislocation_network#typedef-elementtype) * const , const [SimplexDim](classmodel_1_1_dislocation_network#typedef-simplexdim) * const ) const override |
+| [VectorMSize](classmodel_1_1_dislocation_network#typedef-vectormsize) | **[mobileConcentration](classmodel_1_1_dislocation_network#function-mobileconcentration)**(const [VectorDim](classmodel_1_1_dislocation_network#typedef-vectordim) & x, const [NodeType](classmodel_1_1_dislocation_network#typedef-nodetype) * const node, const [ElementType](classmodel_1_1_dislocation_network#typedef-elementtype) * const ele, const [SimplexDim](classmodel_1_1_dislocation_network#typedef-simplexdim) * const guess) const override |
+| void | **[setConfiguration](classmodel_1_1_dislocation_network#function-setconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & evl) |
+| void | **[addConfiguration](classmodel_1_1_dislocation_network#function-addconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & evl) |
+| [MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim) | **[averagePlasticStrain](classmodel_1_1_dislocation_network#function-averageplasticstrain)**() const |
+| std::map< std::pair< int, int >, double > | **[slipSystemAveragePlasticDistortion](classmodel_1_1_dislocation_network#function-slipsystemaverageplasticdistortion)**() const |
+| [MatrixDim](classmodel_1_1_dislocation_network#typedef-matrixdim) | **[averagePlasticStrainRate](classmodel_1_1_dislocation_network#function-averageplasticstrainrate)**() const |
+| void | **[updateGeometry](classmodel_1_1_dislocation_network#function-updategeometry)**() |
+| std::tuple< double, double, double, double > | **[networkLength](classmodel_1_1_dislocation_network#function-networklength)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< std::tuple< double, double, double, double > > | **[networkLengthPerSlipSystem](classmodel_1_1_dislocation_network#function-networklengthperslipsystem)**() const |
+| bool | **[isClimbStep](classmodel_1_1_dislocation_network#function-isclimbstep)**() const |
+| const std::shared_ptr< [InclusionMicrostructure](structmodel_1_1_inclusion_microstructure)< dim > > & | **[inclusions](classmodel_1_1_dislocation_network#function-inclusions)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[NdofXnode](Classes/classmodel_1_1_dislocation_network.md#variable-ndofxnode)**  |
-| int | **[verboseDislocationNetwork](Classes/classmodel_1_1_dislocation_network.md#variable-verbosedislocationnetwork)**  |
-| size_t | **[glideStepsSinceLastClimb](Classes/classmodel_1_1_dislocation_network.md#variable-glidestepssincelastclimb)**  |
-| std::shared_ptr< [DislocationGlideSolverBase](Classes/structmodel_1_1_dislocation_glide_solver_base.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > > | **[glideSolver](Classes/classmodel_1_1_dislocation_network.md#variable-glidesolver)**  |
-| std::shared_ptr< [DislocationClimbSolverBase](Classes/structmodel_1_1_dislocation_climb_solver_base.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > > | **[climbSolver](Classes/classmodel_1_1_dislocation_network.md#variable-climbsolver)**  |
-| [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & | **[ddBase](Classes/classmodel_1_1_dislocation_network.md#variable-ddbase)**  |
-| [DislocationNetworkRemesh](Classes/classmodel_1_1_dislocation_network_remesh.md)< [LoopNetworkType](Classes/classmodel_1_1_dislocation_network.md#typedef-loopnetworktype) > | **[networkRemesher](Classes/classmodel_1_1_dislocation_network.md#variable-networkremesher)**  |
-| [DislocationJunctionFormation](Classes/classmodel_1_1_dislocation_junction_formation.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > | **[junctionsMaker](Classes/classmodel_1_1_dislocation_network.md#variable-junctionsmaker)**  |
-| const std::shared_ptr< [BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > > | **[crossSlipModel](Classes/classmodel_1_1_dislocation_network.md#variable-crossslipmodel)**  |
-| [DislocationCrossSlip](Classes/classmodel_1_1_dislocation_cross_slip.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > | **[crossSlipMaker](Classes/classmodel_1_1_dislocation_network.md#variable-crossslipmaker)**  |
-| [DislocationNodeContraction](Classes/classmodel_1_1_dislocation_node_contraction.md)< [LoopNetworkType](Classes/classmodel_1_1_dislocation_network.md#typedef-loopnetworktype) > | **[nodeContractor](Classes/classmodel_1_1_dislocation_network.md#variable-nodecontractor)**  |
-| [DDtimeStepper](Classes/structmodel_1_1_d_dtime_stepper.md)< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< dim > > | **[timeStepper](Classes/classmodel_1_1_dislocation_network.md#variable-timestepper)**  |
-| std::shared_ptr< [StochasticForceGenerator](Classes/structmodel_1_1_stochastic_force_generator.md) > | **[stochasticForceGenerator](Classes/classmodel_1_1_dislocation_network.md#variable-stochasticforcegenerator)**  |
-| int | **[ddSolverType](Classes/classmodel_1_1_dislocation_network.md#variable-ddsolvertype)**  |
-| int | **[bulkNucleationModel](Classes/classmodel_1_1_dislocation_network.md#variable-bulknucleationmodel)**  |
-| int | **[surfaceNucleationModel](Classes/classmodel_1_1_dislocation_network.md#variable-surfacenucleationmodel)**  |
-| bool | **[computeDDinteractions](Classes/classmodel_1_1_dislocation_network.md#variable-computeddinteractions)**  |
-| bool | **[outputQuadraturePoints](Classes/classmodel_1_1_dislocation_network.md#variable-outputquadraturepoints)**  |
-| bool | **[outputLinkingNumbers](Classes/classmodel_1_1_dislocation_network.md#variable-outputlinkingnumbers)**  |
-| bool | **[outputLoopLength](Classes/classmodel_1_1_dislocation_network.md#variable-outputlooplength)**  |
-| bool | **[outputSegmentPairDistances](Classes/classmodel_1_1_dislocation_network.md#variable-outputsegmentpairdistances)**  |
-| const bool | **[outputPlasticDistortionPerSlipSystem](Classes/classmodel_1_1_dislocation_network.md#variable-outputplasticdistortionperslipsystem)**  |
-| const bool | **[outputDislocationDensityPerSlipSystem](Classes/classmodel_1_1_dislocation_network.md#variable-outputdislocationdensityperslipsystem)**  |
-| const bool | **[computeElasticEnergyPerLength](Classes/classmodel_1_1_dislocation_network.md#variable-computeelasticenergyperlength)**  |
-| double | **[alphaLineTension](Classes/classmodel_1_1_dislocation_network.md#variable-alphalinetension)**  |
-| std::set< const [LoopNodeType](Classes/classmodel_1_1_dislocation_network.md#typedef-loopnodetype) * > | **[danglingBoundaryLoopNodes](Classes/classmodel_1_1_dislocation_network.md#variable-danglingboundaryloopnodes)**  |
-| const bool | **[use_velocityFilter](Classes/classmodel_1_1_dislocation_network.md#variable-use-velocityfilter)**  |
-| const double | **[velocityReductionFactor](Classes/classmodel_1_1_dislocation_network.md#variable-velocityreductionfactor)**  |
-| const Eigen::Matrix< double, Eigen::Dynamic, dim > | **[nodalVelocityConstraints](Classes/classmodel_1_1_dislocation_network.md#variable-nodalvelocityconstraints)**  |
-| const std::set< int > | **[subcyclingBins](Classes/classmodel_1_1_dislocation_network.md#variable-subcyclingbins)**  |
-| const int | **[verboseDislocationNode](Classes/classmodel_1_1_dislocation_network.md#variable-verbosedislocationnode)**  |
+| constexpr static int | **[NdofXnode](classmodel_1_1_dislocation_network#variable-ndofxnode)**  |
+| int | **[verboseDislocationNetwork](classmodel_1_1_dislocation_network#variable-verbosedislocationnetwork)**  |
+| size_t | **[glideStepsSinceLastClimb](classmodel_1_1_dislocation_network#variable-glidestepssincelastclimb)**  |
+| std::shared_ptr< [DislocationGlideSolverBase](structmodel_1_1_dislocation_glide_solver_base)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > > | **[glideSolver](classmodel_1_1_dislocation_network#variable-glidesolver)**  |
+| std::shared_ptr< [DislocationClimbSolverBase](structmodel_1_1_dislocation_climb_solver_base)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > > | **[climbSolver](classmodel_1_1_dislocation_network#variable-climbsolver)**  |
+| [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & | **[ddBase](classmodel_1_1_dislocation_network#variable-ddbase)**  |
+| [DislocationNetworkRemesh](classmodel_1_1_dislocation_network_remesh)< [LoopNetworkType](classmodel_1_1_dislocation_network#typedef-loopnetworktype) > | **[networkRemesher](classmodel_1_1_dislocation_network#variable-networkremesher)**  |
+| [DislocationJunctionFormation](classmodel_1_1_dislocation_junction_formation)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > | **[junctionsMaker](classmodel_1_1_dislocation_network#variable-junctionsmaker)**  |
+| const std::shared_ptr< [BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > > | **[crossSlipModel](classmodel_1_1_dislocation_network#variable-crossslipmodel)**  |
+| [DislocationCrossSlip](classmodel_1_1_dislocation_cross_slip)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > | **[crossSlipMaker](classmodel_1_1_dislocation_network#variable-crossslipmaker)**  |
+| [DislocationNodeContraction](classmodel_1_1_dislocation_node_contraction)< [LoopNetworkType](classmodel_1_1_dislocation_network#typedef-loopnetworktype) > | **[nodeContractor](classmodel_1_1_dislocation_network#variable-nodecontractor)**  |
+| [DDtimeStepper](structmodel_1_1_d_dtime_stepper)< [DislocationNetwork](classmodel_1_1_dislocation_network)< dim > > | **[timeStepper](classmodel_1_1_dislocation_network#variable-timestepper)**  |
+| std::shared_ptr< [StochasticForceGenerator](structmodel_1_1_stochastic_force_generator) > | **[stochasticForceGenerator](classmodel_1_1_dislocation_network#variable-stochasticforcegenerator)**  |
+| int | **[ddSolverType](classmodel_1_1_dislocation_network#variable-ddsolvertype)**  |
+| int | **[bulkNucleationModel](classmodel_1_1_dislocation_network#variable-bulknucleationmodel)**  |
+| int | **[surfaceNucleationModel](classmodel_1_1_dislocation_network#variable-surfacenucleationmodel)**  |
+| bool | **[computeDDinteractions](classmodel_1_1_dislocation_network#variable-computeddinteractions)**  |
+| bool | **[outputQuadraturePoints](classmodel_1_1_dislocation_network#variable-outputquadraturepoints)**  |
+| bool | **[outputLinkingNumbers](classmodel_1_1_dislocation_network#variable-outputlinkingnumbers)**  |
+| bool | **[outputLoopLength](classmodel_1_1_dislocation_network#variable-outputlooplength)**  |
+| bool | **[outputSegmentPairDistances](classmodel_1_1_dislocation_network#variable-outputsegmentpairdistances)**  |
+| const bool | **[outputPlasticDistortionPerSlipSystem](classmodel_1_1_dislocation_network#variable-outputplasticdistortionperslipsystem)**  |
+| const bool | **[outputDislocationDensityPerSlipSystem](classmodel_1_1_dislocation_network#variable-outputdislocationdensityperslipsystem)**  |
+| const bool | **[computeElasticEnergyPerLength](classmodel_1_1_dislocation_network#variable-computeelasticenergyperlength)**  |
+| double | **[alphaLineTension](classmodel_1_1_dislocation_network#variable-alphalinetension)**  |
+| std::set< const [LoopNodeType](classmodel_1_1_dislocation_network#typedef-loopnodetype) * > | **[danglingBoundaryLoopNodes](classmodel_1_1_dislocation_network#variable-danglingboundaryloopnodes)**  |
+| const bool | **[use_velocityFilter](classmodel_1_1_dislocation_network#variable-use-velocityfilter)**  |
+| const double | **[velocityReductionFactor](classmodel_1_1_dislocation_network#variable-velocityreductionfactor)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, dim > | **[nodalVelocityConstraints](classmodel_1_1_dislocation_network#variable-nodalvelocityconstraints)**  |
+| const std::set< int > | **[subcyclingBins](classmodel_1_1_dislocation_network#variable-subcyclingbins)**  |
+| const int | **[verboseDislocationNode](classmodel_1_1_dislocation_network#variable-verbosedislocationnode)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
+**Public Types inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [FiniteElement](Classes/classmodel_1_1_finite_element.md)< [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) > | **[FiniteElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-finiteelementtype)**  |
+| typedef [FiniteElement](classmodel_1_1_finite_element)< [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) > | **[FiniteElementType](structmodel_1_1_microstructure_base#typedef-finiteelementtype)**  |
 
-**Public Functions inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-microstructurebase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & tag_in, [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > & m_in) |
-| virtual | **[~MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-~microstructurebase)**() =default |
-| double | **[timeSinceLastUpdate](Classes/structmodel_1_1_microstructure_base.md#function-timesincelastupdate)**() const |
-| std::set< const [Grain](Classes/classmodel_1_1_grain.md)< dim > * > | **[pointGrains](Classes/structmodel_1_1_microstructure_base.md#function-pointgrains)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) *const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) *const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) *const guess) const |
-
-**Public Attributes inherited from [model::MicrostructureBase< dim >](Classes/structmodel_1_1_microstructure_base.md)**
+**Public Functions inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[mSize](Classes/structmodel_1_1_microstructure_base.md#variable-msize)**  |
-| constexpr int | **[iSize](Classes/structmodel_1_1_microstructure_base.md#variable-isize)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_microstructure_base.md#variable-tag)**  |
-| [MicrostructureContainerType](Classes/structmodel_1_1_microstructure_base.md#typedef-microstructurecontainertype) & | **[microstructures](Classes/structmodel_1_1_microstructure_base.md#variable-microstructures)**  |
-| double | **[lastUpdateTime](Classes/structmodel_1_1_microstructure_base.md#variable-lastupdatetime)**  |
+| | **[MicrostructureBase](structmodel_1_1_microstructure_base#function-microstructurebase)**(const [std::string](triangle_8cpp#variable-string) & tag_in, [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > & m_in) |
+| virtual | **[~MicrostructureBase](structmodel_1_1_microstructure_base#function-~microstructurebase)**() =default |
+| double | **[timeSinceLastUpdate](structmodel_1_1_microstructure_base#function-timesincelastupdate)**() const |
+| std::set< const [Grain](classmodel_1_1_grain)< dim > * > | **[pointGrains](structmodel_1_1_microstructure_base#function-pointgrains)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) *const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) *const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) *const guess) const |
 
-**Public Types inherited from [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) > | **[LoopContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopcontainertype)**  |
-| typedef std::map< typename LoopLinkType::KeyType, [LoopLinkType](Classes/classmodel_1_1_loop_network.md#typedef-looplinktype) > | **[LoopLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-looplinkcontainertype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) > | **[LoopNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodecontainertype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [NetworkNodeType](Classes/classmodel_1_1_loop_network.md#typedef-networknodetype) > | **[NetworkNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networknodecontainertype)**  |
-| typedef [WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)< Derived, [NetworkLinkType](Classes/classmodel_1_1_loop_network.md#typedef-networklinktype) > | **[NetworkLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networklinkcontainertype)**  |
-| typedef [LoopNodeContainerType::SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype)**  |
-| typedef [NetworkNodeContainerType::SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype)**  |
-
-**Public Functions inherited from [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md)**
+**Public Attributes inherited from [model::MicrostructureBase< dim >](structmodel_1_1_microstructure_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [LoopContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopcontainertype) & | **[loops](Classes/classmodel_1_1_loop_network.md#function-loops)**() const |
-| [LoopContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopcontainertype) & | **[loops](Classes/classmodel_1_1_loop_network.md#function-loops)**() |
-| const [LoopNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodecontainertype) & | **[loopNodes](Classes/classmodel_1_1_loop_network.md#function-loopnodes)**() const |
-| [LoopNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodecontainertype) & | **[loopNodes](Classes/classmodel_1_1_loop_network.md#function-loopnodes)**() |
-| const [NetworkNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networknodecontainertype) & | **[networkNodes](Classes/classmodel_1_1_loop_network.md#function-networknodes)**() const |
-| [NetworkNodeContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networknodecontainertype) & | **[networkNodes](Classes/classmodel_1_1_loop_network.md#function-networknodes)**() |
-| [LoopLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-looplinkcontainertype) & | **[loopLinks](Classes/classmodel_1_1_loop_network.md#function-looplinks)**() |
-| const [LoopLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-looplinkcontainertype) & | **[loopLinks](Classes/classmodel_1_1_loop_network.md#function-looplinks)**() const |
-| [NetworkLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networklinkcontainertype) & | **[networkLinks](Classes/classmodel_1_1_loop_network.md#function-networklinks)**() |
-| const [NetworkLinkContainerType](Classes/classmodel_1_1_loop_network.md#typedef-networklinkcontainertype) & | **[networkLinks](Classes/classmodel_1_1_loop_network.md#function-networklinks)**() const |
-| void | **[insertLoop](Classes/classmodel_1_1_loop_network.md#function-insertloop)**(const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) > & loop, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) >> nodes) |
-| void | **[insertLoop](Classes/classmodel_1_1_loop_network.md#function-insertloop)**(const std::shared_ptr< [LoopType](Classes/classmodel_1_1_loop_network.md#typedef-looptype) > & loop, const std::deque< std::shared_ptr< [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) >> nodes) |
-| void | **[deleteLoop](Classes/classmodel_1_1_loop_network.md#function-deleteloop)**(const size_t & loopID) |
-| [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) | **[expandNetworkLink](Classes/classmodel_1_1_loop_network.md#function-expandnetworklink)**(const std::shared_ptr< [NetworkLinkType](Classes/classmodel_1_1_loop_network.md#typedef-networklinktype) > & Lij, const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & networkNode) |
-| [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) | **[expandLoopLink](Classes/classmodel_1_1_loop_network.md#function-expandlooplink)**(const [LoopLinkType](Classes/classmodel_1_1_loop_network.md#typedef-looplinktype) & Lij, const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & loopNode) |
-| void | **[removeNetworkNode](Classes/classmodel_1_1_loop_network.md#function-removenetworknode)**(const size_t & nodeID) |
-| void | **[removeNetworkNode](Classes/classmodel_1_1_loop_network.md#function-removenetworknode)**(const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & node) |
-| void | **[removeLoopNode](Classes/classmodel_1_1_loop_network.md#function-removeloopnode)**(const size_t & nodeID) |
-| void | **[removeLoopNode](Classes/classmodel_1_1_loop_network.md#function-removeloopnode)**(const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & node) |
-| bool | **[contractLoopNodes](Classes/classmodel_1_1_loop_network.md#function-contractloopnodes)**(const [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) *const Ni, const [LoopNodeType](Classes/classmodel_1_1_loop_network.md#typedef-loopnodetype) *const Nj) |
-| bool | **[contractLoopNodes](Classes/classmodel_1_1_loop_network.md#function-contractloopnodes)**(const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & Ni, const [SharedLoopNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharedloopnodeptrtype) & Nj) |
-| bool | **[contractNetworkNodes](Classes/classmodel_1_1_loop_network.md#function-contractnetworknodes)**(const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & Ni, const [SharedNetworkNodePtrType](Classes/classmodel_1_1_loop_network.md#typedef-sharednetworknodeptrtype) & Nj) |
-| void | **[printLoops](Classes/classmodel_1_1_loop_network.md#function-printloops)**() const |
-| void | **[printLoopNodes](Classes/classmodel_1_1_loop_network.md#function-printloopnodes)**() const |
-| void | **[printNetworkNodes](Classes/classmodel_1_1_loop_network.md#function-printnetworknodes)**() const |
+| constexpr int | **[mSize](structmodel_1_1_microstructure_base#variable-msize)**  |
+| constexpr int | **[iSize](structmodel_1_1_microstructure_base#variable-isize)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_microstructure_base#variable-tag)**  |
+| [MicrostructureContainerType](structmodel_1_1_microstructure_base#typedef-microstructurecontainertype) & | **[microstructures](structmodel_1_1_microstructure_base#variable-microstructures)**  |
+| double | **[lastUpdateTime](structmodel_1_1_microstructure_base#variable-lastupdatetime)**  |
 
-**Public Attributes inherited from [model::LoopNetwork< DislocationNetwork< dim > >](Classes/classmodel_1_1_loop_network.md)**
+**Public Types inherited from [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network)**
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[verboseLevel](Classes/classmodel_1_1_loop_network.md#variable-verboselevel)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [LoopType](classmodel_1_1_loop_network#typedef-looptype) > | **[LoopContainerType](classmodel_1_1_loop_network#typedef-loopcontainertype)**  |
+| typedef std::map< typename LoopLinkType::KeyType, [LoopLinkType](classmodel_1_1_loop_network#typedef-looplinktype) > | **[LoopLinkContainerType](classmodel_1_1_loop_network#typedef-looplinkcontainertype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) > | **[LoopNodeContainerType](classmodel_1_1_loop_network#typedef-loopnodecontainertype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [NetworkNodeType](classmodel_1_1_loop_network#typedef-networknodetype) > | **[NetworkNodeContainerType](classmodel_1_1_loop_network#typedef-networknodecontainertype)**  |
+| typedef [WeakPtrFactory](structmodel_1_1_weak_ptr_factory)< Derived, [NetworkLinkType](classmodel_1_1_loop_network#typedef-networklinktype) > | **[NetworkLinkContainerType](classmodel_1_1_loop_network#typedef-networklinkcontainertype)**  |
+| typedef [LoopNodeContainerType::SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype)**  |
+| typedef [NetworkNodeContainerType::SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype)**  |
 
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
-
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
-
-**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Public Functions inherited from [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| const [LoopContainerType](classmodel_1_1_loop_network#typedef-loopcontainertype) & | **[loops](classmodel_1_1_loop_network#function-loops)**() const |
+| [LoopContainerType](classmodel_1_1_loop_network#typedef-loopcontainertype) & | **[loops](classmodel_1_1_loop_network#function-loops)**() |
+| const [LoopNodeContainerType](classmodel_1_1_loop_network#typedef-loopnodecontainertype) & | **[loopNodes](classmodel_1_1_loop_network#function-loopnodes)**() const |
+| [LoopNodeContainerType](classmodel_1_1_loop_network#typedef-loopnodecontainertype) & | **[loopNodes](classmodel_1_1_loop_network#function-loopnodes)**() |
+| const [NetworkNodeContainerType](classmodel_1_1_loop_network#typedef-networknodecontainertype) & | **[networkNodes](classmodel_1_1_loop_network#function-networknodes)**() const |
+| [NetworkNodeContainerType](classmodel_1_1_loop_network#typedef-networknodecontainertype) & | **[networkNodes](classmodel_1_1_loop_network#function-networknodes)**() |
+| [LoopLinkContainerType](classmodel_1_1_loop_network#typedef-looplinkcontainertype) & | **[loopLinks](classmodel_1_1_loop_network#function-looplinks)**() |
+| const [LoopLinkContainerType](classmodel_1_1_loop_network#typedef-looplinkcontainertype) & | **[loopLinks](classmodel_1_1_loop_network#function-looplinks)**() const |
+| [NetworkLinkContainerType](classmodel_1_1_loop_network#typedef-networklinkcontainertype) & | **[networkLinks](classmodel_1_1_loop_network#function-networklinks)**() |
+| const [NetworkLinkContainerType](classmodel_1_1_loop_network#typedef-networklinkcontainertype) & | **[networkLinks](classmodel_1_1_loop_network#function-networklinks)**() const |
+| void | **[insertLoop](classmodel_1_1_loop_network#function-insertloop)**(const std::shared_ptr< [LoopType](classmodel_1_1_loop_network#typedef-looptype) > & loop, const [std::vector](infinite_displacement_8m#function-vector)< std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) >> nodes) |
+| void | **[insertLoop](classmodel_1_1_loop_network#function-insertloop)**(const std::shared_ptr< [LoopType](classmodel_1_1_loop_network#typedef-looptype) > & loop, const std::deque< std::shared_ptr< [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) >> nodes) |
+| void | **[deleteLoop](classmodel_1_1_loop_network#function-deleteloop)**(const size_t & loopID) |
+| [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) | **[expandNetworkLink](classmodel_1_1_loop_network#function-expandnetworklink)**(const std::shared_ptr< [NetworkLinkType](classmodel_1_1_loop_network#typedef-networklinktype) > & Lij, const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & networkNode) |
+| [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) | **[expandLoopLink](classmodel_1_1_loop_network#function-expandlooplink)**(const [LoopLinkType](classmodel_1_1_loop_network#typedef-looplinktype) & Lij, const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & loopNode) |
+| void | **[removeNetworkNode](classmodel_1_1_loop_network#function-removenetworknode)**(const size_t & nodeID) |
+| void | **[removeNetworkNode](classmodel_1_1_loop_network#function-removenetworknode)**(const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & node) |
+| void | **[removeLoopNode](classmodel_1_1_loop_network#function-removeloopnode)**(const size_t & nodeID) |
+| void | **[removeLoopNode](classmodel_1_1_loop_network#function-removeloopnode)**(const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & node) |
+| bool | **[contractLoopNodes](classmodel_1_1_loop_network#function-contractloopnodes)**(const [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) *const Ni, const [LoopNodeType](classmodel_1_1_loop_network#typedef-loopnodetype) *const Nj) |
+| bool | **[contractLoopNodes](classmodel_1_1_loop_network#function-contractloopnodes)**(const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & Ni, const [SharedLoopNodePtrType](classmodel_1_1_loop_network#typedef-sharedloopnodeptrtype) & Nj) |
+| bool | **[contractNetworkNodes](classmodel_1_1_loop_network#function-contractnetworknodes)**(const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & Ni, const [SharedNetworkNodePtrType](classmodel_1_1_loop_network#typedef-sharednetworknodeptrtype) & Nj) |
+| void | **[printLoops](classmodel_1_1_loop_network#function-printloops)**() const |
+| void | **[printLoopNodes](classmodel_1_1_loop_network#function-printloopnodes)**() const |
+| void | **[printNetworkNodes](classmodel_1_1_loop_network#function-printnetworknodes)**() const |
 
-**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](Classes/structmodel_1_1_weak_ptr_factory.md)**
+**Public Attributes inherited from [model::LoopNetwork< DislocationNetwork< dim > >](classmodel_1_1_loop_network)**
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[create](Classes/structmodel_1_1_weak_ptr_factory.md#function-create)**(const Args &... args) |
-| [SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_weak_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| const ValueType & | **[getRef](Classes/structmodel_1_1_weak_ptr_factory.md#function-getref)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key) const |
-| template <typename... Args\> <br>[SharedPtrType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-sharedptrtype) | **[clone](Classes/structmodel_1_1_weak_ptr_factory.md#function-clone)**(const [KeyType](Classes/structmodel_1_1_weak_ptr_factory.md#typedef-keytype) & key, const Args &... args) |
+| int | **[verboseLevel](classmodel_1_1_loop_network#variable-verboselevel)**  |
+
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
+
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
+
+|                | Name           |
+| -------------- | -------------- |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
+
+**Public Types inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](structmodel_1_1_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype)**  |
+
+**Public Functions inherited from [model::WeakPtrFactory< Derived, TypeTraits< Derived >::LoopType >](structmodel_1_1_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[create](structmodel_1_1_weak_ptr_factory#function-create)**(const Args &... args) |
+| [SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_weak_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| const ValueType & | **[getRef](structmodel_1_1_weak_ptr_factory#function-getref)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key) const |
+| template <typename... Args\> <br>[SharedPtrType](structmodel_1_1_weak_ptr_factory#typedef-sharedptrtype) | **[clone](structmodel_1_1_weak_ptr_factory#function-clone)**(const [KeyType](structmodel_1_1_weak_ptr_factory#typedef-keytype) & key, const Args &... args) |
 
 
 ## Detailed Description
@@ -345,7 +345,7 @@ void moveNodes(
 ```
 
 
-Moves all nodes in the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md) using the stored glide velocity and current dt
+Moves all nodes in the [DislocationNetwork](classmodel_1_1_dislocation_network) using the stored glide velocity and current dt
 
 
 ### function storeSingleGlideStepDiscreteEvents
@@ -377,7 +377,7 @@ Step 1. Before removing populate the junction information This populates the net
 
 Step 2. Remove nodes in danglingBoundaryLoopNodes
 
-Step 3. Create a map of new boundary [NetworkNode](Classes/classmodel_1_1_network_node.md) to be inserted key = tuple<souceNetNode, sinkNetNode, set<all mesh faces that current link is crossing>, set<current mesh faces contining new boundary NetworkNode>, number of mesh intersection crossed by link beyond new boundary [NetworkNode](Classes/classmodel_1_1_network_node.md)> value= new boundary [NetworkNode](Classes/classmodel_1_1_network_node.md)
+Step 3. Create a map of new boundary [NetworkNode](classmodel_1_1_network_node) to be inserted key = tuple<souceNetNode, sinkNetNode, set<all mesh faces that current link is crossing>, set<current mesh faces contining new boundary NetworkNode>, number of mesh intersection crossed by link beyond new boundary [NetworkNode](classmodel_1_1_network_node)> value= new boundary [NetworkNode](classmodel_1_1_network_node)
 
 
 ### function contract
@@ -410,7 +410,7 @@ virtual void initializeConfiguration(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::initializeConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-initializeconfiguration)
+**Reimplements**: [model::MicrostructureBase::initializeConfiguration](structmodel_1_1_microstructure_base#function-initializeconfiguration)
 
 
 ### function solve
@@ -420,7 +420,7 @@ virtual void solve() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::solve](Classes/structmodel_1_1_microstructure_base.md#function-solve)
+**Reimplements**: [model::MicrostructureBase::solve](structmodel_1_1_microstructure_base#function-solve)
 
 
 -1 Compute the interaction StressField between dislocation particles
@@ -433,7 +433,7 @@ virtual void reSolve() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::reSolve](Classes/structmodel_1_1_microstructure_base.md#function-resolve)
+**Reimplements**: [model::MicrostructureBase::reSolve](structmodel_1_1_microstructure_base#function-resolve)
 
 
 -1 Compute the interaction StressField between dislocation particles
@@ -446,7 +446,7 @@ virtual double getDt() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::getDt](Classes/structmodel_1_1_microstructure_base.md#function-getdt)
+**Reimplements**: [model::MicrostructureBase::getDt](structmodel_1_1_microstructure_base#function-getdt)
 
 
 ### function output
@@ -461,7 +461,7 @@ virtual void output(
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::output](Classes/structmodel_1_1_microstructure_base.md#function-output)
+**Reimplements**: [model::MicrostructureBase::output](structmodel_1_1_microstructure_base#function-output)
 
 
 ### function updateConfiguration
@@ -471,7 +471,7 @@ virtual void updateConfiguration() override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::updateConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-updateconfiguration)
+**Reimplements**: [model::MicrostructureBase::updateConfiguration](structmodel_1_1_microstructure_base#function-updateconfiguration)
 
 
 ### function averagePlasticDistortion
@@ -481,7 +481,7 @@ virtual MatrixDim averagePlasticDistortion() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averagePlasticDistortion](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortion)
+**Reimplements**: [model::MicrostructureBase::averagePlasticDistortion](structmodel_1_1_microstructure_base#function-averageplasticdistortion)
 
 
 ### function averagePlasticDistortionRate
@@ -491,7 +491,7 @@ virtual MatrixDim averagePlasticDistortionRate() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortionrate)
+**Reimplements**: [model::MicrostructureBase::averagePlasticDistortionRate](structmodel_1_1_microstructure_base#function-averageplasticdistortionrate)
 
 
 ### function displacement
@@ -508,7 +508,7 @@ VectorDim displacement(
 
 Pposition vector 
 
-The stress field generated by the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md) at P
+The stress field generated by the [DislocationNetwork](classmodel_1_1_dislocation_network) at P
 
 
 Note:
@@ -528,7 +528,7 @@ MatrixDim stress(
 
 Pposition vector 
 
-The stress field generated by the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md) at P
+The stress field generated by the [DislocationNetwork](classmodel_1_1_dislocation_network) at P
 
 
 Note:
@@ -541,12 +541,12 @@ virtual MatrixDim averageStress() const override
 ```
 
 
-**Reimplements**: [model::MicrostructureBase::averageStress](Classes/structmodel_1_1_microstructure_base.md#function-averagestress)
+**Reimplements**: [model::MicrostructureBase::averageStress](structmodel_1_1_microstructure_base#function-averagestress)
 
 
 Pposition vector 
 
-The stress field generated by the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md) at P
+The stress field generated by the [DislocationNetwork](classmodel_1_1_dislocation_network) at P
 
 
 Note:
@@ -635,7 +635,7 @@ std::tuple< double, double, double, double > networkLength() const
 ```
 
 
-the total line length of the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md). The return value is a tuple, where the first value is the length of bulk glissile dislocations, the second value is the length of bulk sessile dislocations, and the third value is the length accumulated on the mesh boundary.
+the total line length of the [DislocationNetwork](classmodel_1_1_dislocation_network). The return value is a tuple, where the first value is the length of bulk glissile dislocations, the second value is the length of bulk sessile dislocations, and the third value is the length accumulated on the mesh boundary.
 
 
 ### function networkLengthPerSlipSystem
@@ -880,4 +880,4 @@ const int verboseDislocationNode;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,15 +11,15 @@ title: Quadrature/Quadrature.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::VectorDimTypeSelector](Classes/structmodel_1_1_vector_dim_type_selector.md)**  |
-| struct | **[model::VectorDimTypeSelector< 1, qOrder >](Classes/structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4.md)**  |
-| struct | **[model::Quadrature](Classes/structmodel_1_1_quadrature.md)** <br>[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  |
+| struct | **[model::VectorDimTypeSelector](structmodel_1_1_vector_dim_type_selector)**  |
+| struct | **[model::VectorDimTypeSelector< 1, qOrder >](structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4)**  |
+| struct | **[model::Quadrature](structmodel_1_1_quadrature)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  |
 
 
 
@@ -170,4 +170,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

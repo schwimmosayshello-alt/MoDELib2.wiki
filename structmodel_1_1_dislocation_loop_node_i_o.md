@@ -16,33 +16,33 @@ title: model::DislocationLoopNodeIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_dislocation_loop_node_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename DislocationLoopNodeType \> <br>| **[DislocationLoopNodeIO](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#function-dislocationloopnodeio)**(const DislocationLoopNodeType & dn) |
-| | **[DislocationLoopNodeIO](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#function-dislocationloopnodeio)**(const size_t & sID_in, const size_t & loopID_in, const [VectorDim](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#typedef-vectordim) & P_in, const size_t & nnID, const [VectorDim](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#typedef-vectordim) & shift, const std::pair< short int, short int > & edgeID_in) |
-| | **[DislocationLoopNodeIO](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#function-dislocationloopnodeio)**() |
-| | **[DislocationLoopNodeIO](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#function-dislocationloopnodeio)**(std::stringstream & ss) |
+| template <typename DislocationLoopNodeType \> <br>| **[DislocationLoopNodeIO](structmodel_1_1_dislocation_loop_node_i_o#function-dislocationloopnodeio)**(const DislocationLoopNodeType & dn) |
+| | **[DislocationLoopNodeIO](structmodel_1_1_dislocation_loop_node_i_o#function-dislocationloopnodeio)**(const size_t & sID_in, const size_t & loopID_in, const [VectorDim](structmodel_1_1_dislocation_loop_node_i_o#typedef-vectordim) & P_in, const size_t & nnID, const [VectorDim](structmodel_1_1_dislocation_loop_node_i_o#typedef-vectordim) & shift, const std::pair< short int, short int > & edgeID_in) |
+| | **[DislocationLoopNodeIO](structmodel_1_1_dislocation_loop_node_i_o#function-dislocationloopnodeio)**() |
+| | **[DislocationLoopNodeIO](structmodel_1_1_dislocation_loop_node_i_o#function-dislocationloopnodeio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[loopID](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#variable-loopid)**  |
-| size_t | **[sID](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#variable-sid)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#variable-p)**  |
-| size_t | **[networkNodeID](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#variable-networknodeid)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#typedef-vectordim) | **[periodicShift](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#variable-periodicshift)**  |
-| std::pair< short int, short int > | **[edgeIDs](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#variable-edgeids)**  |
+| size_t | **[loopID](structmodel_1_1_dislocation_loop_node_i_o#variable-loopid)**  |
+| size_t | **[sID](structmodel_1_1_dislocation_loop_node_i_o#variable-sid)**  |
+| [VectorDim](structmodel_1_1_dislocation_loop_node_i_o#typedef-vectordim) | **[P](structmodel_1_1_dislocation_loop_node_i_o#variable-p)**  |
+| size_t | **[networkNodeID](structmodel_1_1_dislocation_loop_node_i_o#variable-networknodeid)**  |
+| [VectorDim](structmodel_1_1_dislocation_loop_node_i_o#typedef-vectordim) | **[periodicShift](structmodel_1_1_dislocation_loop_node_i_o#variable-periodicshift)**  |
+| std::pair< short int, short int > | **[edgeIDs](structmodel_1_1_dislocation_loop_node_i_o#variable-edgeids)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_dislocation_loop_node_i_o.md#friend-operator<<)**(T & os, const [DislocationLoopNodeIO](Classes/structmodel_1_1_dislocation_loop_node_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_dislocation_loop_node_i_o#friend-operator<<)**(T & os, const [DislocationLoopNodeIO](structmodel_1_1_dislocation_loop_node_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -161,4 +161,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

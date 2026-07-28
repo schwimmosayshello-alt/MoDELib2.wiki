@@ -12,19 +12,19 @@ title: model::SingleSourcePoint
 
 `#include <SingleSourcePoint.h>`
 
-Inherited by [model::PointSource< Derived, _dim, FieldType, MoreFieldTypes... >](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md)
+Inherited by [model::PointSource< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SingleSourcePoint](Classes/structmodel_1_1_single_source_point.md#function-singlesourcepoint)**(const bool & enb) |
+| | **[SingleSourcePoint](structmodel_1_1_single_source_point#function-singlesourcepoint)**(const bool & enb) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[enabled](Classes/structmodel_1_1_single_source_point.md#variable-enabled)**  |
+| bool | **[enabled](structmodel_1_1_single_source_point#variable-enabled)**  |
 
 ## Detailed Description
 
@@ -56,4 +56,4 @@ bool enabled;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

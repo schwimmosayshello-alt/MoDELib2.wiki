@@ -16,59 +16,59 @@ title: model::DislocationQuadraturePoint
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< float, dim, dim > | **[MatrixDimF](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdimf)**  |
-| typedef Eigen::Matrix< double, dim, [Ndof](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ndof) > | **[MatrixDimNdof](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdimndof)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ncoeff), [Ncoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ncoeff) > | **[MatrixNcoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixncoeff)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ncoeff), dim > | **[MatrixNcoeffDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixncoeffdim)**  |
-| typedef [DislocationSegment](Classes/classmodel_1_1_dislocation_segment.md)< dim > | **[LinkType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-linktype)**  |
-| typedef [QuadratureDynamic](Classes/structmodel_1_1_quadrature_dynamic.md)< 1, [UniformOpen](Classes/structmodel_1_1_uniform_open.md), 1, 2, 3, 4, 5, 6, 7, 8, 16, 32, 64, 128, 256, 512, 1024 > | **[QuadratureDynamicType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-quadraturedynamictype)**  |
-| typedef [QuadPowDynamic](Classes/structmodel_1_1_quad_pow_dynamic.md)< [pOrder](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-porder), [UniformOpen](Classes/structmodel_1_1_uniform_open.md), 1, 2, 3, 4, 5, 6, 7, 8, 16, 32, 64, 128, 256, 512, 1024 > | **[QuadPowDynamicType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-quadpowdynamictype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< float, dim, dim > | **[MatrixDimF](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdimf)**  |
+| typedef Eigen::Matrix< double, dim, [Ndof](structmodel_1_1_dislocation_quadrature_point#variable-ndof) > | **[MatrixDimNdof](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdimndof)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](structmodel_1_1_dislocation_quadrature_point#variable-ncoeff), [Ncoeff](structmodel_1_1_dislocation_quadrature_point#variable-ncoeff) > | **[MatrixNcoeff](structmodel_1_1_dislocation_quadrature_point#typedef-matrixncoeff)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](structmodel_1_1_dislocation_quadrature_point#variable-ncoeff), dim > | **[MatrixNcoeffDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixncoeffdim)**  |
+| typedef [DislocationSegment](classmodel_1_1_dislocation_segment)< dim > | **[LinkType](structmodel_1_1_dislocation_quadrature_point#typedef-linktype)**  |
+| typedef [QuadratureDynamic](structmodel_1_1_quadrature_dynamic)< 1, [UniformOpen](structmodel_1_1_uniform_open), 1, 2, 3, 4, 5, 6, 7, 8, 16, 32, 64, 128, 256, 512, 1024 > | **[QuadratureDynamicType](structmodel_1_1_dislocation_quadrature_point#typedef-quadraturedynamictype)**  |
+| typedef [QuadPowDynamic](structmodel_1_1_quad_pow_dynamic)< [pOrder](structmodel_1_1_dislocation_quadrature_point#variable-porder), [UniformOpen](structmodel_1_1_uniform_open), 1, 2, 3, 4, 5, 6, 7, 8, 16, 32, 64, 128, 256, 512, 1024 > | **[QuadPowDynamicType](structmodel_1_1_dislocation_quadrature_point#typedef-quadpowdynamictype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-dislocationquadraturepoint)**(const [LinkType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-linktype) & parentSegment, const int & q, const int & qOrder, const [MatrixNcoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixncoeff) & SFCH, const [MatrixNcoeffDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixncoeffdim) & qH) |
-| | **[DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-dislocationquadraturepoint)**(const size_t sourceID_in, const size_t sinkID_in, const int & q, const int & qOrder, const [MatrixNcoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixncoeff) & SFCH, const [MatrixNcoeffDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixncoeffdim) & qH) |
-| | **[DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-dislocationquadraturepoint)**() |
-| [MatrixDimNdof](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdimndof) | **[SFgaussEx](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-sfgaussex)**() const |
-| void | **[updateForcesAndVelocities](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-updateforcesandvelocities)**(const [LinkType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-linktype) & parentSegment, const bool & isClimbStep) |
-| [MatrixDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdim) | **[forceToStress](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-forcetostress)**(const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) & force, const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) & unitTangent, const [LinkType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-linktype) & parentSegment) const |
-| [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[getGlideVelocity](Classes/structmodel_1_1_dislocation_quadrature_point.md#function-getglidevelocity)**(const [LinkType](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-linktype) & parentSegment, const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) & r, const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) & fPK, const [MatrixDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdim) & S, const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) & rl, const double & dL, const int & inclusionID) |
+| | **[DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point#function-dislocationquadraturepoint)**(const [LinkType](structmodel_1_1_dislocation_quadrature_point#typedef-linktype) & parentSegment, const int & q, const int & qOrder, const [MatrixNcoeff](structmodel_1_1_dislocation_quadrature_point#typedef-matrixncoeff) & SFCH, const [MatrixNcoeffDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixncoeffdim) & qH) |
+| | **[DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point#function-dislocationquadraturepoint)**(const size_t sourceID_in, const size_t sinkID_in, const int & q, const int & qOrder, const [MatrixNcoeff](structmodel_1_1_dislocation_quadrature_point#typedef-matrixncoeff) & SFCH, const [MatrixNcoeffDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixncoeffdim) & qH) |
+| | **[DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point#function-dislocationquadraturepoint)**() |
+| [MatrixDimNdof](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdimndof) | **[SFgaussEx](structmodel_1_1_dislocation_quadrature_point#function-sfgaussex)**() const |
+| void | **[updateForcesAndVelocities](structmodel_1_1_dislocation_quadrature_point#function-updateforcesandvelocities)**(const [LinkType](structmodel_1_1_dislocation_quadrature_point#typedef-linktype) & parentSegment, const bool & isClimbStep) |
+| [MatrixDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdim) | **[forceToStress](structmodel_1_1_dislocation_quadrature_point#function-forcetostress)**(const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) & force, const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) & unitTangent, const [LinkType](structmodel_1_1_dislocation_quadrature_point#typedef-linktype) & parentSegment) const |
+| [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[getGlideVelocity](structmodel_1_1_dislocation_quadrature_point#function-getglidevelocity)**(const [LinkType](structmodel_1_1_dislocation_quadrature_point#typedef-linktype) & parentSegment, const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) & r, const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) & fPK, const [MatrixDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdim) & S, const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) & rl, const double & dL, const int & inclusionID) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[corder](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-corder)**  |
-| constexpr int | **[Ncoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ncoeff)**  |
-| constexpr int | **[pOrder](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-porder)**  |
-| constexpr int | **[Ndof](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ndof)**  |
-| const size_t | **[sourceID](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-sourceid)**  |
-| const size_t | **[sinkID](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-sinkid)**  |
-| const int | **[qID](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-qid)**  |
-| const double | **[abscissa](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-abscissa)**  |
-| const double | **[weight](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-weight)**  |
-| const Eigen::Matrix< double, 1, [Ncoeff](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ncoeff) > | **[SF](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-sf)**  |
-| const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[r](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-r)**  |
-| const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[ru](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ru)**  |
-| const double | **[j](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-j)**  |
-| const [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[rl](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-rl)**  |
-| const double | **[dL](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-dl)**  |
-| [MatrixDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdim) | **[internalStress](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-internalstress)**  |
-| [MatrixDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-matrixdim) | **[stress](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-stress)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[pkForce](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-pkforce)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[stackingFaultForce](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-stackingfaultforce)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[lineTensionForce](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-linetensionforce)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) | **[velocity](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-velocity)**  |
-| double | **[elasticEnergyPerLength](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-elasticenergyperlength)**  |
-| double | **[coreEnergyPerLength](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-coreenergyperlength)**  |
-| int | **[inclusionID](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-inclusionid)**  |
-| std::pair< [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim), [VectorDim](Classes/structmodel_1_1_dislocation_quadrature_point.md#typedef-vectordim) > | **[slipVectors](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-slipvectors)**  |
-| Eigen::Matrix< double, 1, [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim >::mSize > | **[cCD](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-ccd)**  |
-| Eigen::Matrix< double, 1, [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< dim >::mSize > | **[cDD](Classes/structmodel_1_1_dislocation_quadrature_point.md#variable-cdd)**  |
+| constexpr int | **[corder](structmodel_1_1_dislocation_quadrature_point#variable-corder)**  |
+| constexpr int | **[Ncoeff](structmodel_1_1_dislocation_quadrature_point#variable-ncoeff)**  |
+| constexpr int | **[pOrder](structmodel_1_1_dislocation_quadrature_point#variable-porder)**  |
+| constexpr int | **[Ndof](structmodel_1_1_dislocation_quadrature_point#variable-ndof)**  |
+| const size_t | **[sourceID](structmodel_1_1_dislocation_quadrature_point#variable-sourceid)**  |
+| const size_t | **[sinkID](structmodel_1_1_dislocation_quadrature_point#variable-sinkid)**  |
+| const int | **[qID](structmodel_1_1_dislocation_quadrature_point#variable-qid)**  |
+| const double | **[abscissa](structmodel_1_1_dislocation_quadrature_point#variable-abscissa)**  |
+| const double | **[weight](structmodel_1_1_dislocation_quadrature_point#variable-weight)**  |
+| const Eigen::Matrix< double, 1, [Ncoeff](structmodel_1_1_dislocation_quadrature_point#variable-ncoeff) > | **[SF](structmodel_1_1_dislocation_quadrature_point#variable-sf)**  |
+| const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[r](structmodel_1_1_dislocation_quadrature_point#variable-r)**  |
+| const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[ru](structmodel_1_1_dislocation_quadrature_point#variable-ru)**  |
+| const double | **[j](structmodel_1_1_dislocation_quadrature_point#variable-j)**  |
+| const [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[rl](structmodel_1_1_dislocation_quadrature_point#variable-rl)**  |
+| const double | **[dL](structmodel_1_1_dislocation_quadrature_point#variable-dl)**  |
+| [MatrixDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdim) | **[internalStress](structmodel_1_1_dislocation_quadrature_point#variable-internalstress)**  |
+| [MatrixDim](structmodel_1_1_dislocation_quadrature_point#typedef-matrixdim) | **[stress](structmodel_1_1_dislocation_quadrature_point#variable-stress)**  |
+| [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[pkForce](structmodel_1_1_dislocation_quadrature_point#variable-pkforce)**  |
+| [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[stackingFaultForce](structmodel_1_1_dislocation_quadrature_point#variable-stackingfaultforce)**  |
+| [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[lineTensionForce](structmodel_1_1_dislocation_quadrature_point#variable-linetensionforce)**  |
+| [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) | **[velocity](structmodel_1_1_dislocation_quadrature_point#variable-velocity)**  |
+| double | **[elasticEnergyPerLength](structmodel_1_1_dislocation_quadrature_point#variable-elasticenergyperlength)**  |
+| double | **[coreEnergyPerLength](structmodel_1_1_dislocation_quadrature_point#variable-coreenergyperlength)**  |
+| int | **[inclusionID](structmodel_1_1_dislocation_quadrature_point#variable-inclusionid)**  |
+| std::pair< [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim), [VectorDim](structmodel_1_1_dislocation_quadrature_point#typedef-vectordim) > | **[slipVectors](structmodel_1_1_dislocation_quadrature_point#variable-slipvectors)**  |
+| Eigen::Matrix< double, 1, [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim >::mSize > | **[cCD](structmodel_1_1_dislocation_quadrature_point#variable-ccd)**  |
+| Eigen::Matrix< double, 1, [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< dim >::mSize > | **[cDD](structmodel_1_1_dislocation_quadrature_point#variable-cdd)**  |
 
 ## Detailed Description
 
@@ -417,4 +417,4 @@ Eigen::Matrix< double, 1, ClusterDynamicsParameters< dim >::mSize > cDD;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

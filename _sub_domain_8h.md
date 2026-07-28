@@ -11,15 +11,15 @@ title: FEM/SubDomain.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SubDomain](Classes/structmodel_1_1_sub_domain.md)**  |
-| struct | **[model::SubDomain< FiniteElementType, 0 >](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_010_01_4.md)**  |
-| struct | **[model::SubDomain< FiniteElementType, 1 >](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md)**  |
+| struct | **[model::SubDomain](structmodel_1_1_sub_domain)**  |
+| struct | **[model::SubDomain< FiniteElementType, 0 >](structmodel_1_1_sub_domain_3_01_finite_element_type_00_010_01_4)**  |
+| struct | **[model::SubDomain< FiniteElementType, 1 >](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4)**  |
 
 
 
@@ -156,4 +156,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

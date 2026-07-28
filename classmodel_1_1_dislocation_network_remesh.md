@@ -8,7 +8,7 @@ summary: Class template that handles the nodal remesh of the DislocationNetwork.
 
 
 
-Class template that handles the nodal remesh of the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md).  [More...](#detailed-description)
+Class template that handles the nodal remesh of the [DislocationNetwork](classmodel_1_1_dislocation_network).  [More...](#detailed-description)
 
 
 `#include <DislocationNetworkRemesh.h>`
@@ -17,24 +17,24 @@ Class template that handles the nodal remesh of the [DislocationNetwork](Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationNetworkRemesh](Classes/classmodel_1_1_dislocation_network_remesh.md#function-dislocationnetworkremesh)**([DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| void | **[remesh](Classes/classmodel_1_1_dislocation_network_remesh.md#function-remesh)**(const long int & runID) |
-| void | **[remeshByRemoval](Classes/classmodel_1_1_dislocation_network_remesh.md#function-remeshbyremoval)**() |
-| void | **[remeshByExpansion](Classes/classmodel_1_1_dislocation_network_remesh.md#function-remeshbyexpansion)**() |
-| void | **[contractBoundaryNodes](Classes/classmodel_1_1_dislocation_network_remesh.md#function-contractboundarynodes)**() |
-| void | **[contract0chordSegments](Classes/classmodel_1_1_dislocation_network_remesh.md#function-contract0chordsegments)**() |
-| void | **[remove0AreaLoopAcrossBnd](Classes/classmodel_1_1_dislocation_network_remesh.md#function-remove0arealoopacrossbnd)**() |
-| void | **[removeCollapsedLoops](Classes/classmodel_1_1_dislocation_network_remesh.md#function-removecollapsedloops)**() |
+| | **[DislocationNetworkRemesh](classmodel_1_1_dislocation_network_remesh#function-dislocationnetworkremesh)**([DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| void | **[remesh](classmodel_1_1_dislocation_network_remesh#function-remesh)**(const long int & runID) |
+| void | **[remeshByRemoval](classmodel_1_1_dislocation_network_remesh#function-remeshbyremoval)**() |
+| void | **[remeshByExpansion](classmodel_1_1_dislocation_network_remesh#function-remeshbyexpansion)**() |
+| void | **[contractBoundaryNodes](classmodel_1_1_dislocation_network_remesh#function-contractboundarynodes)**() |
+| void | **[contract0chordSegments](classmodel_1_1_dislocation_network_remesh#function-contract0chordsegments)**() |
+| void | **[remove0AreaLoopAcrossBnd](classmodel_1_1_dislocation_network_remesh#function-remove0arealoopacrossbnd)**() |
+| void | **[removeCollapsedLoops](classmodel_1_1_dislocation_network_remesh#function-removecollapsedloops)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[Lmax](Classes/classmodel_1_1_dislocation_network_remesh.md#variable-lmax)**  |
-| const double | **[Lmin](Classes/classmodel_1_1_dislocation_network_remesh.md#variable-lmin)**  |
-| const double | **[absoluteAreaThreshold](Classes/classmodel_1_1_dislocation_network_remesh.md#variable-absoluteareathreshold)**  |
-| const double | **[relativeAreaThreshold](Classes/classmodel_1_1_dislocation_network_remesh.md#variable-relativeareathreshold)**  |
-| const short unsigned int | **[remeshFrequency](Classes/classmodel_1_1_dislocation_network_remesh.md#variable-remeshfrequency)**  |
+| const double | **[Lmax](classmodel_1_1_dislocation_network_remesh#variable-lmax)**  |
+| const double | **[Lmin](classmodel_1_1_dislocation_network_remesh#variable-lmin)**  |
+| const double | **[absoluteAreaThreshold](classmodel_1_1_dislocation_network_remesh#variable-absoluteareathreshold)**  |
+| const double | **[relativeAreaThreshold](classmodel_1_1_dislocation_network_remesh#variable-relativeareathreshold)**  |
+| const short unsigned int | **[remeshFrequency](classmodel_1_1_dislocation_network_remesh#variable-remeshfrequency)**  |
 
 ## Detailed Description
 
@@ -43,7 +43,7 @@ template <typename DislocationNetworkType >
 class model::DislocationNetworkRemesh;
 ```
 
-Class template that handles the nodal remesh of the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md). 
+Class template that handles the nodal remesh of the [DislocationNetwork](classmodel_1_1_dislocation_network). 
 ## Public Functions Documentation
 
 ### function DislocationNetworkRemesh
@@ -148,4 +148,4 @@ const short unsigned int remeshFrequency;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

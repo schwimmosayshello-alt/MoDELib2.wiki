@@ -13,8 +13,8 @@ title: Doxybook2::TextMarkdownPrinter::ListData
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[counter](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_list_data.md#variable-counter)**  |
-| bool | **[ordered](Classes/struct_doxybook2_1_1_text_markdown_printer_1_1_list_data.md#variable-ordered)**  |
+| int | **[counter](struct_doxybook2_1_1_text_markdown_printer_1_1_list_data#variable-counter)**  |
+| bool | **[ordered](struct_doxybook2_1_1_text_markdown_printer_1_1_list_data#variable-ordered)**  |
 
 ## Public Attributes Documentation
 
@@ -34,4 +34,4 @@ bool ordered {false};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

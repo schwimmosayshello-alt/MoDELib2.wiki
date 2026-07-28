@@ -11,7 +11,7 @@ title: Lattices_NEW/Lattices_NEW/LatticeVector.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -185,4 +185,4 @@ ReciprocalLatticeDirection<3> LatticeVector<3>::cross(const LatticeVector<3> &ot
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

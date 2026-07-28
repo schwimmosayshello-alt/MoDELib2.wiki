@@ -11,9 +11,9 @@ title: examples/javadoc-banner.h
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[cstyle](Files/javadoc-banner_8h.md#function-cstyle)**(int theory) |
-| void | **[javadocBanner](Files/javadoc-banner_8h.md#function-javadocbanner)**(int theory) |
-| void | **[doxygenBanner](Files/javadoc-banner_8h.md#function-doxygenbanner)**(int theory) |
+| void | **[cstyle](javadoc-banner_8h#function-cstyle)**(int theory) |
+| void | **[javadocBanner](javadoc-banner_8h#function-javadocbanner)**(int theory) |
+| void | **[doxygenBanner](javadoc-banner_8h#function-doxygenbanner)**(int theory) |
 
 
 ## Functions Documentation
@@ -32,7 +32,7 @@ void cstyle(
   * **theory** Even if there is only one possible unified theory. it is just a set of rules and equations. 
 
 
-[A](Classes/class_a.md) brief history of JavaDoc-style (C-style) comments.
+[A](class_a) brief history of JavaDoc-style (C-style) comments.
 
 This is the typical JavaDoc-style C-style comment. It starts with two asterisks.
 
@@ -60,7 +60,7 @@ void doxygenBanner(
   * **theory** Even if there is only one possible unified theory. it is just a set of rules and equations. 
 
 
-[A](Classes/class_a.md) brief history of Doxygen-style banner comments.
+[A](class_a) brief history of Doxygen-style banner comments.
 
 This is a Doxygen-style C-style "banner" comment. It starts with a "normal" comment and is then converted to a "special" comment block near the end of the first line. It is written this way to be more "visible" to developers who are reading the source code. This style of commenting behaves poorly with clang-format.
 
@@ -101,4 +101,4 @@ void doxygenBanner( int theory );
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

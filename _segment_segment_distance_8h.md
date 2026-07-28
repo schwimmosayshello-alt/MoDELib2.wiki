@@ -11,13 +11,13 @@ title: Geometry/SegmentSegmentDistance.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SegmentSegmentDistance](Classes/structmodel_1_1_segment_segment_distance.md)**  |
+| struct | **[model::SegmentSegmentDistance](structmodel_1_1_segment_segment_distance)**  |
 
 
 
@@ -125,4 +125,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

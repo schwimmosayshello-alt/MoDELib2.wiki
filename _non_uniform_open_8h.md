@@ -11,14 +11,14 @@ title: Quadrature/NonUniformOpen.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::NonUniformOpen](Classes/structmodel_1_1_non_uniform_open.md)** <br>Class template defining the quadrature rules for determination of quadrature abscissas and weights implemented specifically for discretization of segments with QPs.  |
-| struct | **[model::NonUniformOpen< 1, qOrder >](Classes/structmodel_1_1_non_uniform_open_3_011_00_01q_order_01_4.md)** <br>NonUniformOpen<1,N> places quadrature points at the segments such that their density is high near the end points low away from the end points.  |
+| struct | **[model::NonUniformOpen](structmodel_1_1_non_uniform_open)** <br>Class template defining the quadrature rules for determination of quadrature abscissas and weights implemented specifically for discretization of segments with QPs.  |
+| struct | **[model::NonUniformOpen< 1, qOrder >](structmodel_1_1_non_uniform_open_3_011_00_01q_order_01_4)** <br>NonUniformOpen<1,N> places quadrature points at the segments such that their density is high near the end points low away from the end points.  |
 
 
 
@@ -84,4 +84,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -11,15 +11,15 @@ title: Mesh/Simplex.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::Simplex< dim, 0 >](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md)**  |
-| class | **[model::Simplex](Classes/classmodel_1_1_simplex.md)**  |
-| class | **[model::Simplex< dim, dim >](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md)**  |
+| class | **[model::Simplex< dim, 0 >](classmodel_1_1_simplex_3_01dim_00_010_01_4)**  |
+| class | **[model::Simplex](classmodel_1_1_simplex)**  |
+| class | **[model::Simplex< dim, dim >](classmodel_1_1_simplex_3_01dim_00_01dim_01_4)**  |
 
 
 
@@ -224,4 +224,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

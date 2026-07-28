@@ -16,32 +16,32 @@ title: model::WeakProblem
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::SparseMatrix< double > | **[SparseMatrixType](Classes/classmodel_1_1_weak_problem.md#typedef-sparsematrixtype)**  |
+| typedef Eigen::SparseMatrix< double > | **[SparseMatrixType](classmodel_1_1_weak_problem#typedef-sparsematrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[WeakProblem](Classes/classmodel_1_1_weak_problem.md#function-weakproblem)**(const LHS & lhs_in, const RHS & rhs_in) |
-| | **[WeakProblem](Classes/classmodel_1_1_weak_problem.md#function-weakproblem)**(LHS && lhs_in, const RHS & rhs_in) |
-| | **[WeakProblem](Classes/classmodel_1_1_weak_problem.md#function-weakproblem)**(const LHS & lhs_in, RHS && rhs_in) |
-| | **[WeakProblem](Classes/classmodel_1_1_weak_problem.md#function-weakproblem)**(LHS && lhs_in, RHS && rhs_in) |
-| void | **[assemble](Classes/classmodel_1_1_weak_problem.md#function-assemble)**() |
-| void | **[assembleWithMasterSlaveConstraints](Classes/classmodel_1_1_weak_problem.md#function-assemblewithmasterslaveconstraints)**() |
-| void | **[assembleWithPenaltyConstraints](Classes/classmodel_1_1_weak_problem.md#function-assemblewithpenaltyconstraints)**(const double & pf) |
-| void | **[assembleWithLagrangeConstraints](Classes/classmodel_1_1_weak_problem.md#function-assemblewithlagrangeconstraints)**() |
-| Eigen::VectorXd | **[solveWithGuess](Classes/classmodel_1_1_weak_problem.md#function-solvewithguess)**(const double & tol, const TrialFunctionType & trial) |
-| Eigen::VectorXd | **[solve](Classes/classmodel_1_1_weak_problem.md#function-solve)**(const double & tol) |
-| Eigen::VectorXd | **[solveWithGuess](Classes/classmodel_1_1_weak_problem.md#function-solvewithguess)**(const double & tol, const Eigen::VectorXd & y) |
+| | **[WeakProblem](classmodel_1_1_weak_problem#function-weakproblem)**(const LHS & lhs_in, const RHS & rhs_in) |
+| | **[WeakProblem](classmodel_1_1_weak_problem#function-weakproblem)**(LHS && lhs_in, const RHS & rhs_in) |
+| | **[WeakProblem](classmodel_1_1_weak_problem#function-weakproblem)**(const LHS & lhs_in, RHS && rhs_in) |
+| | **[WeakProblem](classmodel_1_1_weak_problem#function-weakproblem)**(LHS && lhs_in, RHS && rhs_in) |
+| void | **[assemble](classmodel_1_1_weak_problem#function-assemble)**() |
+| void | **[assembleWithMasterSlaveConstraints](classmodel_1_1_weak_problem#function-assemblewithmasterslaveconstraints)**() |
+| void | **[assembleWithPenaltyConstraints](classmodel_1_1_weak_problem#function-assemblewithpenaltyconstraints)**(const double & pf) |
+| void | **[assembleWithLagrangeConstraints](classmodel_1_1_weak_problem#function-assemblewithlagrangeconstraints)**() |
+| Eigen::VectorXd | **[solveWithGuess](classmodel_1_1_weak_problem#function-solvewithguess)**(const double & tol, const TrialFunctionType & trial) |
+| Eigen::VectorXd | **[solve](classmodel_1_1_weak_problem#function-solve)**(const double & tol) |
+| Eigen::VectorXd | **[solveWithGuess](classmodel_1_1_weak_problem#function-solvewithguess)**(const double & tol, const Eigen::VectorXd & y) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[gSize](Classes/classmodel_1_1_weak_problem.md#variable-gsize)**  |
-| [SparseMatrixType](Classes/classmodel_1_1_weak_problem.md#typedef-sparsematrixtype) | **[A](Classes/classmodel_1_1_weak_problem.md#variable-a)**  |
-| Eigen::VectorXd | **[b](Classes/classmodel_1_1_weak_problem.md#variable-b)**  |
-| Eigen::VectorXd | **[x](Classes/classmodel_1_1_weak_problem.md#variable-x)**  |
+| const size_t | **[gSize](classmodel_1_1_weak_problem#variable-gsize)**  |
+| [SparseMatrixType](classmodel_1_1_weak_problem#typedef-sparsematrixtype) | **[A](classmodel_1_1_weak_problem#variable-a)**  |
+| Eigen::VectorXd | **[b](classmodel_1_1_weak_problem#variable-b)**  |
+| Eigen::VectorXd | **[x](classmodel_1_1_weak_problem#variable-x)**  |
 
 ## Detailed Description
 
@@ -196,4 +196,4 @@ Eigen::VectorXd x;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

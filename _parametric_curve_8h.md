@@ -11,13 +11,13 @@ title: Geometry/ParametricCurve.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::ParametricCurve](Classes/classmodel_1_1_parametric_curve.md)** <br>Class template that computes tangent, curvature and torsion of a parametric curve \(\mathbf{r}(u)\) in arbitrary dimension.  |
+| class | **[model::ParametricCurve](classmodel_1_1_parametric_curve)** <br>Class template that computes tangent, curvature and torsion of a parametric curve \(\mathbf{r}(u)\) in arbitrary dimension.  |
 
 
 
@@ -125,4 +125,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

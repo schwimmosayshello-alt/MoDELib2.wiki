@@ -16,14 +16,14 @@ title: model::DirichletCondition
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DirichletCondition](Classes/structmodel_1_1_dirichlet_condition.md#function-dirichletcondition)**(const double & value_in) |
-| template <typename NodeType ,int dofPerNode\> <br>Eigen::Matrix< double, dofPerNode, 1 > & | **[operator()](Classes/structmodel_1_1_dirichlet_condition.md#function-operator())**(const NodeType & , Eigen::Matrix< double, dofPerNode, 1 > & val) const |
+| | **[DirichletCondition](structmodel_1_1_dirichlet_condition#function-dirichletcondition)**(const double & value_in) |
+| template <typename NodeType ,int dofPerNode\> <br>Eigen::Matrix< double, dofPerNode, 1 > & | **[operator()](structmodel_1_1_dirichlet_condition#function-operator())**(const NodeType & , Eigen::Matrix< double, dofPerNode, 1 > & val) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[value](Classes/structmodel_1_1_dirichlet_condition.md#variable-value)**  |
+| const double | **[value](structmodel_1_1_dirichlet_condition#variable-value)**  |
 
 ## Public Functions Documentation
 
@@ -59,4 +59,4 @@ const double value;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -14,19 +14,19 @@ title: model::TriangularMesh
 
 Inherits from std::deque< Eigen::Vector2d >, std::deque< Eigen::Vector3i >
 
-Inherited by [model::DDPlaneField](Classes/structmodel_1_1_d_d_plane_field.md)
+Inherited by [model::DDPlaneField](structmodel_1_1_d_d_plane_field)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Vector2d & | **[vertex](Classes/classmodel_1_1_triangular_mesh.md#function-vertex)**(const size_t & vID) |
-| std::deque< Eigen::Vector2d > & | **[vertices](Classes/classmodel_1_1_triangular_mesh.md#function-vertices)**() |
-| const std::deque< Eigen::Vector2d > & | **[vertices](Classes/classmodel_1_1_triangular_mesh.md#function-vertices)**() const |
-| std::deque< Eigen::Vector3i > & | **[triangles](Classes/classmodel_1_1_triangular_mesh.md#function-triangles)**() |
-| const std::deque< Eigen::Vector3i > & | **[triangles](Classes/classmodel_1_1_triangular_mesh.md#function-triangles)**() const |
-| void | **[reMesh](Classes/classmodel_1_1_triangular_mesh.md#function-remesh)**(const std::deque< Eigen::Matrix< double, 2, 1 >> & boundaryPts, const std::deque< Eigen::Matrix< double, 2, 1 >> & internalPts, const double & meshSize, const [std::string](Files/triangle_8cpp.md#variable-string) & flags) |
-| void | **[reMesh](Classes/classmodel_1_1_triangular_mesh.md#function-remesh)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, 2, 1 >> & points, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< int, 2, 1 >> & segments, const double & meshSize, const [std::string](Files/triangle_8cpp.md#variable-string) & flags) |
+| const Eigen::Vector2d & | **[vertex](classmodel_1_1_triangular_mesh#function-vertex)**(const size_t & vID) |
+| std::deque< Eigen::Vector2d > & | **[vertices](classmodel_1_1_triangular_mesh#function-vertices)**() |
+| const std::deque< Eigen::Vector2d > & | **[vertices](classmodel_1_1_triangular_mesh#function-vertices)**() const |
+| std::deque< Eigen::Vector3i > & | **[triangles](classmodel_1_1_triangular_mesh#function-triangles)**() |
+| const std::deque< Eigen::Vector3i > & | **[triangles](classmodel_1_1_triangular_mesh#function-triangles)**() const |
+| void | **[reMesh](classmodel_1_1_triangular_mesh#function-remesh)**(const std::deque< Eigen::Matrix< double, 2, 1 >> & boundaryPts, const std::deque< Eigen::Matrix< double, 2, 1 >> & internalPts, const double & meshSize, const [std::string](triangle_8cpp#variable-string) & flags) |
+| void | **[reMesh](classmodel_1_1_triangular_mesh#function-remesh)**(const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, 2, 1 >> & points, const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< int, 2, 1 >> & segments, const double & meshSize, const [std::string](triangle_8cpp#variable-string) & flags) |
 
 ## Public Functions Documentation
 
@@ -93,4 +93,4 @@ void reMesh(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

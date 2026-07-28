@@ -11,13 +11,13 @@ title: include/InclusionActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::InclusionActor](Classes/structmodel_1_1_inclusion_actor.md)**  |
+| struct | **[model::InclusionActor](structmodel_1_1_inclusion_actor)**  |
 
 
 
@@ -67,7 +67,7 @@ title: include/InclusionActor.h
 
 // VTK documentation
 // http://vtk.1045678.n5.nabble.com/VTK-slow-to-display-300-vtkSphereSource-in-real-time-td5740730.html
-// http://www.vtk.org/Wiki/VTK/Examples/Cxx/Visualization/Scaleglyph3D
+// http://www.vtk.org/Wiki/VTK/Cxx/Visualization/Scaleglyph3D
 // http://hiraku0n.blogspot.com/2012/10/writing-scalar-and-vector-field-in-vtk.html
 // http://vtk.1045678.n5.nabble.com/Glyphing-vtkImageData-scalars-3D-as-arrows-td3199837.html
 
@@ -121,4 +121,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -18,8 +18,8 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[QuadratureActor](Classes/structmodel_1_1_quadrature_actor.md#function-quadratureactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const ren, const [Polycrystal](Classes/classmodel_1_1_polycrystal.md)< 3 > & poly, const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_quadrature_actor.md#function-updateconfiguration)**(const [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< 3 > & auxIO) |
+| | **[QuadratureActor](structmodel_1_1_quadrature_actor#function-quadratureactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const ren, const [Polycrystal](classmodel_1_1_polycrystal)< 3 > & poly, const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO) |
+| void | **[updateConfiguration](structmodel_1_1_quadrature_actor#function-updateconfiguration)**(const [DDauxIO](structmodel_1_1_d_daux_i_o)< 3 > & auxIO) |
 
 ## Public Functions Documentation
 
@@ -46,4 +46,4 @@ void updateConfiguration(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

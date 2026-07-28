@@ -11,13 +11,13 @@ title: FEM/DiscontinuousLagrangeElement.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::DiscontinuousLagrangeElement](Classes/classmodel_1_1_discontinuous_lagrange_element.md)** <br>Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex]().  |
+| class | **[model::DiscontinuousLagrangeElement](classmodel_1_1_discontinuous_lagrange_element)** <br>Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex]().  |
 
 
 
@@ -398,4 +398,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

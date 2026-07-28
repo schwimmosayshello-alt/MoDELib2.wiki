@@ -11,25 +11,25 @@ title: examples/manual.c
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[Object](Classes/struct_object.md)**  |
-| struct | **[Vehicle](Classes/struct_vehicle.md)**  |
-| struct | **[Car](Classes/struct_car.md)**  |
-| struct | **[Truck](Classes/struct_truck.md)**  |
+| struct | **[Object](struct_object)**  |
+| struct | **[Vehicle](struct_vehicle)**  |
+| struct | **[Car](struct_car)**  |
+| struct | **[Truck](struct_truck)**  |
 
 ## Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef struct [Object](Classes/struct_object.md) | **[Object](Files/manual_8c.md#typedef-object)** <br>[Object](Classes/struct_object.md) type.  |
-| typedef struct [Vehicle](Classes/struct_vehicle.md) | **[Vehicle](Files/manual_8c.md#typedef-vehicle)** <br>[Vehicle](Classes/struct_vehicle.md) type.  |
-| typedef struct [Car](Classes/struct_car.md) | **[Car](Files/manual_8c.md#typedef-car)** <br>[Car](Classes/struct_car.md) type.  |
-| typedef struct [Truck](Classes/struct_truck.md) | **[Truck](Files/manual_8c.md#typedef-truck)** <br>[Truck](Classes/struct_truck.md) type.  |
+| typedef struct [Object](struct_object) | **[Object](manual_8c#typedef-object)** <br>[Object](struct_object) type.  |
+| typedef struct [Vehicle](struct_vehicle) | **[Vehicle](manual_8c#typedef-vehicle)** <br>[Vehicle](struct_vehicle) type.  |
+| typedef struct [Car](struct_car) | **[Car](manual_8c#typedef-car)** <br>[Car](struct_car) type.  |
+| typedef struct [Truck](struct_truck) | **[Truck](manual_8c#typedef-truck)** <br>[Truck](struct_truck) type.  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[main](Files/manual_8c.md#function-main)**(void ) |
+| int | **[main](manual_8c#function-main)**(void ) |
 
 ## Types Documentation
 
@@ -39,7 +39,7 @@ title: examples/manual.c
 typedef struct Object Object;
 ```
 
-[Object](Classes/struct_object.md) type. 
+[Object](struct_object) type. 
 
 ### typedef Vehicle
 
@@ -47,7 +47,7 @@ typedef struct Object Object;
 typedef struct Vehicle Vehicle;
 ```
 
-[Vehicle](Classes/struct_vehicle.md) type. 
+[Vehicle](struct_vehicle) type. 
 
 ### typedef Car
 
@@ -55,7 +55,7 @@ typedef struct Vehicle Vehicle;
 typedef struct Car Car;
 ```
 
-[Car](Classes/struct_car.md) type. 
+[Car](struct_car) type. 
 
 ### typedef Truck
 
@@ -63,7 +63,7 @@ typedef struct Car Car;
 typedef struct Truck Truck;
 ```
 
-[Truck](Classes/struct_truck.md) type. 
+[Truck](struct_truck) type. 
 
 
 ## Functions Documentation
@@ -79,7 +79,7 @@ int main(
 
 Main function.
 
-Ref [vehicleStart()](Classes/struct_vehicle.md#function-vehiclestart), [objRef()](Classes/struct_object.md#function-objref), [objUnref()](Classes/struct_object.md#function-objunref). 
+Ref [vehicleStart()](struct_vehicle#function-vehiclestart), [objRef()](struct_object#function-objref), [objUnref()](struct_object#function-objunref). 
 
 
 
@@ -139,4 +139,4 @@ int main(void)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

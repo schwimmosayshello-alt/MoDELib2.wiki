@@ -11,13 +11,13 @@ title: PolycrystallineMaterials/GrainBoundary.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::GrainBoundary](Classes/classmodel_1_1_grain_boundary.md)**  |
+| class | **[model::GrainBoundary](classmodel_1_1_grain_boundary)**  |
 
 
 
@@ -110,4 +110,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -18,20 +18,20 @@ Inherits from std::map< float, std::pair< std::map< LineType::KeyType, const Lin
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::map< typename LineType::KeyType, const LineType * > | **[EventMapType](Classes/structmodel_1_1_sweep_plane.md#typedef-eventmaptype)**  |
-| typedef std::map< float, std::pair< [EventMapType](Classes/structmodel_1_1_sweep_plane.md#typedef-eventmaptype), [EventMapType](Classes/structmodel_1_1_sweep_plane.md#typedef-eventmaptype) > > | **[EventContainerType](Classes/structmodel_1_1_sweep_plane.md#typedef-eventcontainertype)**  |
-| typedef std::deque< std::pair< const LineType *, const LineType * > > | **[IntersectionPairContainerType](Classes/structmodel_1_1_sweep_plane.md#typedef-intersectionpaircontainertype)**  |
+| typedef std::map< typename LineType::KeyType, const LineType * > | **[EventMapType](structmodel_1_1_sweep_plane#typedef-eventmaptype)**  |
+| typedef std::map< float, std::pair< [EventMapType](structmodel_1_1_sweep_plane#typedef-eventmaptype), [EventMapType](structmodel_1_1_sweep_plane#typedef-eventmaptype) > > | **[EventContainerType](structmodel_1_1_sweep_plane#typedef-eventcontainertype)**  |
+| typedef std::deque< std::pair< const LineType *, const LineType * > > | **[IntersectionPairContainerType](structmodel_1_1_sweep_plane#typedef-intersectionpaircontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [EventContainerType](Classes/structmodel_1_1_sweep_plane.md#typedef-eventcontainertype) & | **[events](Classes/structmodel_1_1_sweep_plane.md#function-events)**() const |
-| [EventContainerType](Classes/structmodel_1_1_sweep_plane.md#typedef-eventcontainertype) & | **[events](Classes/structmodel_1_1_sweep_plane.md#function-events)**() |
-| const [IntersectionPairContainerType](Classes/structmodel_1_1_sweep_plane.md#typedef-intersectionpaircontainertype) & | **[potentialIntersectionPairs](Classes/structmodel_1_1_sweep_plane.md#function-potentialintersectionpairs)**() const |
-| const std::pair< const LineType *, const LineType * > & | **[potentialIntersectionPair](Classes/structmodel_1_1_sweep_plane.md#function-potentialintersectionpair)**(const size_t & k) const |
-| void | **[addSegment](Classes/structmodel_1_1_sweep_plane.md#function-addsegment)**(const double & xStart, const double & xEnd, const LineType & line) |
-| void | **[computeIntersectionPairs](Classes/structmodel_1_1_sweep_plane.md#function-computeintersectionpairs)**() |
+| const [EventContainerType](structmodel_1_1_sweep_plane#typedef-eventcontainertype) & | **[events](structmodel_1_1_sweep_plane#function-events)**() const |
+| [EventContainerType](structmodel_1_1_sweep_plane#typedef-eventcontainertype) & | **[events](structmodel_1_1_sweep_plane#function-events)**() |
+| const [IntersectionPairContainerType](structmodel_1_1_sweep_plane#typedef-intersectionpaircontainertype) & | **[potentialIntersectionPairs](structmodel_1_1_sweep_plane#function-potentialintersectionpairs)**() const |
+| const std::pair< const LineType *, const LineType * > & | **[potentialIntersectionPair](structmodel_1_1_sweep_plane#function-potentialintersectionpair)**(const size_t & k) const |
+| void | **[addSegment](structmodel_1_1_sweep_plane#function-addsegment)**(const double & xStart, const double & xEnd, const LineType & line) |
+| void | **[computeIntersectionPairs](structmodel_1_1_sweep_plane#function-computeintersectionpairs)**() |
 
 ## Detailed Description
 
@@ -119,4 +119,4 @@ inline void computeIntersectionPairs()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

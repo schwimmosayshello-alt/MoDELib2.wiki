@@ -16,7 +16,7 @@ title: model::JGNselector< 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| template <int dim\> <br>double | **[jGN](Classes/structmodel_1_1_j_g_nselector_3_011_01_4.md#function-jgn)**(const Eigen::Matrix< double, dim, 1 > & jgn) |
+| template <int dim\> <br>double | **[jGN](structmodel_1_1_j_g_nselector_3_011_01_4#function-jgn)**(const Eigen::Matrix< double, dim, 1 > & jgn) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ static inline double jGN(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

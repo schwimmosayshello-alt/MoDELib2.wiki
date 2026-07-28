@@ -12,129 +12,129 @@ title: model::PolyhedronInclusion
 
 `#include <PolyhedronInclusion.h>`
 
-Inherits from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md), std::map< size_t, Plane< dim > >, [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md), std::map< size_t, Plane< dim > >, [model::StaticID< EshelbyInclusionBase< dim > >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base), std::map< size_t, Plane< dim > >, [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base), std::map< size_t, Plane< dim > >, [model::StaticID< EshelbyInclusionBase< dim > >](classmodel_1_1_static_i_d)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< size_t, VectorDim > > > | **[getFaces](Classes/classmodel_1_1_polyhedron_inclusion.md#function-getfaces)**(const std::map< size_t, [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim >> & nodesMap, const std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t >> & faceIDs) |
-| double | **[Phi_u_II_a](Classes/classmodel_1_1_polyhedron_inclusion.md#function-phi-u-ii-a)**(double a, double b, double le) |
-| double | **[Phi_u_II_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-phi-u-ii-b)**(double a, double b, double le) |
-| double | **[Phi_u_II_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-phi-u-ii-le)**(double a, double b, double le) |
-| double | **[Psi_I1_a_a_a](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-a-a)**(double a, double b, double le) |
-| double | **[Psi_I1_a_a_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-a-b)**(double a, double b, double le) |
-| double | **[Psi_I1_a_a_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-a-le)**(double a, double b, double le) |
-| double | **[Psi_I1_a_b_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-b-b)**(double a, double b, double le) |
-| double | **[Psi_I1_a_b_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-b-le)**(double a, double b, double le) |
-| double | **[Psi_I1_a_le_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-le-le)**(double a, double b, double le) |
-| double | **[Psi_I1_b_b_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-b-b-b)**(double a, double b, double le) |
-| double | **[Psi_I1_b_b_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-b-b-le)**(double a, double b, double le) |
-| double | **[Psi_I1_b_le_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-b-le-le)**(double a, double b, double le) |
-| double | **[Psi_I1_le_le_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-le-le-le)**(double a, double b, double le) |
-| std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< size_t, VectorDim > > > | **[getFaces](Classes/classmodel_1_1_polyhedron_inclusion.md#function-getfaces)**(const std::map< size_t, [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim >> & nodesMap, const std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t >> & faceIDs) |
-| double | **[Phi_u_II_a](Classes/classmodel_1_1_polyhedron_inclusion.md#function-phi-u-ii-a)**(double a, double b, double le) |
-| double | **[Phi_u_II_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-phi-u-ii-b)**(double a, double b, double le) |
-| double | **[Phi_u_II_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-phi-u-ii-le)**(double a, double b, double le) |
-| double | **[Psi_I1_a_a_a](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-a-a)**(double a, double b, double le) |
-| double | **[Psi_I1_a_a_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-a-b)**(double a, double b, double le) |
-| double | **[Psi_I1_a_a_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-a-le)**(double a, double b, double le) |
-| double | **[Psi_I1_a_b_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-b-b)**(double a, double b, double le) |
-| double | **[Psi_I1_a_b_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-b-le)**(double a, double b, double le) |
-| double | **[Psi_I1_a_le_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-a-le-le)**(double a, double b, double le) |
-| double | **[Psi_I1_b_b_b](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-b-b-b)**(double a, double b, double le) |
-| double | **[Psi_I1_b_b_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-b-b-le)**(double a, double b, double le) |
-| double | **[Psi_I1_b_le_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-b-le-le)**(double a, double b, double le) |
-| double | **[Psi_I1_le_le_le](Classes/classmodel_1_1_polyhedron_inclusion.md#function-psi-i1-le-le-le)**(double a, double b, double le) |
-| | **[PolyhedronInclusion](Classes/classmodel_1_1_polyhedron_inclusion.md#function-polyhedroninclusion)**(const std::map< size_t, [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim >> & nodesMap, const std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t >> & faceIDs, const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim >> & sph) |
-| virtual bool | **[contains](Classes/classmodel_1_1_polyhedron_inclusion.md#function-contains)**(const VectorDim & x) const override |
-| virtual MatrixDim | **[stress](Classes/classmodel_1_1_polyhedron_inclusion.md#function-stress)**(const VectorDim & x) const override |
-| MatrixDim | **[elasticStrain](Classes/classmodel_1_1_polyhedron_inclusion.md#function-elasticstrain)**(const VectorDim & x) const |
-| MatrixDim | **[strain](Classes/classmodel_1_1_polyhedron_inclusion.md#function-strain)**(const VectorDim & x) const |
-| double | **[eshelbyTensorComponent](Classes/classmodel_1_1_polyhedron_inclusion.md#function-eshelbytensorcomponent)**(const int & i, const int & j, const int & k, const int & l, const MatrixDim & PHI, const MatrixDim & delta, const [Psi_I1](Classes/structmodel_1_1_psi___i1.md) & psi, const VectorDim & Svnorm, const VectorDim & Vnorm, const VectorDim & Vdir) const |
-| MatrixVoigtSize | **[eshelbyTensorVoigt](Classes/classmodel_1_1_polyhedron_inclusion.md#function-eshelbytensorvoigt)**(const VectorDim & x) const |
-| const std::map< size_t, [Plane](Classes/structmodel_1_1_plane.md)< dim > > & | **[planes](Classes/classmodel_1_1_polyhedron_inclusion.md#function-planes)**() const |
-| | **[PolyhedronInclusion](Classes/classmodel_1_1_polyhedron_inclusion.md#function-polyhedroninclusion)**(const std::map< size_t, [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim >> & nodesMap, const std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< size_t >> & faceIDs, const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const int & _masterID, const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim >> & sph) |
-| virtual bool | **[contains](Classes/classmodel_1_1_polyhedron_inclusion.md#function-contains)**(const VectorDim & x) const override |
-| virtual MatrixDim | **[stress](Classes/classmodel_1_1_polyhedron_inclusion.md#function-stress)**(const VectorDim & x) const override |
-| MatrixDim | **[elasticStrain](Classes/classmodel_1_1_polyhedron_inclusion.md#function-elasticstrain)**(const VectorDim & x) const |
-| MatrixDim | **[strain](Classes/classmodel_1_1_polyhedron_inclusion.md#function-strain)**(const VectorDim & x) const |
-| double | **[eshelbyTensorComponent](Classes/classmodel_1_1_polyhedron_inclusion.md#function-eshelbytensorcomponent)**(const int & i, const int & j, const int & k, const int & l, const MatrixDim & PHI, const MatrixDim & delta, const [Psi_I1](Classes/structmodel_1_1_psi___i1.md) & psi, const VectorDim & Svnorm, const VectorDim & Vnorm, const VectorDim & Vdir) const |
-| MatrixVoigtSize | **[eshelbyTensorVoigt](Classes/classmodel_1_1_polyhedron_inclusion.md#function-eshelbytensorvoigt)**(const VectorDim & x) const |
-| const std::map< size_t, [Plane](Classes/structmodel_1_1_plane.md)< dim > > & | **[planes](Classes/classmodel_1_1_polyhedron_inclusion.md#function-planes)**() const |
-| VectorDim | **[center](Classes/classmodel_1_1_polyhedron_inclusion.md#function-center)**() const |
+| std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< std::pair< size_t, VectorDim > > > | **[getFaces](classmodel_1_1_polyhedron_inclusion#function-getfaces)**(const std::map< size_t, [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim >> & nodesMap, const std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< size_t >> & faceIDs) |
+| double | **[Phi_u_II_a](classmodel_1_1_polyhedron_inclusion#function-phi-u-ii-a)**(double a, double b, double le) |
+| double | **[Phi_u_II_b](classmodel_1_1_polyhedron_inclusion#function-phi-u-ii-b)**(double a, double b, double le) |
+| double | **[Phi_u_II_le](classmodel_1_1_polyhedron_inclusion#function-phi-u-ii-le)**(double a, double b, double le) |
+| double | **[Psi_I1_a_a_a](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-a-a)**(double a, double b, double le) |
+| double | **[Psi_I1_a_a_b](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-a-b)**(double a, double b, double le) |
+| double | **[Psi_I1_a_a_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-a-le)**(double a, double b, double le) |
+| double | **[Psi_I1_a_b_b](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-b-b)**(double a, double b, double le) |
+| double | **[Psi_I1_a_b_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-b-le)**(double a, double b, double le) |
+| double | **[Psi_I1_a_le_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-le-le)**(double a, double b, double le) |
+| double | **[Psi_I1_b_b_b](classmodel_1_1_polyhedron_inclusion#function-psi-i1-b-b-b)**(double a, double b, double le) |
+| double | **[Psi_I1_b_b_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-b-b-le)**(double a, double b, double le) |
+| double | **[Psi_I1_b_le_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-b-le-le)**(double a, double b, double le) |
+| double | **[Psi_I1_le_le_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-le-le-le)**(double a, double b, double le) |
+| std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< std::pair< size_t, VectorDim > > > | **[getFaces](classmodel_1_1_polyhedron_inclusion#function-getfaces)**(const std::map< size_t, [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim >> & nodesMap, const std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< size_t >> & faceIDs) |
+| double | **[Phi_u_II_a](classmodel_1_1_polyhedron_inclusion#function-phi-u-ii-a)**(double a, double b, double le) |
+| double | **[Phi_u_II_b](classmodel_1_1_polyhedron_inclusion#function-phi-u-ii-b)**(double a, double b, double le) |
+| double | **[Phi_u_II_le](classmodel_1_1_polyhedron_inclusion#function-phi-u-ii-le)**(double a, double b, double le) |
+| double | **[Psi_I1_a_a_a](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-a-a)**(double a, double b, double le) |
+| double | **[Psi_I1_a_a_b](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-a-b)**(double a, double b, double le) |
+| double | **[Psi_I1_a_a_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-a-le)**(double a, double b, double le) |
+| double | **[Psi_I1_a_b_b](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-b-b)**(double a, double b, double le) |
+| double | **[Psi_I1_a_b_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-b-le)**(double a, double b, double le) |
+| double | **[Psi_I1_a_le_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-a-le-le)**(double a, double b, double le) |
+| double | **[Psi_I1_b_b_b](classmodel_1_1_polyhedron_inclusion#function-psi-i1-b-b-b)**(double a, double b, double le) |
+| double | **[Psi_I1_b_b_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-b-b-le)**(double a, double b, double le) |
+| double | **[Psi_I1_b_le_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-b-le-le)**(double a, double b, double le) |
+| double | **[Psi_I1_le_le_le](classmodel_1_1_polyhedron_inclusion#function-psi-i1-le-le-le)**(double a, double b, double le) |
+| | **[PolyhedronInclusion](classmodel_1_1_polyhedron_inclusion#function-polyhedroninclusion)**(const std::map< size_t, [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim >> & nodesMap, const std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< size_t >> & faceIDs, const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim >> & sph) |
+| virtual bool | **[contains](classmodel_1_1_polyhedron_inclusion#function-contains)**(const VectorDim & x) const override |
+| virtual MatrixDim | **[stress](classmodel_1_1_polyhedron_inclusion#function-stress)**(const VectorDim & x) const override |
+| MatrixDim | **[elasticStrain](classmodel_1_1_polyhedron_inclusion#function-elasticstrain)**(const VectorDim & x) const |
+| MatrixDim | **[strain](classmodel_1_1_polyhedron_inclusion#function-strain)**(const VectorDim & x) const |
+| double | **[eshelbyTensorComponent](classmodel_1_1_polyhedron_inclusion#function-eshelbytensorcomponent)**(const int & i, const int & j, const int & k, const int & l, const MatrixDim & PHI, const MatrixDim & delta, const [Psi_I1](structmodel_1_1_psi___i1) & psi, const VectorDim & Svnorm, const VectorDim & Vnorm, const VectorDim & Vdir) const |
+| MatrixVoigtSize | **[eshelbyTensorVoigt](classmodel_1_1_polyhedron_inclusion#function-eshelbytensorvoigt)**(const VectorDim & x) const |
+| const std::map< size_t, [Plane](structmodel_1_1_plane)< dim > > & | **[planes](classmodel_1_1_polyhedron_inclusion#function-planes)**() const |
+| | **[PolyhedronInclusion](classmodel_1_1_polyhedron_inclusion#function-polyhedroninclusion)**(const std::map< size_t, [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim >> & nodesMap, const std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< size_t >> & faceIDs, const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const int & _masterID, const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim >> & sph) |
+| virtual bool | **[contains](classmodel_1_1_polyhedron_inclusion#function-contains)**(const VectorDim & x) const override |
+| virtual MatrixDim | **[stress](classmodel_1_1_polyhedron_inclusion#function-stress)**(const VectorDim & x) const override |
+| MatrixDim | **[elasticStrain](classmodel_1_1_polyhedron_inclusion#function-elasticstrain)**(const VectorDim & x) const |
+| MatrixDim | **[strain](classmodel_1_1_polyhedron_inclusion#function-strain)**(const VectorDim & x) const |
+| double | **[eshelbyTensorComponent](classmodel_1_1_polyhedron_inclusion#function-eshelbytensorcomponent)**(const int & i, const int & j, const int & k, const int & l, const MatrixDim & PHI, const MatrixDim & delta, const [Psi_I1](structmodel_1_1_psi___i1) & psi, const VectorDim & Svnorm, const VectorDim & Vnorm, const VectorDim & Vdir) const |
+| MatrixVoigtSize | **[eshelbyTensorVoigt](classmodel_1_1_polyhedron_inclusion#function-eshelbytensorvoigt)**(const VectorDim & x) const |
+| const std::map< size_t, [Plane](structmodel_1_1_plane)< dim > > & | **[planes](classmodel_1_1_polyhedron_inclusion#function-planes)**() const |
+| VectorDim | **[center](classmodel_1_1_polyhedron_inclusion#function-center)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [SymmetricVoigtTraits](Classes/structmodel_1_1_symmetric_voigt_traits.md)< dim > | **[voigtTraits](Classes/classmodel_1_1_polyhedron_inclusion.md#variable-voigttraits)**  |
-| const MatrixDim | **[delta](Classes/classmodel_1_1_polyhedron_inclusion.md#variable-delta)**  |
-| const std::map< size_t, [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim > > & | **[nodes](Classes/classmodel_1_1_polyhedron_inclusion.md#variable-nodes)**  |
-| const std::map< size_t, [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< size_t, VectorDim > > > | **[faces](Classes/classmodel_1_1_polyhedron_inclusion.md#variable-faces)**  |
-| const int | **[masterID](Classes/classmodel_1_1_polyhedron_inclusion.md#variable-masterid)**  |
+| const [SymmetricVoigtTraits](structmodel_1_1_symmetric_voigt_traits)< dim > | **[voigtTraits](classmodel_1_1_polyhedron_inclusion#variable-voigttraits)**  |
+| const MatrixDim | **[delta](classmodel_1_1_polyhedron_inclusion#variable-delta)**  |
+| const std::map< size_t, [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim > > & | **[nodes](classmodel_1_1_polyhedron_inclusion#variable-nodes)**  |
+| const std::map< size_t, [std::vector](infinite_displacement_8m#function-vector)< std::pair< size_t, VectorDim > > > | **[faces](classmodel_1_1_polyhedron_inclusion#variable-faces)**  |
+| const int | **[masterID](classmodel_1_1_polyhedron_inclusion#variable-masterid)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md)**
+**Public Functions inherited from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-eshelbyinclusionbase)**(const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim >> & sph) |
-| virtual | **[~EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-~eshelbyinclusionbase)**() |
+| | **[EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base#function-eshelbyinclusionbase)**(const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim >> & sph) |
+| virtual | **[~EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base#function-~eshelbyinclusionbase)**() |
 
-**Public Attributes inherited from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const double | **[nu](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-nu)**  |
-| const double | **[mu](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-mu)**  |
-| const double | **[lambda](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-lambda)**  |
-| const double | **[mobilityReduction](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-mobilityreduction)**  |
-| const int | **[phaseID](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-phaseid)**  |
-| const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim > > | **[secondPhase](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-secondphase)**  |
-| MatrixDim | **[eT](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-et)**  |
-| double | **[eTNorm](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-etnorm)**  |
-| MatrixDim | **[pT](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-pt)**  |
-
-**Public Functions inherited from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md)**
+**Public Attributes inherited from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-eshelbyinclusionbase)**(const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim >> & sph) |
-| virtual | **[~EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-~eshelbyinclusionbase)**() |
+| const double | **[nu](classmodel_1_1_eshelby_inclusion_base#variable-nu)**  |
+| const double | **[mu](classmodel_1_1_eshelby_inclusion_base#variable-mu)**  |
+| const double | **[lambda](classmodel_1_1_eshelby_inclusion_base#variable-lambda)**  |
+| const double | **[mobilityReduction](classmodel_1_1_eshelby_inclusion_base#variable-mobilityreduction)**  |
+| const int | **[phaseID](classmodel_1_1_eshelby_inclusion_base#variable-phaseid)**  |
+| const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim > > | **[secondPhase](classmodel_1_1_eshelby_inclusion_base#variable-secondphase)**  |
+| MatrixDim | **[eT](classmodel_1_1_eshelby_inclusion_base#variable-et)**  |
+| double | **[eTNorm](classmodel_1_1_eshelby_inclusion_base#variable-etnorm)**  |
+| MatrixDim | **[pT](classmodel_1_1_eshelby_inclusion_base#variable-pt)**  |
 
-**Public Attributes inherited from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const double | **[nu](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-nu)**  |
-| const double | **[mu](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-mu)**  |
-| const double | **[lambda](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-lambda)**  |
-| const double | **[mobilityReduction](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-mobilityreduction)**  |
-| const int | **[phaseID](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-phaseid)**  |
-| const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim > > | **[secondPhase](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-secondphase)**  |
-| MatrixDim | **[eT](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-et)**  |
-| double | **[eTNorm](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-etnorm)**  |
-| MatrixDim | **[pT](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-pt)**  |
-
-**Public Functions inherited from [model::StaticID< EshelbyInclusionBase< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base#function-eshelbyinclusionbase)**(const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim >> & sph) |
+| virtual | **[~EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base#function-~eshelbyinclusionbase)**() |
 
-**Public Attributes inherited from [model::StaticID< EshelbyInclusionBase< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| const double | **[nu](classmodel_1_1_eshelby_inclusion_base#variable-nu)**  |
+| const double | **[mu](classmodel_1_1_eshelby_inclusion_base#variable-mu)**  |
+| const double | **[lambda](classmodel_1_1_eshelby_inclusion_base#variable-lambda)**  |
+| const double | **[mobilityReduction](classmodel_1_1_eshelby_inclusion_base#variable-mobilityreduction)**  |
+| const int | **[phaseID](classmodel_1_1_eshelby_inclusion_base#variable-phaseid)**  |
+| const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim > > | **[secondPhase](classmodel_1_1_eshelby_inclusion_base#variable-secondphase)**  |
+| MatrixDim | **[eT](classmodel_1_1_eshelby_inclusion_base#variable-et)**  |
+| double | **[eTNorm](classmodel_1_1_eshelby_inclusion_base#variable-etnorm)**  |
+| MatrixDim | **[pT](classmodel_1_1_eshelby_inclusion_base#variable-pt)**  |
+
+**Public Functions inherited from [model::StaticID< EshelbyInclusionBase< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< EshelbyInclusionBase< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -477,7 +477,7 @@ virtual bool contains(
 ```
 
 
-**Reimplements**: [model::EshelbyInclusionBase::contains](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-contains)
+**Reimplements**: [model::EshelbyInclusionBase::contains](classmodel_1_1_eshelby_inclusion_base#function-contains)
 
 
 ### function stress
@@ -489,7 +489,7 @@ virtual MatrixDim stress(
 ```
 
 
-**Reimplements**: [model::EshelbyInclusionBase::stress](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-stress)
+**Reimplements**: [model::EshelbyInclusionBase::stress](classmodel_1_1_eshelby_inclusion_base#function-stress)
 
 
 ### function elasticStrain
@@ -570,7 +570,7 @@ virtual bool contains(
 ```
 
 
-**Reimplements**: [model::EshelbyInclusionBase::contains](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-contains)
+**Reimplements**: [model::EshelbyInclusionBase::contains](classmodel_1_1_eshelby_inclusion_base#function-contains)
 
 
 ### function stress
@@ -582,7 +582,7 @@ virtual MatrixDim stress(
 ```
 
 
-**Reimplements**: [model::EshelbyInclusionBase::stress](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-stress)
+**Reimplements**: [model::EshelbyInclusionBase::stress](classmodel_1_1_eshelby_inclusion_base#function-stress)
 
 
 ### function elasticStrain
@@ -683,4 +683,4 @@ const int masterID;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

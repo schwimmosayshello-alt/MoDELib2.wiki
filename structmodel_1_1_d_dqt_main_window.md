@@ -18,7 +18,7 @@ Inherits from QMainWindow
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DDqtMainWindow](Classes/structmodel_1_1_d_dqt_main_window.md#function-ddqtmainwindow)**() |
+| | **[DDqtMainWindow](structmodel_1_1_d_dqt_main_window#function-ddqtmainwindow)**() |
 
 ## Public Functions Documentation
 
@@ -31,4 +31,4 @@ DDqtMainWindow()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

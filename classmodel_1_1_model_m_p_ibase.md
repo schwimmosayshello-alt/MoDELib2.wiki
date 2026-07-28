@@ -12,20 +12,20 @@ title: model::ModelMPIbase
 
 `#include <ModelMPIbase.h>`
 
-Inherited by [model::ParticleSystemParallel< _ParticleType >](Classes/classmodel_1_1_particle_system_parallel.md)
+Inherited by [model::ParticleSystemParallel< _ParticleType >](classmodel_1_1_particle_system_parallel)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md#function-modelmpibase)**(int argc, char * argv[]) |
-| | **[ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md#function-modelmpibase)**() |
-| | **[~ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md#function-~modelmpibase)**() |
-| void | **[initMPI](Classes/classmodel_1_1_model_m_p_ibase.md#function-initmpi)**(int argc, char * argv[]) |
-| const int & | **[mpiRank](Classes/classmodel_1_1_model_m_p_ibase.md#function-mpirank)**() |
-| const int & | **[mpiProcs](Classes/classmodel_1_1_model_m_p_ibase.md#function-mpiprocs)**() |
-| const int & | **[mpiInitialized](Classes/classmodel_1_1_model_m_p_ibase.md#function-mpiinitialized)**() |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[processorName](Classes/classmodel_1_1_model_m_p_ibase.md#function-processorname)**() |
+| | **[ModelMPIbase](classmodel_1_1_model_m_p_ibase#function-modelmpibase)**(int argc, char * argv[]) |
+| | **[ModelMPIbase](classmodel_1_1_model_m_p_ibase#function-modelmpibase)**() |
+| | **[~ModelMPIbase](classmodel_1_1_model_m_p_ibase#function-~modelmpibase)**() |
+| void | **[initMPI](classmodel_1_1_model_m_p_ibase#function-initmpi)**(int argc, char * argv[]) |
+| const int & | **[mpiRank](classmodel_1_1_model_m_p_ibase#function-mpirank)**() |
+| const int & | **[mpiProcs](classmodel_1_1_model_m_p_ibase#function-mpiprocs)**() |
+| const int & | **[mpiInitialized](classmodel_1_1_model_m_p_ibase#function-mpiinitialized)**() |
+| const [std::string](triangle_8cpp#variable-string) & | **[processorName](classmodel_1_1_model_m_p_ibase#function-processorname)**() |
 
 ## Public Functions Documentation
 
@@ -99,4 +99,4 @@ static inline const std::string & processorName()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

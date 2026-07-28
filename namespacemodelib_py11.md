@@ -11,57 +11,57 @@ title: modelibPy11
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[simulationDir](Namespaces/namespacemodelib_py11.md#variable-simulationdir)**  |
-| | **[ddBase](Namespaces/namespacemodelib_py11.md#variable-ddbase)**  |
-| | **[microstructureGenerator](Namespaces/namespacemodelib_py11.md#variable-microstructuregenerator)**  |
-| | **[spec](Namespaces/namespacemodelib_py11.md#variable-spec)**  |
-| | **[targetDensity](Namespaces/namespacemodelib_py11.md#variable-targetdensity)**  |
-| | **[radiusDistributionMean](Namespaces/namespacemodelib_py11.md#variable-radiusdistributionmean)**  |
-| | **[radiusDistributionStd](Namespaces/namespacemodelib_py11.md#variable-radiusdistributionstd)**  |
-| | **[numberOfSides](Namespaces/namespacemodelib_py11.md#variable-numberofsides)**  |
-| | **[allowedGrainIDs](Namespaces/namespacemodelib_py11.md#variable-allowedgrainids)**  |
-| | **[allowedSlipSystemIDs](Namespaces/namespacemodelib_py11.md#variable-allowedslipsystemids)**  |
-| | **[slipSystemIDs](Namespaces/namespacemodelib_py11.md#variable-slipsystemids)**  |
-| | **[loopRadii](Namespaces/namespacemodelib_py11.md#variable-loopradii)**  |
-| | **[loopCenters](Namespaces/namespacemodelib_py11.md#variable-loopcenters)**  |
-| | **[loopSides](Namespaces/namespacemodelib_py11.md#variable-loopsides)**  |
-| | **[exitFaceIDs](Namespaces/namespacemodelib_py11.md#variable-exitfaceids)**  |
-| | **[dipoleCenters](Namespaces/namespacemodelib_py11.md#variable-dipolecenters)**  |
-| | **[dipoleHeights](Namespaces/namespacemodelib_py11.md#variable-dipoleheights)**  |
-| | **[nodesPerLine](Namespaces/namespacemodelib_py11.md#variable-nodesperline)**  |
-| | **[glideSteps](Namespaces/namespacemodelib_py11.md#variable-glidesteps)**  |
-| | **[areVacancyLoops](Namespaces/namespacemodelib_py11.md#variable-arevacancyloops)**  |
-| | **[planeIDs](Namespaces/namespacemodelib_py11.md#variable-planeids)**  |
-| | **[isVacancyLoop](Namespaces/namespacemodelib_py11.md#variable-isvacancyloop)**  |
-| | **[sizeDistributionMean](Namespaces/namespacemodelib_py11.md#variable-sizedistributionmean)**  |
-| | **[sizeDistributionStd](Namespaces/namespacemodelib_py11.md#variable-sizedistributionstd)**  |
-| | **[areInverted](Namespaces/namespacemodelib_py11.md#variable-areinverted)**  |
-| | **[sizes](Namespaces/namespacemodelib_py11.md#variable-sizes)**  |
-| | **[basePoints](Namespaces/namespacemodelib_py11.md#variable-basepoints)**  |
-| | **[diameterLognormalDistribution_M](Namespaces/namespacemodelib_py11.md#variable-diameterlognormaldistribution-m)**  |
-| | **[diameterLognormalDistribution_S](Namespaces/namespacemodelib_py11.md#variable-diameterlognormaldistribution-s)**  |
-| | **[diameterLognormalDistribution_A](Namespaces/namespacemodelib_py11.md#variable-diameterlognormaldistribution-a)**  |
-| | **[transformationEigenDistortion](Namespaces/namespacemodelib_py11.md#variable-transformationeigendistortion)**  |
-| | **[patternVector_SI](Namespaces/namespacemodelib_py11.md#variable-patternvector-si)**  |
-| | **[allowOverlap](Namespaces/namespacemodelib_py11.md#variable-allowoverlap)**  |
-| | **[allowOutside](Namespaces/namespacemodelib_py11.md#variable-allowoutside)**  |
-| | **[velocityReductionFactor](Namespaces/namespacemodelib_py11.md#variable-velocityreductionfactor)**  |
-| | **[phaseID](Namespaces/namespacemodelib_py11.md#variable-phaseid)**  |
-| | **[radii_SI](Namespaces/namespacemodelib_py11.md#variable-radii-si)**  |
-| | **[centers](Namespaces/namespacemodelib_py11.md#variable-centers)**  |
-| | **[eigenDistortions](Namespaces/namespacemodelib_py11.md#variable-eigendistortions)**  |
-| | **[velocityReductionFactors](Namespaces/namespacemodelib_py11.md#variable-velocityreductionfactors)**  |
-| | **[phaseIDs](Namespaces/namespacemodelib_py11.md#variable-phaseids)**  |
-| | **[mshFile](Namespaces/namespacemodelib_py11.md#variable-mshfile)**  |
-| | **[X0](Namespaces/namespacemodelib_py11.md#variable-x0)**  |
-| | **[F](Namespaces/namespacemodelib_py11.md#variable-f)**  |
-| | **[eigenDistortion](Namespaces/namespacemodelib_py11.md#variable-eigendistortion)**  |
-| | **[defectiveCrystal](Namespaces/namespacemodelib_py11.md#variable-defectivecrystal)**  |
-| | **[points](Namespaces/namespacemodelib_py11.md#variable-points)**  |
-| | **[disp](Namespaces/namespacemodelib_py11.md#variable-disp)**  |
-| | **[DN](Namespaces/namespacemodelib_py11.md#variable-dn)**  |
-| int | **[meshSize](Namespaces/namespacemodelib_py11.md#variable-meshsize)**  |
-| | **[loop](Namespaces/namespacemodelib_py11.md#variable-loop)**  |
+| | **[simulationDir](namespacemodelib_py11#variable-simulationdir)**  |
+| | **[ddBase](namespacemodelib_py11#variable-ddbase)**  |
+| | **[microstructureGenerator](namespacemodelib_py11#variable-microstructuregenerator)**  |
+| | **[spec](namespacemodelib_py11#variable-spec)**  |
+| | **[targetDensity](namespacemodelib_py11#variable-targetdensity)**  |
+| | **[radiusDistributionMean](namespacemodelib_py11#variable-radiusdistributionmean)**  |
+| | **[radiusDistributionStd](namespacemodelib_py11#variable-radiusdistributionstd)**  |
+| | **[numberOfSides](namespacemodelib_py11#variable-numberofsides)**  |
+| | **[allowedGrainIDs](namespacemodelib_py11#variable-allowedgrainids)**  |
+| | **[allowedSlipSystemIDs](namespacemodelib_py11#variable-allowedslipsystemids)**  |
+| | **[slipSystemIDs](namespacemodelib_py11#variable-slipsystemids)**  |
+| | **[loopRadii](namespacemodelib_py11#variable-loopradii)**  |
+| | **[loopCenters](namespacemodelib_py11#variable-loopcenters)**  |
+| | **[loopSides](namespacemodelib_py11#variable-loopsides)**  |
+| | **[exitFaceIDs](namespacemodelib_py11#variable-exitfaceids)**  |
+| | **[dipoleCenters](namespacemodelib_py11#variable-dipolecenters)**  |
+| | **[dipoleHeights](namespacemodelib_py11#variable-dipoleheights)**  |
+| | **[nodesPerLine](namespacemodelib_py11#variable-nodesperline)**  |
+| | **[glideSteps](namespacemodelib_py11#variable-glidesteps)**  |
+| | **[areVacancyLoops](namespacemodelib_py11#variable-arevacancyloops)**  |
+| | **[planeIDs](namespacemodelib_py11#variable-planeids)**  |
+| | **[isVacancyLoop](namespacemodelib_py11#variable-isvacancyloop)**  |
+| | **[sizeDistributionMean](namespacemodelib_py11#variable-sizedistributionmean)**  |
+| | **[sizeDistributionStd](namespacemodelib_py11#variable-sizedistributionstd)**  |
+| | **[areInverted](namespacemodelib_py11#variable-areinverted)**  |
+| | **[sizes](namespacemodelib_py11#variable-sizes)**  |
+| | **[basePoints](namespacemodelib_py11#variable-basepoints)**  |
+| | **[diameterLognormalDistribution_M](namespacemodelib_py11#variable-diameterlognormaldistribution-m)**  |
+| | **[diameterLognormalDistribution_S](namespacemodelib_py11#variable-diameterlognormaldistribution-s)**  |
+| | **[diameterLognormalDistribution_A](namespacemodelib_py11#variable-diameterlognormaldistribution-a)**  |
+| | **[transformationEigenDistortion](namespacemodelib_py11#variable-transformationeigendistortion)**  |
+| | **[patternVector_SI](namespacemodelib_py11#variable-patternvector-si)**  |
+| | **[allowOverlap](namespacemodelib_py11#variable-allowoverlap)**  |
+| | **[allowOutside](namespacemodelib_py11#variable-allowoutside)**  |
+| | **[velocityReductionFactor](namespacemodelib_py11#variable-velocityreductionfactor)**  |
+| | **[phaseID](namespacemodelib_py11#variable-phaseid)**  |
+| | **[radii_SI](namespacemodelib_py11#variable-radii-si)**  |
+| | **[centers](namespacemodelib_py11#variable-centers)**  |
+| | **[eigenDistortions](namespacemodelib_py11#variable-eigendistortions)**  |
+| | **[velocityReductionFactors](namespacemodelib_py11#variable-velocityreductionfactors)**  |
+| | **[phaseIDs](namespacemodelib_py11#variable-phaseids)**  |
+| | **[mshFile](namespacemodelib_py11#variable-mshfile)**  |
+| | **[X0](namespacemodelib_py11#variable-x0)**  |
+| | **[F](namespacemodelib_py11#variable-f)**  |
+| | **[eigenDistortion](namespacemodelib_py11#variable-eigendistortion)**  |
+| | **[defectiveCrystal](namespacemodelib_py11#variable-defectivecrystal)**  |
+| | **[points](namespacemodelib_py11#variable-points)**  |
+| | **[disp](namespacemodelib_py11#variable-disp)**  |
+| | **[DN](namespacemodelib_py11#variable-dn)**  |
+| int | **[meshSize](namespacemodelib_py11#variable-meshsize)**  |
+| | **[loop](namespacemodelib_py11#variable-loop)**  |
 
 
 
@@ -429,4 +429,4 @@ loop = DN.loops().getRef(loopID);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

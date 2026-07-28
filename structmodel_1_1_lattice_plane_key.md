@@ -16,54 +16,54 @@ title: model::LatticePlaneKey
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef long int | **[LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype), dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi)**  |
-| typedef std::array< [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype), dim+2 > | **[ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype)**  |
-| typedef long int | **[LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype), dim, 1 > | **[VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi)**  |
-| typedef std::array< [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype), dim+2 > | **[ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype)**  |
+| typedef long int | **[LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_lattice_plane_key#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype), dim, 1 > | **[VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi)**  |
+| typedef std::array< [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype), dim+2 > | **[ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype)**  |
+| typedef long int | **[LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_lattice_plane_key#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype), dim, 1 > | **[VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi)**  |
+| typedef std::array< [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype), dim+2 > | **[ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype) | **[hr2array](Classes/structmodel_1_1_lattice_plane_key.md#function-hr2array)**(const [VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) & r, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & h, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & latticeID) |
-| int | **[sgn](Classes/structmodel_1_1_lattice_plane_key.md#function-sgn)**(const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & val) |
-| [ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype) | **[correct_h_sign](Classes/structmodel_1_1_lattice_plane_key.md#function-correct-h-sign)**([VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) r, [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) h, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & latticeID) |
-| [ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype) | **[hr2array](Classes/structmodel_1_1_lattice_plane_key.md#function-hr2array)**(const [VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) & r, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & h, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & latticeID) |
-| int | **[sgn](Classes/structmodel_1_1_lattice_plane_key.md#function-sgn)**(const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & val) |
-| [ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype) | **[correct_h_sign](Classes/structmodel_1_1_lattice_plane_key.md#function-correct-h-sign)**([VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) r, [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) h, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & latticeID) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const [VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) & r, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & h, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & latticeID) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const [VectorDimD](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > & r) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & L, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > & r) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const long int & hin, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > & r) |
-| [VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) | **[reciprocalDirectionComponents](Classes/structmodel_1_1_lattice_plane_key.md#function-reciprocaldirectioncomponents)**() const |
-| const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & | **[planeIndex](Classes/structmodel_1_1_lattice_plane_key.md#function-planeindex)**() const |
-| const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & | **[latticeID](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeid)**() const |
-| bool | **[operator<](Classes/structmodel_1_1_lattice_plane_key.md#function-operator<)**(const [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< dim > & other) const |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const [VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) & r, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & h, const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & latticeID) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const [VectorDimD](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > & r) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & L, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > & r) |
-| | **[LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeplanekey)**(const long int & hin, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > & r) |
-| Eigen::Map< const [VectorDimI](Classes/structmodel_1_1_lattice_plane_key.md#typedef-vectordimi) > | **[reciprocalDirectionComponents](Classes/structmodel_1_1_lattice_plane_key.md#function-reciprocaldirectioncomponents)**() const |
-| const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & | **[planeIndex](Classes/structmodel_1_1_lattice_plane_key.md#function-planeindex)**() const |
-| const [LongIntType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-longinttype) & | **[latticeID](Classes/structmodel_1_1_lattice_plane_key.md#function-latticeid)**() const |
-| bool | **[operator<](Classes/structmodel_1_1_lattice_plane_key.md#function-operator<)**(const [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< dim > & other) const |
+| [ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype) | **[hr2array](structmodel_1_1_lattice_plane_key#function-hr2array)**(const [VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) & r, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & h, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & latticeID) |
+| int | **[sgn](structmodel_1_1_lattice_plane_key#function-sgn)**(const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & val) |
+| [ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype) | **[correct_h_sign](structmodel_1_1_lattice_plane_key#function-correct-h-sign)**([VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) r, [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) h, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & latticeID) |
+| [ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype) | **[hr2array](structmodel_1_1_lattice_plane_key#function-hr2array)**(const [VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) & r, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & h, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & latticeID) |
+| int | **[sgn](structmodel_1_1_lattice_plane_key#function-sgn)**(const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & val) |
+| [ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype) | **[correct_h_sign](structmodel_1_1_lattice_plane_key#function-correct-h-sign)**([VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) r, [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) h, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & latticeID) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const [VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) & r, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & h, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & latticeID) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const [VectorDimD](structmodel_1_1_lattice_plane_key#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > & r) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & L, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > & r) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const long int & hin, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > & r) |
+| [VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) | **[reciprocalDirectionComponents](structmodel_1_1_lattice_plane_key#function-reciprocaldirectioncomponents)**() const |
+| const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & | **[planeIndex](structmodel_1_1_lattice_plane_key#function-planeindex)**() const |
+| const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & | **[latticeID](structmodel_1_1_lattice_plane_key#function-latticeid)**() const |
+| bool | **[operator<](structmodel_1_1_lattice_plane_key#function-operator<)**(const [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< dim > & other) const |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const [VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) & r, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & h, const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & latticeID) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const [VectorDimD](structmodel_1_1_lattice_plane_key#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > & r) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & L, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > & r) |
+| | **[LatticePlaneKey](structmodel_1_1_lattice_plane_key#function-latticeplanekey)**(const long int & hin, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > & r) |
+| Eigen::Map< const [VectorDimI](structmodel_1_1_lattice_plane_key#typedef-vectordimi) > | **[reciprocalDirectionComponents](structmodel_1_1_lattice_plane_key#function-reciprocaldirectioncomponents)**() const |
+| const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & | **[planeIndex](structmodel_1_1_lattice_plane_key#function-planeindex)**() const |
+| const [LongIntType](structmodel_1_1_lattice_plane_key#typedef-longinttype) & | **[latticeID](structmodel_1_1_lattice_plane_key#function-latticeid)**() const |
+| bool | **[operator<](structmodel_1_1_lattice_plane_key#function-operator<)**(const [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< dim > & other) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [ArrayType](Classes/structmodel_1_1_lattice_plane_key.md#typedef-arraytype) | **[array](Classes/structmodel_1_1_lattice_plane_key.md#variable-array)**  |
+| const [ArrayType](structmodel_1_1_lattice_plane_key#typedef-arraytype) | **[array](structmodel_1_1_lattice_plane_key#variable-array)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_lattice_plane_key.md#friend-operator<<)**(T & os, const [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< dim > & key)  |
-| T & | **[operator<<](Classes/structmodel_1_1_lattice_plane_key.md#friend-operator<<)**(T & os, const [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< dim > & key)  |
+| T & | **[operator<<](structmodel_1_1_lattice_plane_key#friend-operator<<)**(T & os, const [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< dim > & key)  |
+| T & | **[operator<<](structmodel_1_1_lattice_plane_key#friend-operator<<)**(T & os, const [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< dim > & key)  |
 
 ## Detailed Description
 
@@ -371,4 +371,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

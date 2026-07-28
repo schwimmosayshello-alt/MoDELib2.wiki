@@ -11,14 +11,14 @@ title: MLglideSolver
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[MLglideSolver::GCN](Classes/class_m_lglide_solver_1_1_g_c_n.md)**  |
+| class | **[MLglideSolver::GCN](class_m_lglide_solver_1_1_g_c_n)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[dglgraph](Namespaces/namespace_m_lglide_solver.md#function-dglgraph)**() |
-| def | **[mult](Namespaces/namespace_m_lglide_solver.md#function-mult)**([A](Classes/class_a.md) A, [B](Classes/class_b.md) B) |
+| def | **[dglgraph](namespace_m_lglide_solver#function-dglgraph)**() |
+| def | **[mult](namespace_m_lglide_solver#function-mult)**([A](class_a) A, [B](class_b) B) |
 
 
 ## Functions Documentation
@@ -46,4 +46,4 @@ def mult(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

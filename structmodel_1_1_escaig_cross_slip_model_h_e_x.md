@@ -12,66 +12,66 @@ title: model::EscaigCrossSlipModelHEX
 
 `#include <CrossSlipModels.h>`
 
-Inherits from [model::BaseCrossSlipModel< DislocationNetworkType >](Classes/structmodel_1_1_base_cross_slip_model.md)
+Inherits from [model::BaseCrossSlipModel< DislocationNetworkType >](structmodel_1_1_base_cross_slip_model)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) > | **[TraitsType](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#typedef-traitstype)**  |
-| typedef TraitsType::NetworkLinkType | **[NetworkLinkType](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#typedef-networklinktype)**  |
-| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#typedef-networknodetype)**  |
-| typedef std::tuple< std::shared_ptr< [NetworkNodeType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networknodetype) >, std::shared_ptr< [NetworkNodeType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networknodetype) >, size_t, size_t > | **[CrossSlipTupleType](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#typedef-crosssliptupletype)**  |
-| typedef std::deque< [CrossSlipTupleType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-crosssliptupletype) > | **[CrossSlipContainerType](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#typedef-crossslipcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) > | **[TraitsType](structmodel_1_1_escaig_cross_slip_model_h_e_x#typedef-traitstype)**  |
+| typedef TraitsType::NetworkLinkType | **[NetworkLinkType](structmodel_1_1_escaig_cross_slip_model_h_e_x#typedef-networklinktype)**  |
+| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](structmodel_1_1_escaig_cross_slip_model_h_e_x#typedef-networknodetype)**  |
+| typedef std::tuple< std::shared_ptr< [NetworkNodeType](structmodel_1_1_base_cross_slip_model#typedef-networknodetype) >, std::shared_ptr< [NetworkNodeType](structmodel_1_1_base_cross_slip_model#typedef-networknodetype) >, size_t, size_t > | **[CrossSlipTupleType](structmodel_1_1_escaig_cross_slip_model_h_e_x#typedef-crosssliptupletype)**  |
+| typedef std::deque< [CrossSlipTupleType](structmodel_1_1_base_cross_slip_model#typedef-crosssliptupletype) > | **[CrossSlipContainerType](structmodel_1_1_escaig_cross_slip_model_h_e_x#typedef-crossslipcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[EscaigCrossSlipModelHEX](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#function-escaigcrossslipmodelhex)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO) |
-| double | **[crossSlipRateKernel](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#function-crossslipratekernel)**(const int & k, const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link, const [SlipSystem](Classes/structmodel_1_1_slip_system.md) & css, const double & w, const double & L, const double & dE, const double & Veg, const double & Vsc, const double & Vec) const |
-| virtual void | **[addToCrossSlip](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#function-addtocrossslip)**(const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link, [CrossSlipContainerType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-crossslipcontainertype) & crossSlipDeq) override |
-| virtual std::pair< bool, std::pair< int, int > > | **[isCrossSlipLink](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#function-iscrosssliplink)**(const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link) override |
+| | **[EscaigCrossSlipModelHEX](structmodel_1_1_escaig_cross_slip_model_h_e_x#function-escaigcrossslipmodelhex)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO) |
+| double | **[crossSlipRateKernel](structmodel_1_1_escaig_cross_slip_model_h_e_x#function-crossslipratekernel)**(const int & k, const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link, const [SlipSystem](structmodel_1_1_slip_system) & css, const double & w, const double & L, const double & dE, const double & Veg, const double & Vsc, const double & Vec) const |
+| virtual void | **[addToCrossSlip](structmodel_1_1_escaig_cross_slip_model_h_e_x#function-addtocrossslip)**(const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link, [CrossSlipContainerType](structmodel_1_1_base_cross_slip_model#typedef-crossslipcontainertype) & crossSlipDeq) override |
+| virtual std::pair< bool, std::pair< int, int > > | **[isCrossSlipLink](structmodel_1_1_escaig_cross_slip_model_h_e_x#function-iscrosssliplink)**(const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link) override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-dim)**  |
-| std::random_device | **[rd](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-rd)**  |
-| std::mt19937 | **[gen](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-gen)**  |
-| std::uniform_real_distribution | **[dist](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-dist)**  |
-| const bool | **[enableBasalSlipSystems](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-enablebasalslipsystems)**  |
-| const bool | **[enablePrismaticSlipSystems](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-enableprismaticslipsystems)**  |
-| const bool | **[enablePyramidalSlipSystems](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-enablepyramidalslipsystems)**  |
-| const double | **[csw](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csw)**  |
-| const double | **[csLb](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-cslb)**  |
-| const double | **[csLp](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-cslp)**  |
-| const double | **[csb2pE](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csb2pe)**  |
-| const double | **[csb2pVeg](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csb2pveg)**  |
-| const double | **[csb2pVsc](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csb2pvsc)**  |
-| const double | **[csb2pVec](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csb2pvec)**  |
-| const double | **[csp2bE](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csp2be)**  |
-| const double | **[csp2bVeg](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csp2bveg)**  |
-| const double | **[csp2bVsc](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csp2bvsc)**  |
-| const double | **[csp2bVec](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md#variable-csp2bvec)**  |
+| constexpr int | **[dim](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-dim)**  |
+| std::random_device | **[rd](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-rd)**  |
+| std::mt19937 | **[gen](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-gen)**  |
+| std::uniform_real_distribution | **[dist](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-dist)**  |
+| const bool | **[enableBasalSlipSystems](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-enablebasalslipsystems)**  |
+| const bool | **[enablePrismaticSlipSystems](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-enableprismaticslipsystems)**  |
+| const bool | **[enablePyramidalSlipSystems](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-enablepyramidalslipsystems)**  |
+| const double | **[csw](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csw)**  |
+| const double | **[csLb](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-cslb)**  |
+| const double | **[csLp](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-cslp)**  |
+| const double | **[csb2pE](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csb2pe)**  |
+| const double | **[csb2pVeg](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csb2pveg)**  |
+| const double | **[csb2pVsc](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csb2pvsc)**  |
+| const double | **[csb2pVec](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csb2pvec)**  |
+| const double | **[csp2bE](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csp2be)**  |
+| const double | **[csp2bVeg](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csp2bveg)**  |
+| const double | **[csp2bVsc](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csp2bvsc)**  |
+| const double | **[csp2bVec](structmodel_1_1_escaig_cross_slip_model_h_e_x#variable-csp2bvec)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](Classes/structmodel_1_1_base_cross_slip_model.md)**
+**Public Functions inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](structmodel_1_1_base_cross_slip_model)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md#function-basecrossslipmodel)**(const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO) |
-| virtual | **[~BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md#function-~basecrossslipmodel)**() =default |
-| std::pair< bool, int > | **[isBaseCrossSlipLink](Classes/structmodel_1_1_base_cross_slip_model.md#function-isbasecrosssliplink)**(const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link) const |
+| | **[BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model#function-basecrossslipmodel)**(const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO) |
+| virtual | **[~BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model#function-~basecrossslipmodel)**() =default |
+| std::pair< bool, int > | **[isBaseCrossSlipLink](structmodel_1_1_base_cross_slip_model#function-isbasecrosssliplink)**(const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link) const |
 
-**Public Attributes inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](Classes/structmodel_1_1_base_cross_slip_model.md)**
+**Public Attributes inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](structmodel_1_1_base_cross_slip_model)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[crossSlipDeg](Classes/structmodel_1_1_base_cross_slip_model.md#variable-crossslipdeg)**  |
-| const double | **[sinCrossSlip](Classes/structmodel_1_1_base_cross_slip_model.md#variable-sincrossslip)**  |
+| const double | **[crossSlipDeg](structmodel_1_1_base_cross_slip_model#variable-crossslipdeg)**  |
+| const double | **[sinCrossSlip](structmodel_1_1_base_cross_slip_model#variable-sincrossslip)**  |
 
 
 ## Detailed Description
@@ -160,7 +160,7 @@ virtual void addToCrossSlip(
 ```
 
 
-**Reimplements**: [model::BaseCrossSlipModel::addToCrossSlip](Classes/structmodel_1_1_base_cross_slip_model.md#function-addtocrossslip)
+**Reimplements**: [model::BaseCrossSlipModel::addToCrossSlip](structmodel_1_1_base_cross_slip_model#function-addtocrossslip)
 
 
 ### function isCrossSlipLink
@@ -172,7 +172,7 @@ virtual std::pair< bool, std::pair< int, int > > isCrossSlipLink(
 ```
 
 
-**Reimplements**: [model::BaseCrossSlipModel::isCrossSlipLink](Classes/structmodel_1_1_base_cross_slip_model.md#function-iscrosssliplink)
+**Reimplements**: [model::BaseCrossSlipModel::isCrossSlipLink](structmodel_1_1_base_cross_slip_model#function-iscrosssliplink)
 
 
 ## Public Attributes Documentation
@@ -305,4 +305,4 @@ const double csp2bVec;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

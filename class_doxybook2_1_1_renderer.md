@@ -16,10 +16,10 @@ title: Doxybook2::Renderer
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Renderer](Classes/class_doxybook2_1_1_renderer.md#function-renderer)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config, const [Doxygen](Classes/class_doxybook2_1_1_doxygen.md) & doxygen, const [JsonConverter](Classes/class_doxybook2_1_1_json_converter.md) & jsonConverter, const std::optional< [std::string](Files/triangle_8cpp.md#variable-string) > & templatesPath =std::nullopt) |
-| | **[~Renderer](Classes/class_doxybook2_1_1_renderer.md#function-~renderer)**() |
-| void | **[render](Classes/class_doxybook2_1_1_renderer.md#function-render)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name, const [std::string](Files/triangle_8cpp.md#variable-string) & path, const nlohmann::json & data) const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[render](Classes/class_doxybook2_1_1_renderer.md#function-render)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name, const nlohmann::json & data) const |
+| | **[Renderer](class_doxybook2_1_1_renderer#function-renderer)**(const [Config](struct_doxybook2_1_1_config) & config, const [Doxygen](class_doxybook2_1_1_doxygen) & doxygen, const [JsonConverter](class_doxybook2_1_1_json_converter) & jsonConverter, const std::optional< [std::string](triangle_8cpp#variable-string) > & templatesPath =std::nullopt) |
+| | **[~Renderer](class_doxybook2_1_1_renderer#function-~renderer)**() |
+| void | **[render](class_doxybook2_1_1_renderer#function-render)**(const [std::string](triangle_8cpp#variable-string) & name, const [std::string](triangle_8cpp#variable-string) & path, const nlohmann::json & data) const |
+| [std::string](triangle_8cpp#variable-string) | **[render](class_doxybook2_1_1_renderer#function-render)**(const [std::string](triangle_8cpp#variable-string) & name, const nlohmann::json & data) const |
 
 ## Public Functions Documentation
 
@@ -65,4 +65,4 @@ std::string render(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

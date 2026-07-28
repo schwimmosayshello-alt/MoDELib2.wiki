@@ -16,40 +16,40 @@ title: model::PeriodicPlaneEdge
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectorlowerdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_plane_edge#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_plane_edge#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](structmodel_1_1_periodic_plane_edge#typedef-vectorlowerdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md#function-periodicplaneedge)**(const [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > *const patch_in, const std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >> & source_in, const std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >> & sink_in, const std::shared_ptr< const [MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)< dim >> meshIntersection_in, const short int & edgeID_in) |
-| | **[~PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md#function-~periodicplaneedge)**() |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_periodic_plane_edge.md#function-tag)**() const |
-| | **[PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md#function-periodicplaneedge)**(const [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > *const patch_in, const std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >> & source_in, const std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >> & sink_in, const std::shared_ptr< const [MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)< dim >> meshIntersection_in, const short int & edgeID_in) |
-| | **[~PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md#function-~periodicplaneedge)**() |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_periodic_plane_edge.md#function-tag)**() const |
-| [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * | **[nextUntwinned](Classes/structmodel_1_1_periodic_plane_edge.md#function-nextuntwinned)**() const |
-| [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * | **[prevUntwinned](Classes/structmodel_1_1_periodic_plane_edge.md#function-prevuntwinned)**() const |
-| template <typename T \> <br>[std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< [VectorLowerDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectorlowerdim), const T *const  > > | **[trimPolygon](Classes/structmodel_1_1_periodic_plane_edge.md#function-trimpolygon)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< [VectorLowerDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectorlowerdim), const T *const >> & polyPoints) const |
-| bool | **[periodicFacesInSameGrain](Classes/structmodel_1_1_periodic_plane_edge.md#function-periodicfacesinsamegrain)**(const std::shared_ptr< const [MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)< dim >> meshIntersection_in) |
+| | **[PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge#function-periodicplaneedge)**(const [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > *const patch_in, const std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >> & source_in, const std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >> & sink_in, const std::shared_ptr< const [MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)< dim >> meshIntersection_in, const short int & edgeID_in) |
+| | **[~PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge#function-~periodicplaneedge)**() |
+| [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_periodic_plane_edge#function-tag)**() const |
+| | **[PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge#function-periodicplaneedge)**(const [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > *const patch_in, const std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >> & source_in, const std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >> & sink_in, const std::shared_ptr< const [MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)< dim >> meshIntersection_in, const short int & edgeID_in) |
+| | **[~PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge#function-~periodicplaneedge)**() |
+| [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_periodic_plane_edge#function-tag)**() const |
+| [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * | **[nextUntwinned](structmodel_1_1_periodic_plane_edge#function-nextuntwinned)**() const |
+| [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * | **[prevUntwinned](structmodel_1_1_periodic_plane_edge#function-prevuntwinned)**() const |
+| template <typename T \> <br>[std::vector](infinite_displacement_8m#function-vector)< std::pair< [VectorLowerDim](structmodel_1_1_periodic_plane_edge#typedef-vectorlowerdim), const T *const  > > | **[trimPolygon](structmodel_1_1_periodic_plane_edge#function-trimpolygon)**(const [std::vector](infinite_displacement_8m#function-vector)< std::pair< [VectorLowerDim](structmodel_1_1_periodic_plane_edge#typedef-vectorlowerdim), const T *const >> & polyPoints) const |
+| bool | **[periodicFacesInSameGrain](structmodel_1_1_periodic_plane_edge#function-periodicfacesinsamegrain)**(const std::shared_ptr< const [MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)< dim >> meshIntersection_in) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > *const | **[patch](Classes/structmodel_1_1_periodic_plane_edge.md#variable-patch)**  |
-| const std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim > > | **[source](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)**  |
-| const std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim > > | **[sink](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)**  |
-| const std::shared_ptr< const [MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)< dim > > | **[meshIntersection](Classes/structmodel_1_1_periodic_plane_edge.md#variable-meshintersection)**  |
-| const short int | **[edgeID](Classes/structmodel_1_1_periodic_plane_edge.md#variable-edgeid)**  |
-| const [VectorDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectordim) | **[deltaShift](Classes/structmodel_1_1_periodic_plane_edge.md#variable-deltashift)**  |
-| [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * | **[next](Classes/structmodel_1_1_periodic_plane_edge.md#variable-next)**  |
-| [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * | **[prev](Classes/structmodel_1_1_periodic_plane_edge.md#variable-prev)**  |
-| [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * | **[twin](Classes/structmodel_1_1_periodic_plane_edge.md#variable-twin)**  |
-| const bool | **[isPeriodicEdge](Classes/structmodel_1_1_periodic_plane_edge.md#variable-isperiodicedge)**  |
-| const [VectorLowerDim](Classes/structmodel_1_1_periodic_plane_edge.md#typedef-vectorlowerdim) | **[outNormal](Classes/structmodel_1_1_periodic_plane_edge.md#variable-outnormal)**  |
+| const [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > *const | **[patch](structmodel_1_1_periodic_plane_edge#variable-patch)**  |
+| const std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim > > | **[source](structmodel_1_1_periodic_plane_edge#variable-source)**  |
+| const std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim > > | **[sink](structmodel_1_1_periodic_plane_edge#variable-sink)**  |
+| const std::shared_ptr< const [MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)< dim > > | **[meshIntersection](structmodel_1_1_periodic_plane_edge#variable-meshintersection)**  |
+| const short int | **[edgeID](structmodel_1_1_periodic_plane_edge#variable-edgeid)**  |
+| const [VectorDim](structmodel_1_1_periodic_plane_edge#typedef-vectordim) | **[deltaShift](structmodel_1_1_periodic_plane_edge#variable-deltashift)**  |
+| [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * | **[next](structmodel_1_1_periodic_plane_edge#variable-next)**  |
+| [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * | **[prev](structmodel_1_1_periodic_plane_edge#variable-prev)**  |
+| [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * | **[twin](structmodel_1_1_periodic_plane_edge#variable-twin)**  |
+| const bool | **[isPeriodicEdge](structmodel_1_1_periodic_plane_edge#variable-isperiodicedge)**  |
+| const [VectorLowerDim](structmodel_1_1_periodic_plane_edge#typedef-vectorlowerdim) | **[outNormal](structmodel_1_1_periodic_plane_edge#variable-outnormal)**  |
 
 ## Detailed Description
 
@@ -110,9 +110,9 @@ std::string tag() const
 ```
 
 
-the string "i->j" where i is [source()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)->sID and j=[sink()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)->sID
+the string "i->j" where i is [source()](structmodel_1_1_periodic_plane_edge#variable-source)->sID and j=[sink()](structmodel_1_1_periodic_plane_edge#variable-sink)->sID
 
-the string "i->j" where i is [source()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)->sID and j=[sink()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)->sID
+the string "i->j" where i is [source()](structmodel_1_1_periodic_plane_edge#variable-source)->sID and j=[sink()](structmodel_1_1_periodic_plane_edge#variable-sink)->sID
 
 
 ### function PeriodicPlaneEdge
@@ -142,9 +142,9 @@ std::string tag() const
 ```
 
 
-the string "i->j" where i is [source()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)->sID and j=[sink()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)->sID
+the string "i->j" where i is [source()](structmodel_1_1_periodic_plane_edge#variable-source)->sID and j=[sink()](structmodel_1_1_periodic_plane_edge#variable-sink)->sID
 
-the string "i->j" where i is [source()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)->sID and j=[sink()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)->sID
+the string "i->j" where i is [source()](structmodel_1_1_periodic_plane_edge#variable-source)->sID and j=[sink()](structmodel_1_1_periodic_plane_edge#variable-sink)->sID
 
 
 ### function nextUntwinned
@@ -154,7 +154,7 @@ PeriodicPlaneEdge< dim > * nextUntwinned() const
 ```
 
 
-the string "i->j" where i is [source()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)->sID and j=[sink()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)->sID
+the string "i->j" where i is [source()](structmodel_1_1_periodic_plane_edge#variable-source)->sID and j=[sink()](structmodel_1_1_periodic_plane_edge#variable-sink)->sID
 
 
 ### function prevUntwinned
@@ -164,7 +164,7 @@ PeriodicPlaneEdge< dim > * prevUntwinned() const
 ```
 
 
-the string "i->j" where i is [source()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-source)->sID and j=[sink()](Classes/structmodel_1_1_periodic_plane_edge.md#variable-sink)->sID
+the string "i->j" where i is [source()](structmodel_1_1_periodic_plane_edge#variable-source)->sID and j=[sink()](structmodel_1_1_periodic_plane_edge#variable-sink)->sID
 
 
 ### function trimPolygon
@@ -267,4 +267,4 @@ const VectorLowerDim outNormal;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

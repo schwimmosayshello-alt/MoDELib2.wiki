@@ -16,8 +16,8 @@ title: model::FrankLoopsGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FrankLoopsGenerator](Classes/classmodel_1_1_frank_loops_generator.md#function-frankloopsgenerator)**(const [FrankLoopsDensitySpecification](Classes/structmodel_1_1_frank_loops_density_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
-| | **[FrankLoopsGenerator](Classes/classmodel_1_1_frank_loops_generator.md#function-frankloopsgenerator)**(const [FrankLoopsIndividualSpecification](Classes/structmodel_1_1_frank_loops_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[FrankLoopsGenerator](classmodel_1_1_frank_loops_generator#function-frankloopsgenerator)**(const [FrankLoopsDensitySpecification](structmodel_1_1_frank_loops_density_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
+| | **[FrankLoopsGenerator](classmodel_1_1_frank_loops_generator#function-frankloopsgenerator)**(const [FrankLoopsIndividualSpecification](structmodel_1_1_frank_loops_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ FrankLoopsGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

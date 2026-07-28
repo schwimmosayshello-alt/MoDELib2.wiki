@@ -16,14 +16,14 @@ title: model::DislocationFieldBase
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[initFromFile](Classes/structmodel_1_1_dislocation_field_base.md#function-initfromfile)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName)<br>dim x dim identity matrix  |
+| void | **[initFromFile](structmodel_1_1_dislocation_field_base#function-initfromfile)**(const [std::string](triangle_8cpp#variable-string) & fileName)<br>dim x dim identity matrix  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[a](Classes/structmodel_1_1_dislocation_field_base.md#variable-a)** <br>Dislocation core size.  |
-| double | **[a2](Classes/structmodel_1_1_dislocation_field_base.md#variable-a2)** <br>Dislocation core size squared.  |
+| double | **[a](structmodel_1_1_dislocation_field_base#variable-a)** <br>Dislocation core size.  |
+| double | **[a2](structmodel_1_1_dislocation_field_base#variable-a2)** <br>Dislocation core size squared.  |
 
 ## Detailed Description
 
@@ -64,4 +64,4 @@ Dislocation core size squared.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -19,10 +19,10 @@ Inherits from ifdef _MODEL_MPI_ public ParticleSystemParallel< _ParticleType >el
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ParticleSystem](Classes/structmodel_1_1_particle_system.md#function-particlesystem)**() |
-| | **[ParticleSystem](Classes/structmodel_1_1_particle_system.md#function-particlesystem)**(int argc, char * argv[]) |
-| | **[ParticleSystem](Classes/structmodel_1_1_particle_system.md#function-particlesystem)**(int argc, char * argv[]) |
-| void | **[initMPI](Classes/structmodel_1_1_particle_system.md#function-initmpi)**(int argc, char * argv[]) |
+| | **[ParticleSystem](structmodel_1_1_particle_system#function-particlesystem)**() |
+| | **[ParticleSystem](structmodel_1_1_particle_system#function-particlesystem)**(int argc, char * argv[]) |
+| | **[ParticleSystem](structmodel_1_1_particle_system#function-particlesystem)**(int argc, char * argv[]) |
+| void | **[initMPI](structmodel_1_1_particle_system#function-initmpi)**(int argc, char * argv[]) |
 
 ## Detailed Description
 
@@ -33,7 +33,7 @@ struct model::ParticleSystem;
 
 Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them. 
 
-[ParticleSystem](Classes/structmodel_1_1_particle_system.md) can be compiled in serial and parallel version, depending whether _MODEL_MPI_ is defined or not. 
+[ParticleSystem](structmodel_1_1_particle_system) can be compiled in serial and parallel version, depending whether _MODEL_MPI_ is defined or not. 
 
 ## Public Functions Documentation
 
@@ -79,4 +79,4 @@ Dummy static function, does nothing
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

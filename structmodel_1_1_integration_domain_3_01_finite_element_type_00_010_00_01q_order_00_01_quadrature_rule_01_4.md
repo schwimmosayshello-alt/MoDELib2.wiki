@@ -18,20 +18,20 @@ Inherits from std::deque< const FiniteElementType::ElementType * >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [Quadrature](Classes/structmodel_1_1_quadrature.md)< [domainDim](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4.md#variable-domaindim), qOrder, QuadratureRule > | **[QuadratureType](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4.md#typedef-quadraturetype)**  |
+| typedef [Quadrature](structmodel_1_1_quadrature)< [domainDim](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4#variable-domaindim), qOrder, QuadratureRule > | **[QuadratureType](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4#typedef-quadraturetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const FiniteElementType::ElementType & | **[element](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4.md#function-element)**(const size_t & k) const |
+| const FiniteElementType::ElementType & | **[element](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4#function-element)**(const size_t & k) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4.md#variable-dim)**  |
-| constexpr static int | **[domainDim](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4.md#variable-domaindim)**  |
+| constexpr static int | **[dim](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4#variable-dim)**  |
+| constexpr static int | **[domainDim](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4#variable-domaindim)**  |
 
 ## Detailed Description
 
@@ -80,4 +80,4 @@ static constexpr static int domainDim =dim;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

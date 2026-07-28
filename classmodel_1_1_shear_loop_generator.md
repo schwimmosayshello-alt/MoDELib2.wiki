@@ -16,8 +16,8 @@ title: model::ShearLoopGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ShearLoopGenerator](Classes/classmodel_1_1_shear_loop_generator.md#function-shearloopgenerator)**(const [ShearLoopDensitySpecification](Classes/structmodel_1_1_shear_loop_density_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
-| | **[ShearLoopGenerator](Classes/classmodel_1_1_shear_loop_generator.md#function-shearloopgenerator)**(const [ShearLoopIndividualSpecification](Classes/structmodel_1_1_shear_loop_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[ShearLoopGenerator](classmodel_1_1_shear_loop_generator#function-shearloopgenerator)**(const [ShearLoopDensitySpecification](structmodel_1_1_shear_loop_density_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
+| | **[ShearLoopGenerator](classmodel_1_1_shear_loop_generator#function-shearloopgenerator)**(const [ShearLoopIndividualSpecification](structmodel_1_1_shear_loop_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ ShearLoopGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,16 +11,16 @@ title: Mesh/SimplexObserver.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SimplexObserver](Classes/structmodel_1_1_simplex_observer.md)**  |
-| struct | **[model::SimplexObserverRecursion](Classes/structmodel_1_1_simplex_observer_recursion.md)**  |
-| struct | **[model::SimplexObserverRecursion< dim, 0 >](Classes/structmodel_1_1_simplex_observer_recursion_3_01dim_00_010_01_4.md)**  |
-| struct | **[model::SimplexObserverBase](Classes/structmodel_1_1_simplex_observer_base.md)**  |
+| struct | **[model::SimplexObserver](structmodel_1_1_simplex_observer)**  |
+| struct | **[model::SimplexObserverRecursion](structmodel_1_1_simplex_observer_recursion)**  |
+| struct | **[model::SimplexObserverRecursion< dim, 0 >](structmodel_1_1_simplex_observer_recursion_3_01dim_00_010_01_4)**  |
+| struct | **[model::SimplexObserverBase](structmodel_1_1_simplex_observer_base)**  |
 
 
 
@@ -237,4 +237,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

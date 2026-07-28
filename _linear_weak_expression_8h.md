@@ -11,13 +11,13 @@ title: FEM/LinearWeakExpression.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)**  |
+| struct | **[model::LinearWeakExpression](structmodel_1_1_linear_weak_expression)**  |
 
 
 
@@ -88,4 +88,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

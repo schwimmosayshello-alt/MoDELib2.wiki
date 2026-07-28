@@ -9,13 +9,13 @@ title: Tag
 
  [More...](#detailed-description)
 
-Inherits from [Example_Test](Classes/class_example___test.md)
+Inherits from [Example_Test](class_example___test)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[example](Classes/class_tag.md#function-example)**() |
+| void | **[example](class_tag#function-example)**() |
 
 ## Detailed Description
 
@@ -24,7 +24,7 @@ class Tag;
 ```
 
 
-[A](Classes/class_a.md) class that is inherited from the external class [Test](Classes/class_test.md). 
+[A](class_a) class that is inherited from the external class [Test](class_test). 
 
 ## Public Functions Documentation
 
@@ -40,4 +40,4 @@ an overloaded member.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

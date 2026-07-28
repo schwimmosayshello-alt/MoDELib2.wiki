@@ -11,13 +11,13 @@ title: DiscreteCrackMechanics/CrackSystem.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::CrackSystem](Classes/classmodel_1_1_crack_system.md)**  |
+| class | **[model::CrackSystem](classmodel_1_1_crack_system)**  |
 
 
 
@@ -87,4 +87,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

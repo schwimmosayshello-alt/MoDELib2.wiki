@@ -16,13 +16,13 @@ title: model::VectorDimTypeSelector< 1, qOrder >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef double | **[VectorDim](Classes/structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4.md#typedef-vectordim)**  |
+| typedef double | **[VectorDim](structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [VectorDim](Classes/structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4.md#typedef-vectordim) & | **[abscissa](Classes/structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4.md#function-abscissa)**(const short unsigned int & k, const Eigen::Matrix< double, 1, qOrder > & abscissas) |
+| const [VectorDim](structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4#typedef-vectordim) & | **[abscissa](structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4#function-abscissa)**(const short unsigned int & k, const Eigen::Matrix< double, 1, qOrder > & abscissas) |
 
 ## Detailed Description
 
@@ -54,4 +54,4 @@ static inline const VectorDim & abscissa(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,15 +11,15 @@ title: Mesh/GmshReader.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GmshPhysicalName](Classes/structmodel_1_1_gmsh_physical_name.md)**  |
-| struct | **[model::GmshElement](Classes/structmodel_1_1_gmsh_element.md)**  |
-| class | **[model::GmshReader](Classes/classmodel_1_1_gmsh_reader.md)**  |
+| struct | **[model::GmshPhysicalName](structmodel_1_1_gmsh_physical_name)**  |
+| struct | **[model::GmshElement](structmodel_1_1_gmsh_element)**  |
+| class | **[model::GmshReader](classmodel_1_1_gmsh_reader)**  |
 
 
 
@@ -109,4 +109,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

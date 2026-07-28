@@ -11,13 +11,13 @@ title: Lattices_NEW/BiCrystal.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::BiCrystal](Classes/classmodel_1_1_bi_crystal.md)**  |
+| class | **[model::BiCrystal](classmodel_1_1_bi_crystal)**  |
 
 
 
@@ -100,4 +100,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

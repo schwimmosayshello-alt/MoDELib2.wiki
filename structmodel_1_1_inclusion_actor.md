@@ -18,23 +18,23 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< float, [dim](Classes/structmodel_1_1_inclusion_actor.md#variable-dim), 1 > | **[VectorDim](Classes/structmodel_1_1_inclusion_actor.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< float, [dim](Classes/structmodel_1_1_inclusion_actor.md#variable-dim), [dim](Classes/structmodel_1_1_inclusion_actor.md#variable-dim), 1 > | **[MatrixDim](Classes/structmodel_1_1_inclusion_actor.md#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< float, [dim](structmodel_1_1_inclusion_actor#variable-dim), 1 > | **[VectorDim](structmodel_1_1_inclusion_actor#typedef-vectordim)**  |
+| typedef Eigen::Matrix< float, [dim](structmodel_1_1_inclusion_actor#variable-dim), [dim](structmodel_1_1_inclusion_actor#variable-dim), 1 > | **[MatrixDim](structmodel_1_1_inclusion_actor#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InclusionActor](Classes/structmodel_1_1_inclusion_actor.md#function-inclusionactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer, const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & configFields_in) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_inclusion_actor.md#function-updateconfiguration)**() |
+| | **[InclusionActor](structmodel_1_1_inclusion_actor#function-inclusionactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer, const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & configFields_in) |
+| void | **[updateConfiguration](structmodel_1_1_inclusion_actor#function-updateconfiguration)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_inclusion_actor.md#variable-dim)**  |
-| const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & | **[defectiveCrystal](Classes/structmodel_1_1_inclusion_actor.md#variable-defectivecrystal)**  |
-| const std::shared_ptr< [InclusionMicrostructure](Classes/structmodel_1_1_inclusion_microstructure.md)< 3 > > | **[inclusions](Classes/structmodel_1_1_inclusion_actor.md#variable-inclusions)**  |
+| constexpr int | **[dim](structmodel_1_1_inclusion_actor#variable-dim)**  |
+| const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & | **[defectiveCrystal](structmodel_1_1_inclusion_actor#variable-defectivecrystal)**  |
+| const std::shared_ptr< [InclusionMicrostructure](structmodel_1_1_inclusion_microstructure)< 3 > > | **[inclusions](structmodel_1_1_inclusion_actor#variable-inclusions)**  |
 
 ## Public Types Documentation
 
@@ -97,4 +97,4 @@ const std::shared_ptr< InclusionMicrostructure< 3 > > inclusions;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

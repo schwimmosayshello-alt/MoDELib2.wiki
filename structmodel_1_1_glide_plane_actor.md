@@ -18,10 +18,10 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GlidePlaneActor](Classes/structmodel_1_1_glide_plane_actor.md#function-glideplaneactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const ren, [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & defectiveCrystal_in) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_glide_plane_actor.md#function-updateconfiguration)**() |
-| void | **[computeMeshIntersections](Classes/structmodel_1_1_glide_plane_actor.md#function-computemeshintersections)**() |
-| void | **[computeStackingFaults](Classes/structmodel_1_1_glide_plane_actor.md#function-computestackingfaults)**() |
+| | **[GlidePlaneActor](structmodel_1_1_glide_plane_actor#function-glideplaneactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const ren, [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & defectiveCrystal_in) |
+| void | **[updateConfiguration](structmodel_1_1_glide_plane_actor#function-updateconfiguration)**() |
+| void | **[computeMeshIntersections](structmodel_1_1_glide_plane_actor#function-computemeshintersections)**() |
+| void | **[computeStackingFaults](structmodel_1_1_glide_plane_actor#function-computestackingfaults)**() |
 
 ## Public Functions Documentation
 
@@ -59,4 +59,4 @@ void computeStackingFaults()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

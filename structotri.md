@@ -13,8 +13,8 @@ title: otri
 
 |                | Name           |
 | -------------- | -------------- |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[tri](Classes/structotri.md#variable-tri)**  |
-| int | **[orient](Classes/structotri.md#variable-orient)**  |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[tri](structotri#variable-tri)**  |
+| int | **[orient](structotri#variable-orient)**  |
 
 ## Public Attributes Documentation
 
@@ -34,4 +34,4 @@ int orient;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

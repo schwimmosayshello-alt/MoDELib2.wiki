@@ -16,26 +16,26 @@ title: model::SplineNode< Derived, dim, 0, Hermite >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [LoopNode](Classes/classmodel_1_1_loop_node.md)< Derived > | **[LoopNodeType](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-loopnodetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< Derived >::[LoopNetworkType](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-loopnetworktype) | **[LoopNetworkType](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-loopnetworktype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-matrixdim)**  |
+| typedef [LoopNode](classmodel_1_1_loop_node)< Derived > | **[LoopNodeType](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-loopnodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< Derived >::[LoopNetworkType](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-loopnetworktype) | **[LoopNetworkType](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-loopnetworktype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SplineNode](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#function-splinenode)**(const [VectorDim](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-vectordim) & P_in) |
-| void | **[set_P](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#function-set-p)**(const [VectorDim](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-vectordim) & P_in) |
-| const [VectorDim](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-vectordim) & | **[get_P](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#function-get-p)**() const |
-| const [VectorDim](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#typedef-vectordim) & | **[get_deltaP](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#function-get-deltap)**() const |
+| | **[SplineNode](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#function-splinenode)**(const [VectorDim](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-vectordim) & P_in) |
+| void | **[set_P](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#function-set-p)**(const [VectorDim](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-vectordim) & P_in) |
+| const [VectorDim](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-vectordim) & | **[get_P](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#function-get-p)**() const |
+| const [VectorDim](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#typedef-vectordim) & | **[get_deltaP](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#function-get-deltap)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[corder](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#variable-corder)**  |
-| constexpr static int | **[NdofXnode](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md#variable-ndofxnode)**  |
+| constexpr static int | **[corder](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#variable-corder)**  |
+| constexpr static int | **[NdofXnode](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4#variable-ndofxnode)**  |
 
 ## Detailed Description
 
@@ -127,4 +127,4 @@ static constexpr static int NdofXnode =dim;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

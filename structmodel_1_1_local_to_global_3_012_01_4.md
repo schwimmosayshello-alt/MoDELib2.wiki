@@ -16,20 +16,20 @@ title: model::LocalToGlobal< 2 >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#variable-dim), 1 > | **[VectorDim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#variable-dim), [dim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#variable-dim) > | **[MatrixDim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_local_to_global_3_012_01_4#variable-dim), 1 > | **[VectorDim](structmodel_1_1_local_to_global_3_012_01_4#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_local_to_global_3_012_01_4#variable-dim), [dim](structmodel_1_1_local_to_global_3_012_01_4#variable-dim) > | **[MatrixDim](structmodel_1_1_local_to_global_3_012_01_4#typedef-matrixdim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [MatrixDim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#typedef-matrixdim) | **[getL2G](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#function-getl2g)**([VectorDim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#typedef-vectordim) z) |
+| [MatrixDim](structmodel_1_1_local_to_global_3_012_01_4#typedef-matrixdim) | **[getL2G](structmodel_1_1_local_to_global_3_012_01_4#function-getl2g)**([VectorDim](structmodel_1_1_local_to_global_3_012_01_4#typedef-vectordim) z) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_local_to_global_3_012_01_4.md#variable-dim)**  |
+| constexpr int | **[dim](structmodel_1_1_local_to_global_3_012_01_4#variable-dim)**  |
 
 ## Public Types Documentation
 
@@ -69,4 +69,4 @@ static constexpr int dim =2;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

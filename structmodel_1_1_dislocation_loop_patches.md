@@ -16,33 +16,33 @@ title: model::DislocationLoopPatches
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectorlowerdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim)**  |
-| typedef [PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)< dim > | **[PeriodicGlidePlaneType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-periodicglideplanetype)**  |
-| typedef std::map< std::shared_ptr< [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > >, [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorLowerDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectorlowerdim) > > | **[LocalPatchPositionType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-localpatchpositiontype)**  |
-| typedef std::map< std::shared_ptr< [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > >, [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim) > > | **[GlobalPatchPositionType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-globalpatchpositiontype)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](structmodel_1_1_dislocation_loop_patches#typedef-vectorlowerdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim)**  |
+| typedef [PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)< dim > | **[PeriodicGlidePlaneType](structmodel_1_1_dislocation_loop_patches#typedef-periodicglideplanetype)**  |
+| typedef std::map< std::shared_ptr< [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > >, [std::vector](infinite_displacement_8m#function-vector)< [VectorLowerDim](structmodel_1_1_dislocation_loop_patches#typedef-vectorlowerdim) > > | **[LocalPatchPositionType](structmodel_1_1_dislocation_loop_patches#typedef-localpatchpositiontype)**  |
+| typedef std::map< std::shared_ptr< [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > >, [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim) > > | **[GlobalPatchPositionType](structmodel_1_1_dislocation_loop_patches#typedef-globalpatchpositiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationLoopPatches](Classes/structmodel_1_1_dislocation_loop_patches.md#function-dislocationlooppatches)**(const std::shared_ptr< [PeriodicGlidePlaneType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-periodicglideplanetype) > & periodicGlidePlane_in) |
-| void | **[update](Classes/structmodel_1_1_dislocation_loop_patches.md#function-update)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim) > & linkShifts, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim) > & nodePos) |
-| const [LocalPatchPositionType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-localpatchpositiontype) & | **[localPatches](Classes/structmodel_1_1_dislocation_loop_patches.md#function-localpatches)**() const |
-| const [GlobalPatchPositionType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-globalpatchpositiontype) & | **[globalPatches](Classes/structmodel_1_1_dislocation_loop_patches.md#function-globalpatches)**() const |
-| [LocalPatchPositionType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-localpatchpositiontype) & | **[localPatches](Classes/structmodel_1_1_dislocation_loop_patches.md#function-localpatches)**() |
-| [GlobalPatchPositionType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-globalpatchpositiontype) & | **[globalPatches](Classes/structmodel_1_1_dislocation_loop_patches.md#function-globalpatches)**() |
-| const [VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim) | **[orientedArea](Classes/structmodel_1_1_dislocation_loop_patches.md#function-orientedarea)**() const |
-| double | **[solidAngle](Classes/structmodel_1_1_dislocation_loop_patches.md#function-solidangle)**(const [VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim) & x) const |
-| int | **[windingNumber](Classes/structmodel_1_1_dislocation_loop_patches.md#function-windingnumber)**(const [VectorDim](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-vectordim) & pt) const |
-| int | **[windingNumber](Classes/structmodel_1_1_dislocation_loop_patches.md#function-windingnumber)**(const Eigen::Matrix< double, dim-1, 1 > & localPt, const std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim >> & ptPlane) const |
-| template <typename T \> <br>int | **[sgn](Classes/structmodel_1_1_dislocation_loop_patches.md#function-sgn)**(const T & val) |
+| | **[DislocationLoopPatches](structmodel_1_1_dislocation_loop_patches#function-dislocationlooppatches)**(const std::shared_ptr< [PeriodicGlidePlaneType](structmodel_1_1_dislocation_loop_patches#typedef-periodicglideplanetype) > & periodicGlidePlane_in) |
+| void | **[update](structmodel_1_1_dislocation_loop_patches#function-update)**(const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim) > & linkShifts, const [std::vector](infinite_displacement_8m#function-vector)< [VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim) > & nodePos) |
+| const [LocalPatchPositionType](structmodel_1_1_dislocation_loop_patches#typedef-localpatchpositiontype) & | **[localPatches](structmodel_1_1_dislocation_loop_patches#function-localpatches)**() const |
+| const [GlobalPatchPositionType](structmodel_1_1_dislocation_loop_patches#typedef-globalpatchpositiontype) & | **[globalPatches](structmodel_1_1_dislocation_loop_patches#function-globalpatches)**() const |
+| [LocalPatchPositionType](structmodel_1_1_dislocation_loop_patches#typedef-localpatchpositiontype) & | **[localPatches](structmodel_1_1_dislocation_loop_patches#function-localpatches)**() |
+| [GlobalPatchPositionType](structmodel_1_1_dislocation_loop_patches#typedef-globalpatchpositiontype) & | **[globalPatches](structmodel_1_1_dislocation_loop_patches#function-globalpatches)**() |
+| const [VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim) | **[orientedArea](structmodel_1_1_dislocation_loop_patches#function-orientedarea)**() const |
+| double | **[solidAngle](structmodel_1_1_dislocation_loop_patches#function-solidangle)**(const [VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim) & x) const |
+| int | **[windingNumber](structmodel_1_1_dislocation_loop_patches#function-windingnumber)**(const [VectorDim](structmodel_1_1_dislocation_loop_patches#typedef-vectordim) & pt) const |
+| int | **[windingNumber](structmodel_1_1_dislocation_loop_patches#function-windingnumber)**(const Eigen::Matrix< double, dim-1, 1 > & localPt, const std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< dim >> & ptPlane) const |
+| template <typename T \> <br>int | **[sgn](structmodel_1_1_dislocation_loop_patches#function-sgn)**(const T & val) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::shared_ptr< [PeriodicGlidePlaneType](Classes/structmodel_1_1_dislocation_loop_patches.md#typedef-periodicglideplanetype) > | **[periodicGlidePlane](Classes/structmodel_1_1_dislocation_loop_patches.md#variable-periodicglideplane)**  |
+| const std::shared_ptr< [PeriodicGlidePlaneType](structmodel_1_1_dislocation_loop_patches#typedef-periodicglideplanetype) > | **[periodicGlidePlane](structmodel_1_1_dislocation_loop_patches#variable-periodicglideplane)**  |
 
 ## Detailed Description
 
@@ -199,4 +199,4 @@ const std::shared_ptr< PeriodicGlidePlaneType > periodicGlidePlane;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

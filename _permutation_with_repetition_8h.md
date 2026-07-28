@@ -11,14 +11,14 @@ title: Math/PermutationWithRepetition.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PermutationWithRepetition](Classes/structmodel_1_1_permutation_with_repetition.md)**  |
-| struct | **[model::PermutationWithRepetition< 1 >](Classes/structmodel_1_1_permutation_with_repetition_3_011_01_4.md)**  |
+| struct | **[model::PermutationWithRepetition](structmodel_1_1_permutation_with_repetition)**  |
+| struct | **[model::PermutationWithRepetition< 1 >](structmodel_1_1_permutation_with_repetition_3_011_01_4)**  |
 
 
 
@@ -93,4 +93,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

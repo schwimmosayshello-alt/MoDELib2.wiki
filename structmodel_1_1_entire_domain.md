@@ -16,7 +16,7 @@ title: model::EntireDomain
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType ,int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>[IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, 0, qOrder, QuadratureRule > | **[domain](Classes/structmodel_1_1_entire_domain.md#function-domain)**(const FiniteElementType & fe) |
+| template <typename FiniteElementType ,int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>[IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, 0, qOrder, QuadratureRule > | **[domain](structmodel_1_1_entire_domain#function-domain)**(const FiniteElementType & fe) |
 
 ## Public Functions Documentation
 
@@ -34,4 +34,4 @@ static inline IntegrationDomain< FiniteElementType, 0, qOrder, QuadratureRule > 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

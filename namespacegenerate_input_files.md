@@ -11,38 +11,38 @@ title: generateInputFiles
 
 |                | Name           |
 | -------------- | -------------- |
-| list | **[folders](Namespaces/namespacegenerate_input_files.md#variable-folders)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[DDfile](Namespaces/namespacegenerate_input_files.md#variable-ddfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[DDfileTemplate](Namespaces/namespacegenerate_input_files.md#variable-ddfiletemplate)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[materialFile](Namespaces/namespacegenerate_input_files.md#variable-materialfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[materialFileTemplate](Namespaces/namespacegenerate_input_files.md#variable-materialfiletemplate)**  |
-| | **[b_SI](Namespaces/namespacegenerate_input_files.md#variable-b-si)**  |
-| | **[h_SI](Namespaces/namespacegenerate_input_files.md#variable-h-si)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[elasticDeformatinoFile](Namespaces/namespacegenerate_input_files.md#variable-elasticdeformatinofile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[elasticDeformatinoFileTemplate](Namespaces/namespacegenerate_input_files.md#variable-elasticdeformatinofiletemplate)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[meshFile](Namespaces/namespacegenerate_input_files.md#variable-meshfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[meshFileTemplate](Namespaces/namespacegenerate_input_files.md#variable-meshfiletemplate)**  |
-| | **[pf](Namespaces/namespacegenerate_input_files.md#variable-pf)**  |
-| | **[absoluteTemperature](Namespaces/namespacegenerate_input_files.md#variable-absolutetemperature)**  |
-| | **[alignToSlipSystem0](Namespaces/namespacegenerate_input_files.md#variable-aligntoslipsystem0)**  |
-| | **[boxScaling](Namespaces/namespacegenerate_input_files.md#variable-boxscaling)**  |
-| | **[X0](Namespaces/namespacegenerate_input_files.md#variable-x0)**  |
-| | **[periodicFaceIDs](Namespaces/namespacegenerate_input_files.md#variable-periodicfaceids)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[microstructureFile1](Namespaces/namespacegenerate_input_files.md#variable-microstructurefile1)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[microstructureFileTemplate](Namespaces/namespacegenerate_input_files.md#variable-microstructurefiletemplate)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[DCfile](Namespaces/namespacegenerate_input_files.md#variable-dcfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[DCfileTemplate](Namespaces/namespacegenerate_input_files.md#variable-dcfiletemplate)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[clusterDynamicsFile](Namespaces/namespacegenerate_input_files.md#variable-clusterdynamicsfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[clusterDynamicsFileTemplate](Namespaces/namespacegenerate_input_files.md#variable-clusterdynamicsfiletemplate)**  |
-| list | **[microstructureFiles](Namespaces/namespacegenerate_input_files.md#variable-microstructurefiles)**  |
-| int | **[microstructureFileID](Namespaces/namespacegenerate_input_files.md#variable-microstructurefileid)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[microstructureName](Namespaces/namespacegenerate_input_files.md#variable-microstructurename)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[microstructureFileLocal](Namespaces/namespacegenerate_input_files.md#variable-microstructurefilelocal)**  |
-| int | **[gridSize](Namespaces/namespacegenerate_input_files.md#variable-gridsize)**  |
-| int | **[gridSpacing](Namespaces/namespacegenerate_input_files.md#variable-gridspacing)**  |
-| int | **[boxSize](Namespaces/namespacegenerate_input_files.md#variable-boxsize)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[noiseFile](Namespaces/namespacegenerate_input_files.md#variable-noisefile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[noiseFileTemplate](Namespaces/namespacegenerate_input_files.md#variable-noisefiletemplate)**  |
+| list | **[folders](namespacegenerate_input_files#variable-folders)**  |
+| [string](triangle_8cpp#variable-string) | **[DDfile](namespacegenerate_input_files#variable-ddfile)**  |
+| [string](triangle_8cpp#variable-string) | **[DDfileTemplate](namespacegenerate_input_files#variable-ddfiletemplate)**  |
+| [string](triangle_8cpp#variable-string) | **[materialFile](namespacegenerate_input_files#variable-materialfile)**  |
+| [string](triangle_8cpp#variable-string) | **[materialFileTemplate](namespacegenerate_input_files#variable-materialfiletemplate)**  |
+| | **[b_SI](namespacegenerate_input_files#variable-b-si)**  |
+| | **[h_SI](namespacegenerate_input_files#variable-h-si)**  |
+| [string](triangle_8cpp#variable-string) | **[elasticDeformatinoFile](namespacegenerate_input_files#variable-elasticdeformatinofile)**  |
+| [string](triangle_8cpp#variable-string) | **[elasticDeformatinoFileTemplate](namespacegenerate_input_files#variable-elasticdeformatinofiletemplate)**  |
+| [string](triangle_8cpp#variable-string) | **[meshFile](namespacegenerate_input_files#variable-meshfile)**  |
+| [string](triangle_8cpp#variable-string) | **[meshFileTemplate](namespacegenerate_input_files#variable-meshfiletemplate)**  |
+| | **[pf](namespacegenerate_input_files#variable-pf)**  |
+| | **[absoluteTemperature](namespacegenerate_input_files#variable-absolutetemperature)**  |
+| | **[alignToSlipSystem0](namespacegenerate_input_files#variable-aligntoslipsystem0)**  |
+| | **[boxScaling](namespacegenerate_input_files#variable-boxscaling)**  |
+| | **[X0](namespacegenerate_input_files#variable-x0)**  |
+| | **[periodicFaceIDs](namespacegenerate_input_files#variable-periodicfaceids)**  |
+| [string](triangle_8cpp#variable-string) | **[microstructureFile1](namespacegenerate_input_files#variable-microstructurefile1)**  |
+| [string](triangle_8cpp#variable-string) | **[microstructureFileTemplate](namespacegenerate_input_files#variable-microstructurefiletemplate)**  |
+| [string](triangle_8cpp#variable-string) | **[DCfile](namespacegenerate_input_files#variable-dcfile)**  |
+| [string](triangle_8cpp#variable-string) | **[DCfileTemplate](namespacegenerate_input_files#variable-dcfiletemplate)**  |
+| [string](triangle_8cpp#variable-string) | **[clusterDynamicsFile](namespacegenerate_input_files#variable-clusterdynamicsfile)**  |
+| [string](triangle_8cpp#variable-string) | **[clusterDynamicsFileTemplate](namespacegenerate_input_files#variable-clusterdynamicsfiletemplate)**  |
+| list | **[microstructureFiles](namespacegenerate_input_files#variable-microstructurefiles)**  |
+| int | **[microstructureFileID](namespacegenerate_input_files#variable-microstructurefileid)**  |
+| [string](triangle_8cpp#variable-string) | **[microstructureName](namespacegenerate_input_files#variable-microstructurename)**  |
+| [string](triangle_8cpp#variable-string) | **[microstructureFileLocal](namespacegenerate_input_files#variable-microstructurefilelocal)**  |
+| int | **[gridSize](namespacegenerate_input_files#variable-gridsize)**  |
+| int | **[gridSpacing](namespacegenerate_input_files#variable-gridspacing)**  |
+| int | **[boxSize](namespacegenerate_input_files#variable-boxsize)**  |
+| [string](triangle_8cpp#variable-string) | **[noiseFile](namespacegenerate_input_files#variable-noisefile)**  |
+| [string](triangle_8cpp#variable-string) | **[noiseFileTemplate](namespacegenerate_input_files#variable-noisefiletemplate)**  |
 
 
 
@@ -86,7 +86,7 @@ string materialFileTemplate = '../../Library/Materials/'+materialFile;;
 ### variable b_SI
 
 ```python
-b_SI = getValueInFile('inputFiles/'+materialFile,'b_SI');
+b_SI = getValueInFile('input'+materialFile,'b_SI');
 ```
 
 
@@ -233,7 +233,7 @@ string microstructureName = 'frankLoopsDensity.txt';;
 ### variable microstructureFileLocal
 
 ```python
-string microstructureFileLocal = 'inputFiles/microstructureFile'+str(microstructureFileID)+'.txt';
+string microstructureFileLocal = 'inputmicrostructureFile'+str(microstructureFileID)+'.txt';
 ```
 
 
@@ -277,4 +277,4 @@ string noiseFileTemplate = '../../Library/GlidePlaneNoise/'+noiseFile;;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -8,42 +8,42 @@ summary: A class template that performs the sum of two TrialExpressionBase.
 
 
 
-[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md).  [More...](#detailed-description)
+[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  [More...](#detailed-description)
 
 
 `#include <TrialSum.h>`
 
-Inherits from [model::TrialExpressionBase< TrialSum< T1, T2 > >](Classes/structmodel_1_1_trial_expression_base.md)
+Inherits from [model::TrialExpressionBase< TrialSum< T1, T2 > >](structmodel_1_1_trial_expression_base)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< double, [rows](Classes/classmodel_1_1_trial_sum.md#variable-rows), [TypeTraits](Classes/structmodel_1_1_type_traits.md)< _TrialFunctionType >::dofPerElement > | **[sfm](Classes/classmodel_1_1_trial_sum.md#function-sfm)**(const _ElementType & ele, const _BaryType & bary) |
-| Eigen::Matrix< double, [rows](Classes/classmodel_1_1_trial_sum.md#variable-rows) *dim, dofPerElement > | **[sfmGrad](Classes/classmodel_1_1_trial_sum.md#function-sfmgrad)**(const _ElementType & ele, const _BaryType & bary) |
+| Eigen::Matrix< double, [rows](classmodel_1_1_trial_sum#variable-rows), [TypeTraits](structmodel_1_1_type_traits)< _TrialFunctionType >::dofPerElement > | **[sfm](classmodel_1_1_trial_sum#function-sfm)**(const _ElementType & ele, const _BaryType & bary) |
+| Eigen::Matrix< double, [rows](classmodel_1_1_trial_sum#variable-rows) *dim, dofPerElement > | **[sfmGrad](classmodel_1_1_trial_sum#function-sfmgrad)**(const _ElementType & ele, const _BaryType & bary) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[rows](Classes/classmodel_1_1_trial_sum.md#variable-rows)**  |
+| constexpr static int | **[rows](classmodel_1_1_trial_sum#variable-rows)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::TrialExpressionBase< TrialSum< T1, T2 > >](Classes/structmodel_1_1_trial_expression_base.md)**
+**Public Functions inherited from [model::TrialExpressionBase< TrialSum< T1, T2 > >](structmodel_1_1_trial_expression_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**() =default |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & other) =delete |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && other) =default |
-| Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_trial_expression_base.md#function-operator-const-derived-&)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 0 > | **[onDomain](Classes/structmodel_1_1_trial_expression_base.md#function-ondomain)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 1 > | **[onBoundary](Classes/structmodel_1_1_trial_expression_base.md#function-onboundary)**() const |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**() =default |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & other) =delete |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && other) =default |
+| Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_trial_expression_base#function-operator-const-derived-&)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 0 > | **[onDomain](structmodel_1_1_trial_expression_base#function-ondomain)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 1 > | **[onBoundary](structmodel_1_1_trial_expression_base#function-onboundary)**() const |
 
 
 ## Detailed Description
@@ -54,7 +54,7 @@ typename T2 >
 class model::TrialSum;
 ```
 
-[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md). 
+[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base). 
 ## Public Functions Documentation
 
 ### function sfm
@@ -102,4 +102,4 @@ static constexpr static int rows =T1::rows;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

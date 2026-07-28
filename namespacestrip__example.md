@@ -11,7 +11,7 @@ title: strip_example
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[do_print](Namespaces/namespacestrip__example.md#variable-do-print)**  |
+| bool | **[do_print](namespacestrip__example#variable-do-print)**  |
 
 
 
@@ -29,4 +29,4 @@ bool do_print =  False;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

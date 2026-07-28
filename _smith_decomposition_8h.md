@@ -11,14 +11,14 @@ title: Math/SmithDecomposition.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SmithDecomposition](Classes/classmodel_1_1_smith_decomposition.md)**  |
-| class | **[model::SmithDecomposition< 1 >](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md)**  |
+| class | **[model::SmithDecomposition](classmodel_1_1_smith_decomposition)**  |
+| class | **[model::SmithDecomposition< 1 >](classmodel_1_1_smith_decomposition_3_011_01_4)**  |
 
 
 
@@ -420,4 +420,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

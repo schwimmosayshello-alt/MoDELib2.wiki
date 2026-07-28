@@ -16,14 +16,14 @@ title: model::RationalOrthogonalApproximation
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RationalOrthogonalApproximation](Classes/classmodel_1_1_rational_orthogonal_approximation.md#function-rationalorthogonalapproximation)**(const double & angle, const Eigen::Matrix< double, 3, 1 > & axis, const long int & maxDen) |
+| | **[RationalOrthogonalApproximation](classmodel_1_1_rational_orthogonal_approximation#function-rationalorthogonalapproximation)**(const double & angle, const Eigen::Matrix< double, 3, 1 > & axis, const long int & maxDen) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< long int, 3, 3 > & | **[m](Classes/classmodel_1_1_rational_orthogonal_approximation.md#variable-m)**  |
-| const long int & | **[den](Classes/classmodel_1_1_rational_orthogonal_approximation.md#variable-den)**  |
+| const Eigen::Matrix< long int, 3, 3 > & | **[m](classmodel_1_1_rational_orthogonal_approximation#variable-m)**  |
+| const long int & | **[den](classmodel_1_1_rational_orthogonal_approximation#variable-den)**  |
 
 ## Detailed Description
 
@@ -32,9 +32,9 @@ class model::RationalOrthogonalApproximation;
 ```
 
 
-[A](Classes/class_a.md) quaternion-based implementation of the rational approximations of an orthogonal matrix representing a rotation.
+[A](class_a) quaternion-based implementation of the rational approximations of an orthogonal matrix representing a rotation.
 
-Implementation from [1] [Rational](Classes/classmodel_1_1_rational.md) orthogonal approximations to orthogonal matrices Victor J. Milenkovic, Veljko Milenkovic Computational Geometry 7 (1997) 25-35 
+Implementation from [1] [Rational](classmodel_1_1_rational) orthogonal approximations to orthogonal matrices Victor J. Milenkovic, Veljko Milenkovic Computational Geometry 7 (1997) 25-35 
 
 ## Public Functions Documentation
 
@@ -67,4 +67,4 @@ const long int & den;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

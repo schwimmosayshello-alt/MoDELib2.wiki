@@ -16,7 +16,7 @@ title: model::DislocationGlideSolverFactory
 
 |                | Name           |
 | -------------- | -------------- |
-| std::shared_ptr< [DislocationGlideSolverBase](Classes/structmodel_1_1_dislocation_glide_solver_base.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) > > | **[getGlideSolver](Classes/structmodel_1_1_dislocation_glide_solver_factory.md#function-getglidesolver)**(const [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN, const [std::string](Files/triangle_8cpp.md#variable-string) & solverType) |
+| std::shared_ptr< [DislocationGlideSolverBase](structmodel_1_1_dislocation_glide_solver_base)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) > > | **[getGlideSolver](structmodel_1_1_dislocation_glide_solver_factory#function-getglidesolver)**(const [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN, const [std::string](triangle_8cpp#variable-string) & solverType) |
 
 ## Detailed Description
 
@@ -39,4 +39,4 @@ static std::shared_ptr< DislocationGlideSolverBase< DislocationNetworkType > > g
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

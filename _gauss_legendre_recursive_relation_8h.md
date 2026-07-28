@@ -11,13 +11,13 @@ title: Quadrature/GaussLegendreRecursiveRelation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GaussLegendreRecursiveRelation](Classes/structmodel_1_1_gauss_legendre_recursive_relation.md)** <br>The P_n(x) = (2n-1)/n * x * P_(n-1) - (n-1)/n * P_(n-2)  |
+| struct | **[model::GaussLegendreRecursiveRelation](structmodel_1_1_gauss_legendre_recursive_relation)** <br>The P_n(x) = (2n-1)/n * x * P_(n-1) - (n-1)/n * P_(n-2)  |
 
 
 
@@ -70,4 +70,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

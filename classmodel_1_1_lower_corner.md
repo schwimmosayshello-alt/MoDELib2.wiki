@@ -16,8 +16,8 @@ title: model::LowerCorner
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType \> <br>| **[LowerCorner](Classes/classmodel_1_1_lower_corner.md#function-lowercorner)**(const FiniteElementType & fe) |
-| template <typename NodeType \> <br>bool | **[operator()](Classes/classmodel_1_1_lower_corner.md#function-operator())**(const NodeType & node) const |
+| template <typename FiniteElementType \> <br>| **[LowerCorner](classmodel_1_1_lower_corner#function-lowercorner)**(const FiniteElementType & fe) |
+| template <typename NodeType \> <br>bool | **[operator()](classmodel_1_1_lower_corner#function-operator())**(const NodeType & node) const |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ inline bool operator()(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

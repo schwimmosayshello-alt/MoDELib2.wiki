@@ -11,13 +11,13 @@ title: DislocationDynamics/DislocationNode.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::DislocationNode](Classes/classmodel_1_1_dislocation_node.md)**  |
+| class | **[model::DislocationNode](classmodel_1_1_dislocation_node)**  |
 
 
 
@@ -124,4 +124,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

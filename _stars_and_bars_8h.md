@@ -11,18 +11,18 @@ title: Math/StarsAndBars.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::StarsAndBars](Classes/structmodel_1_1_stars_and_bars.md)**  |
-| struct | **[model::StarsAndBars< N, k, k >](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_01k_00_01k_01_4.md)**  |
-| struct | **[model::StarsAndBars< N, 0, 0 >](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4.md)**  |
-| struct | **[model::StarsAndBars< 1, k, j >](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4.md)**  |
-| struct | **[model::StarsAndBars< 1, k, k >](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01k_01_4.md)**  |
-| struct | **[model::StarsAndBars< 1, 0, 0 >](Classes/structmodel_1_1_stars_and_bars_3_011_00_010_00_010_01_4.md)**  |
+| struct | **[model::StarsAndBars](structmodel_1_1_stars_and_bars)**  |
+| struct | **[model::StarsAndBars< N, k, k >](structmodel_1_1_stars_and_bars_3_01_n_00_01k_00_01k_01_4)**  |
+| struct | **[model::StarsAndBars< N, 0, 0 >](structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4)**  |
+| struct | **[model::StarsAndBars< 1, k, j >](structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4)**  |
+| struct | **[model::StarsAndBars< 1, k, k >](structmodel_1_1_stars_and_bars_3_011_00_01k_00_01k_01_4)**  |
+| struct | **[model::StarsAndBars< 1, 0, 0 >](structmodel_1_1_stars_and_bars_3_011_00_010_00_010_01_4)**  |
 
 
 
@@ -166,4 +166,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -13,22 +13,22 @@ title: Autolink_Test
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[EType](Classes/class_autolink___test.md#enum-etype)** { Val1, Val2} |
+| enum| **[EType](class_autolink___test#enum-etype)** { Val1, Val2} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Autolink_Test](Classes/class_autolink___test.md#function-autolink-test)**()<br>constructor  |
-| | **[~Autolink_Test](Classes/class_autolink___test.md#function-~autolink-test)**()<br>destructor  |
-| void | **[member](Classes/class_autolink___test.md#function-member)**(int ) |
-| void | **[member](Classes/class_autolink___test.md#function-member)**(int , int ) |
+| | **[Autolink_Test](class_autolink___test#function-autolink-test)**()<br>constructor  |
+| | **[~Autolink_Test](class_autolink___test#function-~autolink-test)**()<br>destructor  |
+| void | **[member](class_autolink___test#function-member)**(int ) |
+| void | **[member](class_autolink___test#function-member)**(int , int ) |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[var](Classes/class_autolink___test.md#variable-var)**  |
+| int | **[var](class_autolink___test#variable-var)**  |
 
 ## Detailed Description
 
@@ -37,33 +37,33 @@ class Autolink_Test;
 ```
 
 
-**See**: Inside [a](Files/test_straight_exp_8m.md#variable-a) see also section any word is checked, so [EType](Classes/class_autolink___test.md#enum-etype), [Val1](Classes/class_autolink___test.md#enumvalue-val1), [GVal1](Files/autolink_8cpp.md#enumvalue-gval1), [~Autolink_Test](Classes/class_autolink___test.md#function-~autolink-test) and [member](Classes/class_autolink___test.md#function-member) will be replaced by links [in](Files/triangle_8cpp.md#variable-in) HTML. 
+**See**: Inside [a](test_straight_exp_8m#variable-a) see also section any word is checked, so [EType](class_autolink___test#enum-etype), [Val1](class_autolink___test#enumvalue-val1), [GVal1](autolink_8cpp#enumvalue-gval1), [~Autolink_Test](class_autolink___test#function-~autolink-test) and [member](class_autolink___test#function-member) will be replaced by links [in](triangle_8cpp#variable-in) HTML. 
 
-Since this documentation block belongs to the class [Autolink_Test](Classes/class_autolink___test.md) no link to [Autolink_Test](Classes/class_autolink___test.md) is generated.
+Since this documentation block belongs to the class [Autolink_Test](class_autolink___test) no link to [Autolink_Test](class_autolink___test) is generated.
 
-Two ways to link to a constructor are: [Autolink_Test](Classes/class_autolink___test.md) and [Autolink_Test()](Classes/class_autolink___test.md#function-autolink-test).
+Two ways to link to a constructor are: [Autolink_Test](class_autolink___test) and [Autolink_Test()](class_autolink___test#function-autolink-test).
 
-Links to the destructor are: [~Autolink_Test](Classes/class_autolink___test.md#function-~autolink-test) and [~Autolink_Test()](Classes/class_autolink___test.md#function-~autolink-test).
+Links to the destructor are: [~Autolink_Test](class_autolink___test#function-~autolink-test) and [~Autolink_Test()](class_autolink___test#function-~autolink-test).
 
-[A](Classes/class_a.md) link to a member in this class: [member()](Classes/class_autolink___test.md#function-member).
+[A](class_a) link to a member in this class: [member()](class_autolink___test#function-member).
 
-More specific links to the each of the overloaded members: [member(int)](Classes/class_autolink___test.md#function-member) and [member(int,int)](Classes/class_autolink___test.md#function-member).
+More specific links to the each of the overloaded members: [member(int)](class_autolink___test#function-member) and [member(int,int)](class_autolink___test#function-member).
 
-[A](Classes/class_a.md) link to the variable [var](Classes/class_autolink___test.md#variable-var).
+[A](class_a) link to the variable [var](class_autolink___test#variable-var).
 
-[A](Classes/class_a.md) link to the global typedef [B](Classes/class_b.md).
+[A](class_a) link to the global typedef [B](class_b).
 
-[A](Classes/class_a.md) link to the global enumeration type [GlobEnum](Files/autolink_8cpp.md#enum-globenum).
+[A](class_a) link to the global enumeration type [GlobEnum](autolink_8cpp#enum-globenum).
 
-[A](Classes/class_a.md) link to the define ABS(x).
+[A](class_a) link to the define ABS(x).
 
-[A](Classes/class_a.md) link to a variable [using another text](Classes/class_autolink___test.md#variable-var) as a link.
+[A](class_a) link to a variable [using another text](class_autolink___test#variable-var) as a link.
 
-[A](Classes/class_a.md) link to the enumeration type [EType](Classes/class_autolink___test.md#enum-etype).
+[A](class_a) link to the enumeration type [EType](class_autolink___test#enum-etype).
 
-[A](Classes/class_a.md) link to some enumeration values: [Val1 ](Classes/class_autolink___test.md#enumvalue-val1) and [GVal1](Files/autolink_8cpp.md#enumvalue-gval1).
+[A](class_a) link to some enumeration values: [Val1 ](class_autolink___test#enumvalue-val1) and [GVal1](autolink_8cpp#enumvalue-gval1).
 
-And last but not least a link to a file: [autolink.cpp](Files/autolink_8cpp.md#file-autolink.cpp).
+And last but not least a link to a file: [autolink.cpp](autolink_8cpp#file-autolink.cpp).
 
 ## Public Types Documentation
 
@@ -113,7 +113,7 @@ void member(
 ```
 
 
-[A](Classes/class_a.md) member function. Details. 
+[A](class_a) member function. Details. 
 
 
 ### function member
@@ -138,9 +138,9 @@ int var;
 ```
 
 
-[A](Classes/class_a.md) member variable 
+[A](class_a) member variable 
 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

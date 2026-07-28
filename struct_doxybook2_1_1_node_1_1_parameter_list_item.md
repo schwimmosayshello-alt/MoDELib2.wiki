@@ -16,8 +16,8 @@ title: Doxybook2::Node::ParameterListItem
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/struct_doxybook2_1_1_node_1_1_parameter_list_item.md#variable-name)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[text](Classes/struct_doxybook2_1_1_node_1_1_parameter_list_item.md#variable-text)**  |
+| [std::string](triangle_8cpp#variable-string) | **[name](struct_doxybook2_1_1_node_1_1_parameter_list_item#variable-name)**  |
+| [std::string](triangle_8cpp#variable-string) | **[text](struct_doxybook2_1_1_node_1_1_parameter_list_item#variable-text)**  |
 
 ## Public Attributes Documentation
 
@@ -37,4 +37,4 @@ std::string text;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,29 +16,29 @@ title: model::MeshNodeIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_mesh_node_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_mesh_node_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename ElementType \> <br>| **[MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md#function-meshnodeio)**(const [FEMnodeEvaluation](Classes/structmodel_1_1_f_e_mnode_evaluation.md)< ElementType, dim, 1 > & node) |
-| | **[MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md#function-meshnodeio)**(const size_t & nodeID_in, const [VectorDim](Classes/structmodel_1_1_mesh_node_i_o.md#typedef-vectordim) & disp) |
-| | **[MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md#function-meshnodeio)**() |
-| | **[MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md#function-meshnodeio)**(std::stringstream & ss) |
+| template <typename ElementType \> <br>| **[MeshNodeIO](structmodel_1_1_mesh_node_i_o#function-meshnodeio)**(const [FEMnodeEvaluation](structmodel_1_1_f_e_mnode_evaluation)< ElementType, dim, 1 > & node) |
+| | **[MeshNodeIO](structmodel_1_1_mesh_node_i_o#function-meshnodeio)**(const size_t & nodeID_in, const [VectorDim](structmodel_1_1_mesh_node_i_o#typedef-vectordim) & disp) |
+| | **[MeshNodeIO](structmodel_1_1_mesh_node_i_o#function-meshnodeio)**() |
+| | **[MeshNodeIO](structmodel_1_1_mesh_node_i_o#function-meshnodeio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[nodeID](Classes/structmodel_1_1_mesh_node_i_o.md#variable-nodeid)**  |
-| [VectorDim](Classes/structmodel_1_1_mesh_node_i_o.md#typedef-vectordim) | **[displacement](Classes/structmodel_1_1_mesh_node_i_o.md#variable-displacement)**  |
+| size_t | **[nodeID](structmodel_1_1_mesh_node_i_o#variable-nodeid)**  |
+| [VectorDim](structmodel_1_1_mesh_node_i_o#typedef-vectordim) | **[displacement](structmodel_1_1_mesh_node_i_o#variable-displacement)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_mesh_node_i_o.md#friend-operator<<)**(T & os, const [MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_mesh_node_i_o#friend-operator<<)**(T & os, const [MeshNodeIO](structmodel_1_1_mesh_node_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -125,4 +125,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

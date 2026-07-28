@@ -11,14 +11,14 @@ title: DislocationDynamicsBase/PolyhedronInclusion.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::Psi_I1](Classes/structmodel_1_1_psi___i1.md)**  |
-| class | **[model::PolyhedronInclusion](Classes/classmodel_1_1_polyhedron_inclusion.md)**  |
+| struct | **[model::Psi_I1](structmodel_1_1_psi___i1)**  |
+| class | **[model::PolyhedronInclusion](classmodel_1_1_polyhedron_inclusion)**  |
 
 
 
@@ -151,4 +151,4 @@ struct Psi_I1
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

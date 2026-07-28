@@ -11,14 +11,14 @@ title: Math/MatrixCompanion.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::MatrixCompanion](Classes/classmodel_1_1_matrix_companion.md)**  |
-| class | **[model::MatrixCompanion< 1 >](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md)**  |
+| class | **[model::MatrixCompanion](classmodel_1_1_matrix_companion)**  |
+| class | **[model::MatrixCompanion< 1 >](classmodel_1_1_matrix_companion_3_011_01_4)**  |
 
 
 
@@ -155,4 +155,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

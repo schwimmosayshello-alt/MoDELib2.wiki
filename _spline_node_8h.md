@@ -11,14 +11,14 @@ title: Geometry/SplineNode.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SplineNode](Classes/classmodel_1_1_spline_node.md)**  |
-| class | **[model::SplineNode< Derived, dim, 0, Hermite >](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md)**  |
+| class | **[model::SplineNode](classmodel_1_1_spline_node)**  |
+| class | **[model::SplineNode< Derived, dim, 0, Hermite >](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4)**  |
 
 
 
@@ -245,4 +245,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

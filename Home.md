@@ -15,10 +15,10 @@ MODEL is the The Mechanics of Defects Evolution Library, a collection of free so
 MODEL contains the following modules:
 
 * DD_intro
-* [Particle Interaction Library (PIL)](Pages/_p_i_l.md#page-pil)
-* [Finite Element Method (FEM)](Pages/_f_e_m_intro.md#page-fem-intro)
-* [Simplicial Mesh module](Pages/_mesh_intro.md#page-mesh-intro)
-* [Numeric Quadrature module](Pages/_quadrature_intro.md#page-quadrature-intro)
+* [Particle Interaction Library (PIL)](_p_i_l#page-pil)
+* [Finite Element Method (FEM)](_f_e_m_intro#page-fem-intro)
+* [Simplicial Mesh module](_mesh_intro#page-mesh-intro)
+* [Numeric Quadrature module](_quadrature_intro#page-quadrature-intro)
 
 
 # Installation
@@ -32,7 +32,7 @@ MODEL is written in C++ and is heavily object-oriented. In particular, some of t
 
 In order to speed up compilation time, gcc release 5 or greater is recommended.
 
-Are you testing MODEL on [Mac OsX](http://www.apple.com/osx/)? Then make sure you read the dedicated [Mac osX](Pages/macosx.md#page-macosx) page.
+Are you testing MODEL on [Mac OsX](http://www.apple.com/osx/)? Then make sure you read the dedicated [Mac osX](macosx#page-macosx) page.
 
 
 ## External libraries
@@ -40,11 +40,11 @@ Are you testing MODEL on [Mac OsX](http://www.apple.com/osx/)? Then make sure yo
 The Discrete Dislocation Dynamics module of MODEL requires the following external libraries:
 
 * the c++ standard library
-* the [Eigen](Namespaces/namespace_eigen.md) library (header only, available at [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)) 
+* the [Eigen](namespace_eigen) library (header only, available at [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)) 
 
 In order to run MODEL-DDD in parallel mode, additional libraries are needed:
 
-* the [open-MPI](Pages/openmpi.md#page-openmpi) protocol
+* the [open-MPI](openmpi#page-openmpi) protocol
 
 
 ## Other useful packages
@@ -60,8 +60,8 @@ Meshes are generated using the following library:
 
 * [TetGen ](http://tetgen.berlios.de)
 
-See the dedicated [Generating Meshes with Tetgen](Pages/tetgen.md#page-tetgen) page for sample use. 
+See the dedicated [Generating Meshes with Tetgen](tetgen#page-tetgen) page for sample use. 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

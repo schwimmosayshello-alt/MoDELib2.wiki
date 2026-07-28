@@ -11,13 +11,13 @@ title: FEM/AtXmin.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::AtXmin](Classes/classmodel_1_1_at_xmin.md)**  |
+| class | **[model::AtXmin](classmodel_1_1_at_xmin)**  |
 
 
 
@@ -125,4 +125,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,24 +16,24 @@ title: model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _FiniteElementType | **[FiniteElementType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-finiteelementtype)**  |
-| typedef FiniteElementType::ElementType | **[ElementType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-elementtype)**  |
-| typedef FiniteElementType::NodeType | **[NodeType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-nodetype)**  |
-| typedef FiniteElementType::NodeContainerType | **[NodeContainerType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-nodecontainertype)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dim)+1, 1 > | **[BaryType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-barytype)**  |
-| typedef Eigen::Matrix< double, [nComponents](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-ncomponents), [dofPerElement](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dofperelement) > | **[ShapeFunctionMatrixType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-shapefunctionmatrixtype)**  |
-| typedef Eigen::Matrix< double, [nComponents](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-ncomponents) *[dim](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dim), [dofPerElement](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dofperelement) > | **[ShapeFunctionGradMatrixType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-shapefunctiongradmatrixtype)**  |
-| typedef Eigen::Matrix< double,([dim](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dim) *([dim](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dim)+1))/2, [dofPerElement](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dofperelement) > | **[ShapeFunctionDefMatrixType](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#typedef-shapefunctiondefmatrixtype)**  |
+| typedef _FiniteElementType | **[FiniteElementType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-finiteelementtype)**  |
+| typedef FiniteElementType::ElementType | **[ElementType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-elementtype)**  |
+| typedef FiniteElementType::NodeType | **[NodeType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-nodetype)**  |
+| typedef FiniteElementType::NodeContainerType | **[NodeContainerType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-nodecontainertype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dim)+1, 1 > | **[BaryType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-barytype)**  |
+| typedef Eigen::Matrix< double, [nComponents](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-ncomponents), [dofPerElement](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dofperelement) > | **[ShapeFunctionMatrixType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-shapefunctionmatrixtype)**  |
+| typedef Eigen::Matrix< double, [nComponents](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-ncomponents) *[dim](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dim), [dofPerElement](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dofperelement) > | **[ShapeFunctionGradMatrixType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-shapefunctiongradmatrixtype)**  |
+| typedef Eigen::Matrix< double,([dim](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dim) *([dim](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dim)+1))/2, [dofPerElement](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dofperelement) > | **[ShapeFunctionDefMatrixType](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#typedef-shapefunctiondefmatrixtype)**  |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[nodesPerElement](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-nodesperelement)**  |
-| constexpr static int | **[nComponents](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-ncomponents)**  |
-| constexpr static int | **[dim](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dim)**  |
-| constexpr static int | **[dofPerNode](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dofpernode)**  |
-| constexpr static int | **[dofPerElement](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md#variable-dofperelement)**  |
+| constexpr static int | **[nodesPerElement](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-nodesperelement)**  |
+| constexpr static int | **[nComponents](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-ncomponents)**  |
+| constexpr static int | **[dim](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dim)**  |
+| constexpr static int | **[dofPerNode](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dofpernode)**  |
+| constexpr static int | **[dofPerElement](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4#variable-dofperelement)**  |
 
 ## Detailed Description
 
@@ -45,7 +45,7 @@ struct model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType
 ```
 
 
-NOTE: if dofPerElement is too large, you may get the [Eigen](Namespaces/namespace_eigen.md) error OBJECT_ALLOCATED_ON_STACK_IS_TOO_BIG #define EIGEN_STACK_ALLOCATION_LIMIT 1000000 
+NOTE: if dofPerElement is too large, you may get the [Eigen](namespace_eigen) error OBJECT_ALLOCATED_ON_STACK_IS_TOO_BIG #define EIGEN_STACK_ALLOCATION_LIMIT 1000000 
 
 ## Public Types Documentation
 
@@ -144,4 +144,4 @@ static constexpr static int dofPerElement =dofPerNode*nodesPerElement;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

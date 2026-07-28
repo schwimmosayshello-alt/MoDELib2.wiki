@@ -16,20 +16,20 @@ title: model::SimplexTraits< dim, 0 >
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[@24](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enum-@24)** { order =0} |
-| enum| **[@25](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enum-@25)** { nVertices =1} |
-| enum| **[@26](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enum-@26)** { nEdges =0} |
-| enum| **[@27](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enum-@27)** { nFaces =nVertices} |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enumvalue-order) > | **[SimplexType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-simplextype)**  |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enumvalue-order)+1 > | **[ParentSimplexType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-parentsimplextype)**  |
-| typedef [SimplexID](Classes/structmodel_1_1_simplex_i_d.md)< [nVertices](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enumvalue-nvertices) >::[ScalarIDType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-scalaridtype) | **[ScalarIDType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-scalaridtype)**  |
-| typedef [SimplexID](Classes/structmodel_1_1_simplex_i_d.md)< [nVertices](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#enumvalue-nvertices) > | **[SimplexIDType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-simplexidtype)**  |
+| enum| **[@24](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enum-@24)** { order =0} |
+| enum| **[@25](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enum-@25)** { nVertices =1} |
+| enum| **[@26](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enum-@26)** { nEdges =0} |
+| enum| **[@27](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enum-@27)** { nFaces =nVertices} |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, [order](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enumvalue-order) > | **[SimplexType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-simplextype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, [order](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enumvalue-order)+1 > | **[ParentSimplexType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-parentsimplextype)**  |
+| typedef [SimplexID](structmodel_1_1_simplex_i_d)< [nVertices](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enumvalue-nvertices) >::[ScalarIDType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-scalaridtype) | **[ScalarIDType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-scalaridtype)**  |
+| typedef [SimplexID](structmodel_1_1_simplex_i_d)< [nVertices](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#enumvalue-nvertices) > | **[SimplexIDType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-simplexidtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [SimplexIDType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-simplexidtype) | **[sortID](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#function-sortid)**(const [SimplexIDType](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md#typedef-simplexidtype) & vIN) |
+| [SimplexIDType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-simplexidtype) | **[sortID](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#function-sortid)**(const [SimplexIDType](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4#typedef-simplexidtype) & vIN) |
 
 ## Detailed Description
 
@@ -117,4 +117,4 @@ static inline SimplexIDType sortID(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

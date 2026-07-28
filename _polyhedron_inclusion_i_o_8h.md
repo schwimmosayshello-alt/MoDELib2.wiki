@@ -11,13 +11,13 @@ title: DislocationDynamicsIO/PolyhedronInclusionIO.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md)**  |
+| struct | **[model::PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o)**  |
 
 
 
@@ -125,4 +125,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

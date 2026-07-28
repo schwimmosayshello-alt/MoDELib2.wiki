@@ -16,7 +16,7 @@ title: model::FillC2H1
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FillC2H1](Classes/structmodel_1_1_fill_c2_h1.md#function-fillc2h1)**(Eigen::Matrix< double,(P+1)/2,(P+1)> & C2H1) |
+| | **[FillC2H1](structmodel_1_1_fill_c2_h1#function-fillc2h1)**(Eigen::Matrix< double,(P+1)/2,(P+1)> & C2H1) |
 
 ## Detailed Description
 
@@ -40,4 +40,4 @@ inline FillC2H1(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

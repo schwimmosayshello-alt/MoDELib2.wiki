@@ -16,11 +16,11 @@ title: model::LinearWeakExpression
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_linear_weak_expression.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_linear_weak_expression.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_linear_weak_expression.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_linear_weak_expression.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_linear_weak_expression.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_linear_weak_expression#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_linear_weak_expression#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_linear_weak_expression#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_linear_weak_expression#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_linear_weak_expression#function-operator-const-derived-&)**() const |
 
 ## Detailed Description
 
@@ -38,7 +38,7 @@ inline Derived & derived()
 ```
 
 
-[A](Classes/class_a.md) reference to the Derived object
+[A](class_a) reference to the Derived object
 
 
 ### function p_derived
@@ -48,7 +48,7 @@ inline Derived * p_derived()
 ```
 
 
-[A](Classes/class_a.md) pointer to the Derived object
+[A](class_a) pointer to the Derived object
 
 
 ### function derived
@@ -58,7 +58,7 @@ inline const Derived & derived() const
 ```
 
 
-[A](Classes/class_a.md) const reference to the Derived object
+[A](class_a) const reference to the Derived object
 
 
 ### function p_derived
@@ -68,7 +68,7 @@ inline const Derived * p_derived() const
 ```
 
 
-[A](Classes/class_a.md) pointer to the const Derived object
+[A](class_a) pointer to the const Derived object
 
 
 ### function operator const Derived &
@@ -83,4 +83,4 @@ the const Derived object (cast operator)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

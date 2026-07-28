@@ -11,15 +11,15 @@ title: Lattices_NEW/Lattices_NEW/ReciprocalLatticeVector.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)**  |
-| class | **[model::ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)**  |
-| class | **[model::ReciprocalLatticeVector< 3 >](Classes/classmodel_1_1_reciprocal_lattice_vector_3_013_01_4.md)**  |
+| class | **[model::ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)**  |
+| class | **[model::ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)**  |
+| class | **[model::ReciprocalLatticeVector< 3 >](classmodel_1_1_reciprocal_lattice_vector_3_013_01_4)**  |
 
 
 
@@ -148,4 +148,4 @@ public:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

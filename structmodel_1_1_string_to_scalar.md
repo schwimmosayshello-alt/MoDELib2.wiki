@@ -16,7 +16,7 @@ title: model::StringToScalar
 
 |                | Name           |
 | -------------- | -------------- |
-| T | **[toScalar](Classes/structmodel_1_1_string_to_scalar.md#function-toscalar)**(const [std::string](Files/triangle_8cpp.md#variable-string) & key) |
+| T | **[toScalar](structmodel_1_1_string_to_scalar#function-toscalar)**(const [std::string](triangle_8cpp#variable-string) & key) |
 
 ## Detailed Description
 
@@ -38,4 +38,4 @@ static inline T toScalar(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

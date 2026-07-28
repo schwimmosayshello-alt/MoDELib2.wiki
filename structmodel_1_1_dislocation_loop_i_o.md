@@ -16,36 +16,36 @@ title: model::DislocationLoopIO
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[DislocationLoopType](Classes/structmodel_1_1_dislocation_loop_i_o.md#enum-dislocationlooptype)** { GLISSILELOOP, SESSILELOOP, VIRTUALLOOP} |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim)**  |
+| enum| **[DislocationLoopType](structmodel_1_1_dislocation_loop_i_o#enum-dislocationlooptype)** { GLISSILELOOP, SESSILELOOP, VIRTUALLOOP} |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename DislocationLoopType \> <br>| **[DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md#function-dislocationloopio)**(const [DislocationLoopType](Classes/structmodel_1_1_dislocation_loop_i_o.md#enum-dislocationlooptype) & dL) |
-| | **[DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md#function-dislocationloopio)**(const size_t & sID_in, const [VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim) & B_in, const [VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim) & N_in, const [VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim) & P_in, const size_t & grainID_in, const int & loopType_in) |
-| | **[DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md#function-dislocationloopio)**() |
-| | **[DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md#function-dislocationloopio)**(std::stringstream & ss) |
+| template <typename DislocationLoopType \> <br>| **[DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o#function-dislocationloopio)**(const [DislocationLoopType](structmodel_1_1_dislocation_loop_i_o#enum-dislocationlooptype) & dL) |
+| | **[DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o#function-dislocationloopio)**(const size_t & sID_in, const [VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim) & B_in, const [VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim) & N_in, const [VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim) & P_in, const size_t & grainID_in, const int & loopType_in) |
+| | **[DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o#function-dislocationloopio)**() |
+| | **[DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o#function-dislocationloopio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[sID](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-sid)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim) | **[B](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-b)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim) | **[N](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-n)**  |
-| [VectorDim](Classes/structmodel_1_1_dislocation_loop_i_o.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-p)**  |
-| size_t | **[grainID](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-grainid)**  |
-| int | **[loopType](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-looptype)**  |
-| std::tuple< double, double, double, double > | **[loopLength](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-looplength)**  |
-| double | **[slippedArea](Classes/structmodel_1_1_dislocation_loop_i_o.md#variable-slippedarea)**  |
+| size_t | **[sID](structmodel_1_1_dislocation_loop_i_o#variable-sid)**  |
+| [VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim) | **[B](structmodel_1_1_dislocation_loop_i_o#variable-b)**  |
+| [VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim) | **[N](structmodel_1_1_dislocation_loop_i_o#variable-n)**  |
+| [VectorDim](structmodel_1_1_dislocation_loop_i_o#typedef-vectordim) | **[P](structmodel_1_1_dislocation_loop_i_o#variable-p)**  |
+| size_t | **[grainID](structmodel_1_1_dislocation_loop_i_o#variable-grainid)**  |
+| int | **[loopType](structmodel_1_1_dislocation_loop_i_o#variable-looptype)**  |
+| std::tuple< double, double, double, double > | **[loopLength](structmodel_1_1_dislocation_loop_i_o#variable-looplength)**  |
+| double | **[slippedArea](structmodel_1_1_dislocation_loop_i_o#variable-slippedarea)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_dislocation_loop_i_o.md#friend-operator<<)**(T & os, const [DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_dislocation_loop_i_o#friend-operator<<)**(T & os, const [DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -189,4 +189,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

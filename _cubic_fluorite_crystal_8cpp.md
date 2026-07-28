@@ -11,7 +11,7 @@ title: PolycrystallineMaterials/CubicFluoriteCrystal.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -288,4 +288,4 @@ typename CubicFluoriteCrystal<3>::SecondPhaseContainerType CubicFluoriteCrystal<
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -12,44 +12,44 @@ title: model::FEMfaceEvaluation
 
 `#include <FEMfaceEvaluation.h>`
 
-Inherits from [model::FEMbaseEvaluation< ElementType, rows, cols >](Classes/structmodel_1_1_f_e_mbase_evaluation.md), Eigen::Matrix< double, rows, cols >
+Inherits from [model::FEMbaseEvaluation< ElementType, rows, cols >](structmodel_1_1_f_e_mbase_evaluation), Eigen::Matrix< double, rows, cols >
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FEMfaceEvaluation](Classes/structmodel_1_1_f_e_mface_evaluation.md#function-femfaceevaluation)**(const ElementType & _ele, const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-dim)+1, 1 > & _domainBary, const int & _boundaryFace, const double & _weight) |
-| const [FEMfaceEvaluation](Classes/structmodel_1_1_f_e_mface_evaluation.md) & | **[operator=](Classes/structmodel_1_1_f_e_mface_evaluation.md#function-operator=)**(const Eigen::Matrix< double, rows, cols > & val) |
+| | **[FEMfaceEvaluation](structmodel_1_1_f_e_mface_evaluation#function-femfaceevaluation)**(const ElementType & _ele, const Eigen::Matrix< double, [dim](structmodel_1_1_f_e_mface_evaluation#variable-dim)+1, 1 > & _domainBary, const int & _boundaryFace, const double & _weight) |
+| const [FEMfaceEvaluation](structmodel_1_1_f_e_mface_evaluation) & | **[operator=](structmodel_1_1_f_e_mface_evaluation#function-operator=)**(const Eigen::Matrix< double, rows, cols > & val) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-dim)**  |
-| const ElementType & | **[ele](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-ele)**  |
-| const Eigen::Matrix< double, [dim](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-dim)+1, 1 > | **[domainBary](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-domainbary)**  |
-| const int | **[boundaryFace](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-boundaryface)**  |
-| const double & | **[weight](Classes/structmodel_1_1_f_e_mface_evaluation.md#variable-weight)**  |
+| constexpr static int | **[dim](structmodel_1_1_f_e_mface_evaluation#variable-dim)**  |
+| const ElementType & | **[ele](structmodel_1_1_f_e_mface_evaluation#variable-ele)**  |
+| const Eigen::Matrix< double, [dim](structmodel_1_1_f_e_mface_evaluation#variable-dim)+1, 1 > | **[domainBary](structmodel_1_1_f_e_mface_evaluation#variable-domainbary)**  |
+| const int | **[boundaryFace](structmodel_1_1_f_e_mface_evaluation#variable-boundaryface)**  |
+| const double & | **[weight](structmodel_1_1_f_e_mface_evaluation#variable-weight)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::FEMbaseEvaluation< ElementType, rows, cols >](Classes/structmodel_1_1_f_e_mbase_evaluation.md)**
+**Public Types inherited from [model::FEMbaseEvaluation< ElementType, rows, cols >](structmodel_1_1_f_e_mbase_evaluation)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, ElementType::dim, 1 > | **[VectorDim](Classes/structmodel_1_1_f_e_mbase_evaluation.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, ElementType::dim, 1 > | **[VectorDim](structmodel_1_1_f_e_mbase_evaluation#typedef-vectordim)**  |
 
-**Public Functions inherited from [model::FEMbaseEvaluation< ElementType, rows, cols >](Classes/structmodel_1_1_f_e_mbase_evaluation.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[FEMbaseEvaluation](Classes/structmodel_1_1_f_e_mbase_evaluation.md#function-fembaseevaluation)**(const [VectorDim](Classes/structmodel_1_1_f_e_mbase_evaluation.md#typedef-vectordim) & _P) |
-
-**Public Attributes inherited from [model::FEMbaseEvaluation< ElementType, rows, cols >](Classes/structmodel_1_1_f_e_mbase_evaluation.md)**
+**Public Functions inherited from [model::FEMbaseEvaluation< ElementType, rows, cols >](structmodel_1_1_f_e_mbase_evaluation)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [VectorDim](Classes/structmodel_1_1_f_e_mbase_evaluation.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_f_e_mbase_evaluation.md#variable-p)**  |
+| | **[FEMbaseEvaluation](structmodel_1_1_f_e_mbase_evaluation#function-fembaseevaluation)**(const [VectorDim](structmodel_1_1_f_e_mbase_evaluation#typedef-vectordim) & _P) |
+
+**Public Attributes inherited from [model::FEMbaseEvaluation< ElementType, rows, cols >](structmodel_1_1_f_e_mbase_evaluation)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [VectorDim](structmodel_1_1_f_e_mbase_evaluation#typedef-vectordim) | **[P](structmodel_1_1_f_e_mbase_evaluation#variable-p)**  |
 
 
 ## Detailed Description
@@ -123,4 +123,4 @@ const double & weight;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

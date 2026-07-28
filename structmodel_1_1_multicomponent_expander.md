@@ -16,9 +16,9 @@ title: model::MulticomponentExpander
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T ,int N\> <br>Eigen::Matrix< T, [c](Files/triangle_8cpp.md#variable-c), [c](Files/triangle_8cpp.md#variable-c) *[N](Files/test_straight_exp_8m.md#variable-n) > | **[expandSF](Classes/structmodel_1_1_multicomponent_expander.md#function-expandsf)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
-| template <typename T ,int dim,int N\> <br>Eigen::Matrix< T, [c](Files/triangle_8cpp.md#variable-c) *dim, [c](Files/triangle_8cpp.md#variable-c) *[N](Files/test_straight_exp_8m.md#variable-n) > | **[expandSFgrad](Classes/structmodel_1_1_multicomponent_expander.md#function-expandsfgrad)**(const Eigen::Matrix< T, dim, [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
-| template <typename T ,int N\> <br>Eigen::Matrix< T,([c](Files/triangle_8cpp.md#variable-c) *([c](Files/triangle_8cpp.md#variable-c)+1))/2, [c](Files/triangle_8cpp.md#variable-c) *[N](Files/test_straight_exp_8m.md#variable-n) > | **[expandSFdef](Classes/structmodel_1_1_multicomponent_expander.md#function-expandsfdef)**(const Eigen::Matrix< T, [c](Files/triangle_8cpp.md#variable-c), [N](Files/test_straight_exp_8m.md#variable-n) > & m) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T, [c](triangle_8cpp#variable-c), [c](triangle_8cpp#variable-c) *[N](test_straight_exp_8m#variable-n) > | **[expandSF](structmodel_1_1_multicomponent_expander#function-expandsf)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & m) |
+| template <typename T ,int dim,int N\> <br>Eigen::Matrix< T, [c](triangle_8cpp#variable-c) *dim, [c](triangle_8cpp#variable-c) *[N](test_straight_exp_8m#variable-n) > | **[expandSFgrad](structmodel_1_1_multicomponent_expander#function-expandsfgrad)**(const Eigen::Matrix< T, dim, [N](test_straight_exp_8m#variable-n) > & m) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T,([c](triangle_8cpp#variable-c) *([c](triangle_8cpp#variable-c)+1))/2, [c](triangle_8cpp#variable-c) *[N](test_straight_exp_8m#variable-n) > | **[expandSFdef](structmodel_1_1_multicomponent_expander#function-expandsfdef)**(const Eigen::Matrix< T, [c](triangle_8cpp#variable-c), [N](test_straight_exp_8m#variable-n) > & m) |
 
 ## Detailed Description
 
@@ -68,4 +68,4 @@ static inline Eigen::Matrix< T,(c *(c+1))/2, c *N > expandSFdef(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

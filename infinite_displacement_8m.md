@@ -11,21 +11,21 @@ title: manual_beta/infiniteDisplacement.m
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual id | **[z](Files/infinite_displacement_8m.md#function-z)**() |
-| the R | **[vector](Files/infinite_displacement_8m.md#function-vector)**(source to field) |
-| | **[disp](Files/infinite_displacement_8m.md#function-disp)**('Done integration' ) |
+| virtual id | **[z](infinite_displacement_8m#function-z)**() |
+| the R | **[vector](infinite_displacement_8m#function-vector)**(source to field) |
+| | **[disp](infinite_displacement_8m#function-disp)**('Done integration' ) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| function infiniteDisplacement syms [Ax](Files/test_straight_exp_8m.md#variable-ax)[Ay](Files/test_straight_exp_8m.md#variable-ay) Az [Bx](Files/test_straight_exp_8m.md#variable-bx)[By](Files/test_straight_exp_8m.md#variable-by) Bz qx qy qz [u](Files/triangle_8cpp.md#variable-u) L [x](Files/triangle_8cpp.md#variable-x)[y](Files/triangle_8cpp.md#variable-y)[z](Files/infinite_displacement_8m.md#function-z) real | **[A](Files/infinite_displacement_8m.md#variable-a)**  |
-| initial point of the source segment | **[B](Files/infinite_displacement_8m.md#variable-b)**  |
-| final point of the source segment | **[t](Files/infinite_displacement_8m.md#variable-t)**  |
-| the tangent [vector](Files/infinite_displacement_8m.md#function-vector) | **[S](Files/infinite_displacement_8m.md#variable-s)**  |
-| the field point | **[Rv](Files/infinite_displacement_8m.md#variable-rv)**  |
-| the magnitude of the R [vector](Files/infinite_displacement_8m.md#function-vector) | **[q](Files/infinite_displacement_8m.md#variable-q)**  |
-| The [q](Files/infinite_displacement_8m.md#variable-q)[vector](Files/infinite_displacement_8m.md#function-vector) | **[I](Files/infinite_displacement_8m.md#variable-i)**  |
+| function infiniteDisplacement syms [Ax](test_straight_exp_8m#variable-ax)[Ay](test_straight_exp_8m#variable-ay) Az [Bx](test_straight_exp_8m#variable-bx)[By](test_straight_exp_8m#variable-by) Bz qx qy qz [u](triangle_8cpp#variable-u) L [x](triangle_8cpp#variable-x)[y](triangle_8cpp#variable-y)[z](infinite_displacement_8m#function-z) real | **[A](infinite_displacement_8m#variable-a)**  |
+| initial point of the source segment | **[B](infinite_displacement_8m#variable-b)**  |
+| final point of the source segment | **[t](infinite_displacement_8m#variable-t)**  |
+| the tangent [vector](infinite_displacement_8m#function-vector) | **[S](infinite_displacement_8m#variable-s)**  |
+| the field point | **[Rv](infinite_displacement_8m#variable-rv)**  |
+| the magnitude of the R [vector](infinite_displacement_8m#function-vector) | **[q](infinite_displacement_8m#variable-q)**  |
+| The [q](infinite_displacement_8m#variable-q)[vector](infinite_displacement_8m#function-vector) | **[I](infinite_displacement_8m#variable-i)**  |
 
 
 ## Functions Documentation
@@ -134,4 +134,4 @@ Is
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,9 +16,9 @@ title: model::ExpressionRef
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ExpressionRef](Classes/classmodel_1_1_expression_ref.md#function-expressionref)**(const T & t) |
-| | **[ExpressionRef](Classes/classmodel_1_1_expression_ref.md#function-expressionref)**(T && t) |
-| const T & | **[operator()](Classes/classmodel_1_1_expression_ref.md#function-operator())**() const |
+| | **[ExpressionRef](classmodel_1_1_expression_ref#function-expressionref)**(const T & t) |
+| | **[ExpressionRef](classmodel_1_1_expression_ref#function-expressionref)**(T && t) |
+| const T & | **[operator()](classmodel_1_1_expression_ref#function-operator())**() const |
 
 ## Detailed Description
 
@@ -56,4 +56,4 @@ inline const T & operator()() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

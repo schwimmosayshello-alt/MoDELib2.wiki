@@ -12,89 +12,89 @@ title: model::TrialFunction
 
 `#include <TrialFunction.h>`
 
-Inherits from [model::TrialExpressionBase< TrialFunction< _name, _nComponents, _FiniteElementType > >](Classes/structmodel_1_1_trial_expression_base.md), [model::InstanceCount< TrialFunction< _name, _nComponents, _FiniteElementType > >](Classes/classmodel_1_1_instance_count.md)
+Inherits from [model::TrialExpressionBase< TrialFunction< _name, _nComponents, _FiniteElementType > >](structmodel_1_1_trial_expression_base), [model::InstanceCount< TrialFunction< _name, _nComponents, _FiniteElementType > >](classmodel_1_1_instance_count)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef double | **[Scalar](Classes/classmodel_1_1_trial_function.md#typedef-scalar)**  |
-| typedef _FiniteElementType | **[FiniteElementType](Classes/classmodel_1_1_trial_function.md#typedef-finiteelementtype)**  |
-| typedef FiniteElementType::ElementType | **[ElementType](Classes/classmodel_1_1_trial_function.md#typedef-elementtype)**  |
-| typedef FiniteElementType::NodeType | **[NodeType](Classes/classmodel_1_1_trial_function.md#typedef-nodetype)**  |
-| typedef [TrialFunction](Classes/classmodel_1_1_trial_function.md)< _name, _nComponents, [FiniteElementType](Classes/classmodel_1_1_trial_function.md#typedef-finiteelementtype) > | **[TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype)**  |
-| typedef std::map< size_t, double > | **[DirichletConditionContainerType](Classes/classmodel_1_1_trial_function.md#typedef-dirichletconditioncontainertype)**  |
-| typedef std::map< size_t, std::array< bool, [dofPerNode](Classes/classmodel_1_1_trial_function.md#variable-dofpernode) > > | **[DirichletNodeMapType](Classes/classmodel_1_1_trial_function.md#typedef-dirichletnodemaptype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) >::[BaryType](Classes/classmodel_1_1_trial_function.md#typedef-barytype) | **[BaryType](Classes/classmodel_1_1_trial_function.md#typedef-barytype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) >::[ShapeFunctionMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctionmatrixtype) | **[ShapeFunctionMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctionmatrixtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) >::[ShapeFunctionGradMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctiongradmatrixtype) | **[ShapeFunctionGradMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctiongradmatrixtype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) >::[ShapeFunctionDefMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctiondefmatrixtype) | **[ShapeFunctionDefMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctiondefmatrixtype)**  |
+| typedef double | **[Scalar](classmodel_1_1_trial_function#typedef-scalar)**  |
+| typedef _FiniteElementType | **[FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype)**  |
+| typedef FiniteElementType::ElementType | **[ElementType](classmodel_1_1_trial_function#typedef-elementtype)**  |
+| typedef FiniteElementType::NodeType | **[NodeType](classmodel_1_1_trial_function#typedef-nodetype)**  |
+| typedef [TrialFunction](classmodel_1_1_trial_function)< _name, _nComponents, [FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype) > | **[TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype)**  |
+| typedef std::map< size_t, double > | **[DirichletConditionContainerType](classmodel_1_1_trial_function#typedef-dirichletconditioncontainertype)**  |
+| typedef std::map< size_t, std::array< bool, [dofPerNode](classmodel_1_1_trial_function#variable-dofpernode) > > | **[DirichletNodeMapType](classmodel_1_1_trial_function#typedef-dirichletnodemaptype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) >::[BaryType](classmodel_1_1_trial_function#typedef-barytype) | **[BaryType](classmodel_1_1_trial_function#typedef-barytype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) >::[ShapeFunctionMatrixType](classmodel_1_1_trial_function#typedef-shapefunctionmatrixtype) | **[ShapeFunctionMatrixType](classmodel_1_1_trial_function#typedef-shapefunctionmatrixtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) >::[ShapeFunctionGradMatrixType](classmodel_1_1_trial_function#typedef-shapefunctiongradmatrixtype) | **[ShapeFunctionGradMatrixType](classmodel_1_1_trial_function#typedef-shapefunctiongradmatrixtype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) >::[ShapeFunctionDefMatrixType](classmodel_1_1_trial_function#typedef-shapefunctiondefmatrixtype) | **[ShapeFunctionDefMatrixType](classmodel_1_1_trial_function#typedef-shapefunctiondefmatrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialFunction](Classes/classmodel_1_1_trial_function.md#function-trialfunction)**([FiniteElementType](Classes/classmodel_1_1_trial_function.md#typedef-finiteelementtype) & fe)<br>[A](Classes/class_a.md) const reference of the [FiniteElement](Classes/classmodel_1_1_finite_element.md) over which *this is constructed.  |
-| | **[TrialFunction](Classes/classmodel_1_1_trial_function.md#function-trialfunction)**(const [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) & other) =delete |
-| | **[TrialFunction](Classes/classmodel_1_1_trial_function.md#function-trialfunction)**([TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) && other) =default |
-| [FiniteElementType](Classes/classmodel_1_1_trial_function.md#typedef-finiteelementtype) & | **[fe](Classes/classmodel_1_1_trial_function.md#function-fe)**() const |
-| [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) & | **[operator=](Classes/classmodel_1_1_trial_function.md#function-operator=)**(const double & c) |
-| [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) & | **[setConstant](Classes/classmodel_1_1_trial_function.md#function-setconstant)**(const Eigen::Matrix< double, _nComponents, 1 > & c) |
-| [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) & | **[operator=](Classes/classmodel_1_1_trial_function.md#function-operator=)**(const Eigen::VectorXd & temp) |
-| [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) & | **[operator+=](Classes/classmodel_1_1_trial_function.md#function-operator+=)**(const Eigen::VectorXd & temp) |
-| [TrialFunctionType](Classes/classmodel_1_1_trial_function.md#typedef-trialfunctiontype) & | **[operator-=](Classes/classmodel_1_1_trial_function.md#function-operator-=)**(const Eigen::VectorXd & temp) |
-| size_t | **[gSize](Classes/classmodel_1_1_trial_function.md#function-gsize)**() const |
-| size_t | **[elementSize](Classes/classmodel_1_1_trial_function.md#function-elementsize)**() const |
-| size_t | **[nodeSize](Classes/classmodel_1_1_trial_function.md#function-nodesize)**() const |
-| const [NodeType](Classes/classmodel_1_1_trial_function.md#typedef-nodetype) & | **[node](Classes/classmodel_1_1_trial_function.md#function-node)**(const size_t & n) const |
-| template <typename Condition \> <br>void | **[addDirichletCondition](Classes/classmodel_1_1_trial_function.md#function-adddirichletcondition)**(const size_t & nodeListID, const Condition & cond, const std::array< bool, [dofPerNode](Classes/classmodel_1_1_trial_function.md#variable-dofpernode) > & constrainDof) |
-| void | **[clearDirichletConditions](Classes/classmodel_1_1_trial_function.md#function-cleardirichletconditions)**() |
-| [DirichletConditionContainerType](Classes/classmodel_1_1_trial_function.md#typedef-dirichletconditioncontainertype) & | **[dirichletConditions](Classes/classmodel_1_1_trial_function.md#function-dirichletconditions)**() const |
-| [DirichletNodeMapType](Classes/classmodel_1_1_trial_function.md#typedef-dirichletnodemaptype) & | **[dirichletNodeMap](Classes/classmodel_1_1_trial_function.md#function-dirichletnodemap)**() const |
-| const Eigen::Matrix< double, Eigen::Dynamic, 1 > & | **[dofVector](Classes/classmodel_1_1_trial_function.md#function-dofvector)**() const |
-| Eigen::Matrix< double, [dofPerNode](Classes/classmodel_1_1_trial_function.md#variable-dofpernode), 1 > | **[dofs](Classes/classmodel_1_1_trial_function.md#function-dofs)**(const [NodeType](Classes/classmodel_1_1_trial_function.md#typedef-nodetype) & node) const |
-| Eigen::Matrix< double, [dofPerNode](Classes/classmodel_1_1_trial_function.md#variable-dofpernode), 1 > | **[dofs](Classes/classmodel_1_1_trial_function.md#function-dofs)**(const size_t & gID) const |
-| Eigen::Matrix< double, [dofPerElement](Classes/classmodel_1_1_trial_function.md#variable-dofperelement), 1 > | **[dofs](Classes/classmodel_1_1_trial_function.md#function-dofs)**(const [ElementType](Classes/classmodel_1_1_trial_function.md#typedef-elementtype) & ele) const |
-| [ShapeFunctionMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctionmatrixtype) | **[sfm](Classes/classmodel_1_1_trial_function.md#function-sfm)**(const [ElementType](Classes/classmodel_1_1_trial_function.md#typedef-elementtype) & ele, const [BaryType](Classes/classmodel_1_1_trial_function.md#typedef-barytype) & bary) |
-| [ShapeFunctionGradMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctiongradmatrixtype) | **[sfmGrad](Classes/classmodel_1_1_trial_function.md#function-sfmgrad)**(const [ElementType](Classes/classmodel_1_1_trial_function.md#typedef-elementtype) & ele, const [BaryType](Classes/classmodel_1_1_trial_function.md#typedef-barytype) & bary) |
-| [ShapeFunctionDefMatrixType](Classes/classmodel_1_1_trial_function.md#typedef-shapefunctiondefmatrixtype) | **[sfmDef](Classes/classmodel_1_1_trial_function.md#function-sfmdef)**(const [ElementType](Classes/classmodel_1_1_trial_function.md#typedef-elementtype) & ele, const [BaryType](Classes/classmodel_1_1_trial_function.md#typedef-barytype) & bary) |
+| | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**([FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype) & fe)<br>[A](class_a) const reference of the [FiniteElement](classmodel_1_1_finite_element) over which *this is constructed.  |
+| | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**(const [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & other) =delete |
+| | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**([TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) && other) =default |
+| [FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype) & | **[fe](classmodel_1_1_trial_function#function-fe)**() const |
+| [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & | **[operator=](classmodel_1_1_trial_function#function-operator=)**(const double & c) |
+| [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & | **[setConstant](classmodel_1_1_trial_function#function-setconstant)**(const Eigen::Matrix< double, _nComponents, 1 > & c) |
+| [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & | **[operator=](classmodel_1_1_trial_function#function-operator=)**(const Eigen::VectorXd & temp) |
+| [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & | **[operator+=](classmodel_1_1_trial_function#function-operator+=)**(const Eigen::VectorXd & temp) |
+| [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & | **[operator-=](classmodel_1_1_trial_function#function-operator-=)**(const Eigen::VectorXd & temp) |
+| size_t | **[gSize](classmodel_1_1_trial_function#function-gsize)**() const |
+| size_t | **[elementSize](classmodel_1_1_trial_function#function-elementsize)**() const |
+| size_t | **[nodeSize](classmodel_1_1_trial_function#function-nodesize)**() const |
+| const [NodeType](classmodel_1_1_trial_function#typedef-nodetype) & | **[node](classmodel_1_1_trial_function#function-node)**(const size_t & n) const |
+| template <typename Condition \> <br>void | **[addDirichletCondition](classmodel_1_1_trial_function#function-adddirichletcondition)**(const size_t & nodeListID, const Condition & cond, const std::array< bool, [dofPerNode](classmodel_1_1_trial_function#variable-dofpernode) > & constrainDof) |
+| void | **[clearDirichletConditions](classmodel_1_1_trial_function#function-cleardirichletconditions)**() |
+| [DirichletConditionContainerType](classmodel_1_1_trial_function#typedef-dirichletconditioncontainertype) & | **[dirichletConditions](classmodel_1_1_trial_function#function-dirichletconditions)**() const |
+| [DirichletNodeMapType](classmodel_1_1_trial_function#typedef-dirichletnodemaptype) & | **[dirichletNodeMap](classmodel_1_1_trial_function#function-dirichletnodemap)**() const |
+| const Eigen::Matrix< double, Eigen::Dynamic, 1 > & | **[dofVector](classmodel_1_1_trial_function#function-dofvector)**() const |
+| Eigen::Matrix< double, [dofPerNode](classmodel_1_1_trial_function#variable-dofpernode), 1 > | **[dofs](classmodel_1_1_trial_function#function-dofs)**(const [NodeType](classmodel_1_1_trial_function#typedef-nodetype) & node) const |
+| Eigen::Matrix< double, [dofPerNode](classmodel_1_1_trial_function#variable-dofpernode), 1 > | **[dofs](classmodel_1_1_trial_function#function-dofs)**(const size_t & gID) const |
+| Eigen::Matrix< double, [dofPerElement](classmodel_1_1_trial_function#variable-dofperelement), 1 > | **[dofs](classmodel_1_1_trial_function#function-dofs)**(const [ElementType](classmodel_1_1_trial_function#typedef-elementtype) & ele) const |
+| [ShapeFunctionMatrixType](classmodel_1_1_trial_function#typedef-shapefunctionmatrixtype) | **[sfm](classmodel_1_1_trial_function#function-sfm)**(const [ElementType](classmodel_1_1_trial_function#typedef-elementtype) & ele, const [BaryType](classmodel_1_1_trial_function#typedef-barytype) & bary) |
+| [ShapeFunctionGradMatrixType](classmodel_1_1_trial_function#typedef-shapefunctiongradmatrixtype) | **[sfmGrad](classmodel_1_1_trial_function#function-sfmgrad)**(const [ElementType](classmodel_1_1_trial_function#typedef-elementtype) & ele, const [BaryType](classmodel_1_1_trial_function#typedef-barytype) & bary) |
+| [ShapeFunctionDefMatrixType](classmodel_1_1_trial_function#typedef-shapefunctiondefmatrixtype) | **[sfmDef](classmodel_1_1_trial_function#function-sfmdef)**(const [ElementType](classmodel_1_1_trial_function#typedef-elementtype) & ele, const [BaryType](classmodel_1_1_trial_function#typedef-barytype) & bary) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[rows](Classes/classmodel_1_1_trial_function.md#variable-rows)**  |
-| constexpr static int | **[cols](Classes/classmodel_1_1_trial_function.md#variable-cols)**  |
-| constexpr static int | **[dim](Classes/classmodel_1_1_trial_function.md#variable-dim)**  |
-| constexpr static int | **[nodesPerElement](Classes/classmodel_1_1_trial_function.md#variable-nodesperelement)**  |
-| constexpr static int | **[dofPerNode](Classes/classmodel_1_1_trial_function.md#variable-dofpernode)**  |
-| constexpr static int | **[dofPerElement](Classes/classmodel_1_1_trial_function.md#variable-dofperelement)**  |
+| constexpr static int | **[rows](classmodel_1_1_trial_function#variable-rows)**  |
+| constexpr static int | **[cols](classmodel_1_1_trial_function#variable-cols)**  |
+| constexpr static int | **[dim](classmodel_1_1_trial_function#variable-dim)**  |
+| constexpr static int | **[nodesPerElement](classmodel_1_1_trial_function#variable-nodesperelement)**  |
+| constexpr static int | **[dofPerNode](classmodel_1_1_trial_function#variable-dofpernode)**  |
+| constexpr static int | **[dofPerElement](classmodel_1_1_trial_function#variable-dofperelement)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::TrialExpressionBase< TrialFunction< _name, _nComponents, _FiniteElementType > >](Classes/structmodel_1_1_trial_expression_base.md)**
+**Public Functions inherited from [model::TrialExpressionBase< TrialFunction< _name, _nComponents, _FiniteElementType > >](structmodel_1_1_trial_expression_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**() =default |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & other) =delete |
-| | **[TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md#function-trialexpressionbase)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && other) =default |
-| Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_trial_expression_base.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_trial_expression_base.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_trial_expression_base.md#function-operator-const-derived-&)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 0 > | **[onDomain](Classes/structmodel_1_1_trial_expression_base.md#function-ondomain)**() const |
-| [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< Derived, 1 > | **[onBoundary](Classes/structmodel_1_1_trial_expression_base.md#function-onboundary)**() const |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**() =default |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & other) =delete |
+| | **[TrialExpressionBase](structmodel_1_1_trial_expression_base#function-trialexpressionbase)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && other) =default |
+| Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_trial_expression_base#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_trial_expression_base#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_trial_expression_base#function-operator-const-derived-&)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 0 > | **[onDomain](structmodel_1_1_trial_expression_base#function-ondomain)**() const |
+| [TrialDomainView](structmodel_1_1_trial_domain_view)< Derived, 1 > | **[onBoundary](structmodel_1_1_trial_expression_base#function-onboundary)**() const |
 
-**Public Functions inherited from [model::InstanceCount< TrialFunction< _name, _nComponents, _FiniteElementType > >](Classes/classmodel_1_1_instance_count.md)**
+**Public Functions inherited from [model::InstanceCount< TrialFunction< _name, _nComponents, _FiniteElementType > >](classmodel_1_1_instance_count)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InstanceCount](Classes/classmodel_1_1_instance_count.md#function-instancecount)**() |
-| | **[InstanceCount](Classes/classmodel_1_1_instance_count.md#function-instancecount)**(const [InstanceCount](Classes/classmodel_1_1_instance_count.md) & ) |
-| | **[~InstanceCount](Classes/classmodel_1_1_instance_count.md#function-~instancecount)**() |
-| size_t & | **[counter](Classes/classmodel_1_1_instance_count.md#function-counter)**() |
+| | **[InstanceCount](classmodel_1_1_instance_count#function-instancecount)**() |
+| | **[InstanceCount](classmodel_1_1_instance_count#function-instancecount)**(const [InstanceCount](classmodel_1_1_instance_count) & ) |
+| | **[~InstanceCount](classmodel_1_1_instance_count#function-~instancecount)**() |
+| size_t & | **[counter](classmodel_1_1_instance_count#function-counter)**() |
 
 
 ## Detailed Description
@@ -195,7 +195,7 @@ inline TrialFunction(
 )
 ```
 
-[A](Classes/class_a.md) const reference of the [FiniteElement](Classes/classmodel_1_1_finite_element.md) over which *this is constructed. 
+[A](class_a) const reference of the [FiniteElement](classmodel_1_1_finite_element) over which *this is constructed. 
 
 ### function TrialFunction
 
@@ -274,7 +274,7 @@ inline size_t gSize() const
 ```
 
 
-the total number of dof of this [TrialFunction](Classes/classmodel_1_1_trial_function.md)
+the total number of dof of this [TrialFunction](classmodel_1_1_trial_function)
 
 
 ### function elementSize
@@ -284,7 +284,7 @@ inline size_t elementSize() const
 ```
 
 
-the number of elements in the [FiniteElement](Classes/classmodel_1_1_finite_element.md)
+the number of elements in the [FiniteElement](classmodel_1_1_finite_element)
 
 
 ### function nodeSize
@@ -315,7 +315,7 @@ inline void addDirichletCondition(
 ```
 
 
-nodeListIDID of the [FiniteElement](Classes/classmodel_1_1_finite_element.md) nodeList to which this [DirichletCondition](Classes/structmodel_1_1_dirichlet_condition.md) applies 
+nodeListIDID of the [FiniteElement](classmodel_1_1_finite_element) nodeList to which this [DirichletCondition](structmodel_1_1_dirichlet_condition) applies 
 
 condthe condition object 
 
@@ -343,7 +343,7 @@ inline DirichletNodeMapType & dirichletNodeMap() const
 ```
 
 
-[A](Classes/class_a.md) map of the nodes having a [DirichletCondition](Classes/structmodel_1_1_dirichlet_condition.md). The key is the global ID of the node (gID), and the value is an array of bool indicating which component is constrained.
+[A](class_a) map of the nodes having a [DirichletCondition](structmodel_1_1_dirichlet_condition). The key is the global ID of the node (gID), and the value is an array of bool indicating which component is constrained.
 
 
 ### function dofVector
@@ -353,7 +353,7 @@ inline const Eigen::Matrix< double, Eigen::Dynamic, 1 > & dofVector() const
 ```
 
 
-[A](Classes/class_a.md) column vector of the DOFs of *this.
+[A](class_a) column vector of the DOFs of *this.
 
 
 ### function dofs
@@ -367,7 +367,7 @@ inline Eigen::Matrix< double, dofPerNode, 1 > dofs(
 
 nodethe FEM node 
 
-[A](Classes/class_a.md) vector of the degrees of freedom of the node
+[A](class_a) vector of the degrees of freedom of the node
 
 
 ### function dofs
@@ -381,7 +381,7 @@ inline Eigen::Matrix< double, dofPerNode, 1 > dofs(
 
 nodethe FEM node 
 
-[A](Classes/class_a.md) vector of the degrees of freedom of the node
+[A](class_a) vector of the degrees of freedom of the node
 
 
 ### function dofs
@@ -395,7 +395,7 @@ inline Eigen::Matrix< double, dofPerElement, 1 > dofs(
 
 elethe element 
 
-[A](Classes/class_a.md) vector of the degrees of freedom of *this on ele
+[A](class_a) vector of the degrees of freedom of *this on ele
 
 
 ### function sfm
@@ -495,4 +495,4 @@ static constexpr static int dofPerElement =TypeTraits<TrialFunctionType>::dofPer
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

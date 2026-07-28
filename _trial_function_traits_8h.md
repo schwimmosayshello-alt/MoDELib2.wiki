@@ -11,13 +11,13 @@ title: FEM/TrialFunctionTraits.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType > >](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md)**  |
+| struct | **[model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType > >](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4)**  |
 
 
 
@@ -79,4 +79,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

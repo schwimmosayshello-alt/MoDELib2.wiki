@@ -16,9 +16,9 @@ title: model::GmshPhysicalName
 
 |                | Name           |
 | -------------- | -------------- |
-| const int | **[dim](Classes/structmodel_1_1_gmsh_physical_name.md#variable-dim)**  |
-| const int | **[tag](Classes/structmodel_1_1_gmsh_physical_name.md#variable-tag)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/structmodel_1_1_gmsh_physical_name.md#variable-name)**  |
+| const int | **[dim](structmodel_1_1_gmsh_physical_name#variable-dim)**  |
+| const int | **[tag](structmodel_1_1_gmsh_physical_name#variable-tag)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[name](structmodel_1_1_gmsh_physical_name#variable-name)**  |
 
 ## Public Attributes Documentation
 
@@ -45,4 +45,4 @@ const std::string name;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

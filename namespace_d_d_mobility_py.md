@@ -11,7 +11,7 @@ title: DDMobilityPy
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[velocityPy](Namespaces/namespace_d_d_mobility_py.md#function-velocitypy)**([S](Files/infinite_displacement_8m.md#variable-s) S, [b](Files/triangle_8cpp.md#variable-b) b, [xi](Files/triangle_8cpp.md#variable-xi) xi, n n, T T, dL dL, dt dt) |
+| def | **[velocityPy](namespace_d_d_mobility_py#function-velocitypy)**([S](infinite_displacement_8m#variable-s) S, [b](triangle_8cpp#variable-b) b, [xi](triangle_8cpp#variable-xi) xi, n n, T T, dL dL, dt dt) |
 
 
 ## Functions Documentation
@@ -37,4 +37,4 @@ def velocityPy(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

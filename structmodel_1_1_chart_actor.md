@@ -18,37 +18,37 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ChartActor](Classes/structmodel_1_1_chart_actor.md#function-chartactor)**(const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO_in, vtkSmartPointer< vtkGenericOpenGLRenderWindow > renderWindow_in, vtkRenderer *const renderer_in) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_chart_actor.md#function-updateconfiguration)**(const size_t & frameID) |
+| | **[ChartActor](structmodel_1_1_chart_actor#function-chartactor)**(const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO_in, vtkSmartPointer< vtkGenericOpenGLRenderWindow > renderWindow_in, vtkRenderer *const renderer_in) |
+| void | **[updateConfiguration](structmodel_1_1_chart_actor#function-updateconfiguration)**(const size_t & frameID) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & | **[traitsIO](Classes/structmodel_1_1_chart_actor.md#variable-traitsio)**  |
-| QGridLayout * | **[mainLayout](Classes/structmodel_1_1_chart_actor.md#variable-mainlayout)**  |
-| QCheckBox * | **[showChart](Classes/structmodel_1_1_chart_actor.md#variable-showchart)**  |
-| QPushButton * | **[chartUpdate](Classes/structmodel_1_1_chart_actor.md#variable-chartupdate)**  |
-| QComboBox * | **[xComboBox](Classes/structmodel_1_1_chart_actor.md#variable-xcombobox)**  |
-| QComboBox * | **[yComboBox](Classes/structmodel_1_1_chart_actor.md#variable-ycombobox)**  |
-| QCheckBox * | **[xAxisLog](Classes/structmodel_1_1_chart_actor.md#variable-xaxislog)**  |
-| QCheckBox * | **[yAxisLog](Classes/structmodel_1_1_chart_actor.md#variable-yaxislog)**  |
-| QGroupBox * | **[customScaleBoxX](Classes/structmodel_1_1_chart_actor.md#variable-customscaleboxx)**  |
-| QLineEdit * | **[minScaleX](Classes/structmodel_1_1_chart_actor.md#variable-minscalex)**  |
-| QLineEdit * | **[maxScaleX](Classes/structmodel_1_1_chart_actor.md#variable-maxscalex)**  |
-| QGroupBox * | **[customScaleBoxY](Classes/structmodel_1_1_chart_actor.md#variable-customscaleboxy)**  |
-| QLineEdit * | **[minScaleY](Classes/structmodel_1_1_chart_actor.md#variable-minscaley)**  |
-| QLineEdit * | **[maxScaleY](Classes/structmodel_1_1_chart_actor.md#variable-maxscaley)**  |
-| vtkSmartPointer< vtkGenericOpenGLRenderWindow > | **[renderWindow](Classes/structmodel_1_1_chart_actor.md#variable-renderwindow)**  |
-| vtkRenderer *const | **[renderer](Classes/structmodel_1_1_chart_actor.md#variable-renderer)**  |
-| vtkSmartPointer< vtkChartXY > | **[chart](Classes/structmodel_1_1_chart_actor.md#variable-chart)**  |
-| vtkSmartPointer< vtkContextScene > | **[chartScene](Classes/structmodel_1_1_chart_actor.md#variable-chartscene)**  |
-| vtkSmartPointer< vtkContextActor > | **[chartActor](Classes/structmodel_1_1_chart_actor.md#variable-chartactor)**  |
-| vtkSmartPointer< vtkTable > | **[table](Classes/structmodel_1_1_chart_actor.md#variable-table)**  |
-| vtkSmartPointer< vtkTable > | **[currentTable](Classes/structmodel_1_1_chart_actor.md#variable-currenttable)**  |
-| vtkSmartPointer< vtkNamedColors > | **[colors](Classes/structmodel_1_1_chart_actor.md#variable-colors)**  |
-| vtkPlot * | **[points](Classes/structmodel_1_1_chart_actor.md#variable-points)**  |
-| vtkPlot * | **[currentPoints](Classes/structmodel_1_1_chart_actor.md#variable-currentpoints)**  |
+| const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & | **[traitsIO](structmodel_1_1_chart_actor#variable-traitsio)**  |
+| QGridLayout * | **[mainLayout](structmodel_1_1_chart_actor#variable-mainlayout)**  |
+| QCheckBox * | **[showChart](structmodel_1_1_chart_actor#variable-showchart)**  |
+| QPushButton * | **[chartUpdate](structmodel_1_1_chart_actor#variable-chartupdate)**  |
+| QComboBox * | **[xComboBox](structmodel_1_1_chart_actor#variable-xcombobox)**  |
+| QComboBox * | **[yComboBox](structmodel_1_1_chart_actor#variable-ycombobox)**  |
+| QCheckBox * | **[xAxisLog](structmodel_1_1_chart_actor#variable-xaxislog)**  |
+| QCheckBox * | **[yAxisLog](structmodel_1_1_chart_actor#variable-yaxislog)**  |
+| QGroupBox * | **[customScaleBoxX](structmodel_1_1_chart_actor#variable-customscaleboxx)**  |
+| QLineEdit * | **[minScaleX](structmodel_1_1_chart_actor#variable-minscalex)**  |
+| QLineEdit * | **[maxScaleX](structmodel_1_1_chart_actor#variable-maxscalex)**  |
+| QGroupBox * | **[customScaleBoxY](structmodel_1_1_chart_actor#variable-customscaleboxy)**  |
+| QLineEdit * | **[minScaleY](structmodel_1_1_chart_actor#variable-minscaley)**  |
+| QLineEdit * | **[maxScaleY](structmodel_1_1_chart_actor#variable-maxscaley)**  |
+| vtkSmartPointer< vtkGenericOpenGLRenderWindow > | **[renderWindow](structmodel_1_1_chart_actor#variable-renderwindow)**  |
+| vtkRenderer *const | **[renderer](structmodel_1_1_chart_actor#variable-renderer)**  |
+| vtkSmartPointer< vtkChartXY > | **[chart](structmodel_1_1_chart_actor#variable-chart)**  |
+| vtkSmartPointer< vtkContextScene > | **[chartScene](structmodel_1_1_chart_actor#variable-chartscene)**  |
+| vtkSmartPointer< vtkContextActor > | **[chartActor](structmodel_1_1_chart_actor#variable-chartactor)**  |
+| vtkSmartPointer< vtkTable > | **[table](structmodel_1_1_chart_actor#variable-table)**  |
+| vtkSmartPointer< vtkTable > | **[currentTable](structmodel_1_1_chart_actor#variable-currenttable)**  |
+| vtkSmartPointer< vtkNamedColors > | **[colors](structmodel_1_1_chart_actor#variable-colors)**  |
+| vtkPlot * | **[points](structmodel_1_1_chart_actor#variable-points)**  |
+| vtkPlot * | **[currentPoints](structmodel_1_1_chart_actor#variable-currentpoints)**  |
 
 ## Public Functions Documentation
 
@@ -244,4 +244,4 @@ vtkPlot * currentPoints;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

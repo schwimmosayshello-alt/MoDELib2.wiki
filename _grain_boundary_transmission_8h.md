@@ -11,15 +11,15 @@ title: Polycrystals/GrainBoundaryTransmission.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::GrainBoundaryTransmissionEnergyModel](Classes/structmodel_1_1_grain_boundary_transmission_energy_model.md)**  |
-| struct | **[model::GrainBoundaryTransmissionEnergyModel< 1 >](Classes/structmodel_1_1_grain_boundary_transmission_energy_model_3_011_01_4.md)**  |
-| class | **[model::GrainBoundaryTransmission](Classes/classmodel_1_1_grain_boundary_transmission.md)**  |
+| struct | **[model::GrainBoundaryTransmissionEnergyModel](structmodel_1_1_grain_boundary_transmission_energy_model)**  |
+| struct | **[model::GrainBoundaryTransmissionEnergyModel< 1 >](structmodel_1_1_grain_boundary_transmission_energy_model_3_011_01_4)**  |
+| class | **[model::GrainBoundaryTransmission](classmodel_1_1_grain_boundary_transmission)**  |
 
 
 
@@ -223,7 +223,7 @@ namespace model
         /**********************************************************************/
         GrainBoundaryTransmission(DislocationNetworkType& DN_in) :
         /* init */ DN(DN_in)
-        /* init */,grainBoundaryTransmissionModel(TextFileParser("inputFiles/DD.txt").readScalar<int>("grainBoundaryTransmissionModel",true))
+        /* init */,grainBoundaryTransmissionModel(TextFileParser("inputDD.txt").readScalar<int>("grainBoundaryTransmissionModel",true))
         {
             
         }
@@ -456,4 +456,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

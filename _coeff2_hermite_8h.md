@@ -11,20 +11,20 @@ title: Geometry/Coeff2Hermite.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::FillC2H0](Classes/structmodel_1_1_fill_c2_h0.md)**  |
-| struct | **[model::FillC2H0< P, i, i >](Classes/structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_01i_01_4.md)**  |
-| struct | **[model::FillC2H0< P, i, 0 >](Classes/structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_010_01_4.md)**  |
-| struct | **[model::FillC2H0< P, 0, 0 >](Classes/structmodel_1_1_fill_c2_h0_3_01_p_00_010_00_010_01_4.md)**  |
-| struct | **[model::FillC2H1](Classes/structmodel_1_1_fill_c2_h1.md)**  |
-| struct | **[model::FillC2H1< P, i, 0 >](Classes/structmodel_1_1_fill_c2_h1_3_01_p_00_01i_00_010_01_4.md)**  |
-| struct | **[model::FillC2H1< P, 0, 0 >](Classes/structmodel_1_1_fill_c2_h1_3_01_p_00_010_00_010_01_4.md)**  |
-| class | **[model::Coeff2Hermite](Classes/classmodel_1_1_coeff2_hermite.md)** <br>Class template that performs the transformation between the polynomial coefficient matrix \( \mathbf{C}=\left[\mathbf{c}_0\ \mathbf{c}_1\ \ldots \ \mathbf{c}_P\right]\) and the [Hermite]() coefficient matrix \( \mathbf{H}=\left[\mathbf{r}(0),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(0),\ \mathbf{r}(1),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(1)\right]\) of a spline \(\mathbf{r}(u)=\sum_{i=0}^P\mathbf{c}_it^i\) of odd degree \(P\), parametrized in \([0\ 1]\).  |
+| struct | **[model::FillC2H0](structmodel_1_1_fill_c2_h0)**  |
+| struct | **[model::FillC2H0< P, i, i >](structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_01i_01_4)**  |
+| struct | **[model::FillC2H0< P, i, 0 >](structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_010_01_4)**  |
+| struct | **[model::FillC2H0< P, 0, 0 >](structmodel_1_1_fill_c2_h0_3_01_p_00_010_00_010_01_4)**  |
+| struct | **[model::FillC2H1](structmodel_1_1_fill_c2_h1)**  |
+| struct | **[model::FillC2H1< P, i, 0 >](structmodel_1_1_fill_c2_h1_3_01_p_00_01i_00_010_01_4)**  |
+| struct | **[model::FillC2H1< P, 0, 0 >](structmodel_1_1_fill_c2_h1_3_01_p_00_010_00_010_01_4)**  |
+| class | **[model::Coeff2Hermite](classmodel_1_1_coeff2_hermite)** <br>Class template that performs the transformation between the polynomial coefficient matrix \( \mathbf{C}=\left[\mathbf{c}_0\ \mathbf{c}_1\ \ldots \ \mathbf{c}_P\right]\) and the [Hermite]() coefficient matrix \( \mathbf{H}=\left[\mathbf{r}(0),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(0),\ \mathbf{r}(1),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(1)\right]\) of a spline \(\mathbf{r}(u)=\sum_{i=0}^P\mathbf{c}_it^i\) of odd degree \(P\), parametrized in \([0\ 1]\).  |
 
 
 
@@ -183,4 +183,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

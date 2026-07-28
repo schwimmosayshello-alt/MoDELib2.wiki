@@ -12,13 +12,13 @@ title: A
 
 `#include <diagrams_a.h>`
 
-Inherited by [C](Classes/class_c.md), [D](Classes/class_d.md)
+Inherited by [C](class_c), [D](class_d)
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [A](Classes/class_a.md) * | **[m_self](Classes/class_a.md#variable-m-self)**  |
+| [A](class_a) * | **[m_self](class_a#variable-m-self)**  |
 
 ## Public Attributes Documentation
 
@@ -31,4 +31,4 @@ A * m_self;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

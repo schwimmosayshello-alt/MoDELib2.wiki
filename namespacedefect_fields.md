@@ -11,31 +11,31 @@ title: defectFields
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[simulationDir](Namespaces/namespacedefect_fields.md#variable-simulationdir)**  |
-| | **[ddBase](Namespaces/namespacedefect_fields.md#variable-ddbase)**  |
-| | **[microstructureGenerator](Namespaces/namespacedefect_fields.md#variable-microstructuregenerator)**  |
-| | **[spec](Namespaces/namespacedefect_fields.md#variable-spec)**  |
-| | **[slipSystemIDs](Namespaces/namespacedefect_fields.md#variable-slipsystemids)**  |
-| | **[loopRadii](Namespaces/namespacedefect_fields.md#variable-loopradii)**  |
-| | **[loopCenters](Namespaces/namespacedefect_fields.md#variable-loopcenters)**  |
-| | **[loopSides](Namespaces/namespacedefect_fields.md#variable-loopsides)**  |
-| | **[defectiveCrystal](Namespaces/namespacedefect_fields.md#variable-defectivecrystal)**  |
-| | **[xMax](Namespaces/namespacedefect_fields.md#variable-xmax)**  |
-| | **[xMin](Namespaces/namespacedefect_fields.md#variable-xmin)**  |
-| int | **[n](Namespaces/namespacedefect_fields.md#variable-n)**  |
-| | **[x](Namespaces/namespacedefect_fields.md#variable-x)**  |
-| | **[y](Namespaces/namespacedefect_fields.md#variable-y)**  |
-| float | **[z](Namespaces/namespacedefect_fields.md#variable-z)**  |
-| | **[points](Namespaces/namespacedefect_fields.md#variable-points)**  |
-| | **[pnt](Namespaces/namespacedefect_fields.md#variable-pnt)**  |
-| | **[u](Namespaces/namespacedefect_fields.md#variable-u)**  |
-| | **[s](Namespaces/namespacedefect_fields.md#variable-s)**  |
-| | **[u1](Namespaces/namespacedefect_fields.md#variable-u1)**  |
-| | **[s11](Namespaces/namespacedefect_fields.md#variable-s11)**  |
-| int | **[k](Namespaces/namespacedefect_fields.md#variable-k)**  |
-| | **[fig](Namespaces/namespacedefect_fields.md#variable-fig)**  |
-| | **[origin](Namespaces/namespacedefect_fields.md#variable-origin)**  |
-| | **[cmap](Namespaces/namespacedefect_fields.md#variable-cmap)**  |
+| | **[simulationDir](namespacedefect_fields#variable-simulationdir)**  |
+| | **[ddBase](namespacedefect_fields#variable-ddbase)**  |
+| | **[microstructureGenerator](namespacedefect_fields#variable-microstructuregenerator)**  |
+| | **[spec](namespacedefect_fields#variable-spec)**  |
+| | **[slipSystemIDs](namespacedefect_fields#variable-slipsystemids)**  |
+| | **[loopRadii](namespacedefect_fields#variable-loopradii)**  |
+| | **[loopCenters](namespacedefect_fields#variable-loopcenters)**  |
+| | **[loopSides](namespacedefect_fields#variable-loopsides)**  |
+| | **[defectiveCrystal](namespacedefect_fields#variable-defectivecrystal)**  |
+| | **[xMax](namespacedefect_fields#variable-xmax)**  |
+| | **[xMin](namespacedefect_fields#variable-xmin)**  |
+| int | **[n](namespacedefect_fields#variable-n)**  |
+| | **[x](namespacedefect_fields#variable-x)**  |
+| | **[y](namespacedefect_fields#variable-y)**  |
+| float | **[z](namespacedefect_fields#variable-z)**  |
+| | **[points](namespacedefect_fields#variable-points)**  |
+| | **[pnt](namespacedefect_fields#variable-pnt)**  |
+| | **[u](namespacedefect_fields#variable-u)**  |
+| | **[s](namespacedefect_fields#variable-s)**  |
+| | **[u1](namespacedefect_fields#variable-u1)**  |
+| | **[s11](namespacedefect_fields#variable-s11)**  |
+| int | **[k](namespacedefect_fields#variable-k)**  |
+| | **[fig](namespacedefect_fields#variable-fig)**  |
+| | **[origin](namespacedefect_fields#variable-origin)**  |
+| | **[cmap](namespacedefect_fields#variable-cmap)**  |
 
 
 
@@ -221,4 +221,4 @@ cmap;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

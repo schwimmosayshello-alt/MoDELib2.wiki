@@ -11,22 +11,22 @@ title: DislocationDynamicsBase
 
 | Name           |
 | -------------- |
-| **[DislocationDynamicsBase/ClusterDynamicsParameters.h](Files/_cluster_dynamics_parameters_8h.md#file-clusterdynamicsparameters.h)**  |
-| **[DislocationDynamicsBase/DislocationDynamicsBase.h](Files/_dislocation_dynamics_base_8h.md#file-dislocationdynamicsbase.h)**  |
-| **[DislocationDynamicsBase/DislocationFieldBase.h](Files/_dislocation_field_base_8h.md#file-dislocationfieldbase.h)**  |
-| **[DislocationDynamicsBase/DislocationLoopPatches.h](Files/_dislocation_loop_patches_8h.md#file-dislocationlooppatches.h)**  |
-| **[DislocationDynamicsBase/ElasticDeformationFEM.h](Files/_elastic_deformation_f_e_m_8h.md#file-elasticdeformationfem.h)**  |
-| **[DislocationDynamicsBase/EshelbyInclusionBase.h](Files/_eshelby_inclusion_base_8h.md#file-eshelbyinclusionbase.h)**  |
-| **[DislocationDynamicsBase/InclusionMicrostructureBase.h](Files/_inclusion_microstructure_base_8h.md#file-inclusionmicrostructurebase.h)**  |
-| **[DislocationDynamicsBase/MicrostructureBase.h](Files/_microstructure_base_8h.md#file-microstructurebase.h)**  |
-| **[DislocationDynamicsBase/MicrostructureContainer.h](Files/_microstructure_container_8h.md#file-microstructurecontainer.h)**  |
-| **[DislocationDynamicsBase/PolyhedronInclusion.h](Files/_polyhedron_inclusion_8h.md#file-polyhedroninclusion.h)**  |
-| **[DislocationDynamicsBase/PolyhedronInclusion_yang.h](Files/_polyhedron_inclusion__yang_8h.md#file-polyhedroninclusion-yang.h)**  |
-| **[DislocationDynamicsBase/SphericalInclusion.h](Files/_spherical_inclusion_8h.md#file-sphericalinclusion.h)**  |
-| **[DislocationDynamicsBase/StraightDislocationSegment.h](Files/_straight_dislocation_segment_8h.md#file-straightdislocationsegment.h)**  |
-| **[DislocationDynamicsBase/StressStraight.h](Files/_stress_straight_8h.md#file-stressstraight.h)**  |
-| **[DislocationDynamicsBase/UniformController.h](Files/_uniform_controller_8h.md#file-uniformcontroller.h)**  |
-| **[DislocationDynamicsBase/VoigtTraits.h](Files/_voigt_traits_8h.md#file-voigttraits.h)**  |
+| **[DislocationDynamicsBase/ClusterDynamicsParameters.h](_cluster_dynamics_parameters_8h#file-clusterdynamicsparameters.h)**  |
+| **[DislocationDynamicsBase/DislocationDynamicsBase.h](_dislocation_dynamics_base_8h#file-dislocationdynamicsbase.h)**  |
+| **[DislocationDynamicsBase/DislocationFieldBase.h](_dislocation_field_base_8h#file-dislocationfieldbase.h)**  |
+| **[DislocationDynamicsBase/DislocationLoopPatches.h](_dislocation_loop_patches_8h#file-dislocationlooppatches.h)**  |
+| **[DislocationDynamicsBase/ElasticDeformationFEM.h](_elastic_deformation_f_e_m_8h#file-elasticdeformationfem.h)**  |
+| **[DislocationDynamicsBase/EshelbyInclusionBase.h](_eshelby_inclusion_base_8h#file-eshelbyinclusionbase.h)**  |
+| **[DislocationDynamicsBase/InclusionMicrostructureBase.h](_inclusion_microstructure_base_8h#file-inclusionmicrostructurebase.h)**  |
+| **[DislocationDynamicsBase/MicrostructureBase.h](_microstructure_base_8h#file-microstructurebase.h)**  |
+| **[DislocationDynamicsBase/MicrostructureContainer.h](_microstructure_container_8h#file-microstructurecontainer.h)**  |
+| **[DislocationDynamicsBase/PolyhedronInclusion.h](_polyhedron_inclusion_8h#file-polyhedroninclusion.h)**  |
+| **[DislocationDynamicsBase/PolyhedronInclusion_yang.h](_polyhedron_inclusion__yang_8h#file-polyhedroninclusion-yang.h)**  |
+| **[DislocationDynamicsBase/SphericalInclusion.h](_spherical_inclusion_8h#file-sphericalinclusion.h)**  |
+| **[DislocationDynamicsBase/StraightDislocationSegment.h](_straight_dislocation_segment_8h#file-straightdislocationsegment.h)**  |
+| **[DislocationDynamicsBase/StressStraight.h](_stress_straight_8h#file-stressstraight.h)**  |
+| **[DislocationDynamicsBase/UniformController.h](_uniform_controller_8h#file-uniformcontroller.h)**  |
+| **[DislocationDynamicsBase/VoigtTraits.h](_voigt_traits_8h#file-voigttraits.h)**  |
 
 
 
@@ -35,4 +35,4 @@ title: DislocationDynamicsBase
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

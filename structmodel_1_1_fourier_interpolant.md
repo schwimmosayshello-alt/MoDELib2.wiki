@@ -16,16 +16,16 @@ title: model::FourierInterpolant
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FourierInterpolant](Classes/structmodel_1_1_fourier_interpolant.md#function-fourierinterpolant)**(const Eigen::Matrix< double, Eigen::Dynamic, 2 > & XiFi, const Eigen::Matrix< double, Eigen::Dynamic, 2 > & XidFi) |
-| double | **[f](Classes/structmodel_1_1_fourier_interpolant.md#function-f)**(const double & x) const |
-| Eigen::VectorXd | **[getW](Classes/structmodel_1_1_fourier_interpolant.md#function-getw)**(const Eigen::VectorXd & Xi) |
+| | **[FourierInterpolant](structmodel_1_1_fourier_interpolant#function-fourierinterpolant)**(const Eigen::Matrix< double, Eigen::Dynamic, 2 > & XiFi, const Eigen::Matrix< double, Eigen::Dynamic, 2 > & XidFi) |
+| double | **[f](structmodel_1_1_fourier_interpolant#function-f)**(const double & x) const |
+| Eigen::VectorXd | **[getW](structmodel_1_1_fourier_interpolant#function-getw)**(const Eigen::VectorXd & Xi) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, Eigen::Dynamic, 2 > | **[XiYi](Classes/structmodel_1_1_fourier_interpolant.md#variable-xiyi)**  |
-| const Eigen::VectorXd | **[W](Classes/structmodel_1_1_fourier_interpolant.md#variable-w)**  |
+| const Eigen::Matrix< double, Eigen::Dynamic, 2 > | **[XiYi](structmodel_1_1_fourier_interpolant#variable-xiyi)**  |
+| const Eigen::VectorXd | **[W](structmodel_1_1_fourier_interpolant#variable-w)**  |
 
 ## Public Functions Documentation
 
@@ -75,4 +75,4 @@ const Eigen::VectorXd W;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

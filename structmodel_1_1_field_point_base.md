@@ -8,44 +8,44 @@ summary: A class template that contains the underlying FieldType data of the Der
 
 
 
-[A](Classes/class_a.md) class template that contains the underlying FieldType data of the Derived particle.  [More...](#detailed-description)
+[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  [More...](#detailed-description)
 
 
 `#include <FieldPointBase.h>`
 
 Inherits from ifdef _MODEL_MPI_ public Eigen::Mapelse public Eigen::Matrix< FieldType::Scalar, FieldType::rows, FieldType::cols >endif
 
-Inherited by [model::FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md)
+Inherited by [model::FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[@30](Classes/structmodel_1_1_field_point_base.md#enum-@30)** { rows =FieldType::rows} |
-| enum| **[@31](Classes/structmodel_1_1_field_point_base.md#enum-@31)** { cols =FieldType::cols} |
-| enum| **[@32](Classes/structmodel_1_1_field_point_base.md#enum-@32)** { DataPerParticle =rows*cols} |
-| typedef FieldType::Scalar | **[Scalar](Classes/structmodel_1_1_field_point_base.md#typedef-scalar)**  |
-| typedef [FieldPointBase](Classes/structmodel_1_1_field_point_base.md)< Derived, FieldType > | **[FieldPointBaseType](Classes/structmodel_1_1_field_point_base.md#typedef-fieldpointbasetype)**  |
-| typedef Eigen::Map< Eigen::Matrix< typename FieldType::Scalar, FieldType::rows, FieldType::cols > > | **[EigenMapType](Classes/structmodel_1_1_field_point_base.md#typedef-eigenmaptype)**  |
-| typedef [EigenMapType](Classes/structmodel_1_1_field_point_base.md#typedef-eigenmaptype) | **[BaseEigenType](Classes/structmodel_1_1_field_point_base.md#typedef-baseeigentype)**  |
-| typedef Eigen::Matrix< typename FieldType::Scalar, FieldType::rows, FieldType::cols > | **[BaseEigenType](Classes/structmodel_1_1_field_point_base.md#typedef-baseeigentype)**  |
+| enum| **[@30](structmodel_1_1_field_point_base#enum-@30)** { rows =FieldType::rows} |
+| enum| **[@31](structmodel_1_1_field_point_base#enum-@31)** { cols =FieldType::cols} |
+| enum| **[@32](structmodel_1_1_field_point_base#enum-@32)** { DataPerParticle =rows*cols} |
+| typedef FieldType::Scalar | **[Scalar](structmodel_1_1_field_point_base#typedef-scalar)**  |
+| typedef [FieldPointBase](structmodel_1_1_field_point_base)< Derived, FieldType > | **[FieldPointBaseType](structmodel_1_1_field_point_base#typedef-fieldpointbasetype)**  |
+| typedef Eigen::Map< Eigen::Matrix< typename FieldType::Scalar, FieldType::rows, FieldType::cols > > | **[EigenMapType](structmodel_1_1_field_point_base#typedef-eigenmaptype)**  |
+| typedef [EigenMapType](structmodel_1_1_field_point_base#typedef-eigenmaptype) | **[BaseEigenType](structmodel_1_1_field_point_base#typedef-baseeigentype)**  |
+| typedef Eigen::Matrix< typename FieldType::Scalar, FieldType::rows, FieldType::cols > | **[BaseEigenType](structmodel_1_1_field_point_base#typedef-baseeigentype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[resize](Classes/structmodel_1_1_field_point_base.md#function-resize)**(const unsigned int & k, const [Scalar](Classes/structmodel_1_1_field_point_base.md#typedef-scalar) & val =[Scalar](Classes/structmodel_1_1_field_point_base.md#typedef-scalar)()) |
-| void | **[set_mpiID](Classes/structmodel_1_1_field_point_base.md#function-set-mpiid)**(const size_t & k) |
-| | **[FieldPointBase](Classes/structmodel_1_1_field_point_base.md#function-fieldpointbase)**(const bool & enb) |
-| | **[FieldPointBase](Classes/structmodel_1_1_field_point_base.md#function-fieldpointbase)**(const bool & enb) |
-| template <typename OtherDerived \> <br>[FieldPointBaseType](Classes/structmodel_1_1_field_point_base.md#typedef-fieldpointbasetype) & | **[operator=](Classes/structmodel_1_1_field_point_base.md#function-operator=)**(const Eigen::MatrixBase< OtherDerived > & other) |
+| void | **[resize](structmodel_1_1_field_point_base#function-resize)**(const unsigned int & k, const [Scalar](structmodel_1_1_field_point_base#typedef-scalar) & val =[Scalar](structmodel_1_1_field_point_base#typedef-scalar)()) |
+| void | **[set_mpiID](structmodel_1_1_field_point_base#function-set-mpiid)**(const size_t & k) |
+| | **[FieldPointBase](structmodel_1_1_field_point_base#function-fieldpointbase)**(const bool & enb) |
+| | **[FieldPointBase](structmodel_1_1_field_point_base#function-fieldpointbase)**(const bool & enb) |
+| template <typename OtherDerived \> <br>[FieldPointBaseType](structmodel_1_1_field_point_base#typedef-fieldpointbasetype) & | **[operator=](structmodel_1_1_field_point_base#function-operator=)**(const Eigen::MatrixBase< OtherDerived > & other) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const bool | **[enabled](Classes/structmodel_1_1_field_point_base.md#variable-enabled)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [Scalar](Classes/structmodel_1_1_field_point_base.md#typedef-scalar) > | **[resultVector](Classes/structmodel_1_1_field_point_base.md#variable-resultvector)**  |
+| const bool | **[enabled](structmodel_1_1_field_point_base#variable-enabled)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [Scalar](structmodel_1_1_field_point_base#typedef-scalar) > | **[resultVector](structmodel_1_1_field_point_base#variable-resultvector)**  |
 
 ## Detailed Description
 
@@ -55,11 +55,11 @@ typename FieldType >
 struct model::FieldPointBase;
 ```
 
-[A](Classes/class_a.md) class template that contains the underlying FieldType data of the Derived particle. 
+[A](class_a) class template that contains the underlying FieldType data of the Derived particle. 
 
 If MPI is not used, the data is stored locally in the base class Eigen::Matrix<scalar,rows,cols>.
 
-In case that MPI is used, the underlying data is not stored with the object but is delocalized to a static vector that can efficiently be syncronized using MPI_Allgatherv. However, the base data is conveniently used as regular [Eigen](Namespaces/namespace_eigen.md) object via the Eigen::Map class. 
+In case that MPI is used, the underlying data is not stored with the object but is delocalized to a static vector that can efficiently be syncronized using MPI_Allgatherv. However, the base data is conveniently used as regular [Eigen](namespace_eigen) object via the Eigen::Map class. 
 
 ## Public Types Documentation
 
@@ -192,4 +192,4 @@ static std::vector< Scalar > resultVector;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -18,15 +18,15 @@ Inherits from QWidget
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NetworkLoopActor](Classes/structmodel_1_1_network_loop_actor.md#function-networkloopactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer, const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & defectiveCrystal_in) |
-| void | **[updateConfiguration](Classes/structmodel_1_1_network_loop_actor.md#function-updateconfiguration)**(const [SlipSystemTab::SlipSystemColorMapType](Classes/structmodel_1_1_slip_system_tab.md#typedef-slipsystemcolormaptype) & sscm) |
+| | **[NetworkLoopActor](structmodel_1_1_network_loop_actor#function-networkloopactor)**(vtkGenericOpenGLRenderWindow * const renWin, vtkRenderer * const renderer, const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & defectiveCrystal_in) |
+| void | **[updateConfiguration](structmodel_1_1_network_loop_actor#function-updateconfiguration)**(const [SlipSystemTab::SlipSystemColorMapType](structmodel_1_1_slip_system_tab#typedef-slipsystemcolormaptype) & sscm) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)< 3 > & | **[defectiveCrystal](Classes/structmodel_1_1_network_loop_actor.md#variable-defectivecrystal)**  |
-| const std::shared_ptr< [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< 3 > > | **[dislocationNetwork](Classes/structmodel_1_1_network_loop_actor.md#variable-dislocationnetwork)**  |
+| const [DefectiveCrystal](classmodel_1_1_defective_crystal)< 3 > & | **[defectiveCrystal](structmodel_1_1_network_loop_actor#variable-defectivecrystal)**  |
+| const std::shared_ptr< [DislocationNetwork](classmodel_1_1_dislocation_network)< 3 > > | **[dislocationNetwork](structmodel_1_1_network_loop_actor#variable-dislocationnetwork)**  |
 
 ## Public Functions Documentation
 
@@ -68,4 +68,4 @@ const std::shared_ptr< DislocationNetwork< 3 > > dislocationNetwork;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

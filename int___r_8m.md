@@ -11,19 +11,19 @@ title: manual_beta/int_R.m
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[latex](Files/int___r_8m.md#function-latex)**(Id ) |
+| | **[latex](int___r_8m#function-latex)**(Id ) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| function int_R syms [a](Files/test_straight_exp_8m.md#variable-a)[b](Files/triangle_8cpp.md#variable-b)[c](Files/triangle_8cpp.md#variable-c)[u](Files/triangle_8cpp.md#variable-u) real | **[f](Files/int___r_8m.md#variable-f)**  |
-| | **[I](Files/int___r_8m.md#variable-i)**  |
-| | **[B](Files/int___r_8m.md#variable-b)**  |
-| | **[x](Files/int___r_8m.md#variable-x)**  |
-| | **[a](Files/int___r_8m.md#variable-a)**  |
-| | **[c](Files/int___r_8m.md#variable-c)**  |
-| | **[b](Files/int___r_8m.md#variable-b)**  |
+| function int_R syms [a](test_straight_exp_8m#variable-a)[b](triangle_8cpp#variable-b)[c](triangle_8cpp#variable-c)[u](triangle_8cpp#variable-u) real | **[f](int___r_8m#variable-f)**  |
+| | **[I](int___r_8m#variable-i)**  |
+| | **[B](int___r_8m#variable-b)**  |
+| | **[x](int___r_8m#variable-x)**  |
+| | **[a](int___r_8m#variable-a)**  |
+| | **[c](int___r_8m#variable-c)**  |
+| | **[b](int___r_8m#variable-b)**  |
 
 
 ## Functions Documentation
@@ -117,4 +117,4 @@ b=2*dot(A-x,B-A);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -11,14 +11,14 @@ title: MicrostructureGeneration/MicrostructureGenerator.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PolyPoint](Classes/structmodel_1_1_poly_point.md)**  |
-| class | **[model::MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md)**  |
+| struct | **[model::PolyPoint](structmodel_1_1_poly_point)**  |
+| class | **[model::MicrostructureGenerator](classmodel_1_1_microstructure_generator)**  |
 
 
 
@@ -173,4 +173,4 @@ struct PolyPoint
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

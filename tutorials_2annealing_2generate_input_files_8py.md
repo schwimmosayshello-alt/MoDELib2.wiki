@@ -11,7 +11,7 @@ title: annealing/tutorials/annealing/generateInputFiles.py
 
 | Name           |
 | -------------- |
-| **[generateInputFiles](Namespaces/namespacegenerate_input_files.md)**  |
+| **[generateInputFiles](namespacegenerate_input_files)**  |
 
 
 
@@ -33,58 +33,58 @@ for x in folders:
 DCfile='DefectiveCrystal.txt'
 DCfileTemplate='../../Library/DefectiveCrystal/'+DCfile
 print("\033[1;32mCreating  DDfile\033[0m")
-shutil.copy2(DCfileTemplate,'inputFiles/'+DCfile)
-setInputVariable('inputFiles/'+DCfile,'physics','DislocationDynamics ClusterDynamics ElasticDeformation')
-setInputVariable('inputFiles/'+DCfile,'useFEM','1')
-setInputVariable('inputFiles/'+DCfile,'Nsteps','2000')  # number of simulation steps
-setInputVariable('inputFiles/'+DCfile,'maxResolveSteps','2')  # number of simulation steps
-setInputVariable('inputFiles/'+DCfile,'dtMax','1e35')
-setInputVariable('inputFiles/'+DCfile,'outputFrequency','1')  # output frequency
+shutil.copy2(DCfileTemplate,'input'+DCfile)
+setInputVariable('input'+DCfile,'physics','DislocationDynamics ClusterDynamics ElasticDeformation')
+setInputVariable('input'+DCfile,'useFEM','1')
+setInputVariable('input'+DCfile,'Nsteps','2000')  # number of simulation steps
+setInputVariable('input'+DCfile,'maxResolveSteps','2')  # number of simulation steps
+setInputVariable('input'+DCfile,'dtMax','1e35')
+setInputVariable('input'+DCfile,'outputFrequency','1')  # output frequency
 
 # Make a local copy of material file, and modify that copy if necessary
 materialFile='Zr_BMD19.txt';
 materialFileTemplate='../../Library/Materials/'+materialFile;
 print("\033[1;32mCreating  materialFile\033[0m")
-shutil.copy2(materialFileTemplate,'inputFiles/'+materialFile)
-#setInputVariable('inputFiles/'+materialFile,'enabledSlipSystems','full<111>{110}')
-b_SI=getValueInFile('inputFiles/'+materialFile,'b_SI')
+shutil.copy2(materialFileTemplate,'input'+materialFile)
+#setInputVariable('input'+materialFile,'enabledSlipSystems','full<111>{110}')
+b_SI=getValueInFile('input'+materialFile,'b_SI')
 
 # Make a local copy of DD parameters file and modify that copy if necessary
 DDfile='DD.txt'
 DDfileTemplate='../../Library/DislocationDynamics/'+DDfile
 print("\033[1;32mCreating  DDfile\033[0m")
-shutil.copy2(DDfileTemplate,'inputFiles/'+DDfile)
-setInputVariable('inputFiles/'+DDfile,'timeSteppingMethod','adaptive') # adaptive or fixed
-setInputVariable('inputFiles/'+DDfile,'dxMax','2') # max nodal displacement for when timeSteppingMethod=adaptive
-setInputVariable('inputFiles/'+DDfile,'alphaLineTension','1.0') # dimensionless scale factor in for line tension forces
-setInputVariable('inputFiles/'+DDfile,'Lmin','25')  # min segment length (in Burgers vector units)
-setInputVariable('inputFiles/'+DDfile,'Lmax','150')  # max segment length (in Burgers vector units)
-setInputVariable('inputFiles/'+DDfile,'absoluteAreaThreshold','100')  # loop collapse area (in Burgers vector units ^2). Should be about dx^2
-setInputVariable('inputFiles/'+DDfile,'outputQuadraturePoints','0')  # output quadrature data
-setInputVariable('inputFiles/'+DDfile,'glideSolverType','none')  # type of glide solver, or none
-setInputVariable('inputFiles/'+DDfile,'climbSolverType','Galerkin')  # type of clim solver, or none
-setInputVariable('inputFiles/'+DDfile,'crossSlipModel','0')  # crossSlipModel
+shutil.copy2(DDfileTemplate,'input'+DDfile)
+setInputVariable('input'+DDfile,'timeSteppingMethod','adaptive') # adaptive or fixed
+setInputVariable('input'+DDfile,'dxMax','2') # max nodal displacement for when timeSteppingMethod=adaptive
+setInputVariable('input'+DDfile,'alphaLineTension','1.0') # dimensionless scale factor in for line tension forces
+setInputVariable('input'+DDfile,'Lmin','25')  # min segment length (in Burgers vector units)
+setInputVariable('input'+DDfile,'Lmax','150')  # max segment length (in Burgers vector units)
+setInputVariable('input'+DDfile,'absoluteAreaThreshold','100')  # loop collapse area (in Burgers vector units ^2). Should be about dx^2
+setInputVariable('input'+DDfile,'outputQuadraturePoints','0')  # output quadrature data
+setInputVariable('input'+DDfile,'glideSolverType','none')  # type of glide solver, or none
+setInputVariable('input'+DDfile,'climbSolverType','Galerkin')  # type of clim solver, or none
+setInputVariable('input'+DDfile,'crossSlipModel','0')  # crossSlipModel
 
 # Make a local copy of ElasticDeformation file, and modify that copy if necessary
 elasticDeformatinoFile='ElasticDeformation.txt';
 elasticDeformatinoFileTemplate='../../Library/ElasticDeformation/'+elasticDeformatinoFile;
 print("\033[1;32mCreating  elasticDeformatinoFile\033[0m")
-shutil.copy2(elasticDeformatinoFileTemplate,'inputFiles/'+elasticDeformatinoFile)
-setInputVariable('inputFiles/'+elasticDeformatinoFile,'useElasticDeformationFEM','1')
-setInputVector('inputFiles/'+elasticDeformatinoFile,'ExternalStress0',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied stress')
+shutil.copy2(elasticDeformatinoFileTemplate,'input'+elasticDeformatinoFile)
+setInputVariable('input'+elasticDeformatinoFile,'useElasticDeformationFEM','1')
+setInputVector('input'+elasticDeformatinoFile,'ExternalStress0',np.array([0.0,0.0,0.0,0.0,0.0,0.0]),'applied stress')
 
 # Make a local copy of ClusterDynamics file, and modify that copy if necessary
 clusterDynamicsFile='ClusterDynamics.txt';
 clusterDynamicsFileTemplate='../../Library/ClusterDynamics/'+clusterDynamicsFile;
 print("\033[1;32mCreating  clusterDynamicsFile\033[0m")
-shutil.copy2(clusterDynamicsFileTemplate,'inputFiles/'+clusterDynamicsFile)
-setInputVariable('inputFiles/'+clusterDynamicsFile,'useClusterDynamicsFEM','1')
+shutil.copy2(clusterDynamicsFileTemplate,'input'+clusterDynamicsFile)
+setInputVariable('input'+clusterDynamicsFile,'useClusterDynamicsFEM','1')
 
 # Create polycrystal.txt using local material file
 meshFile='unitCube8188.msh';
 meshFileTemplate='../../Library/Meshes/'+meshFile;
 print("\033[1;32mCreating  polycrystalFile\033[0m")
-shutil.copy2(meshFileTemplate,'inputFiles/'+meshFile)
+shutil.copy2(meshFileTemplate,'input'+meshFile)
 pf=PolyCrystalFile(materialFile);
 pf.absoluteTemperature=700;
 pf.meshFile=meshFile
@@ -97,7 +97,7 @@ microstructureFiles = []
 microstructureFileID=1;
 microstructureName='frankLoopsDensity.txt';
 microstructureFileTemplate='../../Library/Microstructures/'+microstructureName;
-microstructureFileLocal='inputFiles/microstructureFile'+str(microstructureFileID)+'.txt'
+microstructureFileLocal='inputmicrostructureFile'+str(microstructureFileID)+'.txt'
 microstructureFiles.append('microstructureFile'+str(microstructureFileID)+'.txt')
 print("\033[1;32mCreating  microstructureFile"+str(microstructureFileID)+"\033[0m")
 shutil.copy2(microstructureFileTemplate,microstructureFileLocal) # target filename is /dst/dir/file.ext
@@ -111,7 +111,7 @@ setInputVector(microstructureFileLocal,'allowedPlaneIDs',np.array([0]),'# set of
 microstructureFileID=2;
 microstructureName='frankLoopsDensity.txt';
 microstructureFileTemplate='../../Library/Microstructures/'+microstructureName;
-microstructureFileLocal='inputFiles/microstructureFile'+str(microstructureFileID)+'.txt'
+microstructureFileLocal='inputmicrostructureFile'+str(microstructureFileID)+'.txt'
 microstructureFiles.append('microstructureFile'+str(microstructureFileID)+'.txt')
 print("\033[1;32mCreating  microstructureFile"+str(microstructureFileID)+"\033[0m")
 shutil.copy2(microstructureFileTemplate,microstructureFileLocal) # target filename is /dst/dir/file.ext
@@ -125,7 +125,7 @@ setInputVector(microstructureFileLocal,'allowedPlaneIDs',np.array([1,2,3]),'# se
 #microstructureFileID=3;
 #microstructureName='frankLoopsIndividual.txt';
 #microstructureFileTemplate='../../Library/Microstructures/'+microstructureName;
-#microstructureFileLocal='inputFiles/microstructureFile'+str(microstructureFileID)+'.txt'
+#microstructureFileLocal='inputmicrostructureFile'+str(microstructureFileID)+'.txt'
 #microstructureFiles.append('microstructureFile'+str(microstructureFileID)+'.txt')
 #print("\033[1;32mCreating  microstructureFile"+str(microstructureFileID)+"\033[0m")
 #shutil.copy2(microstructureFileTemplate,microstructureFileLocal) # target filename is /dst/dir/file.ext
@@ -137,7 +137,7 @@ setInputVector(microstructureFileLocal,'allowedPlaneIDs',np.array([1,2,3]),'# se
 
 
 print("\033[1;32mCreating  initialMicrostructureFile\033[0m")
-with open('inputFiles/initialMicrostructure.txt', "w") as initialMicrostructureFile:
+with open('inputinitialMicrostructure.txt', "w") as initialMicrostructureFile:
     for micrFile in microstructureFiles:
         initialMicrostructureFile.write('microstructureFile='+micrFile+';\n')
 ```
@@ -145,4 +145,4 @@ with open('inputFiles/initialMicrostructure.txt', "w") as initialMicrostructureF
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

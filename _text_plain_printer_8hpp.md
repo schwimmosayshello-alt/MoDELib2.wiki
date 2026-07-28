@@ -11,13 +11,13 @@ title: Doxybook/TextPlainPrinter.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxybook2::TextPlainPrinter](Classes/class_doxybook2_1_1_text_plain_printer.md)**  |
+| class | **[Doxybook2::TextPlainPrinter](class_doxybook2_1_1_text_plain_printer)**  |
 
 
 
@@ -47,4 +47,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

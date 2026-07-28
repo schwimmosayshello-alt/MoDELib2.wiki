@@ -12,51 +12,51 @@ title: model::SecondPhase
 
 `#include <SecondPhase.h>`
 
-Inherits from [model::StaticID< SecondPhase< dim > >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::StaticID< SecondPhase< dim > >](classmodel_1_1_static_i_d)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef const Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_second_phase.md#typedef-vectordim)**  |
-| typedef std::map< size_t, std::shared_ptr< [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) > > | **[PlaneNormalContainerType](Classes/structmodel_1_1_second_phase.md#typedef-planenormalcontainertype)**  |
+| typedef const Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_second_phase#typedef-vectordim)**  |
+| typedef std::map< size_t, std::shared_ptr< [GlidePlaneBase](structmodel_1_1_glide_plane_base) > > | **[PlaneNormalContainerType](structmodel_1_1_second_phase#typedef-planenormalcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SecondPhase](Classes/structmodel_1_1_second_phase.md#function-secondphase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & _name, const std::map< const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) *, std::shared_ptr< [GammaSurface](Classes/structmodel_1_1_gamma_surface.md) >> & _gsMap, const [PlaneNormalContainerType](Classes/structmodel_1_1_second_phase.md#typedef-planenormalcontainertype) & planes_in) |
-| double | **[misfitEnergy](Classes/structmodel_1_1_second_phase.md#function-misfitenergy)**(const [VectorDim](Classes/structmodel_1_1_second_phase.md#typedef-vectordim) & s, const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) *const gpb) const |
-| double | **[misfitEnergy](Classes/structmodel_1_1_second_phase.md#function-misfitenergy)**(const [VectorDim](Classes/structmodel_1_1_second_phase.md#typedef-vectordim) & s, const size_t & planeID) const |
-| std::shared_ptr< [GammaSurface](Classes/structmodel_1_1_gamma_surface.md) > | **[gammaSurface](Classes/structmodel_1_1_second_phase.md#function-gammasurface)**(const size_t & planeID) const |
+| | **[SecondPhase](structmodel_1_1_second_phase#function-secondphase)**(const [std::string](triangle_8cpp#variable-string) & _name, const std::map< const [GlidePlaneBase](structmodel_1_1_glide_plane_base) *, std::shared_ptr< [GammaSurface](structmodel_1_1_gamma_surface) >> & _gsMap, const [PlaneNormalContainerType](structmodel_1_1_second_phase#typedef-planenormalcontainertype) & planes_in) |
+| double | **[misfitEnergy](structmodel_1_1_second_phase#function-misfitenergy)**(const [VectorDim](structmodel_1_1_second_phase#typedef-vectordim) & s, const [GlidePlaneBase](structmodel_1_1_glide_plane_base) *const gpb) const |
+| double | **[misfitEnergy](structmodel_1_1_second_phase#function-misfitenergy)**(const [VectorDim](structmodel_1_1_second_phase#typedef-vectordim) & s, const size_t & planeID) const |
+| std::shared_ptr< [GammaSurface](structmodel_1_1_gamma_surface) > | **[gammaSurface](structmodel_1_1_second_phase#function-gammasurface)**(const size_t & planeID) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/structmodel_1_1_second_phase.md#variable-name)**  |
-| const std::map< const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) *, std::shared_ptr< [GammaSurface](Classes/structmodel_1_1_gamma_surface.md) > > | **[gsMap](Classes/structmodel_1_1_second_phase.md#variable-gsmap)**  |
-| const [PlaneNormalContainerType](Classes/structmodel_1_1_second_phase.md#typedef-planenormalcontainertype) & | **[planes](Classes/structmodel_1_1_second_phase.md#variable-planes)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[name](structmodel_1_1_second_phase#variable-name)**  |
+| const std::map< const [GlidePlaneBase](structmodel_1_1_glide_plane_base) *, std::shared_ptr< [GammaSurface](structmodel_1_1_gamma_surface) > > | **[gsMap](structmodel_1_1_second_phase#variable-gsmap)**  |
+| const [PlaneNormalContainerType](structmodel_1_1_second_phase#typedef-planenormalcontainertype) & | **[planes](structmodel_1_1_second_phase#variable-planes)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< SecondPhase< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< SecondPhase< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< SecondPhase< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::StaticID< SecondPhase< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -149,4 +149,4 @@ const PlaneNormalContainerType & planes;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

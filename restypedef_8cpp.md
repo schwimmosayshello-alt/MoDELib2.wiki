@@ -11,19 +11,19 @@ title: examples/restypedef.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[CoordStruct](Classes/struct_coord_struct.md)**  |
+| struct | **[CoordStruct](struct_coord_struct)**  |
 
 ## Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [CoordStruct](Classes/struct_coord_struct.md) | **[Coord](Files/restypedef_8cpp.md#typedef-coord)**  |
+| typedef [CoordStruct](struct_coord_struct) | **[Coord](restypedef_8cpp#typedef-coord)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [Coord](Files/restypedef_8cpp.md#typedef-coord) | **[add](Files/restypedef_8cpp.md#function-add)**([Coord](Files/restypedef_8cpp.md#typedef-coord) c1, [Coord](Files/restypedef_8cpp.md#typedef-coord) c2) |
+| [Coord](restypedef_8cpp#typedef-coord) | **[add](restypedef_8cpp#function-add)**([Coord](restypedef_8cpp#typedef-coord) c1, [Coord](restypedef_8cpp#typedef-coord) c2) |
 
 ## Detailed Description
 
@@ -39,7 +39,7 @@ typedef CoordStruct Coord;
 ```
 
 
-Creates a type name for [CoordStruct](Classes/struct_coord_struct.md)
+Creates a type name for [CoordStruct](struct_coord_struct)
 
 
 
@@ -80,4 +80,4 @@ Coord add(Coord c1,Coord c2)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

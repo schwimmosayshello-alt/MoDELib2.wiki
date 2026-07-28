@@ -13,20 +13,20 @@ title: memorypool
 
 |                | Name           |
 | -------------- | -------------- |
-| VOID ** | **[firstblock](Classes/structmemorypool.md#variable-firstblock)**  |
-| VOID ** | **[nowblock](Classes/structmemorypool.md#variable-nowblock)**  |
-| VOID * | **[nextitem](Classes/structmemorypool.md#variable-nextitem)**  |
-| VOID * | **[deaditemstack](Classes/structmemorypool.md#variable-deaditemstack)**  |
-| VOID ** | **[pathblock](Classes/structmemorypool.md#variable-pathblock)**  |
-| VOID * | **[pathitem](Classes/structmemorypool.md#variable-pathitem)**  |
-| int | **[alignbytes](Classes/structmemorypool.md#variable-alignbytes)**  |
-| int | **[itembytes](Classes/structmemorypool.md#variable-itembytes)**  |
-| int | **[itemsperblock](Classes/structmemorypool.md#variable-itemsperblock)**  |
-| int | **[itemsfirstblock](Classes/structmemorypool.md#variable-itemsfirstblock)**  |
-| long | **[items](Classes/structmemorypool.md#variable-items)**  |
-| long | **[maxitems](Classes/structmemorypool.md#variable-maxitems)**  |
-| int | **[unallocateditems](Classes/structmemorypool.md#variable-unallocateditems)**  |
-| int | **[pathitemsleft](Classes/structmemorypool.md#variable-pathitemsleft)**  |
+| VOID ** | **[firstblock](structmemorypool#variable-firstblock)**  |
+| VOID ** | **[nowblock](structmemorypool#variable-nowblock)**  |
+| VOID * | **[nextitem](structmemorypool#variable-nextitem)**  |
+| VOID * | **[deaditemstack](structmemorypool#variable-deaditemstack)**  |
+| VOID ** | **[pathblock](structmemorypool#variable-pathblock)**  |
+| VOID * | **[pathitem](structmemorypool#variable-pathitem)**  |
+| int | **[alignbytes](structmemorypool#variable-alignbytes)**  |
+| int | **[itembytes](structmemorypool#variable-itembytes)**  |
+| int | **[itemsperblock](structmemorypool#variable-itemsperblock)**  |
+| int | **[itemsfirstblock](structmemorypool#variable-itemsfirstblock)**  |
+| long | **[items](structmemorypool#variable-items)**  |
+| long | **[maxitems](structmemorypool#variable-maxitems)**  |
+| int | **[unallocateditems](structmemorypool#variable-unallocateditems)**  |
+| int | **[pathitemsleft](structmemorypool#variable-pathitemsleft)**  |
 
 ## Public Attributes Documentation
 
@@ -130,4 +130,4 @@ int pathitemsleft;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

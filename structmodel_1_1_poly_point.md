@@ -16,7 +16,7 @@ title: model::PolyPoint
 
 |                | Name           |
 | -------------- | -------------- |
-| std::shared_ptr< [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< 3 > > | **[periodicPlanePatch](Classes/structmodel_1_1_poly_point.md#function-periodicplanepatch)**() const |
+| std::shared_ptr< [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< 3 > > | **[periodicPlanePatch](structmodel_1_1_poly_point#function-periodicplanepatch)**() const |
 
 ## Public Functions Documentation
 
@@ -29,4 +29,4 @@ std::shared_ptr< PeriodicPlanePatch< 3 > > periodicPlanePatch() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

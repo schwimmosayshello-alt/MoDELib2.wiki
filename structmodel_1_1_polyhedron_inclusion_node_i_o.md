@@ -16,28 +16,28 @@ title: model::PolyhedronInclusionNodeIO
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_polyhedron_inclusion_node_i_o#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#function-polyhedroninclusionnodeio)**(const size_t & nodeID_in, const [VectorDim](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#typedef-vectordim) & P_in) |
-| | **[PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#function-polyhedroninclusionnodeio)**() |
-| | **[PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#function-polyhedroninclusionnodeio)**(std::stringstream & ss) |
+| | **[PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o#function-polyhedroninclusionnodeio)**(const size_t & nodeID_in, const [VectorDim](structmodel_1_1_polyhedron_inclusion_node_i_o#typedef-vectordim) & P_in) |
+| | **[PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o#function-polyhedroninclusionnodeio)**() |
+| | **[PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o#function-polyhedroninclusionnodeio)**(std::stringstream & ss) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| size_t | **[nodeID](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#variable-nodeid)**  |
-| [VectorDim](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#typedef-vectordim) | **[P](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#variable-p)**  |
+| size_t | **[nodeID](structmodel_1_1_polyhedron_inclusion_node_i_o#variable-nodeid)**  |
+| [VectorDim](structmodel_1_1_polyhedron_inclusion_node_i_o#typedef-vectordim) | **[P](structmodel_1_1_polyhedron_inclusion_node_i_o#variable-p)**  |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md#friend-operator<<)**(T & os, const [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim > & ds)  |
+| T & | **[operator<<](structmodel_1_1_polyhedron_inclusion_node_i_o#friend-operator<<)**(T & os, const [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim > & ds)  |
 
 ## Detailed Description
 
@@ -114,4 +114,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

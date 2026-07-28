@@ -11,15 +11,15 @@ title: Lattices_NEW/Lattices_NEW/LatticeVector.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)**  |
-| class | **[model::LatticeVector](Classes/classmodel_1_1_lattice_vector.md)**  |
-| class | **[model::LatticeVector< 3 >](Classes/classmodel_1_1_lattice_vector_3_013_01_4.md)**  |
+| class | **[model::LatticeVectorBase](classmodel_1_1_lattice_vector_base)**  |
+| class | **[model::LatticeVector](classmodel_1_1_lattice_vector)**  |
+| class | **[model::LatticeVector< 3 >](classmodel_1_1_lattice_vector_3_013_01_4)**  |
 
 
 
@@ -154,4 +154,4 @@ public:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

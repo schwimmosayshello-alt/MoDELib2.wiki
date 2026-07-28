@@ -8,7 +8,7 @@ summary: A static class template for generating quadrature abcsissas and weights
 
 
 
-[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  [More...](#detailed-description)
+[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  [More...](#detailed-description)
 
 
 `#include <Quadrature.h>`
@@ -17,27 +17,27 @@ summary: A static class template for generating quadrature abcsissas and weights
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [VectorDimTypeSelector](Classes/structmodel_1_1_vector_dim_type_selector.md)< dim, qOrder >::[VectorDim](Classes/structmodel_1_1_quadrature.md#typedef-vectordim) | **[VectorDim](Classes/structmodel_1_1_quadrature.md#typedef-vectordim)**  |
+| typedef [VectorDimTypeSelector](structmodel_1_1_vector_dim_type_selector)< dim, qOrder >::[VectorDim](structmodel_1_1_quadrature#typedef-vectordim) | **[VectorDim](structmodel_1_1_quadrature#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const double & | **[weight](Classes/structmodel_1_1_quadrature.md#function-weight)**(const short unsigned int & k) |
-| const [VectorDim](Classes/structmodel_1_1_quadrature.md#typedef-vectordim) | **[abscissa](Classes/structmodel_1_1_quadrature.md#function-abscissa)**(const short unsigned int & k) |
-| template <typename IntegrandType \> <br>void | **[integrate](Classes/structmodel_1_1_quadrature.md#function-integrate)**(IntegrandType(*)(const double &) fp, IntegrandType & intgrl) |
-| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](Classes/structmodel_1_1_quadrature.md#function-integrate)**(const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const [VectorDim](Classes/structmodel_1_1_quadrature.md#typedef-vectordim) &, const Args &...) const mfp, const Args &... args) |
-| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](Classes/structmodel_1_1_quadrature.md#function-integrate)**(const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const int &, const Args &...) const mfp, const Args &... args) |
-| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](Classes/structmodel_1_1_quadrature.md#function-execute)**(AnyClass *const C, void(AnyClass::*)(const [VectorDim](Classes/structmodel_1_1_quadrature.md#typedef-vectordim) &, const Args &...) mfp, const Args &... args) |
-| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](Classes/structmodel_1_1_quadrature.md#function-execute)**(AnyClass *const C, void(AnyClass::*)(const int &, const Args &...) mfp, const Args &... args) |
+| const double & | **[weight](structmodel_1_1_quadrature#function-weight)**(const short unsigned int & k) |
+| const [VectorDim](structmodel_1_1_quadrature#typedef-vectordim) | **[abscissa](structmodel_1_1_quadrature#function-abscissa)**(const short unsigned int & k) |
+| template <typename IntegrandType \> <br>void | **[integrate](structmodel_1_1_quadrature#function-integrate)**(IntegrandType(*)(const double &) fp, IntegrandType & intgrl) |
+| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](structmodel_1_1_quadrature#function-integrate)**(const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const [VectorDim](structmodel_1_1_quadrature#typedef-vectordim) &, const Args &...) const mfp, const Args &... args) |
+| template <typename AnyClass ,typename IntegrandType ,typename ... Args\> <br>void | **[integrate](structmodel_1_1_quadrature#function-integrate)**(const AnyClass *const C, IntegrandType & intgrl, IntegrandType(AnyClass::*)(const int &, const Args &...) const mfp, const Args &... args) |
+| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](structmodel_1_1_quadrature#function-execute)**(AnyClass *const C, void(AnyClass::*)(const [VectorDim](structmodel_1_1_quadrature#typedef-vectordim) &, const Args &...) mfp, const Args &... args) |
+| template <typename AnyClass ,typename ... Args\> <br>void | **[execute](structmodel_1_1_quadrature#function-execute)**(AnyClass *const C, void(AnyClass::*)(const int &, const Args &...) mfp, const Args &... args) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static size_t | **[quadratureOrder](Classes/structmodel_1_1_quadrature.md#variable-quadratureorder)**  |
-| const Eigen::MatrixXd | **[abscissas](Classes/structmodel_1_1_quadrature.md#variable-abscissas)** <br>the static matrix storing abcsissa values  |
-| const Eigen::MatrixXd | **[weights](Classes/structmodel_1_1_quadrature.md#variable-weights)** <br>the static vector storing weight values  |
+| constexpr static size_t | **[quadratureOrder](structmodel_1_1_quadrature#variable-quadratureorder)**  |
+| const Eigen::MatrixXd | **[abscissas](structmodel_1_1_quadrature#variable-abscissas)** <br>the static matrix storing abcsissa values  |
+| const Eigen::MatrixXd | **[weights](structmodel_1_1_quadrature#variable-weights)** <br>the static vector storing weight values  |
 
 ## Detailed Description
 
@@ -48,7 +48,7 @@ template< short unsigned int, size_t > class QuadratureRule =GaussLegendre>
 struct model::Quadrature;
 ```
 
-[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
+[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
 ## Public Types Documentation
 
 ### typedef VectorDim
@@ -131,7 +131,7 @@ static inline void integrate(
 ```
 
 
-Integrates non-static member function of arbitrary class in range [0,1] [C](Classes/class_c.md)The pointer to the class instance 
+Integrates non-static member function of arbitrary class in range [0,1] [C](class_c)The pointer to the class instance 
 
 intgrlthe returned integral (values are accumulated) 
 
@@ -193,7 +193,7 @@ Integrates non-static member function of arbitrary class in range [0,1] intgrlTh
 
 mfpThe member function pointer. 
 
-[C](Classes/class_c.md)The pointer to ...
+[C](class_c)The pointer to ...
 
 
 Sample code:
@@ -293,4 +293,4 @@ The static const member data abscissas is initialized only once when Quadrature<
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

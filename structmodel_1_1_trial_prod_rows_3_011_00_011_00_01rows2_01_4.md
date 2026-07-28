@@ -16,7 +16,7 @@ title: model::TrialProdRows< 1, 1, rows2 >
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[rows](Classes/structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4.md#variable-rows)**  |
+| constexpr static int | **[rows](structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4#variable-rows)**  |
 
 ## Detailed Description
 
@@ -36,4 +36,4 @@ static constexpr static int rows =rows2;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,55 +16,55 @@ title: Doxybook2::Node::Data
 
 |                | Name           |
 | -------------- | -------------- |
-| [ClassReferences](Classes/class_doxybook2_1_1_node.md#typedef-classreferences) | **[baseClasses](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-baseclasses)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[definition](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-definition)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[argsString](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-argsstring)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[initializer](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-initializer)**  |
-| [ClassReferences](Classes/class_doxybook2_1_1_node.md#typedef-classreferences) | **[derivedClasses](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-derivedclasses)**  |
-| bool | **[isAbstract](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isabstract)**  |
-| bool | **[isStatic](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isstatic)**  |
-| bool | **[isConst](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isconst)**  |
-| bool | **[isExplicit](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isexplicit)**  |
-| bool | **[isStrong](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isstrong)**  |
-| bool | **[isInline](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isinline)**  |
-| bool | **[isDefault](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isdefault)**  |
-| bool | **[isDeleted](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isdeleted)**  |
-| bool | **[isOverride](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-isoverride)**  |
-| [Location](Classes/struct_doxybook2_1_1_node_1_1_location.md) | **[location](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-location)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[details](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-details)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[inbody](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-inbody)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[includes](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-includes)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[type](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-type)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[typePlain](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-typeplain)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[deprecated](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-deprecated)**  |
-| [Params](Classes/class_doxybook2_1_1_node.md#typedef-params) | **[params](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-params)**  |
-| [Params](Classes/class_doxybook2_1_1_node.md#typedef-params) | **[templateParams](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-templateparams)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[see](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-see)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[returns](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-returns)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[authors](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-authors)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[version](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-version)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[since](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-since)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[date](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-date)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[note](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-note)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[warning](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-warning)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[pre](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-pre)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[post](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-post)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[copyright](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-copyright)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[invariant](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-invariant)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[remark](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-remark)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[attention](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-attention)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[par](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-par)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[rcs](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-rcs)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[bugs](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-bugs)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[tests](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-tests)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[todos](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-todos)**  |
-| [ParameterList](Classes/class_doxybook2_1_1_node.md#typedef-parameterlist) | **[paramList](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-paramlist)**  |
-| [ParameterList](Classes/class_doxybook2_1_1_node.md#typedef-parameterlist) | **[returnsList](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-returnslist)**  |
-| [ParameterList](Classes/class_doxybook2_1_1_node.md#typedef-parameterlist) | **[templateParamsList](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-templateparamslist)**  |
-| [ParameterList](Classes/class_doxybook2_1_1_node.md#typedef-parameterlist) | **[exceptionsList](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-exceptionslist)**  |
-| const [Node](Classes/class_doxybook2_1_1_node.md) * | **[reimplements](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-reimplements)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [Node](Classes/class_doxybook2_1_1_node.md) * > | **[reimplementedBy](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-reimplementedby)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[programlisting](Classes/struct_doxybook2_1_1_node_1_1_data.md#variable-programlisting)**  |
+| [ClassReferences](class_doxybook2_1_1_node#typedef-classreferences) | **[baseClasses](struct_doxybook2_1_1_node_1_1_data#variable-baseclasses)**  |
+| [std::string](triangle_8cpp#variable-string) | **[definition](struct_doxybook2_1_1_node_1_1_data#variable-definition)**  |
+| [std::string](triangle_8cpp#variable-string) | **[argsString](struct_doxybook2_1_1_node_1_1_data#variable-argsstring)**  |
+| [std::string](triangle_8cpp#variable-string) | **[initializer](struct_doxybook2_1_1_node_1_1_data#variable-initializer)**  |
+| [ClassReferences](class_doxybook2_1_1_node#typedef-classreferences) | **[derivedClasses](struct_doxybook2_1_1_node_1_1_data#variable-derivedclasses)**  |
+| bool | **[isAbstract](struct_doxybook2_1_1_node_1_1_data#variable-isabstract)**  |
+| bool | **[isStatic](struct_doxybook2_1_1_node_1_1_data#variable-isstatic)**  |
+| bool | **[isConst](struct_doxybook2_1_1_node_1_1_data#variable-isconst)**  |
+| bool | **[isExplicit](struct_doxybook2_1_1_node_1_1_data#variable-isexplicit)**  |
+| bool | **[isStrong](struct_doxybook2_1_1_node_1_1_data#variable-isstrong)**  |
+| bool | **[isInline](struct_doxybook2_1_1_node_1_1_data#variable-isinline)**  |
+| bool | **[isDefault](struct_doxybook2_1_1_node_1_1_data#variable-isdefault)**  |
+| bool | **[isDeleted](struct_doxybook2_1_1_node_1_1_data#variable-isdeleted)**  |
+| bool | **[isOverride](struct_doxybook2_1_1_node_1_1_data#variable-isoverride)**  |
+| [Location](struct_doxybook2_1_1_node_1_1_location) | **[location](struct_doxybook2_1_1_node_1_1_data#variable-location)**  |
+| [std::string](triangle_8cpp#variable-string) | **[details](struct_doxybook2_1_1_node_1_1_data#variable-details)**  |
+| [std::string](triangle_8cpp#variable-string) | **[inbody](struct_doxybook2_1_1_node_1_1_data#variable-inbody)**  |
+| [std::string](triangle_8cpp#variable-string) | **[includes](struct_doxybook2_1_1_node_1_1_data#variable-includes)**  |
+| [std::string](triangle_8cpp#variable-string) | **[type](struct_doxybook2_1_1_node_1_1_data#variable-type)**  |
+| [std::string](triangle_8cpp#variable-string) | **[typePlain](struct_doxybook2_1_1_node_1_1_data#variable-typeplain)**  |
+| [std::string](triangle_8cpp#variable-string) | **[deprecated](struct_doxybook2_1_1_node_1_1_data#variable-deprecated)**  |
+| [Params](class_doxybook2_1_1_node#typedef-params) | **[params](struct_doxybook2_1_1_node_1_1_data#variable-params)**  |
+| [Params](class_doxybook2_1_1_node#typedef-params) | **[templateParams](struct_doxybook2_1_1_node_1_1_data#variable-templateparams)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[see](struct_doxybook2_1_1_node_1_1_data#variable-see)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[returns](struct_doxybook2_1_1_node_1_1_data#variable-returns)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[authors](struct_doxybook2_1_1_node_1_1_data#variable-authors)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[version](struct_doxybook2_1_1_node_1_1_data#variable-version)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[since](struct_doxybook2_1_1_node_1_1_data#variable-since)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[date](struct_doxybook2_1_1_node_1_1_data#variable-date)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[note](struct_doxybook2_1_1_node_1_1_data#variable-note)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[warning](struct_doxybook2_1_1_node_1_1_data#variable-warning)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[pre](struct_doxybook2_1_1_node_1_1_data#variable-pre)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[post](struct_doxybook2_1_1_node_1_1_data#variable-post)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[copyright](struct_doxybook2_1_1_node_1_1_data#variable-copyright)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[invariant](struct_doxybook2_1_1_node_1_1_data#variable-invariant)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[remark](struct_doxybook2_1_1_node_1_1_data#variable-remark)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[attention](struct_doxybook2_1_1_node_1_1_data#variable-attention)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[par](struct_doxybook2_1_1_node_1_1_data#variable-par)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[rcs](struct_doxybook2_1_1_node_1_1_data#variable-rcs)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[bugs](struct_doxybook2_1_1_node_1_1_data#variable-bugs)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[tests](struct_doxybook2_1_1_node_1_1_data#variable-tests)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[todos](struct_doxybook2_1_1_node_1_1_data#variable-todos)**  |
+| [ParameterList](class_doxybook2_1_1_node#typedef-parameterlist) | **[paramList](struct_doxybook2_1_1_node_1_1_data#variable-paramlist)**  |
+| [ParameterList](class_doxybook2_1_1_node#typedef-parameterlist) | **[returnsList](struct_doxybook2_1_1_node_1_1_data#variable-returnslist)**  |
+| [ParameterList](class_doxybook2_1_1_node#typedef-parameterlist) | **[templateParamsList](struct_doxybook2_1_1_node_1_1_data#variable-templateparamslist)**  |
+| [ParameterList](class_doxybook2_1_1_node#typedef-parameterlist) | **[exceptionsList](struct_doxybook2_1_1_node_1_1_data#variable-exceptionslist)**  |
+| const [Node](class_doxybook2_1_1_node) * | **[reimplements](struct_doxybook2_1_1_node_1_1_data#variable-reimplements)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< const [Node](class_doxybook2_1_1_node) * > | **[reimplementedBy](struct_doxybook2_1_1_node_1_1_data#variable-reimplementedby)**  |
+| [std::string](triangle_8cpp#variable-string) | **[programlisting](struct_doxybook2_1_1_node_1_1_data#variable-programlisting)**  |
 
 ## Public Attributes Documentation
 
@@ -413,4 +413,4 @@ std::string programlisting;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

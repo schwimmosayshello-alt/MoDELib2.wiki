@@ -11,13 +11,13 @@ title: examples/relates.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[String](Classes/class_string.md)**  |
+| class | **[String](class_string)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[strcmp](Files/relates_8cpp.md#function-strcmp)**(const [String](Classes/class_string.md) & s1, const [String](Classes/class_string.md) & s2) |
+| int | **[strcmp](relates_8cpp#function-strcmp)**(const [String](class_string) & s1, const [String](class_string) & s2) |
 
 
 ## Functions Documentation
@@ -58,4 +58,4 @@ void stringDebug()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

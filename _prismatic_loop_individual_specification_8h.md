@@ -11,13 +11,13 @@ title: MicrostructureGeneration/PrismaticLoopIndividualSpecification.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PrismaticLoopIndividualSpecification](Classes/structmodel_1_1_prismatic_loop_individual_specification.md)**  |
+| struct | **[model::PrismaticLoopIndividualSpecification](structmodel_1_1_prismatic_loop_individual_specification)**  |
 
 
 
@@ -63,4 +63,4 @@ struct PrismaticLoopIndividualSpecification : public MicrostructureSpecification
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

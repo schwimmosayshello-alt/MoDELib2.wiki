@@ -11,9 +11,9 @@ title: Doxybook/Path.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
-| **[Doxybook2::Path](Namespaces/namespace_doxybook2_1_1_path.md)**  |
-| **[Doxybook2::Path::Detail](Namespaces/namespace_doxybook2_1_1_path_1_1_detail.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
+| **[Doxybook2::Path](namespace_doxybook2_1_1_path)**  |
+| **[Doxybook2::Path::Detail](namespace_doxybook2_1_1_path_1_1_detail)**  |
 
 
 
@@ -70,4 +70,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

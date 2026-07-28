@@ -16,17 +16,17 @@ title: model::FixedDirichletSolver
 
 |                | Name           |
 | -------------- | -------------- |
-| const SparseMatrixType & | **[getA](Classes/classmodel_1_1_fixed_dirichlet_solver.md#function-geta)**() const |
-| const SparseMatrixType & | **[getT](Classes/classmodel_1_1_fixed_dirichlet_solver.md#function-gett)**() const |
-| | **[FixedDirichletSolver](Classes/classmodel_1_1_fixed_dirichlet_solver.md#function-fixeddirichletsolver)**(const bool & use_directSolver_in, const double & tol) |
-| Eigen::VectorXd | **[solve](Classes/classmodel_1_1_fixed_dirichlet_solver.md#function-solve)**(const Eigen::VectorXd & b) const |
-| template <typename BilinearWeakFormType \> <br>void | **[compute](Classes/classmodel_1_1_fixed_dirichlet_solver.md#function-compute)**(const BilinearWeakFormType & bWF) |
+| const SparseMatrixType & | **[getA](classmodel_1_1_fixed_dirichlet_solver#function-geta)**() const |
+| const SparseMatrixType & | **[getT](classmodel_1_1_fixed_dirichlet_solver#function-gett)**() const |
+| | **[FixedDirichletSolver](classmodel_1_1_fixed_dirichlet_solver#function-fixeddirichletsolver)**(const bool & use_directSolver_in, const double & tol) |
+| Eigen::VectorXd | **[solve](classmodel_1_1_fixed_dirichlet_solver#function-solve)**(const Eigen::VectorXd & b) const |
+| template <typename BilinearWeakFormType \> <br>void | **[compute](classmodel_1_1_fixed_dirichlet_solver#function-compute)**(const BilinearWeakFormType & bWF) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const bool | **[use_directSolver](Classes/classmodel_1_1_fixed_dirichlet_solver.md#variable-use-directsolver)**  |
+| const bool | **[use_directSolver](classmodel_1_1_fixed_dirichlet_solver#variable-use-directsolver)**  |
 
 ## Detailed Description
 
@@ -97,4 +97,4 @@ const bool use_directSolver;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,21 +12,21 @@ title: C
 
 `#include <diagrams_c.h>`
 
-Inherits from [A](Classes/class_a.md)
+Inherits from [A](class_a)
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [D](Classes/class_d.md) * | **[m_d](Classes/class_c.md#variable-m-d)**  |
+| [D](class_d) * | **[m_d](class_c#variable-m-d)**  |
 
 ## Additional inherited members
 
-**Public Attributes inherited from [A](Classes/class_a.md)**
+**Public Attributes inherited from [A](class_a)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [A](Classes/class_a.md) * | **[m_self](Classes/class_a.md#variable-m-self)**  |
+| [A](class_a) * | **[m_self](class_a#variable-m-self)**  |
 
 
 ## Public Attributes Documentation
@@ -40,4 +40,4 @@ D * m_d;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

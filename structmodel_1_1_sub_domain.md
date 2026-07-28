@@ -16,7 +16,7 @@ title: model::SubDomain
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SubDomain](Classes/structmodel_1_1_sub_domain.md#function-subdomain)**() |
+| | **[SubDomain](structmodel_1_1_sub_domain#function-subdomain)**() |
 
 ## Detailed Description
 
@@ -37,4 +37,4 @@ inline SubDomain()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

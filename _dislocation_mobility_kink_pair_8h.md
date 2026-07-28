@@ -11,13 +11,13 @@ title: DislocationMobilities/DislocationMobilityKinkPair.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationMobilityKinkPair](Classes/structmodel_1_1_dislocation_mobility_kink_pair.md)**  |
+| struct | **[model::DislocationMobilityKinkPair](structmodel_1_1_dislocation_mobility_kink_pair)**  |
 
 
 
@@ -101,4 +101,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

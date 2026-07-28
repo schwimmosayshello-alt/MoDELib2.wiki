@@ -11,13 +11,13 @@ title: DislocationDynamics/PyGlideSolver.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::PyGlideSolver](Classes/classmodel_1_1_py_glide_solver.md)**  |
+| class | **[model::PyGlideSolver](classmodel_1_1_py_glide_solver)**  |
 
 
 
@@ -92,4 +92,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

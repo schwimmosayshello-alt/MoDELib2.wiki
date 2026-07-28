@@ -11,7 +11,7 @@ title: mdStackingFaultCorrelations/mdStackingFaultCorrelations/main.py
 
 | Name           |
 | -------------- |
-| **[main](Namespaces/namespacemain.md)**  |
+| **[main](namespacemain)**  |
 
 
 
@@ -80,7 +80,7 @@ MDStackingFault_parameters = {
             "comment": "grid spacing in each direction",
         },
     },
-    "copy_to": "inputFiles/MDStackingFault.txt",
+    "copy_to": "inputMDStackingFault.txt",
 }
 
 Material_parameters = {
@@ -91,7 +91,7 @@ Material_parameters = {
         "atomsPerUnitCell": "1",
         "dislocationMobilityType": "default",
     },
-    "copy_to": "inputFiles/AlMg5.txt",
+    "copy_to": "inputAlMg5.txt",
 }
 
 Polycrystal_parameters = {
@@ -140,7 +140,7 @@ def processInitialConfigurations() -> None:
     # Copy all template files
     print("\033[1;32mCopying template files...\033[0m")
     for key, src_path in file_templates.items():
-        dest = f"inputFiles/{src_path.name}"
+        dest = f"input{src_path.name}"
         shutil.copy2(src_path.resolve(), dest)
         # shutil.copy2(src_path, dest)
         print(f"Created {dest}")
@@ -151,7 +151,7 @@ def processInitialConfigurations() -> None:
     print("\033[1;32mCreating  noiseFile\033[0m")
     # copy noise file into inputFiles
     shutil.copy2(
-        MDStackingFault_parameters["variables"]["correlationFile"], "inputFiles/"
+        MDStackingFault_parameters["variables"]["correlationFile"], "input"
     )
     # copy declared variables to the configuration txt file
     for param, value in MDStackingFault_parameters["variables"].items():
@@ -269,7 +269,7 @@ def main() -> int:
     simulationDir = os.path.abspath(".")
     ddBase = pyMoDELib.DislocationDynamicsBase(simulationDir)
 
-    matFile = "inputFiles/AlMg5.txt"
+    matFile = "inputAlMg5.txt"
     absoluteTemp = 1
     mat = pyMoDELib.PolycrystallineMaterialBase(matFile, absoluteTemp)
     b_SI = getValueInFile(f"{matFile}", "b_SI")
@@ -277,7 +277,7 @@ def main() -> int:
     rho_SI = getValueInFile(f"{matFile}", "rho_SI")
 
     tag = "0"
-    originalCorrFile = "inputFiles/AlMg5_Cx_R100_ISF.vtk"
+    originalCorrFile = "inputAlMg5_Cx_R100_ISF.vtk"
     seed = 1
     gridSize = np.array([100, 100, 1])
     gridSpacing = np.array([1e-10, 1e-10, 1e-10]) / b_SI
@@ -303,7 +303,7 @@ def main() -> int:
 
     unitVec1, unitVec2 = initUnitVectors(originalCorrFile)
 
-    inputPath = "./inputFiles/"
+    inputPath = "./input"
     # reshape the correlation data to 1D array
     NX_s, NY_s, NZ_s = gridSize
 
@@ -367,4 +367,4 @@ if __name__ == "__main__":
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -16,13 +16,13 @@ title: model::NullSpaceSolver
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NullSpaceSolver](Classes/classmodel_1_1_null_space_solver.md#function-nullspacesolver)**(const SparseMatrixType & K, const SparseMatrixType & C) |
-| Eigen::VectorXd | **[solve](Classes/classmodel_1_1_null_space_solver.md#function-solve)**(const Eigen::VectorXd & f, const Eigen::VectorXd & g) |
-| Eigen::VectorXd | **[solve](Classes/classmodel_1_1_null_space_solver.md#function-solve)**(const Eigen::VectorXd & f) |
-| const Eigen::VectorXd & | **[y](Classes/classmodel_1_1_null_space_solver.md#function-y)**() const |
-| const Eigen::VectorXd & | **[z](Classes/classmodel_1_1_null_space_solver.md#function-z)**() const |
-| const SparseMatrixType & | **[matrixZ](Classes/classmodel_1_1_null_space_solver.md#function-matrixz)**() const |
-| const SparseMatrixType & | **[matrixY](Classes/classmodel_1_1_null_space_solver.md#function-matrixy)**() const |
+| | **[NullSpaceSolver](classmodel_1_1_null_space_solver#function-nullspacesolver)**(const SparseMatrixType & K, const SparseMatrixType & C) |
+| Eigen::VectorXd | **[solve](classmodel_1_1_null_space_solver#function-solve)**(const Eigen::VectorXd & f, const Eigen::VectorXd & g) |
+| Eigen::VectorXd | **[solve](classmodel_1_1_null_space_solver#function-solve)**(const Eigen::VectorXd & f) |
+| const Eigen::VectorXd & | **[y](classmodel_1_1_null_space_solver#function-y)**() const |
+| const Eigen::VectorXd & | **[z](classmodel_1_1_null_space_solver#function-z)**() const |
+| const SparseMatrixType & | **[matrixZ](classmodel_1_1_null_space_solver#function-matrixz)**() const |
+| const SparseMatrixType & | **[matrixY](classmodel_1_1_null_space_solver#function-matrixy)**() const |
 
 ## Detailed Description
 
@@ -95,7 +95,7 @@ inline const SparseMatrixType & matrixZ() const
 ```
 
 
-the matrix Z which is used to compute to solution as x=Y*y+Z*z The matrix Z is the null-space of the constaint matrix [C](Classes/class_c.md)
+the matrix Z which is used to compute to solution as x=Y*y+Z*z The matrix Z is the null-space of the constaint matrix [C](class_c)
 
 
 ### function matrixY
@@ -110,4 +110,4 @@ the matrix Y which is used to compute to solution as x=Y*y+Z*z
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

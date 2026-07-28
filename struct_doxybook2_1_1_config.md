@@ -16,62 +16,62 @@ title: Doxybook2::Config
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[outputDir](Classes/struct_doxybook2_1_1_config.md#variable-outputdir)**  |
-| bool | **[debugTemplateJson](Classes/struct_doxybook2_1_1_config.md#variable-debugtemplatejson)**  |
-| bool | **[useFolders](Classes/struct_doxybook2_1_1_config.md#variable-usefolders)**  |
-| bool | **[sort](Classes/struct_doxybook2_1_1_config.md#variable-sort)**  |
-| bool | **[copyImages](Classes/struct_doxybook2_1_1_config.md#variable-copyimages)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[imagesFolder](Classes/struct_doxybook2_1_1_config.md#variable-imagesfolder)**  |
-| bool | **[linkLowercase](Classes/struct_doxybook2_1_1_config.md#variable-linklowercase)**  |
-| bool | **[linkAndInlineCodeAsHTML](Classes/struct_doxybook2_1_1_config.md#variable-linkandinlinecodeashtml)**  |
-| bool | **[indexInFolders](Classes/struct_doxybook2_1_1_config.md#variable-indexinfolders)**  |
-| bool | **[mainPageInRoot](Classes/struct_doxybook2_1_1_config.md#variable-mainpageinroot)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[mainPageName](Classes/struct_doxybook2_1_1_config.md#variable-mainpagename)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[baseUrl](Classes/struct_doxybook2_1_1_config.md#variable-baseurl)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[fileExt](Classes/struct_doxybook2_1_1_config.md#variable-fileext)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[linkSuffix](Classes/struct_doxybook2_1_1_config.md#variable-linksuffix)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[folderGroupsName](Classes/struct_doxybook2_1_1_config.md#variable-foldergroupsname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[folderClassesName](Classes/struct_doxybook2_1_1_config.md#variable-folderclassesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[folderFilesName](Classes/struct_doxybook2_1_1_config.md#variable-folderfilesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[folderRelatedPagesName](Classes/struct_doxybook2_1_1_config.md#variable-folderrelatedpagesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[folderNamespacesName](Classes/struct_doxybook2_1_1_config.md#variable-foldernamespacesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[folderExamplesName](Classes/struct_doxybook2_1_1_config.md#variable-folderexamplesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexGroupsName](Classes/struct_doxybook2_1_1_config.md#variable-indexgroupsname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexClassesName](Classes/struct_doxybook2_1_1_config.md#variable-indexclassesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexFilesName](Classes/struct_doxybook2_1_1_config.md#variable-indexfilesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexRelatedPagesName](Classes/struct_doxybook2_1_1_config.md#variable-indexrelatedpagesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexNamespacesName](Classes/struct_doxybook2_1_1_config.md#variable-indexnamespacesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexExamplesName](Classes/struct_doxybook2_1_1_config.md#variable-indexexamplesname)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindClass](Classes/struct_doxybook2_1_1_config.md#variable-templatekindclass)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindStruct](Classes/struct_doxybook2_1_1_config.md#variable-templatekindstruct)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindUnion](Classes/struct_doxybook2_1_1_config.md#variable-templatekindunion)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindInterface](Classes/struct_doxybook2_1_1_config.md#variable-templatekindinterface)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindJavaEnum](Classes/struct_doxybook2_1_1_config.md#variable-templatekindjavaenum)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindNamespace](Classes/struct_doxybook2_1_1_config.md#variable-templatekindnamespace)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindGroup](Classes/struct_doxybook2_1_1_config.md#variable-templatekindgroup)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindFile](Classes/struct_doxybook2_1_1_config.md#variable-templatekindfile)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindDir](Classes/struct_doxybook2_1_1_config.md#variable-templatekinddir)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindPage](Classes/struct_doxybook2_1_1_config.md#variable-templatekindpage)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateKindExample](Classes/struct_doxybook2_1_1_config.md#variable-templatekindexample)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateIndexClasses](Classes/struct_doxybook2_1_1_config.md#variable-templateindexclasses)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateIndexNamespaces](Classes/struct_doxybook2_1_1_config.md#variable-templateindexnamespaces)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateIndexGroups](Classes/struct_doxybook2_1_1_config.md#variable-templateindexgroups)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateIndexFiles](Classes/struct_doxybook2_1_1_config.md#variable-templateindexfiles)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateIndexRelatedPages](Classes/struct_doxybook2_1_1_config.md#variable-templateindexrelatedpages)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[templateIndexExamples](Classes/struct_doxybook2_1_1_config.md#variable-templateindexexamples)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexClassesTitle](Classes/struct_doxybook2_1_1_config.md#variable-indexclassestitle)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexNamespacesTitle](Classes/struct_doxybook2_1_1_config.md#variable-indexnamespacestitle)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexGroupsTitle](Classes/struct_doxybook2_1_1_config.md#variable-indexgroupstitle)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexFilesTitle](Classes/struct_doxybook2_1_1_config.md#variable-indexfilestitle)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexRelatedPagesTitle](Classes/struct_doxybook2_1_1_config.md#variable-indexrelatedpagestitle)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[indexExamplesTitle](Classes/struct_doxybook2_1_1_config.md#variable-indexexamplestitle)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > | **[filesFilter](Classes/struct_doxybook2_1_1_config.md#variable-filesfilter)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [FolderCategory](Namespaces/namespace_doxybook2.md#enum-foldercategory) > | **[foldersToGenerate](Classes/struct_doxybook2_1_1_config.md#variable-folderstogenerate)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[formulaInlineStart](Classes/struct_doxybook2_1_1_config.md#variable-formulainlinestart)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[formulaInlineEnd](Classes/struct_doxybook2_1_1_config.md#variable-formulainlineend)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[formulaBlockStart](Classes/struct_doxybook2_1_1_config.md#variable-formulablockstart)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[formulaBlockEnd](Classes/struct_doxybook2_1_1_config.md#variable-formulablockend)**  |
-| bool | **[replaceUnderscoresInAnchors](Classes/struct_doxybook2_1_1_config.md#variable-replaceunderscoresinanchors)**  |
+| [std::string](triangle_8cpp#variable-string) | **[outputDir](struct_doxybook2_1_1_config#variable-outputdir)**  |
+| bool | **[debugTemplateJson](struct_doxybook2_1_1_config#variable-debugtemplatejson)**  |
+| bool | **[useFolders](struct_doxybook2_1_1_config#variable-usefolders)**  |
+| bool | **[sort](struct_doxybook2_1_1_config#variable-sort)**  |
+| bool | **[copyImages](struct_doxybook2_1_1_config#variable-copyimages)**  |
+| [std::string](triangle_8cpp#variable-string) | **[imagesFolder](struct_doxybook2_1_1_config#variable-imagesfolder)**  |
+| bool | **[linkLowercase](struct_doxybook2_1_1_config#variable-linklowercase)**  |
+| bool | **[linkAndInlineCodeAsHTML](struct_doxybook2_1_1_config#variable-linkandinlinecodeashtml)**  |
+| bool | **[indexInFolders](struct_doxybook2_1_1_config#variable-indexinfolders)**  |
+| bool | **[mainPageInRoot](struct_doxybook2_1_1_config#variable-mainpageinroot)**  |
+| [std::string](triangle_8cpp#variable-string) | **[mainPageName](struct_doxybook2_1_1_config#variable-mainpagename)**  |
+| [std::string](triangle_8cpp#variable-string) | **[baseUrl](struct_doxybook2_1_1_config#variable-baseurl)**  |
+| [std::string](triangle_8cpp#variable-string) | **[fileExt](struct_doxybook2_1_1_config#variable-fileext)**  |
+| [std::string](triangle_8cpp#variable-string) | **[linkSuffix](struct_doxybook2_1_1_config#variable-linksuffix)**  |
+| [std::string](triangle_8cpp#variable-string) | **[folderGroupsName](struct_doxybook2_1_1_config#variable-foldergroupsname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[folderClassesName](struct_doxybook2_1_1_config#variable-folderclassesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[folderFilesName](struct_doxybook2_1_1_config#variable-folderfilesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[folderRelatedPagesName](struct_doxybook2_1_1_config#variable-folderrelatedpagesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[folderNamespacesName](struct_doxybook2_1_1_config#variable-foldernamespacesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[folderExamplesName](struct_doxybook2_1_1_config#variable-folderexamplesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexGroupsName](struct_doxybook2_1_1_config#variable-indexgroupsname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexClassesName](struct_doxybook2_1_1_config#variable-indexclassesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexFilesName](struct_doxybook2_1_1_config#variable-indexfilesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexRelatedPagesName](struct_doxybook2_1_1_config#variable-indexrelatedpagesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexNamespacesName](struct_doxybook2_1_1_config#variable-indexnamespacesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexExamplesName](struct_doxybook2_1_1_config#variable-indexexamplesname)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindClass](struct_doxybook2_1_1_config#variable-templatekindclass)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindStruct](struct_doxybook2_1_1_config#variable-templatekindstruct)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindUnion](struct_doxybook2_1_1_config#variable-templatekindunion)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindInterface](struct_doxybook2_1_1_config#variable-templatekindinterface)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindJavaEnum](struct_doxybook2_1_1_config#variable-templatekindjavaenum)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindNamespace](struct_doxybook2_1_1_config#variable-templatekindnamespace)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindGroup](struct_doxybook2_1_1_config#variable-templatekindgroup)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindFile](struct_doxybook2_1_1_config#variable-templatekindfile)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindDir](struct_doxybook2_1_1_config#variable-templatekinddir)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindPage](struct_doxybook2_1_1_config#variable-templatekindpage)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateKindExample](struct_doxybook2_1_1_config#variable-templatekindexample)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateIndexClasses](struct_doxybook2_1_1_config#variable-templateindexclasses)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateIndexNamespaces](struct_doxybook2_1_1_config#variable-templateindexnamespaces)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateIndexGroups](struct_doxybook2_1_1_config#variable-templateindexgroups)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateIndexFiles](struct_doxybook2_1_1_config#variable-templateindexfiles)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateIndexRelatedPages](struct_doxybook2_1_1_config#variable-templateindexrelatedpages)**  |
+| [std::string](triangle_8cpp#variable-string) | **[templateIndexExamples](struct_doxybook2_1_1_config#variable-templateindexexamples)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexClassesTitle](struct_doxybook2_1_1_config#variable-indexclassestitle)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexNamespacesTitle](struct_doxybook2_1_1_config#variable-indexnamespacestitle)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexGroupsTitle](struct_doxybook2_1_1_config#variable-indexgroupstitle)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexFilesTitle](struct_doxybook2_1_1_config#variable-indexfilestitle)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexRelatedPagesTitle](struct_doxybook2_1_1_config#variable-indexrelatedpagestitle)**  |
+| [std::string](triangle_8cpp#variable-string) | **[indexExamplesTitle](struct_doxybook2_1_1_config#variable-indexexamplestitle)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > | **[filesFilter](struct_doxybook2_1_1_config#variable-filesfilter)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [FolderCategory](namespace_doxybook2#enum-foldercategory) > | **[foldersToGenerate](struct_doxybook2_1_1_config#variable-folderstogenerate)**  |
+| [std::string](triangle_8cpp#variable-string) | **[formulaInlineStart](struct_doxybook2_1_1_config#variable-formulainlinestart)**  |
+| [std::string](triangle_8cpp#variable-string) | **[formulaInlineEnd](struct_doxybook2_1_1_config#variable-formulainlineend)**  |
+| [std::string](triangle_8cpp#variable-string) | **[formulaBlockStart](struct_doxybook2_1_1_config#variable-formulablockstart)**  |
+| [std::string](triangle_8cpp#variable-string) | **[formulaBlockEnd](struct_doxybook2_1_1_config#variable-formulablockend)**  |
+| bool | **[replaceUnderscoresInAnchors](struct_doxybook2_1_1_config#variable-replaceunderscoresinanchors)**  |
 
 ## Public Attributes Documentation
 
@@ -476,4 +476,4 @@ bool replaceUnderscoresInAnchors {true};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,15 +11,15 @@ title: Math/CombinationWithoutRepetition.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::CombinationWithoutRepetition](Classes/structmodel_1_1_combination_without_repetition.md)**  |
-| struct | **[model::CombinationWithoutRepetition< k, k >](Classes/structmodel_1_1_combination_without_repetition_3_01k_00_01k_01_4.md)**  |
-| struct | **[model::CombinationWithoutRepetition< N, 1 >](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md)**  |
+| struct | **[model::CombinationWithoutRepetition](structmodel_1_1_combination_without_repetition)**  |
+| struct | **[model::CombinationWithoutRepetition< k, k >](structmodel_1_1_combination_without_repetition_3_01k_00_01k_01_4)**  |
+| struct | **[model::CombinationWithoutRepetition< N, 1 >](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4)**  |
 
 
 
@@ -117,4 +117,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

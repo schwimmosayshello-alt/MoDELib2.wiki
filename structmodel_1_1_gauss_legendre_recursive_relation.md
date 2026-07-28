@@ -17,9 +17,9 @@ The P_n(x) = (2n-1)/n * x * P_(n-1) - (n-1)/n * P_(n-2)  [More...](#detailed-des
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[a](Classes/structmodel_1_1_gauss_legendre_recursive_relation.md#function-a)**(const int & n)<br>Class template defining the coefficients [A](Classes/class_a.md), [B](Classes/class_b.md) and [C](Classes/class_c.md) of the recursive relation for orthogonal Legendre polinomials: P_n(x) = (A_n*x+B_n) * P_(n-1) - C_n * P_(n-2)  |
-| double | **[b](Classes/structmodel_1_1_gauss_legendre_recursive_relation.md#function-b)**(const int & n)<br>The coefficient b.  |
-| double | **[c](Classes/structmodel_1_1_gauss_legendre_recursive_relation.md#function-c)**(const int & n)<br>The coefficient c.  |
+| double | **[a](structmodel_1_1_gauss_legendre_recursive_relation#function-a)**(const int & n)<br>Class template defining the coefficients [A](class_a), [B](class_b) and [C](class_c) of the recursive relation for orthogonal Legendre polinomials: P_n(x) = (A_n*x+B_n) * P_(n-1) - C_n * P_(n-2)  |
+| double | **[b](structmodel_1_1_gauss_legendre_recursive_relation#function-b)**(const int & n)<br>The coefficient b.  |
+| double | **[c](structmodel_1_1_gauss_legendre_recursive_relation#function-c)**(const int & n)<br>The coefficient c.  |
 
 ## Detailed Description
 
@@ -45,7 +45,7 @@ static inline double a(
 )
 ```
 
-Class template defining the coefficients [A](Classes/class_a.md), [B](Classes/class_b.md) and [C](Classes/class_c.md) of the recursive relation for orthogonal Legendre polinomials: P_n(x) = (A_n*x+B_n) * P_(n-1) - C_n * P_(n-2) 
+Class template defining the coefficients [A](class_a), [B](class_b) and [C](class_c) of the recursive relation for orthogonal Legendre polinomials: P_n(x) = (A_n*x+B_n) * P_(n-1) - C_n * P_(n-2) 
 
 The coefficient a 
 
@@ -72,4 +72,4 @@ The coefficient c.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

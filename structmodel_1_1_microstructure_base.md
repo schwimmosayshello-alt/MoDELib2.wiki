@@ -12,54 +12,54 @@ title: model::MicrostructureBase
 
 `#include <MicrostructureBase.h>`
 
-Inherited by [model::MicrostructureContainer< _dim >](Classes/structmodel_1_1_microstructure_container.md), [model::ClusterDynamics< dim >](Classes/structmodel_1_1_cluster_dynamics.md), [model::DislocationNetwork< dim >](Classes/classmodel_1_1_dislocation_network.md), [model::ElasticDeformation< dim >](Classes/structmodel_1_1_elastic_deformation.md), [model::InclusionMicrostructure< dim >](Classes/structmodel_1_1_inclusion_microstructure.md), [model::MicrostructureContainer< dim >](Classes/structmodel_1_1_microstructure_container.md)
+Inherited by [model::MicrostructureContainer< _dim >](structmodel_1_1_microstructure_container), [model::ClusterDynamics< dim >](structmodel_1_1_cluster_dynamics), [model::DislocationNetwork< dim >](classmodel_1_1_dislocation_network), [model::ElasticDeformation< dim >](structmodel_1_1_elastic_deformation), [model::InclusionMicrostructure< dim >](structmodel_1_1_inclusion_microstructure), [model::MicrostructureContainer< dim >](structmodel_1_1_microstructure_container)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > | **[MicrostructureContainerType](Classes/structmodel_1_1_microstructure_base.md#typedef-microstructurecontainertype)**  |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim > | **[SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim)**  |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) | **[ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype)**  |
-| typedef [FiniteElement](Classes/classmodel_1_1_finite_element.md)< [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) > | **[FiniteElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-finiteelementtype)**  |
-| typedef ElementType::NodeType | **[NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [mSize](Classes/structmodel_1_1_microstructure_base.md#variable-msize), 1 > | **[VectorMSize](Classes/structmodel_1_1_microstructure_base.md#typedef-vectormsize)**  |
+| typedef [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > | **[MicrostructureContainerType](structmodel_1_1_microstructure_base#typedef-microstructurecontainertype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, dim > | **[SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) | **[ElementType](structmodel_1_1_microstructure_base#typedef-elementtype)**  |
+| typedef [FiniteElement](classmodel_1_1_finite_element)< [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) > | **[FiniteElementType](structmodel_1_1_microstructure_base#typedef-finiteelementtype)**  |
+| typedef ElementType::NodeType | **[NodeType](structmodel_1_1_microstructure_base#typedef-nodetype)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [mSize](structmodel_1_1_microstructure_base#variable-msize), 1 > | **[VectorMSize](structmodel_1_1_microstructure_base#typedef-vectormsize)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-microstructurebase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & tag_in, [MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)< dim > & m_in) |
-| virtual | **[~MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md#function-~microstructurebase)**() =default |
-| double | **[timeSinceLastUpdate](Classes/structmodel_1_1_microstructure_base.md#function-timesincelastupdate)**() const |
-| std::set< const [Grain](Classes/classmodel_1_1_grain.md)< dim > * > | **[pointGrains](Classes/structmodel_1_1_microstructure_base.md#function-pointgrains)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & x, const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) *const node, const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) *const ele, const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) *const guess) const |
-| virtual void | **[initializeConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-initializeconfiguration)**(const [DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) =0 |
-| virtual void | **[solve](Classes/structmodel_1_1_microstructure_base.md#function-solve)**() =0 |
-| virtual void | **[reSolve](Classes/structmodel_1_1_microstructure_base.md#function-resolve)**() =0 |
-| virtual double | **[getDt](Classes/structmodel_1_1_microstructure_base.md#function-getdt)**() const =0 |
-| virtual void | **[output](Classes/structmodel_1_1_microstructure_base.md#function-output)**([DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)< dim > & configIO, [DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const =0 |
-| virtual void | **[updateConfiguration](Classes/structmodel_1_1_microstructure_base.md#function-updateconfiguration)**() =0 |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[averagePlasticDistortion](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortion)**() const =0 |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_base.md#function-averageplasticdistortionrate)**() const =0 |
-| virtual [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) | **[displacement](Classes/structmodel_1_1_microstructure_base.md#function-displacement)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & , const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const , const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const , const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const ) const =0 |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[stress](Classes/structmodel_1_1_microstructure_base.md#function-stress)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & , const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const , const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const , const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const ) const =0 |
-| virtual [MatrixDim](Classes/structmodel_1_1_microstructure_base.md#typedef-matrixdim) | **[averageStress](Classes/structmodel_1_1_microstructure_base.md#function-averagestress)**() const =0 |
-| virtual [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) | **[inelasticDisplacementRate](Classes/structmodel_1_1_microstructure_base.md#function-inelasticdisplacementrate)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & , const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const , const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const , const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const ) const =0 |
-| virtual [VectorMSize](Classes/structmodel_1_1_microstructure_base.md#typedef-vectormsize) | **[mobileConcentration](Classes/structmodel_1_1_microstructure_base.md#function-mobileconcentration)**(const [VectorDim](Classes/structmodel_1_1_microstructure_base.md#typedef-vectordim) & , const [NodeType](Classes/structmodel_1_1_microstructure_base.md#typedef-nodetype) * const , const [ElementType](Classes/structmodel_1_1_microstructure_base.md#typedef-elementtype) * const , const [SimplexDim](Classes/structmodel_1_1_microstructure_base.md#typedef-simplexdim) * const ) const =0 |
-| Eigen::Matrix< double, Eigen::Dynamic, dim > | **[displacement](Classes/structmodel_1_1_microstructure_base.md#function-displacement)**(Eigen::Ref< const Eigen::Matrix< double, Eigen::Dynamic, dim >> points) const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, dim > > | **[stress](Classes/structmodel_1_1_microstructure_base.md#function-stress)**(Eigen::Ref< const Eigen::Matrix< double, Eigen::Dynamic, dim >> points) const |
+| | **[MicrostructureBase](structmodel_1_1_microstructure_base#function-microstructurebase)**(const [std::string](triangle_8cpp#variable-string) & tag_in, [MicrostructureContainer](structmodel_1_1_microstructure_container)< dim > & m_in) |
+| virtual | **[~MicrostructureBase](structmodel_1_1_microstructure_base#function-~microstructurebase)**() =default |
+| double | **[timeSinceLastUpdate](structmodel_1_1_microstructure_base#function-timesincelastupdate)**() const |
+| std::set< const [Grain](classmodel_1_1_grain)< dim > * > | **[pointGrains](structmodel_1_1_microstructure_base#function-pointgrains)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & x, const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) *const node, const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) *const ele, const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) *const guess) const |
+| virtual void | **[initializeConfiguration](structmodel_1_1_microstructure_base#function-initializeconfiguration)**(const [DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, const std::ofstream & f_file, const std::ofstream & F_labels) =0 |
+| virtual void | **[solve](structmodel_1_1_microstructure_base#function-solve)**() =0 |
+| virtual void | **[reSolve](structmodel_1_1_microstructure_base#function-resolve)**() =0 |
+| virtual double | **[getDt](structmodel_1_1_microstructure_base#function-getdt)**() const =0 |
+| virtual void | **[output](structmodel_1_1_microstructure_base#function-output)**([DDconfigIO](classmodel_1_1_d_dconfig_i_o)< dim > & configIO, [DDauxIO](structmodel_1_1_d_daux_i_o)< dim > & auxIO, std::ofstream & f_file, std::ofstream & F_labels) const =0 |
+| virtual void | **[updateConfiguration](structmodel_1_1_microstructure_base#function-updateconfiguration)**() =0 |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[averagePlasticDistortion](structmodel_1_1_microstructure_base#function-averageplasticdistortion)**() const =0 |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[averagePlasticDistortionRate](structmodel_1_1_microstructure_base#function-averageplasticdistortionrate)**() const =0 |
+| virtual [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) | **[displacement](structmodel_1_1_microstructure_base#function-displacement)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & , const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const , const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const , const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const ) const =0 |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[stress](structmodel_1_1_microstructure_base#function-stress)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & , const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const , const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const , const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const ) const =0 |
+| virtual [MatrixDim](structmodel_1_1_microstructure_base#typedef-matrixdim) | **[averageStress](structmodel_1_1_microstructure_base#function-averagestress)**() const =0 |
+| virtual [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) | **[inelasticDisplacementRate](structmodel_1_1_microstructure_base#function-inelasticdisplacementrate)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & , const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const , const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const , const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const ) const =0 |
+| virtual [VectorMSize](structmodel_1_1_microstructure_base#typedef-vectormsize) | **[mobileConcentration](structmodel_1_1_microstructure_base#function-mobileconcentration)**(const [VectorDim](structmodel_1_1_microstructure_base#typedef-vectordim) & , const [NodeType](structmodel_1_1_microstructure_base#typedef-nodetype) * const , const [ElementType](structmodel_1_1_microstructure_base#typedef-elementtype) * const , const [SimplexDim](structmodel_1_1_microstructure_base#typedef-simplexdim) * const ) const =0 |
+| Eigen::Matrix< double, Eigen::Dynamic, dim > | **[displacement](structmodel_1_1_microstructure_base#function-displacement)**(Eigen::Ref< const Eigen::Matrix< double, Eigen::Dynamic, dim >> points) const |
+| [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, dim > > | **[stress](structmodel_1_1_microstructure_base#function-stress)**(Eigen::Ref< const Eigen::Matrix< double, Eigen::Dynamic, dim >> points) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[mSize](Classes/structmodel_1_1_microstructure_base.md#variable-msize)**  |
-| constexpr int | **[iSize](Classes/structmodel_1_1_microstructure_base.md#variable-isize)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_microstructure_base.md#variable-tag)**  |
-| [MicrostructureContainerType](Classes/structmodel_1_1_microstructure_base.md#typedef-microstructurecontainertype) & | **[microstructures](Classes/structmodel_1_1_microstructure_base.md#variable-microstructures)**  |
-| double | **[lastUpdateTime](Classes/structmodel_1_1_microstructure_base.md#variable-lastupdatetime)**  |
+| constexpr int | **[mSize](structmodel_1_1_microstructure_base#variable-msize)**  |
+| constexpr int | **[iSize](structmodel_1_1_microstructure_base#variable-isize)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_microstructure_base#variable-tag)**  |
+| [MicrostructureContainerType](structmodel_1_1_microstructure_base#typedef-microstructurecontainertype) & | **[microstructures](structmodel_1_1_microstructure_base#variable-microstructures)**  |
+| double | **[lastUpdateTime](structmodel_1_1_microstructure_base#variable-lastupdatetime)**  |
 
 ## Detailed Description
 
@@ -175,7 +175,7 @@ virtual void initializeConfiguration(
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::initializeConfiguration](Classes/structmodel_1_1_cluster_dynamics.md#function-initializeconfiguration), [model::DislocationNetwork::initializeConfiguration](Classes/classmodel_1_1_dislocation_network.md#function-initializeconfiguration), [model::MicrostructureContainer::initializeConfiguration](Classes/structmodel_1_1_microstructure_container.md#function-initializeconfiguration), [model::MicrostructureContainer::initializeConfiguration](Classes/structmodel_1_1_microstructure_container.md#function-initializeconfiguration), [model::ElasticDeformation::initializeConfiguration](Classes/structmodel_1_1_elastic_deformation.md#function-initializeconfiguration), [model::InclusionMicrostructure::initializeConfiguration](Classes/structmodel_1_1_inclusion_microstructure.md#function-initializeconfiguration)
+**Reimplemented by**: [model::ClusterDynamics::initializeConfiguration](structmodel_1_1_cluster_dynamics#function-initializeconfiguration), [model::DislocationNetwork::initializeConfiguration](classmodel_1_1_dislocation_network#function-initializeconfiguration), [model::MicrostructureContainer::initializeConfiguration](structmodel_1_1_microstructure_container#function-initializeconfiguration), [model::MicrostructureContainer::initializeConfiguration](structmodel_1_1_microstructure_container#function-initializeconfiguration), [model::ElasticDeformation::initializeConfiguration](structmodel_1_1_elastic_deformation#function-initializeconfiguration), [model::InclusionMicrostructure::initializeConfiguration](structmodel_1_1_inclusion_microstructure#function-initializeconfiguration)
 
 
 ### function solve
@@ -185,7 +185,7 @@ virtual void solve() =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::solve](Classes/structmodel_1_1_cluster_dynamics.md#function-solve), [model::DislocationNetwork::solve](Classes/classmodel_1_1_dislocation_network.md#function-solve), [model::MicrostructureContainer::solve](Classes/structmodel_1_1_microstructure_container.md#function-solve), [model::MicrostructureContainer::solve](Classes/structmodel_1_1_microstructure_container.md#function-solve), [model::ElasticDeformation::solve](Classes/structmodel_1_1_elastic_deformation.md#function-solve), [model::InclusionMicrostructure::solve](Classes/structmodel_1_1_inclusion_microstructure.md#function-solve)
+**Reimplemented by**: [model::ClusterDynamics::solve](structmodel_1_1_cluster_dynamics#function-solve), [model::DislocationNetwork::solve](classmodel_1_1_dislocation_network#function-solve), [model::MicrostructureContainer::solve](structmodel_1_1_microstructure_container#function-solve), [model::MicrostructureContainer::solve](structmodel_1_1_microstructure_container#function-solve), [model::ElasticDeformation::solve](structmodel_1_1_elastic_deformation#function-solve), [model::InclusionMicrostructure::solve](structmodel_1_1_inclusion_microstructure#function-solve)
 
 
 ### function reSolve
@@ -195,7 +195,7 @@ virtual void reSolve() =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::reSolve](Classes/structmodel_1_1_cluster_dynamics.md#function-resolve), [model::DislocationNetwork::reSolve](Classes/classmodel_1_1_dislocation_network.md#function-resolve), [model::MicrostructureContainer::reSolve](Classes/structmodel_1_1_microstructure_container.md#function-resolve), [model::MicrostructureContainer::reSolve](Classes/structmodel_1_1_microstructure_container.md#function-resolve), [model::ElasticDeformation::reSolve](Classes/structmodel_1_1_elastic_deformation.md#function-resolve), [model::InclusionMicrostructure::reSolve](Classes/structmodel_1_1_inclusion_microstructure.md#function-resolve)
+**Reimplemented by**: [model::ClusterDynamics::reSolve](structmodel_1_1_cluster_dynamics#function-resolve), [model::DislocationNetwork::reSolve](classmodel_1_1_dislocation_network#function-resolve), [model::MicrostructureContainer::reSolve](structmodel_1_1_microstructure_container#function-resolve), [model::MicrostructureContainer::reSolve](structmodel_1_1_microstructure_container#function-resolve), [model::ElasticDeformation::reSolve](structmodel_1_1_elastic_deformation#function-resolve), [model::InclusionMicrostructure::reSolve](structmodel_1_1_inclusion_microstructure#function-resolve)
 
 
 ### function getDt
@@ -205,7 +205,7 @@ virtual double getDt() const =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::getDt](Classes/structmodel_1_1_cluster_dynamics.md#function-getdt), [model::DislocationNetwork::getDt](Classes/classmodel_1_1_dislocation_network.md#function-getdt), [model::MicrostructureContainer::getDt](Classes/structmodel_1_1_microstructure_container.md#function-getdt), [model::MicrostructureContainer::getDt](Classes/structmodel_1_1_microstructure_container.md#function-getdt), [model::ElasticDeformation::getDt](Classes/structmodel_1_1_elastic_deformation.md#function-getdt), [model::InclusionMicrostructure::getDt](Classes/structmodel_1_1_inclusion_microstructure.md#function-getdt)
+**Reimplemented by**: [model::ClusterDynamics::getDt](structmodel_1_1_cluster_dynamics#function-getdt), [model::DislocationNetwork::getDt](classmodel_1_1_dislocation_network#function-getdt), [model::MicrostructureContainer::getDt](structmodel_1_1_microstructure_container#function-getdt), [model::MicrostructureContainer::getDt](structmodel_1_1_microstructure_container#function-getdt), [model::ElasticDeformation::getDt](structmodel_1_1_elastic_deformation#function-getdt), [model::InclusionMicrostructure::getDt](structmodel_1_1_inclusion_microstructure#function-getdt)
 
 
 ### function output
@@ -220,7 +220,7 @@ virtual void output(
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::output](Classes/structmodel_1_1_cluster_dynamics.md#function-output), [model::DislocationNetwork::output](Classes/classmodel_1_1_dislocation_network.md#function-output), [model::MicrostructureContainer::output](Classes/structmodel_1_1_microstructure_container.md#function-output), [model::MicrostructureContainer::output](Classes/structmodel_1_1_microstructure_container.md#function-output), [model::ElasticDeformation::output](Classes/structmodel_1_1_elastic_deformation.md#function-output), [model::InclusionMicrostructure::output](Classes/structmodel_1_1_inclusion_microstructure.md#function-output)
+**Reimplemented by**: [model::ClusterDynamics::output](structmodel_1_1_cluster_dynamics#function-output), [model::DislocationNetwork::output](classmodel_1_1_dislocation_network#function-output), [model::MicrostructureContainer::output](structmodel_1_1_microstructure_container#function-output), [model::MicrostructureContainer::output](structmodel_1_1_microstructure_container#function-output), [model::ElasticDeformation::output](structmodel_1_1_elastic_deformation#function-output), [model::InclusionMicrostructure::output](structmodel_1_1_inclusion_microstructure#function-output)
 
 
 ### function updateConfiguration
@@ -230,7 +230,7 @@ virtual void updateConfiguration() =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::updateConfiguration](Classes/structmodel_1_1_cluster_dynamics.md#function-updateconfiguration), [model::DislocationNetwork::updateConfiguration](Classes/classmodel_1_1_dislocation_network.md#function-updateconfiguration), [model::MicrostructureContainer::updateConfiguration](Classes/structmodel_1_1_microstructure_container.md#function-updateconfiguration), [model::MicrostructureContainer::updateConfiguration](Classes/structmodel_1_1_microstructure_container.md#function-updateconfiguration), [model::ElasticDeformation::updateConfiguration](Classes/structmodel_1_1_elastic_deformation.md#function-updateconfiguration), [model::InclusionMicrostructure::updateConfiguration](Classes/structmodel_1_1_inclusion_microstructure.md#function-updateconfiguration)
+**Reimplemented by**: [model::ClusterDynamics::updateConfiguration](structmodel_1_1_cluster_dynamics#function-updateconfiguration), [model::DislocationNetwork::updateConfiguration](classmodel_1_1_dislocation_network#function-updateconfiguration), [model::MicrostructureContainer::updateConfiguration](structmodel_1_1_microstructure_container#function-updateconfiguration), [model::MicrostructureContainer::updateConfiguration](structmodel_1_1_microstructure_container#function-updateconfiguration), [model::ElasticDeformation::updateConfiguration](structmodel_1_1_elastic_deformation#function-updateconfiguration), [model::InclusionMicrostructure::updateConfiguration](structmodel_1_1_inclusion_microstructure#function-updateconfiguration)
 
 
 ### function averagePlasticDistortion
@@ -240,7 +240,7 @@ virtual MatrixDim averagePlasticDistortion() const =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::averagePlasticDistortion](Classes/structmodel_1_1_cluster_dynamics.md#function-averageplasticdistortion), [model::DislocationNetwork::averagePlasticDistortion](Classes/classmodel_1_1_dislocation_network.md#function-averageplasticdistortion), [model::MicrostructureContainer::averagePlasticDistortion](Classes/structmodel_1_1_microstructure_container.md#function-averageplasticdistortion), [model::MicrostructureContainer::averagePlasticDistortion](Classes/structmodel_1_1_microstructure_container.md#function-averageplasticdistortion), [model::ElasticDeformation::averagePlasticDistortion](Classes/structmodel_1_1_elastic_deformation.md#function-averageplasticdistortion), [model::InclusionMicrostructure::averagePlasticDistortion](Classes/structmodel_1_1_inclusion_microstructure.md#function-averageplasticdistortion)
+**Reimplemented by**: [model::ClusterDynamics::averagePlasticDistortion](structmodel_1_1_cluster_dynamics#function-averageplasticdistortion), [model::DislocationNetwork::averagePlasticDistortion](classmodel_1_1_dislocation_network#function-averageplasticdistortion), [model::MicrostructureContainer::averagePlasticDistortion](structmodel_1_1_microstructure_container#function-averageplasticdistortion), [model::MicrostructureContainer::averagePlasticDistortion](structmodel_1_1_microstructure_container#function-averageplasticdistortion), [model::ElasticDeformation::averagePlasticDistortion](structmodel_1_1_elastic_deformation#function-averageplasticdistortion), [model::InclusionMicrostructure::averagePlasticDistortion](structmodel_1_1_inclusion_microstructure#function-averageplasticdistortion)
 
 
 ### function averagePlasticDistortionRate
@@ -250,7 +250,7 @@ virtual MatrixDim averagePlasticDistortionRate() const =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::averagePlasticDistortionRate](Classes/structmodel_1_1_cluster_dynamics.md#function-averageplasticdistortionrate), [model::DislocationNetwork::averagePlasticDistortionRate](Classes/classmodel_1_1_dislocation_network.md#function-averageplasticdistortionrate), [model::MicrostructureContainer::averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_container.md#function-averageplasticdistortionrate), [model::MicrostructureContainer::averagePlasticDistortionRate](Classes/structmodel_1_1_microstructure_container.md#function-averageplasticdistortionrate), [model::ElasticDeformation::averagePlasticDistortionRate](Classes/structmodel_1_1_elastic_deformation.md#function-averageplasticdistortionrate), [model::InclusionMicrostructure::averagePlasticDistortionRate](Classes/structmodel_1_1_inclusion_microstructure.md#function-averageplasticdistortionrate)
+**Reimplemented by**: [model::ClusterDynamics::averagePlasticDistortionRate](structmodel_1_1_cluster_dynamics#function-averageplasticdistortionrate), [model::DislocationNetwork::averagePlasticDistortionRate](classmodel_1_1_dislocation_network#function-averageplasticdistortionrate), [model::MicrostructureContainer::averagePlasticDistortionRate](structmodel_1_1_microstructure_container#function-averageplasticdistortionrate), [model::MicrostructureContainer::averagePlasticDistortionRate](structmodel_1_1_microstructure_container#function-averageplasticdistortionrate), [model::ElasticDeformation::averagePlasticDistortionRate](structmodel_1_1_elastic_deformation#function-averageplasticdistortionrate), [model::InclusionMicrostructure::averagePlasticDistortionRate](structmodel_1_1_inclusion_microstructure#function-averageplasticdistortionrate)
 
 
 ### function displacement
@@ -265,7 +265,7 @@ virtual VectorDim displacement(
 ```
 
 
-**Reimplemented by**: [model::MicrostructureContainer::displacement](Classes/structmodel_1_1_microstructure_container.md#function-displacement), [model::MicrostructureContainer::displacement](Classes/structmodel_1_1_microstructure_container.md#function-displacement), [model::ElasticDeformation::displacement](Classes/structmodel_1_1_elastic_deformation.md#function-displacement)
+**Reimplemented by**: [model::MicrostructureContainer::displacement](structmodel_1_1_microstructure_container#function-displacement), [model::MicrostructureContainer::displacement](structmodel_1_1_microstructure_container#function-displacement), [model::ElasticDeformation::displacement](structmodel_1_1_elastic_deformation#function-displacement)
 
 
 ### function stress
@@ -280,7 +280,7 @@ virtual MatrixDim stress(
 ```
 
 
-**Reimplemented by**: [model::MicrostructureContainer::stress](Classes/structmodel_1_1_microstructure_container.md#function-stress), [model::MicrostructureContainer::stress](Classes/structmodel_1_1_microstructure_container.md#function-stress), [model::ElasticDeformation::stress](Classes/structmodel_1_1_elastic_deformation.md#function-stress)
+**Reimplemented by**: [model::MicrostructureContainer::stress](structmodel_1_1_microstructure_container#function-stress), [model::MicrostructureContainer::stress](structmodel_1_1_microstructure_container#function-stress), [model::ElasticDeformation::stress](structmodel_1_1_elastic_deformation#function-stress)
 
 
 ### function averageStress
@@ -290,7 +290,7 @@ virtual MatrixDim averageStress() const =0
 ```
 
 
-**Reimplemented by**: [model::ClusterDynamics::averageStress](Classes/structmodel_1_1_cluster_dynamics.md#function-averagestress), [model::DislocationNetwork::averageStress](Classes/classmodel_1_1_dislocation_network.md#function-averagestress), [model::MicrostructureContainer::averageStress](Classes/structmodel_1_1_microstructure_container.md#function-averagestress), [model::MicrostructureContainer::averageStress](Classes/structmodel_1_1_microstructure_container.md#function-averagestress), [model::ElasticDeformation::averageStress](Classes/structmodel_1_1_elastic_deformation.md#function-averagestress), [model::InclusionMicrostructure::averageStress](Classes/structmodel_1_1_inclusion_microstructure.md#function-averagestress)
+**Reimplemented by**: [model::ClusterDynamics::averageStress](structmodel_1_1_cluster_dynamics#function-averagestress), [model::DislocationNetwork::averageStress](classmodel_1_1_dislocation_network#function-averagestress), [model::MicrostructureContainer::averageStress](structmodel_1_1_microstructure_container#function-averagestress), [model::MicrostructureContainer::averageStress](structmodel_1_1_microstructure_container#function-averagestress), [model::ElasticDeformation::averageStress](structmodel_1_1_elastic_deformation#function-averagestress), [model::InclusionMicrostructure::averageStress](structmodel_1_1_inclusion_microstructure#function-averagestress)
 
 
 ### function inelasticDisplacementRate
@@ -305,7 +305,7 @@ virtual VectorDim inelasticDisplacementRate(
 ```
 
 
-**Reimplemented by**: [model::MicrostructureContainer::inelasticDisplacementRate](Classes/structmodel_1_1_microstructure_container.md#function-inelasticdisplacementrate), [model::MicrostructureContainer::inelasticDisplacementRate](Classes/structmodel_1_1_microstructure_container.md#function-inelasticdisplacementrate), [model::ElasticDeformation::inelasticDisplacementRate](Classes/structmodel_1_1_elastic_deformation.md#function-inelasticdisplacementrate)
+**Reimplemented by**: [model::MicrostructureContainer::inelasticDisplacementRate](structmodel_1_1_microstructure_container#function-inelasticdisplacementrate), [model::MicrostructureContainer::inelasticDisplacementRate](structmodel_1_1_microstructure_container#function-inelasticdisplacementrate), [model::ElasticDeformation::inelasticDisplacementRate](structmodel_1_1_elastic_deformation#function-inelasticdisplacementrate)
 
 
 ### function mobileConcentration
@@ -320,7 +320,7 @@ virtual VectorMSize mobileConcentration(
 ```
 
 
-**Reimplemented by**: [model::MicrostructureContainer::mobileConcentration](Classes/structmodel_1_1_microstructure_container.md#function-mobileconcentration), [model::MicrostructureContainer::mobileConcentration](Classes/structmodel_1_1_microstructure_container.md#function-mobileconcentration), [model::ElasticDeformation::mobileConcentration](Classes/structmodel_1_1_elastic_deformation.md#function-mobileconcentration)
+**Reimplemented by**: [model::MicrostructureContainer::mobileConcentration](structmodel_1_1_microstructure_container#function-mobileconcentration), [model::MicrostructureContainer::mobileConcentration](structmodel_1_1_microstructure_container#function-mobileconcentration), [model::ElasticDeformation::mobileConcentration](structmodel_1_1_elastic_deformation#function-mobileconcentration)
 
 
 ### function displacement
@@ -380,4 +380,4 @@ double lastUpdateTime;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

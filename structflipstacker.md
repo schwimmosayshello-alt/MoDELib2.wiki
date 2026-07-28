@@ -13,8 +13,8 @@ title: flipstacker
 
 |                | Name           |
 | -------------- | -------------- |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) | **[flippedtri](Classes/structflipstacker.md#variable-flippedtri)**  |
-| struct [flipstacker](Classes/structflipstacker.md) * | **[prevflip](Classes/structflipstacker.md#variable-prevflip)**  |
+| [triangle](triangle_8cpp#typedef-triangle) | **[flippedtri](structflipstacker#variable-flippedtri)**  |
+| struct [flipstacker](structflipstacker) * | **[prevflip](structflipstacker#variable-prevflip)**  |
 
 ## Public Attributes Documentation
 
@@ -34,4 +34,4 @@ struct flipstacker * prevflip;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

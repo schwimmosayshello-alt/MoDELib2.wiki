@@ -11,13 +11,13 @@ title: Utilities/InstanceCount.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::InstanceCount](Classes/classmodel_1_1_instance_count.md)** <br>[A](Classes/class_a.md) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
+| class | **[model::InstanceCount](classmodel_1_1_instance_count)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
 
 
 
@@ -94,4 +94,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

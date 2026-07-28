@@ -11,13 +11,13 @@ title: docstring
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[docstring::PyClass](Classes/classdocstring_1_1_py_class.md)**  |
+| class | **[docstring::PyClass](classdocstring_1_1_py_class)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[func](Namespaces/namespacedocstring.md#function-func)**() |
+| def | **[func](namespacedocstring#function-func)**() |
 
 ## Detailed Description
 
@@ -56,4 +56,4 @@ More details.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

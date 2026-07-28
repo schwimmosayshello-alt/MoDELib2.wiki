@@ -18,14 +18,14 @@ Inherits from SpatialCellParticle< Derived, _dim >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef SpatialCellParticle< Derived, _dim > | **[SpatialCellParticleType](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4.md#typedef-spatialcellparticletype)**  |
-| typedef SpatialCellParticleType::VectorDimD | **[VectorDimD](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4.md#typedef-vectordimd)**  |
+| typedef SpatialCellParticle< Derived, _dim > | **[SpatialCellParticleType](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4#typedef-spatialcellparticletype)**  |
+| typedef SpatialCellParticleType::VectorDimD | **[VectorDimD](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4#typedef-vectordimd)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PointSource](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4.md#function-pointsource)**(const [VectorDimD](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4.md#typedef-vectordimd) & Pin) |
+| | **[PointSource](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4#function-pointsource)**(const [VectorDimD](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4#typedef-vectordimd) & Pin) |
 
 ## Detailed Description
 
@@ -62,9 +62,9 @@ inline PointSource(
 ```
 
 
-Pinthe position of this [PointSource](Classes/structmodel_1_1_point_source.md) Constructor initializes SpatialCellParticle
+Pinthe position of this [PointSource](structmodel_1_1_point_source) Constructor initializes SpatialCellParticle
 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

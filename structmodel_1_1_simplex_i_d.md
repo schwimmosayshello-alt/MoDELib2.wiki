@@ -18,22 +18,22 @@ Inherits from std::array< size_t, nVertices >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef size_t | **[ScalarIDType](Classes/structmodel_1_1_simplex_i_d.md#typedef-scalaridtype)**  |
-| typedef std::array< size_t, nVertices >::[size_type](Classes/structmodel_1_1_simplex_i_d.md#typedef-size-type) | **[size_type](Classes/structmodel_1_1_simplex_i_d.md#typedef-size-type)**  |
+| typedef size_t | **[ScalarIDType](structmodel_1_1_simplex_i_d#typedef-scalaridtype)**  |
+| typedef std::array< size_t, nVertices >::[size_type](structmodel_1_1_simplex_i_d#typedef-size-type) | **[size_type](structmodel_1_1_simplex_i_d#typedef-size-type)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SimplexID](Classes/structmodel_1_1_simplex_i_d.md#function-simplexid)**(const std::set< size_t > & set) |
-| [ScalarIDType](Classes/structmodel_1_1_simplex_i_d.md#typedef-scalaridtype) & | **[operator()](Classes/structmodel_1_1_simplex_i_d.md#function-operator())**(const [size_type](Classes/structmodel_1_1_simplex_i_d.md#typedef-size-type) & k) |
-| const [ScalarIDType](Classes/structmodel_1_1_simplex_i_d.md#typedef-scalaridtype) & | **[operator()](Classes/structmodel_1_1_simplex_i_d.md#function-operator())**(const [size_type](Classes/structmodel_1_1_simplex_i_d.md#typedef-size-type) & k) const |
+| | **[SimplexID](structmodel_1_1_simplex_i_d#function-simplexid)**(const std::set< size_t > & set) |
+| [ScalarIDType](structmodel_1_1_simplex_i_d#typedef-scalaridtype) & | **[operator()](structmodel_1_1_simplex_i_d#function-operator())**(const [size_type](structmodel_1_1_simplex_i_d#typedef-size-type) & k) |
+| const [ScalarIDType](structmodel_1_1_simplex_i_d#typedef-scalaridtype) & | **[operator()](structmodel_1_1_simplex_i_d#function-operator())**(const [size_type](structmodel_1_1_simplex_i_d#typedef-size-type) & k) const |
 
 ## Friends
 
 |                | Name           |
 | -------------- | -------------- |
-| T & | **[operator<<](Classes/structmodel_1_1_simplex_i_d.md#friend-operator<<)**(T & os, const [SimplexID](Classes/structmodel_1_1_simplex_i_d.md) & xID)  |
+| T & | **[operator<<](structmodel_1_1_simplex_i_d#friend-operator<<)**(T & os, const [SimplexID](structmodel_1_1_simplex_i_d) & xID)  |
 
 ## Detailed Description
 
@@ -102,4 +102,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

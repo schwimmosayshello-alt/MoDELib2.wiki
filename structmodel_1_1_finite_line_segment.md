@@ -12,34 +12,34 @@ title: model::FiniteLineSegment
 
 `#include <FiniteLineSegment.h>`
 
-Inherited by [model::MeshBoundarySegment< dim >](Classes/classmodel_1_1_mesh_boundary_segment.md), [model::MeshLine< dim >](Classes/structmodel_1_1_mesh_line.md)
+Inherited by [model::MeshBoundarySegment< dim >](classmodel_1_1_mesh_boundary_segment), [model::MeshLine< dim >](structmodel_1_1_mesh_line)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md#function-finitelinesegment)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & p0, const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & p1) |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[snap](Classes/structmodel_1_1_finite_line_segment.md#function-snap)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[snapToInfiniteLine](Classes/structmodel_1_1_finite_line_segment.md#function-snaptoinfiniteline)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| [SegmentSegmentDistance](Classes/structmodel_1_1_segment_segment_distance.md)< dim > | **[distanceTo](Classes/structmodel_1_1_finite_line_segment.md#function-distanceto)**(const [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)< dim > & other, const double & degeneracyValue =0.0) const |
-| double | **[distanceTo](Classes/structmodel_1_1_finite_line_segment.md#function-distanceto)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| bool | **[contains](Classes/structmodel_1_1_finite_line_segment.md#function-contains)**(const [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) & x) const |
-| double | **[length](Classes/structmodel_1_1_finite_line_segment.md#function-length)**() const |
-| bool | **[hasZeroLength](Classes/structmodel_1_1_finite_line_segment.md#function-haszerolength)**() const |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[center](Classes/structmodel_1_1_finite_line_segment.md#function-center)**() const |
+| | **[FiniteLineSegment](structmodel_1_1_finite_line_segment#function-finitelinesegment)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & p0, const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & p1) |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[snap](structmodel_1_1_finite_line_segment#function-snap)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[snapToInfiniteLine](structmodel_1_1_finite_line_segment#function-snaptoinfiniteline)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| [SegmentSegmentDistance](structmodel_1_1_segment_segment_distance)< dim > | **[distanceTo](structmodel_1_1_finite_line_segment#function-distanceto)**(const [FiniteLineSegment](structmodel_1_1_finite_line_segment)< dim > & other, const double & degeneracyValue =0.0) const |
+| double | **[distanceTo](structmodel_1_1_finite_line_segment#function-distanceto)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| bool | **[contains](structmodel_1_1_finite_line_segment#function-contains)**(const [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) & x) const |
+| double | **[length](structmodel_1_1_finite_line_segment#function-length)**() const |
+| bool | **[hasZeroLength](structmodel_1_1_finite_line_segment#function-haszerolength)**() const |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[center](structmodel_1_1_finite_line_segment#function-center)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[P0](Classes/structmodel_1_1_finite_line_segment.md#variable-p0)**  |
-| [VectorDim](Classes/structmodel_1_1_finite_line_segment.md#typedef-vectordim) | **[P1](Classes/structmodel_1_1_finite_line_segment.md#variable-p1)**  |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[P0](structmodel_1_1_finite_line_segment#variable-p0)**  |
+| [VectorDim](structmodel_1_1_finite_line_segment#typedef-vectordim) | **[P1](structmodel_1_1_finite_line_segment#variable-p1)**  |
 
 ## Detailed Description
 
@@ -78,9 +78,9 @@ VectorDim snap(
 ```
 
 
-xpoint to be snapped to the [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)
+xpoint to be snapped to the [FiniteLineSegment](structmodel_1_1_finite_line_segment)
 
-the closest point to x on the [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)
+the closest point to x on the [FiniteLineSegment](structmodel_1_1_finite_line_segment)
 
 
 miminime distance to the line: u=argMin{ (P0+u*(P1-P0)-x)^2 } (P0+u*(P1-P0)-x)*(P1-P0)=0 u=(x-P0)*(P1-P0)/(P1-P0)^2
@@ -95,9 +95,9 @@ VectorDim snapToInfiniteLine(
 ```
 
 
-xpoint to be snapped to the [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)
+xpoint to be snapped to the [FiniteLineSegment](structmodel_1_1_finite_line_segment)
 
-the closest point to x on the [FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)
+the closest point to x on the [FiniteLineSegment](structmodel_1_1_finite_line_segment)
 
 
 miminime distance to the line: u=argMin{ (P0+u*(P1-P0)-x)^2 } (P0+u*(P1-P0)-x)*(P1-P0)=0 u=(x-P0)*(P1-P0)/(P1-P0)^2
@@ -170,4 +170,4 @@ VectorDim P1;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

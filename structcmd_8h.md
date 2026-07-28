@@ -6,32 +6,32 @@ summary: A Documented file.
 
 # examples/structcmd.h
 
-[A](Classes/class_a.md) Documented file.  [More...](#detailed-description)
+[A](class_a) Documented file.  [More...](#detailed-description)
 
 ## Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef unsigned int | **[UINT32](Files/structcmd_8h.md#typedef-uint32)** <br>[A](Classes/class_a.md) type definition for a .  |
+| typedef unsigned int | **[UINT32](structcmd_8h#typedef-uint32)** <br>[A](class_a) type definition for a .  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[open](Files/structcmd_8h.md#function-open)**(const char * pathname, int flags)<br>Opens a file descriptor.  |
-| int | **[close](Files/structcmd_8h.md#function-close)**(int fd)<br>Closes the file descriptor _fd_.  |
-| size_t | **[write](Files/structcmd_8h.md#function-write)**(int fd, const char * buf, size_t count)<br>Writes _count_ bytes from _buf_ to the filedescriptor _fd_.  |
-| int | **[read](Files/structcmd_8h.md#function-read)**(int fd, char * buf, size_t count)<br>Read bytes from a file descriptor.  |
+| int | **[open](structcmd_8h#function-open)**(const char * pathname, int flags)<br>Opens a file descriptor.  |
+| int | **[close](structcmd_8h#function-close)**(int fd)<br>Closes the file descriptor _fd_.  |
+| size_t | **[write](structcmd_8h#function-write)**(int fd, const char * buf, size_t count)<br>Writes _count_ bytes from _buf_ to the filedescriptor _fd_.  |
+| int | **[read](structcmd_8h#function-read)**(int fd, char * buf, size_t count)<br>Read bytes from a file descriptor.  |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[errno](Files/structcmd_8h.md#variable-errno)** <br>Contains the last error code.  |
+| int | **[errno](structcmd_8h#variable-errno)** <br>Contains the last error code.  |
 
 ## Detailed Description
 
-[A](Classes/class_a.md) Documented file. 
+[A](class_a) Documented file. 
 
 Details. 
 
@@ -43,7 +43,7 @@ Details.
 typedef unsigned int UINT32;
 ```
 
-[A](Classes/class_a.md) type definition for a . 
+[A](class_a) type definition for a . 
 
 Details. 
 
@@ -151,4 +151,4 @@ int read(int,char *,size_t);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

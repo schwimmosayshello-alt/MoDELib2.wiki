@@ -11,7 +11,7 @@ title: interpolation1D/interpolation1D/test.py
 
 | Name           |
 | -------------- |
-| **[test](Namespaces/namespacetest.md)**  |
+| **[test](namespacetest)**  |
 
 
 
@@ -69,4 +69,4 @@ plt.show()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

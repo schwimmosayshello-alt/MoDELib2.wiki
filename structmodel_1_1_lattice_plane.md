@@ -12,42 +12,42 @@ title: model::LatticePlane
 
 `#include <LatticePlane.h>`
 
-Inherited by [model::GlidePlane< dim >](Classes/structmodel_1_1_glide_plane.md)
+Inherited by [model::GlidePlane< dim >](structmodel_1_1_glide_plane)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim), 1 > | **[VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > | **[LatticeVectorType](Classes/structmodel_1_1_lattice_plane.md#typedef-latticevectortype)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim), 1 > | **[VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > | **[LatticeVectorType](Classes/structmodel_1_1_lattice_plane.md#typedef-latticevectortype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_lattice_plane#variable-dim), 1 > | **[VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_lattice_plane#variable-dim) > | **[LatticeVectorType](structmodel_1_1_lattice_plane#typedef-latticevectortype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_lattice_plane#variable-dim), 1 > | **[VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_lattice_plane#variable-dim) > | **[LatticeVectorType](structmodel_1_1_lattice_plane#typedef-latticevectortype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| std::pair< bool, long int > | **[computeHeight](Classes/structmodel_1_1_lattice_plane.md#function-computeheight)**(const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r, const [VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd) & P) |
-| std::pair< bool, long int > | **[computeHeight](Classes/structmodel_1_1_lattice_plane.md#function-computeheight)**(const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r, const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & L) |
-| std::pair< bool, long int > | **[computeHeight](Classes/structmodel_1_1_lattice_plane.md#function-computeheight)**(const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r, const [VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd) & P) |
-| std::pair< bool, long int > | **[computeHeight](Classes/structmodel_1_1_lattice_plane.md#function-computeheight)**(const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r, const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & L) |
-| | **[LatticePlane](Classes/structmodel_1_1_lattice_plane.md#function-latticeplane)**(const [VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r) |
-| | **[LatticePlane](Classes/structmodel_1_1_lattice_plane.md#function-latticeplane)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & L, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r) |
-| | **[LatticePlane](Classes/structmodel_1_1_lattice_plane.md#function-latticeplane)**(const long int & hin, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r) |
-| [VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd) | **[planeOrigin](Classes/structmodel_1_1_lattice_plane.md#function-planeorigin)**() const |
-| | **[LatticePlane](Classes/structmodel_1_1_lattice_plane.md#function-latticeplane)**(const [VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r) |
-| | **[LatticePlane](Classes/structmodel_1_1_lattice_plane.md#function-latticeplane)**(const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & L, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r) |
-| | **[LatticePlane](Classes/structmodel_1_1_lattice_plane.md#function-latticeplane)**(const long int & hin, const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > & r) |
-| [VectorDimD](Classes/structmodel_1_1_lattice_plane.md#typedef-vectordimd) | **[planeOrigin](Classes/structmodel_1_1_lattice_plane.md#function-planeorigin)**() const |
+| std::pair< bool, long int > | **[computeHeight](structmodel_1_1_lattice_plane#function-computeheight)**(const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r, const [VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd) & P) |
+| std::pair< bool, long int > | **[computeHeight](structmodel_1_1_lattice_plane#function-computeheight)**(const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r, const [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & L) |
+| std::pair< bool, long int > | **[computeHeight](structmodel_1_1_lattice_plane#function-computeheight)**(const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r, const [VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd) & P) |
+| std::pair< bool, long int > | **[computeHeight](structmodel_1_1_lattice_plane#function-computeheight)**(const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r, const [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & L) |
+| | **[LatticePlane](structmodel_1_1_lattice_plane#function-latticeplane)**(const [VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r) |
+| | **[LatticePlane](structmodel_1_1_lattice_plane#function-latticeplane)**(const [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & L, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r) |
+| | **[LatticePlane](structmodel_1_1_lattice_plane#function-latticeplane)**(const long int & hin, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r) |
+| [VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd) | **[planeOrigin](structmodel_1_1_lattice_plane#function-planeorigin)**() const |
+| | **[LatticePlane](structmodel_1_1_lattice_plane#function-latticeplane)**(const [VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd) & P, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r) |
+| | **[LatticePlane](structmodel_1_1_lattice_plane#function-latticeplane)**(const [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & L, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r) |
+| | **[LatticePlane](structmodel_1_1_lattice_plane#function-latticeplane)**(const long int & hin, const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > & r) |
+| [VectorDimD](structmodel_1_1_lattice_plane#typedef-vectordimd) | **[planeOrigin](structmodel_1_1_lattice_plane#function-planeorigin)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim)**  |
-| const [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > | **[key](Classes/structmodel_1_1_lattice_plane.md#variable-key)**  |
-| const [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) > | **[n](Classes/structmodel_1_1_lattice_plane.md#variable-n)**  |
-| const [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< [dim](Classes/structmodel_1_1_lattice_plane.md#variable-dim) >::LongIntType | **[planeIndex](Classes/structmodel_1_1_lattice_plane.md#variable-planeindex)**  |
+| constexpr int | **[dim](structmodel_1_1_lattice_plane#variable-dim)**  |
+| const [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< [dim](structmodel_1_1_lattice_plane#variable-dim) > | **[key](structmodel_1_1_lattice_plane#variable-key)**  |
+| const [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_lattice_plane#variable-dim) > | **[n](structmodel_1_1_lattice_plane#variable-n)**  |
+| const [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< [dim](structmodel_1_1_lattice_plane#variable-dim) >::LongIntType | **[planeIndex](structmodel_1_1_lattice_plane#variable-planeindex)**  |
 
 ## Public Types Documentation
 
@@ -237,4 +237,4 @@ const LatticePlaneKey< dim >::LongIntType planeIndex;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

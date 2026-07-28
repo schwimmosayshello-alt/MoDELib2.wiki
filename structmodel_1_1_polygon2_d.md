@@ -16,9 +16,9 @@ title: model::Polygon2D
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename PointType \> <br>double | **[area](Classes/structmodel_1_1_polygon2_d.md#function-area)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< PointType > & points) |
-| template <typename PointType \> <br>double | **[isLeft](Classes/structmodel_1_1_polygon2_d.md#function-isleft)**(const PointType & P0, const PointType & P1, const PointType & P2) |
-| template <typename PointType \> <br>int | **[windingNumber](Classes/structmodel_1_1_polygon2_d.md#function-windingnumber)**(const PointType & P, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< PointType > & V) |
+| template <typename PointType \> <br>double | **[area](structmodel_1_1_polygon2_d#function-area)**(const [std::vector](infinite_displacement_8m#function-vector)< PointType > & points) |
+| template <typename PointType \> <br>double | **[isLeft](structmodel_1_1_polygon2_d#function-isleft)**(const PointType & P0, const PointType & P1, const PointType & P2) |
+| template <typename PointType \> <br>int | **[windingNumber](structmodel_1_1_polygon2_d#function-windingnumber)**(const PointType & P, const [std::vector](infinite_displacement_8m#function-vector)< PointType > & V) |
 
 ## Public Functions Documentation
 
@@ -57,4 +57,4 @@ static inline int windingNumber(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

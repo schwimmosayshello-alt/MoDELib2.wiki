@@ -12,254 +12,254 @@ title: model::DislocationSegment
 
 `#include <DislocationSegment.h>`
 
-Inherits from [model::NetworkLink< DislocationSegment< dim > >](Classes/classmodel_1_1_network_link.md), [model::SplineSegment< dim, 0 >](Classes/classmodel_1_1_spline_segment.md), [model::DislocationQuadraturePointContainer< dim >](Classes/classmodel_1_1_dislocation_quadrature_point_container.md), [model::StaticID< Derived >](Classes/classmodel_1_1_static_i_d.md), [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md), [model::NetworkBase< Derived, std::pair< size_t, size_t > >](Classes/classmodel_1_1_network_base.md), std::set< TypeTraits< Derived >::LoopLinkType * >, [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](Classes/classmodel_1_1_parametric_curve.md)
+Inherits from [model::NetworkLink< DislocationSegment< dim > >](classmodel_1_1_network_link), [model::SplineSegment< dim, 0 >](classmodel_1_1_spline_segment), [model::DislocationQuadraturePointContainer< dim >](classmodel_1_1_dislocation_quadrature_point_container), [model::StaticID< Derived >](classmodel_1_1_static_i_d), [model::CRTP< Derived >](classmodel_1_1_c_r_t_p), [model::NetworkBase< Derived, std::pair< size_t, size_t > >](classmodel_1_1_network_base), std::set< TypeTraits< Derived >::LoopLinkType * >, [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](classmodel_1_1_parametric_curve)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationSegment](Classes/classmodel_1_1_dislocation_segment.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > > | **[TraitsType](Classes/classmodel_1_1_dislocation_segment.md#typedef-traitstype)**  |
-| typedef TraitsType::LoopNetworkType | **[LoopNetworkType](Classes/classmodel_1_1_dislocation_segment.md#typedef-loopnetworktype)**  |
-| typedef [TraitsType::LoopType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-looptype) | **[LoopType](Classes/classmodel_1_1_dislocation_segment.md#typedef-looptype)**  |
-| typedef [TraitsType::LoopNodeType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-loopnodetype) | **[LoopNodeType](Classes/classmodel_1_1_dislocation_segment.md#typedef-loopnodetype)**  |
-| typedef TraitsType::LoopLinkType | **[LoopLinkType](Classes/classmodel_1_1_dislocation_segment.md#typedef-looplinktype)**  |
-| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](Classes/classmodel_1_1_dislocation_segment.md#typedef-networknodetype)**  |
-| typedef [TraitsType::NetworkLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networklinktype) | **[NetworkLinkType](Classes/classmodel_1_1_dislocation_segment.md#typedef-networklinktype)**  |
-| typedef [TraitsType::FlowType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-flowtype) | **[FlowType](Classes/classmodel_1_1_dislocation_segment.md#typedef-flowtype)**  |
-| typedef TraitsType::VectorDim | **[VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim)**  |
-| typedef [TraitsType::MatrixDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-matrixdim) | **[MatrixDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-matrixdim)**  |
-| typedef [TraitsType::MeshLocation](Classes/structmodel_1_1_dislocation_network_traits_base.md#enum-meshlocation) | **[MeshLocation](Classes/classmodel_1_1_dislocation_segment.md#typedef-meshlocation)**  |
-| typedef [SplineSegment](Classes/classmodel_1_1_spline_segment.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), 0 > | **[SplineSegmentType](Classes/classmodel_1_1_dislocation_segment.md#typedef-splinesegmenttype)**  |
-| typedef [SplineSegmentType::VectorNdof](Classes/classmodel_1_1_spline_segment.md#typedef-vectorndof) | **[VectorNdof](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectorndof)**  |
-| typedef [SplineSegmentType::MatrixNdof](Classes/classmodel_1_1_spline_segment.md#typedef-matrixndof) | **[MatrixNdof](Classes/classmodel_1_1_dislocation_segment.md#typedef-matrixndof)**  |
-| typedef [SplineSegmentType::VectorNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-vectorncoeff) | **[VectorNcoeff](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectorncoeff)**  |
-| typedef [Grain](Classes/classmodel_1_1_grain.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[GrainType](Classes/classmodel_1_1_dislocation_segment.md#typedef-graintype)**  |
-| typedef std::set< const [GrainType](Classes/classmodel_1_1_dislocation_segment.md#typedef-graintype) * > | **[GrainContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-graincontainertype)**  |
-| typedef [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[GlidePlaneType](Classes/classmodel_1_1_dislocation_segment.md#typedef-glideplanetype)**  |
-| typedef std::set< const [GlidePlaneType](Classes/classmodel_1_1_dislocation_segment.md#typedef-glideplanetype) * > | **[GlidePlaneContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-glideplanecontainertype)**  |
-| typedef [PlanarMeshFace](Classes/structmodel_1_1_planar_mesh_face.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[PlanarMeshFaceType](Classes/classmodel_1_1_dislocation_segment.md#typedef-planarmeshfacetype)**  |
-| typedef std::set< const [PlanarMeshFaceType](Classes/classmodel_1_1_dislocation_segment.md#typedef-planarmeshfacetype) * > | **[PlanarMeshFaceContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-planarmeshfacecontainertype)**  |
-| typedef [DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) >::[QuadratureDynamicType](Classes/structmodel_1_1_quadrature_dynamic.md) | **[QuadratureDynamicType](Classes/classmodel_1_1_dislocation_segment.md#typedef-quadraturedynamictype)**  |
-| typedef Eigen::Matrix< double, [mSize](Classes/classmodel_1_1_dislocation_segment.md#variable-msize), 2 > | **[ConcentrationMatrixType](Classes/classmodel_1_1_dislocation_segment.md#typedef-concentrationmatrixtype)**  |
-| typedef Eigen::Matrix< double, [mSize](Classes/classmodel_1_1_dislocation_segment.md#variable-msize), 1 > | **[ConcentrationVectorType](Classes/classmodel_1_1_dislocation_segment.md#typedef-concentrationvectortype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationSegment](classmodel_1_1_dislocation_segment)< [dim](classmodel_1_1_spline_segment#variable-dim) > > | **[TraitsType](classmodel_1_1_dislocation_segment#typedef-traitstype)**  |
+| typedef TraitsType::LoopNetworkType | **[LoopNetworkType](classmodel_1_1_dislocation_segment#typedef-loopnetworktype)**  |
+| typedef [TraitsType::LoopType](structmodel_1_1_dislocation_network_traits_base#typedef-looptype) | **[LoopType](classmodel_1_1_dislocation_segment#typedef-looptype)**  |
+| typedef [TraitsType::LoopNodeType](structmodel_1_1_dislocation_network_traits_base#typedef-loopnodetype) | **[LoopNodeType](classmodel_1_1_dislocation_segment#typedef-loopnodetype)**  |
+| typedef TraitsType::LoopLinkType | **[LoopLinkType](classmodel_1_1_dislocation_segment#typedef-looplinktype)**  |
+| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](classmodel_1_1_dislocation_segment#typedef-networknodetype)**  |
+| typedef [TraitsType::NetworkLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-networklinktype) | **[NetworkLinkType](classmodel_1_1_dislocation_segment#typedef-networklinktype)**  |
+| typedef [TraitsType::FlowType](structmodel_1_1_dislocation_network_traits_base#typedef-flowtype) | **[FlowType](classmodel_1_1_dislocation_segment#typedef-flowtype)**  |
+| typedef TraitsType::VectorDim | **[VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim)**  |
+| typedef [TraitsType::MatrixDim](structmodel_1_1_dislocation_network_traits_base#typedef-matrixdim) | **[MatrixDim](classmodel_1_1_dislocation_segment#typedef-matrixdim)**  |
+| typedef [TraitsType::MeshLocation](structmodel_1_1_dislocation_network_traits_base#enum-meshlocation) | **[MeshLocation](classmodel_1_1_dislocation_segment#typedef-meshlocation)**  |
+| typedef [SplineSegment](classmodel_1_1_spline_segment)< [dim](classmodel_1_1_spline_segment#variable-dim), 0 > | **[SplineSegmentType](classmodel_1_1_dislocation_segment#typedef-splinesegmenttype)**  |
+| typedef [SplineSegmentType::VectorNdof](classmodel_1_1_spline_segment#typedef-vectorndof) | **[VectorNdof](classmodel_1_1_dislocation_segment#typedef-vectorndof)**  |
+| typedef [SplineSegmentType::MatrixNdof](classmodel_1_1_spline_segment#typedef-matrixndof) | **[MatrixNdof](classmodel_1_1_dislocation_segment#typedef-matrixndof)**  |
+| typedef [SplineSegmentType::VectorNcoeff](classmodel_1_1_spline_segment#typedef-vectorncoeff) | **[VectorNcoeff](classmodel_1_1_dislocation_segment#typedef-vectorncoeff)**  |
+| typedef [Grain](classmodel_1_1_grain)< [dim](classmodel_1_1_spline_segment#variable-dim) > | **[GrainType](classmodel_1_1_dislocation_segment#typedef-graintype)**  |
+| typedef std::set< const [GrainType](classmodel_1_1_dislocation_segment#typedef-graintype) * > | **[GrainContainerType](classmodel_1_1_dislocation_segment#typedef-graincontainertype)**  |
+| typedef [GlidePlane](structmodel_1_1_glide_plane)< [dim](classmodel_1_1_spline_segment#variable-dim) > | **[GlidePlaneType](classmodel_1_1_dislocation_segment#typedef-glideplanetype)**  |
+| typedef std::set< const [GlidePlaneType](classmodel_1_1_dislocation_segment#typedef-glideplanetype) * > | **[GlidePlaneContainerType](classmodel_1_1_dislocation_segment#typedef-glideplanecontainertype)**  |
+| typedef [PlanarMeshFace](structmodel_1_1_planar_mesh_face)< [dim](classmodel_1_1_spline_segment#variable-dim) > | **[PlanarMeshFaceType](classmodel_1_1_dislocation_segment#typedef-planarmeshfacetype)**  |
+| typedef std::set< const [PlanarMeshFaceType](classmodel_1_1_dislocation_segment#typedef-planarmeshfacetype) * > | **[PlanarMeshFaceContainerType](classmodel_1_1_dislocation_segment#typedef-planarmeshfacecontainertype)**  |
+| typedef [DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point)< [dim](classmodel_1_1_spline_segment#variable-dim) >::[QuadratureDynamicType](structmodel_1_1_quadrature_dynamic) | **[QuadratureDynamicType](classmodel_1_1_dislocation_segment#typedef-quadraturedynamictype)**  |
+| typedef Eigen::Matrix< double, [mSize](classmodel_1_1_dislocation_segment#variable-msize), 2 > | **[ConcentrationMatrixType](classmodel_1_1_dislocation_segment#typedef-concentrationmatrixtype)**  |
+| typedef Eigen::Matrix< double, [mSize](classmodel_1_1_dislocation_segment#variable-msize), 1 > | **[ConcentrationVectorType](classmodel_1_1_dislocation_segment#typedef-concentrationvectortype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationSegment](Classes/classmodel_1_1_dislocation_segment.md#function-dislocationsegment)**([LoopNetworkType](Classes/classmodel_1_1_dislocation_segment.md#typedef-loopnetworktype) *const net, const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_dislocation_segment.md#typedef-networknodetype) > & nI, const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_dislocation_segment.md#typedef-networknodetype) > & nJ) |
-| void | **[addLoopLink](Classes/classmodel_1_1_dislocation_segment.md#function-addlooplink)**([LoopLinkType](Classes/classmodel_1_1_dislocation_segment.md#typedef-looplinktype) *const pL) |
-| void | **[removeLoopLink](Classes/classmodel_1_1_dislocation_segment.md#function-removelooplink)**([LoopLinkType](Classes/classmodel_1_1_dislocation_segment.md#typedef-looplinktype) *const pL) |
-| void | **[updateSlipSystem](Classes/classmodel_1_1_dislocation_segment.md#function-updateslipsystem)**() |
-| [MeshLocation](Classes/structmodel_1_1_dislocation_network_traits_base.md#enum-meshlocation) | **[meshLocation](Classes/classmodel_1_1_dislocation_segment.md#function-meshlocation)**() const |
-| bool | **[isBoundarySegment](Classes/classmodel_1_1_dislocation_segment.md#function-isboundarysegment)**() const |
-| bool | **[isGrainBoundarySegment](Classes/classmodel_1_1_dislocation_segment.md#function-isgrainboundarysegment)**() const |
-| void | **[updateGeometry](Classes/classmodel_1_1_dislocation_segment.md#function-updategeometry)**() |
-| const std::shared_ptr< [SlipSystem](Classes/structmodel_1_1_slip_system.md) > & | **[slipSystem](Classes/classmodel_1_1_dislocation_segment.md#function-slipsystem)**() const |
-| bool | **[hasZeroBurgers](Classes/classmodel_1_1_dislocation_segment.md#function-haszeroburgers)**() const |
-| bool | **[isGlissile](Classes/classmodel_1_1_dislocation_segment.md#function-isglissile)**() const |
-| bool | **[isSessile](Classes/classmodel_1_1_dislocation_segment.md#function-issessile)**() const |
-| const [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) & | **[burgers](Classes/classmodel_1_1_dislocation_segment.md#function-burgers)**() const |
-| const [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) & | **[glidePlaneNormal](Classes/classmodel_1_1_dislocation_segment.md#function-glideplanenormal)**() const |
-| void | **[addToGlobalAssembly](Classes/classmodel_1_1_dislocation_segment.md#function-addtoglobalassembly)**(std::deque< Eigen::Triplet< double > > & kqqT, Eigen::VectorXd & FQ) const |
-| void | **[createQuadraturePoints](Classes/classmodel_1_1_dislocation_segment.md#function-createquadraturepoints)**(const bool & isClimbStep) |
-| void | **[updateQuadraturePoints](Classes/classmodel_1_1_dislocation_segment.md#function-updatequadraturepoints)**(const bool & isClimbStep) |
-| int | **[velocityGroup](Classes/classmodel_1_1_dislocation_segment.md#function-velocitygroup)**(const double & maxVelocity, const std::set< int > & subcyclingBins) const |
-| [GlidePlaneContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-glideplanecontainertype) | **[glidePlanes](Classes/classmodel_1_1_dislocation_segment.md#function-glideplanes)**() const |
-| [PlanarMeshFaceContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-planarmeshfacecontainertype) | **[meshFaces](Classes/classmodel_1_1_dislocation_segment.md#function-meshfaces)**() const |
-| bool | **[isOnExternalBoundary](Classes/classmodel_1_1_dislocation_segment.md#function-isonexternalboundary)**() const |
-| bool | **[isOnInternalBoundary](Classes/classmodel_1_1_dislocation_segment.md#function-isoninternalboundary)**() const |
-| bool | **[isOnBoundary](Classes/classmodel_1_1_dislocation_segment.md#function-isonboundary)**() const |
-| [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) | **[bndNormal](Classes/classmodel_1_1_dislocation_segment.md#function-bndnormal)**() const |
-| [GrainContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-graincontainertype) | **[grains](Classes/classmodel_1_1_dislocation_segment.md#function-grains)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< std::pair< const [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > *const, const [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > *const  > > | **[parallelAndCoincidentGlidePlanes](Classes/classmodel_1_1_dislocation_segment.md#function-parallelandcoincidentglideplanes)**(const [GlidePlaneContainerType](Classes/classmodel_1_1_dislocation_segment.md#typedef-glideplanecontainertype) & other) const |
-| [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) | **[snapToGlidePlanes](Classes/classmodel_1_1_dislocation_segment.md#function-snaptoglideplanes)**(const [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) & P) const |
-| [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) | **[climbDirection](Classes/classmodel_1_1_dislocation_segment.md#function-climbdirection)**() const |
-| [ConcentrationMatrixType](Classes/classmodel_1_1_dislocation_segment.md#typedef-concentrationmatrixtype) | **[concentrationMatrices](Classes/classmodel_1_1_dislocation_segment.md#function-concentrationmatrices)**(const [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) & x, const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > & icp) const |
-| [ConcentrationVectorType](Classes/classmodel_1_1_dislocation_segment.md#typedef-concentrationvectortype) | **[clusterConcentration](Classes/classmodel_1_1_dislocation_segment.md#function-clusterconcentration)**(const [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) & x, const [ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > & icp) const |
-| void | **[initFromFile](Classes/classmodel_1_1_dislocation_segment.md#function-initfromfile)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
+| | **[DislocationSegment](classmodel_1_1_dislocation_segment#function-dislocationsegment)**([LoopNetworkType](classmodel_1_1_dislocation_segment#typedef-loopnetworktype) *const net, const std::shared_ptr< [NetworkNodeType](classmodel_1_1_dislocation_segment#typedef-networknodetype) > & nI, const std::shared_ptr< [NetworkNodeType](classmodel_1_1_dislocation_segment#typedef-networknodetype) > & nJ) |
+| void | **[addLoopLink](classmodel_1_1_dislocation_segment#function-addlooplink)**([LoopLinkType](classmodel_1_1_dislocation_segment#typedef-looplinktype) *const pL) |
+| void | **[removeLoopLink](classmodel_1_1_dislocation_segment#function-removelooplink)**([LoopLinkType](classmodel_1_1_dislocation_segment#typedef-looplinktype) *const pL) |
+| void | **[updateSlipSystem](classmodel_1_1_dislocation_segment#function-updateslipsystem)**() |
+| [MeshLocation](structmodel_1_1_dislocation_network_traits_base#enum-meshlocation) | **[meshLocation](classmodel_1_1_dislocation_segment#function-meshlocation)**() const |
+| bool | **[isBoundarySegment](classmodel_1_1_dislocation_segment#function-isboundarysegment)**() const |
+| bool | **[isGrainBoundarySegment](classmodel_1_1_dislocation_segment#function-isgrainboundarysegment)**() const |
+| void | **[updateGeometry](classmodel_1_1_dislocation_segment#function-updategeometry)**() |
+| const std::shared_ptr< [SlipSystem](structmodel_1_1_slip_system) > & | **[slipSystem](classmodel_1_1_dislocation_segment#function-slipsystem)**() const |
+| bool | **[hasZeroBurgers](classmodel_1_1_dislocation_segment#function-haszeroburgers)**() const |
+| bool | **[isGlissile](classmodel_1_1_dislocation_segment#function-isglissile)**() const |
+| bool | **[isSessile](classmodel_1_1_dislocation_segment#function-issessile)**() const |
+| const [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) & | **[burgers](classmodel_1_1_dislocation_segment#function-burgers)**() const |
+| const [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) & | **[glidePlaneNormal](classmodel_1_1_dislocation_segment#function-glideplanenormal)**() const |
+| void | **[addToGlobalAssembly](classmodel_1_1_dislocation_segment#function-addtoglobalassembly)**(std::deque< Eigen::Triplet< double > > & kqqT, Eigen::VectorXd & FQ) const |
+| void | **[createQuadraturePoints](classmodel_1_1_dislocation_segment#function-createquadraturepoints)**(const bool & isClimbStep) |
+| void | **[updateQuadraturePoints](classmodel_1_1_dislocation_segment#function-updatequadraturepoints)**(const bool & isClimbStep) |
+| int | **[velocityGroup](classmodel_1_1_dislocation_segment#function-velocitygroup)**(const double & maxVelocity, const std::set< int > & subcyclingBins) const |
+| [GlidePlaneContainerType](classmodel_1_1_dislocation_segment#typedef-glideplanecontainertype) | **[glidePlanes](classmodel_1_1_dislocation_segment#function-glideplanes)**() const |
+| [PlanarMeshFaceContainerType](classmodel_1_1_dislocation_segment#typedef-planarmeshfacecontainertype) | **[meshFaces](classmodel_1_1_dislocation_segment#function-meshfaces)**() const |
+| bool | **[isOnExternalBoundary](classmodel_1_1_dislocation_segment#function-isonexternalboundary)**() const |
+| bool | **[isOnInternalBoundary](classmodel_1_1_dislocation_segment#function-isoninternalboundary)**() const |
+| bool | **[isOnBoundary](classmodel_1_1_dislocation_segment#function-isonboundary)**() const |
+| [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) | **[bndNormal](classmodel_1_1_dislocation_segment#function-bndnormal)**() const |
+| [GrainContainerType](classmodel_1_1_dislocation_segment#typedef-graincontainertype) | **[grains](classmodel_1_1_dislocation_segment#function-grains)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< std::pair< const [GlidePlane](structmodel_1_1_glide_plane)< [dim](classmodel_1_1_spline_segment#variable-dim) > *const, const [GlidePlane](structmodel_1_1_glide_plane)< [dim](classmodel_1_1_spline_segment#variable-dim) > *const  > > | **[parallelAndCoincidentGlidePlanes](classmodel_1_1_dislocation_segment#function-parallelandcoincidentglideplanes)**(const [GlidePlaneContainerType](classmodel_1_1_dislocation_segment#typedef-glideplanecontainertype) & other) const |
+| [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) | **[snapToGlidePlanes](classmodel_1_1_dislocation_segment#function-snaptoglideplanes)**(const [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) & P) const |
+| [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) | **[climbDirection](classmodel_1_1_dislocation_segment#function-climbdirection)**() const |
+| [ConcentrationMatrixType](classmodel_1_1_dislocation_segment#typedef-concentrationmatrixtype) | **[concentrationMatrices](classmodel_1_1_dislocation_segment#function-concentrationmatrices)**(const [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) & x, const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< [dim](classmodel_1_1_spline_segment#variable-dim) > & icp) const |
+| [ConcentrationVectorType](classmodel_1_1_dislocation_segment#typedef-concentrationvectortype) | **[clusterConcentration](classmodel_1_1_dislocation_segment#function-clusterconcentration)**(const [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) & x, const [ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)< [dim](classmodel_1_1_spline_segment#variable-dim) > & icp) const |
+| void | **[initFromFile](classmodel_1_1_dislocation_segment#function-initfromfile)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[Ndof](Classes/classmodel_1_1_dislocation_segment.md#variable-ndof)**  |
-| constexpr int | **[Ncoeff](Classes/classmodel_1_1_dislocation_segment.md#variable-ncoeff)**  |
-| constexpr int | **[mSize](Classes/classmodel_1_1_dislocation_segment.md#variable-msize)**  |
-| const [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) | **[zeroVector](Classes/classmodel_1_1_dislocation_segment.md#variable-zerovector)**  |
-| double | **[quadPerLength](Classes/classmodel_1_1_dislocation_segment.md#variable-quadperlength)**  |
-| int | **[verboseDislocationSegment](Classes/classmodel_1_1_dislocation_segment.md#variable-verbosedislocationsegment)**  |
-| [VectorDim](Classes/classmodel_1_1_dislocation_segment.md#typedef-vectordim) | **[Burgers](Classes/classmodel_1_1_dislocation_segment.md#variable-burgers)**  |
-| double | **[BurgersNorm](Classes/classmodel_1_1_dislocation_segment.md#variable-burgersnorm)** <br>The Burgers vector.  |
-| [StraightDislocationSegment](Classes/classmodel_1_1_straight_dislocation_segment.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[straight](Classes/classmodel_1_1_dislocation_segment.md#variable-straight)**  |
-| std::shared_ptr< [SlipSystem](Classes/structmodel_1_1_slip_system.md) > | **[_slipSystem](Classes/classmodel_1_1_dislocation_segment.md#variable--slipsystem)**  |
+| constexpr int | **[Ndof](classmodel_1_1_dislocation_segment#variable-ndof)**  |
+| constexpr int | **[Ncoeff](classmodel_1_1_dislocation_segment#variable-ncoeff)**  |
+| constexpr int | **[mSize](classmodel_1_1_dislocation_segment#variable-msize)**  |
+| const [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) | **[zeroVector](classmodel_1_1_dislocation_segment#variable-zerovector)**  |
+| double | **[quadPerLength](classmodel_1_1_dislocation_segment#variable-quadperlength)**  |
+| int | **[verboseDislocationSegment](classmodel_1_1_dislocation_segment#variable-verbosedislocationsegment)**  |
+| [VectorDim](classmodel_1_1_dislocation_segment#typedef-vectordim) | **[Burgers](classmodel_1_1_dislocation_segment#variable-burgers)**  |
+| double | **[BurgersNorm](classmodel_1_1_dislocation_segment#variable-burgersnorm)** <br>The Burgers vector.  |
+| [StraightDislocationSegment](classmodel_1_1_straight_dislocation_segment)< [dim](classmodel_1_1_spline_segment#variable-dim) > | **[straight](classmodel_1_1_dislocation_segment#variable-straight)**  |
+| std::shared_ptr< [SlipSystem](structmodel_1_1_slip_system) > | **[_slipSystem](classmodel_1_1_dislocation_segment#variable--slipsystem)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::NetworkLink< DislocationSegment< dim > >](Classes/classmodel_1_1_network_link.md)**
+**Public Types inherited from [model::NetworkLink< DislocationSegment< dim > >](classmodel_1_1_network_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [NetworkBase](Classes/classmodel_1_1_network_base.md)< Derived, std::pair< size_t, size_t > > | **[NetworkBaseType](Classes/classmodel_1_1_network_link.md#typedef-networkbasetype)**  |
-| typedef std::set< [LoopLinkType](Classes/classmodel_1_1_network_link.md#typedef-looplinktype) * > | **[LoopLinkContainerType](Classes/classmodel_1_1_network_link.md#typedef-looplinkcontainertype)**  |
+| typedef [NetworkBase](classmodel_1_1_network_base)< Derived, std::pair< size_t, size_t > > | **[NetworkBaseType](classmodel_1_1_network_link#typedef-networkbasetype)**  |
+| typedef std::set< [LoopLinkType](classmodel_1_1_network_link#typedef-looplinktype) * > | **[LoopLinkContainerType](classmodel_1_1_network_link#typedef-looplinkcontainertype)**  |
 
-**Public Functions inherited from [model::NetworkLink< DislocationSegment< dim > >](Classes/classmodel_1_1_network_link.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[NetworkLink](Classes/classmodel_1_1_network_link.md#function-networklink)**([LoopNetworkType](Classes/classmodel_1_1_network_link.md#typedef-loopnetworktype) *const loopNetwork, const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_network_link.md#typedef-networknodetype) > & nI, const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_network_link.md#typedef-networknodetype) > & nJ) |
-| | **[~NetworkLink](Classes/classmodel_1_1_network_link.md#function-~networklink)**() |
-| std::set< [LoopType](Classes/classmodel_1_1_network_link.md#typedef-looptype) * > | **[loops](Classes/classmodel_1_1_network_link.md#function-loops)**() const |
-| std::set< size_t > | **[loopIDs](Classes/classmodel_1_1_network_link.md#function-loopids)**() const |
-| [LoopLinkContainerType](Classes/classmodel_1_1_network_link.md#typedef-looplinkcontainertype) & | **[loopLinks](Classes/classmodel_1_1_network_link.md#function-looplinks)**() |
-| const [LoopLinkContainerType](Classes/classmodel_1_1_network_link.md#typedef-looplinkcontainertype) & | **[loopLinks](Classes/classmodel_1_1_network_link.md#function-looplinks)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/classmodel_1_1_network_link.md#function-tag)**() const |
-| [NetworkBaseType::KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) | **[getKey](Classes/classmodel_1_1_network_link.md#function-getkey)**(const [LoopLinkType](Classes/classmodel_1_1_network_link.md#typedef-looplinktype) *const pL) |
-| [NetworkBaseType::KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) | **[getKey](Classes/classmodel_1_1_network_link.md#function-getkey)**(const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_network_link.md#typedef-networknodetype) > & Ni, const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_network_link.md#typedef-networknodetype) > & Nj) |
-| [NetworkBaseType::KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) | **[getKey](Classes/classmodel_1_1_network_link.md#function-getkey)**(const size_t & i, const size_t & j) |
-
-**Public Attributes inherited from [model::NetworkLink< DislocationSegment< dim > >](Classes/classmodel_1_1_network_link.md)**
+**Public Functions inherited from [model::NetworkLink< DislocationSegment< dim > >](classmodel_1_1_network_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_network_link.md#typedef-networknodetype) > | **[source](Classes/classmodel_1_1_network_link.md#variable-source)**  |
-| const std::shared_ptr< [NetworkNodeType](Classes/classmodel_1_1_network_link.md#typedef-networknodetype) > | **[sink](Classes/classmodel_1_1_network_link.md#variable-sink)**  |
-| int | **[verboseLevel](Classes/classmodel_1_1_network_link.md#variable-verboselevel)**  |
+| | **[NetworkLink](classmodel_1_1_network_link#function-networklink)**([LoopNetworkType](classmodel_1_1_network_link#typedef-loopnetworktype) *const loopNetwork, const std::shared_ptr< [NetworkNodeType](classmodel_1_1_network_link#typedef-networknodetype) > & nI, const std::shared_ptr< [NetworkNodeType](classmodel_1_1_network_link#typedef-networknodetype) > & nJ) |
+| | **[~NetworkLink](classmodel_1_1_network_link#function-~networklink)**() |
+| std::set< [LoopType](classmodel_1_1_network_link#typedef-looptype) * > | **[loops](classmodel_1_1_network_link#function-loops)**() const |
+| std::set< size_t > | **[loopIDs](classmodel_1_1_network_link#function-loopids)**() const |
+| [LoopLinkContainerType](classmodel_1_1_network_link#typedef-looplinkcontainertype) & | **[loopLinks](classmodel_1_1_network_link#function-looplinks)**() |
+| const [LoopLinkContainerType](classmodel_1_1_network_link#typedef-looplinkcontainertype) & | **[loopLinks](classmodel_1_1_network_link#function-looplinks)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[tag](classmodel_1_1_network_link#function-tag)**() const |
+| [NetworkBaseType::KeyType](classmodel_1_1_network_base#typedef-keytype) | **[getKey](classmodel_1_1_network_link#function-getkey)**(const [LoopLinkType](classmodel_1_1_network_link#typedef-looplinktype) *const pL) |
+| [NetworkBaseType::KeyType](classmodel_1_1_network_base#typedef-keytype) | **[getKey](classmodel_1_1_network_link#function-getkey)**(const std::shared_ptr< [NetworkNodeType](classmodel_1_1_network_link#typedef-networknodetype) > & Ni, const std::shared_ptr< [NetworkNodeType](classmodel_1_1_network_link#typedef-networknodetype) > & Nj) |
+| [NetworkBaseType::KeyType](classmodel_1_1_network_base#typedef-keytype) | **[getKey](classmodel_1_1_network_link#function-getkey)**(const size_t & i, const size_t & j) |
 
-**Public Types inherited from [model::SplineSegment< dim, 0 >](Classes/classmodel_1_1_spline_segment.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[RowNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeff)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff)-1 > | **[RowNcoeffu](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeffu)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff)-2 > | **[RowNcoeffuu](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeffuu)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[MatrixNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeff)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[MatrixNcoeffDim](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeffdim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [Ndof](Classes/classmodel_1_1_spline_segment.md#variable-ndof) > | **[MatrixDimNdof](Classes/classmodel_1_1_spline_segment.md#typedef-matrixdimndof)**  |
-| typedef [SplineSegmentBase](Classes/classmodel_1_1_spline_segment_base.md)< [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), corder > | **[SplineSegmentBaseType](Classes/classmodel_1_1_spline_segment.md#typedef-splinesegmentbasetype)**  |
-| typedef [ParametricCurve](Classes/classmodel_1_1_parametric_curve.md)< [SplineSegment](Classes/classmodel_1_1_spline_segment.md)< _dim, corder >, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > | **[ParametricCurveType](Classes/classmodel_1_1_spline_segment.md#typedef-parametriccurvetype)**  |
-
-**Public Functions inherited from [model::SplineSegment< dim, 0 >](Classes/classmodel_1_1_spline_segment.md)**
+**Public Attributes inherited from [model::NetworkLink< DislocationSegment< dim > >](classmodel_1_1_network_link)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SplineSegment](Classes/classmodel_1_1_spline_segment.md#function-splinesegment)**(const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & sourceP_in, const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & sinkP_in) |
-| [MatrixNcoeffDim](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeffdim) | **[hermiteDofs](Classes/classmodel_1_1_spline_segment.md#function-hermitedofs)**() const |
-| std::pair< Eigen::Matrix< double, [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff), Eigen::Dynamic >, Eigen::Matrix< double, Eigen::Dynamic, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim) > > | **[hermite2posMatrix](Classes/classmodel_1_1_spline_segment.md#function-hermite2posmatrix)**() const |
-| SplineSegmentBaseType::H2PmapType | **[hermite2posMap](Classes/classmodel_1_1_spline_segment.md#function-hermite2posmap)**() const |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[hermiteCoefficients](Classes/classmodel_1_1_spline_segment.md#function-hermitecoefficients)**() const |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_spline_segment.md#variable-dim), [Ncoeff](Classes/classmodel_1_1_spline_segment.md#variable-ncoeff) > | **[polynomialCoeff](Classes/classmodel_1_1_spline_segment.md#function-polynomialcoeff)**() const |
-| [MatrixNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-matrixncoeff) | **[sfCoeffs](Classes/classmodel_1_1_spline_segment.md#function-sfcoeffs)**() const |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[chord](Classes/classmodel_1_1_spline_segment.md#function-chord)**() const |
-| const double & | **[chordLength](Classes/classmodel_1_1_spline_segment.md#function-chordlength)**() const |
-| const double & | **[chordLengthSquared](Classes/classmodel_1_1_spline_segment.md#function-chordlengthsquared)**() const |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[unitDirection](Classes/classmodel_1_1_spline_segment.md#function-unitdirection)**() const |
-| double | **[parametricChordLength](Classes/classmodel_1_1_spline_segment.md#function-parametricchordlength)**() const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_r](Classes/classmodel_1_1_spline_segment.md#function-get-r)**(const double & u) const |
-| [RowNcoeff](Classes/classmodel_1_1_spline_segment.md#typedef-rowncoeff) | **[sf](Classes/classmodel_1_1_spline_segment.md#function-sf)**(const double & u) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_ru](Classes/classmodel_1_1_spline_segment.md#function-get-ru)**(const double & uin) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_rmu](Classes/classmodel_1_1_spline_segment.md#function-get-rmu)**(const double & uin) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_ruu](Classes/classmodel_1_1_spline_segment.md#function-get-ruu)**(const double & uin) const |
-| [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) | **[get_rmumu](Classes/classmodel_1_1_spline_segment.md#function-get-rmumu)**(const double & uin) const |
-| std::pair< double, std::pair< double, [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) > > | **[closestPoint](Classes/classmodel_1_1_spline_segment.md#function-closestpoint)**(const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & P0) const |
+| const std::shared_ptr< [NetworkNodeType](classmodel_1_1_network_link#typedef-networknodetype) > | **[source](classmodel_1_1_network_link#variable-source)**  |
+| const std::shared_ptr< [NetworkNodeType](classmodel_1_1_network_link#typedef-networknodetype) > | **[sink](classmodel_1_1_network_link#variable-sink)**  |
+| int | **[verboseLevel](classmodel_1_1_network_link#variable-verboselevel)**  |
 
-**Public Attributes inherited from [model::SplineSegment< dim, 0 >](Classes/classmodel_1_1_spline_segment.md)**
+**Public Types inherited from [model::SplineSegment< dim, 0 >](classmodel_1_1_spline_segment)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/classmodel_1_1_spline_segment.md#variable-dim)**  |
-| constexpr int | **[pOrder](Classes/classmodel_1_1_spline_segment.md#variable-porder)**  |
-| constexpr int | **[eigenSize](Classes/classmodel_1_1_spline_segment.md#variable-eigensize)**  |
-| double | **[alpha](Classes/classmodel_1_1_spline_segment.md#variable-alpha)**  |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[sourceP](Classes/classmodel_1_1_spline_segment.md#variable-sourcep)**  |
-| const [VectorDim](Classes/classmodel_1_1_spline_segment.md#typedef-vectordim) & | **[sinkP](Classes/classmodel_1_1_spline_segment.md#variable-sinkp)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[RowNcoeff](classmodel_1_1_spline_segment#typedef-rowncoeff)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff)-1 > | **[RowNcoeffu](classmodel_1_1_spline_segment#typedef-rowncoeffu)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff)-2 > | **[RowNcoeffuu](classmodel_1_1_spline_segment#typedef-rowncoeffuu)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[MatrixNcoeff](classmodel_1_1_spline_segment#typedef-matrixncoeff)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), [dim](classmodel_1_1_spline_segment#variable-dim) > | **[MatrixNcoeffDim](classmodel_1_1_spline_segment#typedef-matrixncoeffdim)**  |
+| typedef Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [Ndof](classmodel_1_1_spline_segment#variable-ndof) > | **[MatrixDimNdof](classmodel_1_1_spline_segment#typedef-matrixdimndof)**  |
+| typedef [SplineSegmentBase](classmodel_1_1_spline_segment_base)< [dim](classmodel_1_1_spline_segment#variable-dim), corder > | **[SplineSegmentBaseType](classmodel_1_1_spline_segment#typedef-splinesegmentbasetype)**  |
+| typedef [ParametricCurve](classmodel_1_1_parametric_curve)< [SplineSegment](classmodel_1_1_spline_segment)< _dim, corder >, [dim](classmodel_1_1_spline_segment#variable-dim) > | **[ParametricCurveType](classmodel_1_1_spline_segment#typedef-parametriccurvetype)**  |
 
-**Public Functions inherited from [model::DislocationQuadraturePointContainer< dim >](Classes/classmodel_1_1_dislocation_quadrature_point_container.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| void | **[update](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-update)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment, const bool & isClimbStep) |
-| void | **[create](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-create)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment, const double & quadPerLength, const bool & isClimbStep) |
-| const [DislocationQuadraturePointContainerType](Classes/classmodel_1_1_dislocation_quadrature_point_container.md) & | **[quadraturePoints](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-quadraturepoints)**() const |
-| [DislocationQuadraturePointContainerType](Classes/classmodel_1_1_dislocation_quadrature_point_container.md) & | **[quadraturePoints](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-quadraturepoints)**() |
-| const [DislocationQuadraturePointType](Classes/structmodel_1_1_dislocation_quadrature_point.md) & | **[quadraturePoint](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-quadraturepoint)**(const int & k) const |
-| VectorNdof | **[nodalVelocityVector](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-nodalvelocityvector)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment) const |
-| MatrixNdof | **[nodalVelocityMatrix](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-nodalvelocitymatrix)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment) const |
-| VectorDim | **[glideVelocityIntegral](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-glidevelocityintegral)**() const |
-| VectorDim | **[pkIntegral](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-pkintegral)**() const |
-| MatrixDim | **[stressIntegral](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-stressintegral)**() const |
-
-**Public Functions inherited from [model::StaticID< Derived >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::SplineSegment< dim, 0 >](classmodel_1_1_spline_segment)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[SplineSegment](classmodel_1_1_spline_segment#function-splinesegment)**(const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & sourceP_in, const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & sinkP_in) |
+| [MatrixNcoeffDim](classmodel_1_1_spline_segment#typedef-matrixncoeffdim) | **[hermiteDofs](classmodel_1_1_spline_segment#function-hermitedofs)**() const |
+| std::pair< Eigen::Matrix< double, [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff), Eigen::Dynamic >, Eigen::Matrix< double, Eigen::Dynamic, [dim](classmodel_1_1_spline_segment#variable-dim) > > | **[hermite2posMatrix](classmodel_1_1_spline_segment#function-hermite2posmatrix)**() const |
+| SplineSegmentBaseType::H2PmapType | **[hermite2posMap](classmodel_1_1_spline_segment#function-hermite2posmap)**() const |
+| Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[hermiteCoefficients](classmodel_1_1_spline_segment#function-hermitecoefficients)**() const |
+| Eigen::Matrix< double, [dim](classmodel_1_1_spline_segment#variable-dim), [Ncoeff](classmodel_1_1_spline_segment#variable-ncoeff) > | **[polynomialCoeff](classmodel_1_1_spline_segment#function-polynomialcoeff)**() const |
+| [MatrixNcoeff](classmodel_1_1_spline_segment#typedef-matrixncoeff) | **[sfCoeffs](classmodel_1_1_spline_segment#function-sfcoeffs)**() const |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[chord](classmodel_1_1_spline_segment#function-chord)**() const |
+| const double & | **[chordLength](classmodel_1_1_spline_segment#function-chordlength)**() const |
+| const double & | **[chordLengthSquared](classmodel_1_1_spline_segment#function-chordlengthsquared)**() const |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[unitDirection](classmodel_1_1_spline_segment#function-unitdirection)**() const |
+| double | **[parametricChordLength](classmodel_1_1_spline_segment#function-parametricchordlength)**() const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_r](classmodel_1_1_spline_segment#function-get-r)**(const double & u) const |
+| [RowNcoeff](classmodel_1_1_spline_segment#typedef-rowncoeff) | **[sf](classmodel_1_1_spline_segment#function-sf)**(const double & u) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_ru](classmodel_1_1_spline_segment#function-get-ru)**(const double & uin) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_rmu](classmodel_1_1_spline_segment#function-get-rmu)**(const double & uin) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_ruu](classmodel_1_1_spline_segment#function-get-ruu)**(const double & uin) const |
+| [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) | **[get_rmumu](classmodel_1_1_spline_segment#function-get-rmumu)**(const double & uin) const |
+| std::pair< double, std::pair< double, [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) > > | **[closestPoint](classmodel_1_1_spline_segment#function-closestpoint)**(const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & P0) const |
 
-**Public Attributes inherited from [model::StaticID< Derived >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
-
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
-
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
-
-**Public Types inherited from [model::NetworkBase< Derived, std::pair< size_t, size_t > >](Classes/classmodel_1_1_network_base.md)**
+**Public Attributes inherited from [model::SplineSegment< dim, 0 >](classmodel_1_1_spline_segment)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef _KeyType | **[KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype)**  |
+| constexpr int | **[dim](classmodel_1_1_spline_segment#variable-dim)**  |
+| constexpr int | **[pOrder](classmodel_1_1_spline_segment#variable-porder)**  |
+| constexpr int | **[eigenSize](classmodel_1_1_spline_segment#variable-eigensize)**  |
+| double | **[alpha](classmodel_1_1_spline_segment#variable-alpha)**  |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[sourceP](classmodel_1_1_spline_segment#variable-sourcep)**  |
+| const [VectorDim](classmodel_1_1_spline_segment#typedef-vectordim) & | **[sinkP](classmodel_1_1_spline_segment#variable-sinkp)**  |
 
-**Public Functions inherited from [model::NetworkBase< Derived, std::pair< size_t, size_t > >](Classes/classmodel_1_1_network_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[NetworkBase](Classes/classmodel_1_1_network_base.md#function-networkbase)**(const [NetworkBase](Classes/classmodel_1_1_network_base.md)< LoopNetworkType, [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) > & ) =delete |
-| [NetworkBase](Classes/classmodel_1_1_network_base.md) & | **[operator=](Classes/classmodel_1_1_network_base.md#function-operator=)**(const [NetworkBase](Classes/classmodel_1_1_network_base.md)< LoopNetworkType, [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) > & other) =delete |
-| | **[NetworkBase](Classes/classmodel_1_1_network_base.md#function-networkbase)**(LoopNetworkType *const metwork_in, WeakPtrContainerType *const wpc, const [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) & key_in) |
-| | **[~NetworkBase](Classes/classmodel_1_1_network_base.md#function-~networkbase)**() |
-| const LoopNetworkType & | **[network](Classes/classmodel_1_1_network_base.md#function-network)**() const |
-| LoopNetworkType & | **[network](Classes/classmodel_1_1_network_base.md#function-network)**() |
-| LoopNetworkType * | **[p_network](Classes/classmodel_1_1_network_base.md#function-p-network)**() const |
-| size_t | **[networkID](Classes/classmodel_1_1_network_base.md#function-networkid)**() const |
-
-**Public Attributes inherited from [model::NetworkBase< Derived, std::pair< size_t, size_t > >](Classes/classmodel_1_1_network_base.md)**
+**Public Functions inherited from [model::DislocationQuadraturePointContainer< dim >](classmodel_1_1_dislocation_quadrature_point_container)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [KeyType](Classes/classmodel_1_1_network_base.md#typedef-keytype) | **[key](Classes/classmodel_1_1_network_base.md#variable-key)**  |
+| void | **[update](classmodel_1_1_dislocation_quadrature_point_container#function-update)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment, const bool & isClimbStep) |
+| void | **[create](classmodel_1_1_dislocation_quadrature_point_container#function-create)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment, const double & quadPerLength, const bool & isClimbStep) |
+| const [DislocationQuadraturePointContainerType](classmodel_1_1_dislocation_quadrature_point_container) & | **[quadraturePoints](classmodel_1_1_dislocation_quadrature_point_container#function-quadraturepoints)**() const |
+| [DislocationQuadraturePointContainerType](classmodel_1_1_dislocation_quadrature_point_container) & | **[quadraturePoints](classmodel_1_1_dislocation_quadrature_point_container#function-quadraturepoints)**() |
+| const [DislocationQuadraturePointType](structmodel_1_1_dislocation_quadrature_point) & | **[quadraturePoint](classmodel_1_1_dislocation_quadrature_point_container#function-quadraturepoint)**(const int & k) const |
+| VectorNdof | **[nodalVelocityVector](classmodel_1_1_dislocation_quadrature_point_container#function-nodalvelocityvector)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment) const |
+| MatrixNdof | **[nodalVelocityMatrix](classmodel_1_1_dislocation_quadrature_point_container#function-nodalvelocitymatrix)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment) const |
+| VectorDim | **[glideVelocityIntegral](classmodel_1_1_dislocation_quadrature_point_container#function-glidevelocityintegral)**() const |
+| VectorDim | **[pkIntegral](classmodel_1_1_dislocation_quadrature_point_container#function-pkintegral)**() const |
+| MatrixDim | **[stressIntegral](classmodel_1_1_dislocation_quadrature_point_container#function-stressintegral)**() const |
 
-**Public Functions inherited from [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](Classes/classmodel_1_1_parametric_curve.md)**
+**Public Functions inherited from [model::StaticID< Derived >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[get_j](Classes/classmodel_1_1_parametric_curve.md#function-get-j)**(const double & u) const |
-| double | **[get_jSquare](Classes/classmodel_1_1_parametric_curve.md#function-get-jsquare)**(const double & u) const |
-| VectorDim | **[get_rl](Classes/classmodel_1_1_parametric_curve.md#function-get-rl)**(const double & u) const |
-| double | **[get_ju](Classes/classmodel_1_1_parametric_curve.md#function-get-ju)**(const double & u) const |
-| VectorDim | **[get_rll](Classes/classmodel_1_1_parametric_curve.md#function-get-rll)**(const double & u) const |
-| double | **[get_kappa](Classes/classmodel_1_1_parametric_curve.md#function-get-kappa)**(const double & u) const<br>the scalar curvature  |
-| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>double | **[arcLength](Classes/classmodel_1_1_parametric_curve.md#function-arclength)**() const |
-| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>VectorDim | **[rm](Classes/classmodel_1_1_parametric_curve.md#function-rm)**() const |
-| VectorDim | **[rm_integrand](Classes/classmodel_1_1_parametric_curve.md#function-rm-integrand)**(const double & u) const |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< Derived >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
+
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
+
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
+
+|                | Name           |
+| -------------- | -------------- |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
+
+**Public Types inherited from [model::NetworkBase< Derived, std::pair< size_t, size_t > >](classmodel_1_1_network_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef _KeyType | **[KeyType](classmodel_1_1_network_base#typedef-keytype)**  |
+
+**Public Functions inherited from [model::NetworkBase< Derived, std::pair< size_t, size_t > >](classmodel_1_1_network_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[NetworkBase](classmodel_1_1_network_base#function-networkbase)**(const [NetworkBase](classmodel_1_1_network_base)< LoopNetworkType, [KeyType](classmodel_1_1_network_base#typedef-keytype) > & ) =delete |
+| [NetworkBase](classmodel_1_1_network_base) & | **[operator=](classmodel_1_1_network_base#function-operator=)**(const [NetworkBase](classmodel_1_1_network_base)< LoopNetworkType, [KeyType](classmodel_1_1_network_base#typedef-keytype) > & other) =delete |
+| | **[NetworkBase](classmodel_1_1_network_base#function-networkbase)**(LoopNetworkType *const metwork_in, WeakPtrContainerType *const wpc, const [KeyType](classmodel_1_1_network_base#typedef-keytype) & key_in) |
+| | **[~NetworkBase](classmodel_1_1_network_base#function-~networkbase)**() |
+| const LoopNetworkType & | **[network](classmodel_1_1_network_base#function-network)**() const |
+| LoopNetworkType & | **[network](classmodel_1_1_network_base#function-network)**() |
+| LoopNetworkType * | **[p_network](classmodel_1_1_network_base#function-p-network)**() const |
+| size_t | **[networkID](classmodel_1_1_network_base#function-networkid)**() const |
+
+**Public Attributes inherited from [model::NetworkBase< Derived, std::pair< size_t, size_t > >](classmodel_1_1_network_base)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [KeyType](classmodel_1_1_network_base#typedef-keytype) | **[key](classmodel_1_1_network_base#variable-key)**  |
+
+**Public Functions inherited from [model::ParametricCurve< SplineSegment< _dim, corder >, _dim >](classmodel_1_1_parametric_curve)**
+
+|                | Name           |
+| -------------- | -------------- |
+| double | **[get_j](classmodel_1_1_parametric_curve#function-get-j)**(const double & u) const |
+| double | **[get_jSquare](classmodel_1_1_parametric_curve#function-get-jsquare)**(const double & u) const |
+| VectorDim | **[get_rl](classmodel_1_1_parametric_curve#function-get-rl)**(const double & u) const |
+| double | **[get_ju](classmodel_1_1_parametric_curve#function-get-ju)**(const double & u) const |
+| VectorDim | **[get_rll](classmodel_1_1_parametric_curve#function-get-rll)**(const double & u) const |
+| double | **[get_kappa](classmodel_1_1_parametric_curve#function-get-kappa)**(const double & u) const<br>the scalar curvature  |
+| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>double | **[arcLength](classmodel_1_1_parametric_curve#function-arclength)**() const |
+| template <short unsigned int qOrder,template< short unsigned int, size_t > class QuadratureRule\> <br>VectorDim | **[rm](classmodel_1_1_parametric_curve#function-rm)**() const |
+| VectorDim | **[rm_integrand](classmodel_1_1_parametric_curve#function-rm-integrand)**(const double & u) const |
 
 
 ## Detailed Description
@@ -777,4 +777,4 @@ std::shared_ptr< SlipSystem > _slipSystem;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

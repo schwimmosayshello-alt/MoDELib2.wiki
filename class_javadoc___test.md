@@ -13,25 +13,25 @@ title: Javadoc_Test
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[TEnum](Classes/class_javadoc___test.md#enum-tenum)** { TVal1, TVal2, TVal3} |
+| enum| **[TEnum](class_javadoc___test#enum-tenum)** { TVal1, TVal2, TVal3} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Javadoc_Test](Classes/class_javadoc___test.md#function-javadoc-test)**() |
-| | **[~Javadoc_Test](Classes/class_javadoc___test.md#function-~javadoc-test)**() |
-| int | **[testMe](Classes/class_javadoc___test.md#function-testme)**(int a, const char * s) |
-| virtual void | **[testMeToo](Classes/class_javadoc___test.md#function-testmetoo)**(char c1, char c2) =0 |
+| | **[Javadoc_Test](class_javadoc___test#function-javadoc-test)**() |
+| | **[~Javadoc_Test](class_javadoc___test#function-~javadoc-test)**() |
+| int | **[testMe](class_javadoc___test#function-testme)**(int a, const char * s) |
+| virtual void | **[testMeToo](class_javadoc___test#function-testmetoo)**(char c1, char c2) =0 |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| enum [Javadoc_Test::TEnum](Classes/class_javadoc___test.md#enum-tenum) * | **[enumPtr](Classes/class_javadoc___test.md#variable-enumptr)**  |
-| enum [Javadoc_Test::TEnum](Classes/class_javadoc___test.md#enum-tenum) | **[enumVar](Classes/class_javadoc___test.md#variable-enumvar)**  |
-| int | **[publicVar](Classes/class_javadoc___test.md#variable-publicvar)**  |
-| int(*)(int a, int b) | **[handler](Classes/class_javadoc___test.md#variable-handler)**  |
+| enum [Javadoc_Test::TEnum](class_javadoc___test#enum-tenum) * | **[enumPtr](class_javadoc___test#variable-enumptr)**  |
+| enum [Javadoc_Test::TEnum](class_javadoc___test#enum-tenum) | **[enumVar](class_javadoc___test#variable-enumvar)**  |
+| int | **[publicVar](class_javadoc___test#variable-publicvar)**  |
+| int(*)(int a, int b) | **[handler](class_javadoc___test#variable-handler)**  |
 
 ## Detailed Description
 
@@ -40,7 +40,7 @@ class Javadoc_Test;
 ```
 
 
-[A](Classes/class_a.md) test class. [A](Classes/class_a.md) more elaborate class description. 
+[A](class_a) test class. [A](class_a) more elaborate class description. 
 
 ## Public Types Documentation
 
@@ -67,7 +67,7 @@ Javadoc_Test()
 ```
 
 
-[A](Classes/class_a.md) constructor. [A](Classes/class_a.md) more elaborate description of the constructor. 
+[A](class_a) constructor. [A](class_a) more elaborate description of the constructor. 
 
 
 ### function ~Javadoc_Test
@@ -77,7 +77,7 @@ Javadoc_Test()
 ```
 
 
-[A](Classes/class_a.md) destructor. [A](Classes/class_a.md) more elaborate description of the destructor. 
+[A](class_a) destructor. [A](class_a) more elaborate description of the destructor. 
 
 
 ### function testMe
@@ -98,10 +98,10 @@ int testMe(
 
 **See**: 
 
-  * [Javadoc_Test()](Classes/class_javadoc___test.md#function-javadoc-test)
-  * [~Javadoc_Test()](Classes/class_javadoc___test.md#function-~javadoc-test)
-  * [testMeToo()](Classes/class_javadoc___test.md#function-testmetoo)
-  * [publicVar()](Classes/class_javadoc___test.md#variable-publicvar)
+  * [Javadoc_Test()](class_javadoc___test#function-javadoc-test)
+  * [~Javadoc_Test()](class_javadoc___test#function-~javadoc-test)
+  * [testMeToo()](class_javadoc___test#function-testmetoo)
+  * [publicVar()](class_javadoc___test#variable-publicvar)
 
 
 **Return**: The test results 
@@ -125,9 +125,9 @@ virtual void testMeToo(
   * **c2** the second argument. 
 
 
-**See**: [testMe()](Classes/class_javadoc___test.md#function-testme)
+**See**: [testMe()](class_javadoc___test#function-testme)
 
-[A](Classes/class_a.md) pure virtual member. 
+[A](class_a) pure virtual member. 
 
 
 ## Public Attributes Documentation
@@ -174,4 +174,4 @@ a function variable. Details.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

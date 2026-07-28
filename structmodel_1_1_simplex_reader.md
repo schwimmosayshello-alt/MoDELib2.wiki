@@ -12,35 +12,35 @@ title: model::SimplexReader
 
 `#include <SimplexReader.h>`
 
-Inherits from [model::SimplexReaderBase< dim >](Classes/structmodel_1_1_simplex_reader_base.md), std::map< size_t, Eigen::Matrix< double, dim, 1 > >
+Inherits from [model::SimplexReaderBase< dim >](structmodel_1_1_simplex_reader_base), std::map< size_t, Eigen::Matrix< double, dim, 1 > >
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[read](Classes/structmodel_1_1_simplex_reader.md#function-read)**(const int & meshID) |
+| void | **[read](structmodel_1_1_simplex_reader#function-read)**(const int & meshID) |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::SimplexReaderBase< dim >](Classes/structmodel_1_1_simplex_reader_base.md)**
+**Public Types inherited from [model::SimplexReaderBase< dim >](structmodel_1_1_simplex_reader_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::map< size_t, Eigen::Matrix< double, dim, 1 > > | **[NodeContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-nodecontainertype)**  |
-| typedef std::map< size_t, std::pair< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, dim >::SimplexIDType, size_t > > | **[ElementContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-elementcontainertype)**  |
+| typedef std::map< size_t, Eigen::Matrix< double, dim, 1 > > | **[NodeContainerType](structmodel_1_1_simplex_reader_base#typedef-nodecontainertype)**  |
+| typedef std::map< size_t, std::pair< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, dim >::SimplexIDType, size_t > > | **[ElementContainerType](structmodel_1_1_simplex_reader_base#typedef-elementcontainertype)**  |
 
-**Public Functions inherited from [model::SimplexReaderBase< dim >](Classes/structmodel_1_1_simplex_reader_base.md)**
+**Public Functions inherited from [model::SimplexReaderBase< dim >](structmodel_1_1_simplex_reader_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [NodeContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-nodecontainertype) & | **[nodes](Classes/structmodel_1_1_simplex_reader_base.md#function-nodes)**() const |
-| [NodeContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-nodecontainertype) & | **[nodes](Classes/structmodel_1_1_simplex_reader_base.md#function-nodes)**() |
-| const [ElementContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-elementcontainertype) & | **[elements](Classes/structmodel_1_1_simplex_reader_base.md#function-elements)**() const |
-| [ElementContainerType](Classes/structmodel_1_1_simplex_reader_base.md#typedef-elementcontainertype) & | **[elements](Classes/structmodel_1_1_simplex_reader_base.md#function-elements)**() |
-| void | **[clear](Classes/structmodel_1_1_simplex_reader_base.md#function-clear)**() |
-| [SimplexReaderBase](Classes/structmodel_1_1_simplex_reader_base.md)< dim > & | **[simplexReader](Classes/structmodel_1_1_simplex_reader_base.md#function-simplexreader)**() |
-| const [SimplexReaderBase](Classes/structmodel_1_1_simplex_reader_base.md)< dim > & | **[simplexReader](Classes/structmodel_1_1_simplex_reader_base.md#function-simplexreader)**() const |
-| const Eigen::Matrix< double, dim, 1 > & | **[get_P0](Classes/structmodel_1_1_simplex_reader_base.md#function-get-p0)**(const typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, 0 >::SimplexIDType & xID) |
+| const [NodeContainerType](structmodel_1_1_simplex_reader_base#typedef-nodecontainertype) & | **[nodes](structmodel_1_1_simplex_reader_base#function-nodes)**() const |
+| [NodeContainerType](structmodel_1_1_simplex_reader_base#typedef-nodecontainertype) & | **[nodes](structmodel_1_1_simplex_reader_base#function-nodes)**() |
+| const [ElementContainerType](structmodel_1_1_simplex_reader_base#typedef-elementcontainertype) & | **[elements](structmodel_1_1_simplex_reader_base#function-elements)**() const |
+| [ElementContainerType](structmodel_1_1_simplex_reader_base#typedef-elementcontainertype) & | **[elements](structmodel_1_1_simplex_reader_base#function-elements)**() |
+| void | **[clear](structmodel_1_1_simplex_reader_base#function-clear)**() |
+| [SimplexReaderBase](structmodel_1_1_simplex_reader_base)< dim > & | **[simplexReader](structmodel_1_1_simplex_reader_base#function-simplexreader)**() |
+| const [SimplexReaderBase](structmodel_1_1_simplex_reader_base)< dim > & | **[simplexReader](structmodel_1_1_simplex_reader_base#function-simplexreader)**() const |
+| const Eigen::Matrix< double, dim, 1 > & | **[get_P0](structmodel_1_1_simplex_reader_base#function-get-p0)**(const typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, 0 >::SimplexIDType & xID) |
 
 
 ## Detailed Description
@@ -63,4 +63,4 @@ inline void read(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

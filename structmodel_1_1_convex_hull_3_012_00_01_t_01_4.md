@@ -18,21 +18,21 @@ Inherits from std::set< HullPoint< 2, T > >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [HullPoint](Classes/structmodel_1_1_hull_point.md)< 2, T > | **[HullPointType](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#typedef-hullpointtype)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [HullPointType](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#typedef-hullpointtype) > | **[HullPointContainerType](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#typedef-hullpointcontainertype)**  |
+| typedef [HullPoint](structmodel_1_1_hull_point)< 2, T > | **[HullPointType](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#typedef-hullpointtype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [HullPointType](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#typedef-hullpointtype) > | **[HullPointContainerType](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#typedef-hullpointcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [HullPointContainerType](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#typedef-hullpointcontainertype) | **[getPoints](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#function-getpoints)**() |
+| [HullPointContainerType](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#typedef-hullpointcontainertype) | **[getPoints](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#function-getpoints)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#variable-dim)**  |
-| constexpr double | **[tol](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md#variable-tol)**  |
+| constexpr int | **[dim](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#variable-dim)**  |
+| constexpr double | **[tol](structmodel_1_1_convex_hull_3_012_00_01_t_01_4#variable-tol)**  |
 
 ## Detailed Description
 
@@ -87,4 +87,4 @@ static constexpr double tol =FLT_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

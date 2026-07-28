@@ -11,13 +11,13 @@ title: Lattices_NEW/Lattices_NEW/LLL.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::LLL](Classes/classmodel_1_1_l_l_l.md)**  |
+| class | **[model::LLL](classmodel_1_1_l_l_l)**  |
 
 
 
@@ -80,4 +80,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

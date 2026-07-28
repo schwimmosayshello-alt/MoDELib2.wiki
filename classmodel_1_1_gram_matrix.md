@@ -18,7 +18,7 @@ Inherits from Eigen::Matrix< T, N, N >
 
 |                | Name           |
 | -------------- | -------------- |
-| template <int dim\> <br>| **[GramMatrix](Classes/classmodel_1_1_gram_matrix.md#function-grammatrix)**(const std::array< Eigen::Matrix< T, dim, 1 >, [N](Files/test_straight_exp_8m.md#variable-n) > & a) |
+| template <int dim\> <br>| **[GramMatrix](classmodel_1_1_gram_matrix#function-grammatrix)**(const std::array< Eigen::Matrix< T, dim, 1 >, [N](test_straight_exp_8m#variable-n) > & a) |
 
 ## Detailed Description
 
@@ -42,4 +42,4 @@ inline GramMatrix(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

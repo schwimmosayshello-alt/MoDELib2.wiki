@@ -11,13 +11,13 @@ title: Lattices/RationalOrthogonalApproximation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::RationalOrthogonalApproximation](Classes/classmodel_1_1_rational_orthogonal_approximation.md)**  |
+| class | **[model::RationalOrthogonalApproximation](classmodel_1_1_rational_orthogonal_approximation)**  |
 
 
 
@@ -78,4 +78,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

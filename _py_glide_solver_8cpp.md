@@ -11,18 +11,18 @@ title: DislocationDynamics/PyGlideSolver.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[printNestedList](Files/_py_glide_solver_8cpp.md#function-printnestedlist)**(std::list< std::list< int >> connections) |
-| void | **[printNestedListToFile](Files/_py_glide_solver_8cpp.md#function-printnestedlisttofile)**(std::list< std::list< int >> & connections, std::ofstream & myFile) |
-| void | **[sequenceOuterConnections](Files/_py_glide_solver_8cpp.md#function-sequenceouterconnections)**(std::list< std::list< int >> & connections) |
-| void | **[adjustQPConnections](Files/_py_glide_solver_8cpp.md#function-adjustqpconnections)**(std::list< std::list< int >> & connections) |
-| int | **[findMin](Files/_py_glide_solver_8cpp.md#function-findmin)**(const std::list< std::list< int >> & connections) |
-| void | **[adjustMinValueToZero](Files/_py_glide_solver_8cpp.md#function-adjustminvaluetozero)**(std::list< std::list< int >> & connections) |
+| void | **[printNestedList](_py_glide_solver_8cpp#function-printnestedlist)**(std::list< std::list< int >> connections) |
+| void | **[printNestedListToFile](_py_glide_solver_8cpp#function-printnestedlisttofile)**(std::list< std::list< int >> & connections, std::ofstream & myFile) |
+| void | **[sequenceOuterConnections](_py_glide_solver_8cpp#function-sequenceouterconnections)**(std::list< std::list< int >> & connections) |
+| void | **[adjustQPConnections](_py_glide_solver_8cpp#function-adjustqpconnections)**(std::list< std::list< int >> & connections) |
+| int | **[findMin](_py_glide_solver_8cpp#function-findmin)**(const std::list< std::list< int >> & connections) |
+| void | **[adjustMinValueToZero](_py_glide_solver_8cpp#function-adjustminvaluetozero)**(std::list< std::list< int >> & connections) |
 
 
 ## Functions Documentation
@@ -517,4 +517,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

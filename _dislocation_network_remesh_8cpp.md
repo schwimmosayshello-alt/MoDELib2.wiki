@@ -11,7 +11,7 @@ title: DislocationDynamics/DislocationNetworkRemesh.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -630,4 +630,4 @@ void DislocationNetworkRemesh<DislocationNetworkType>::removeCollapsedLoops()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -12,47 +12,47 @@ title: model::PolycrystallineMaterialBase
 
 `#include <PolycrystallineMaterialBase.h>`
 
-Inherited by [model::Polycrystal< dim >](Classes/classmodel_1_1_polycrystal.md)
+Inherited by [model::Polycrystal< dim >](classmodel_1_1_polycrystal)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getMaterialFile](Classes/structmodel_1_1_polycrystalline_material_base.md#function-getmaterialfile)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
-| | **[PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md#function-polycrystallinematerialbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName, const double & absoluteTemperature) |
-| bool | **[isEnabledPlane](Classes/structmodel_1_1_polycrystalline_material_base.md#function-isenabledplane)**(const [std::string](Files/triangle_8cpp.md#variable-string) & planeStr) const |
-| bool | **[isEnabledSlipSystem](Classes/structmodel_1_1_polycrystalline_material_base.md#function-isenabledslipsystem)**(const [std::string](Files/triangle_8cpp.md#variable-string) & ssStr) const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getMaterialFile](structmodel_1_1_polycrystalline_material_base#function-getmaterialfile)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
+| | **[PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base#function-polycrystallinematerialbase)**(const [std::string](triangle_8cpp#variable-string) & fileName, const double & absoluteTemperature) |
+| bool | **[isEnabledPlane](structmodel_1_1_polycrystalline_material_base#function-isenabledplane)**(const [std::string](triangle_8cpp#variable-string) & planeStr) const |
+| bool | **[isEnabledSlipSystem](structmodel_1_1_polycrystalline_material_base#function-isenabledslipsystem)**(const [std::string](triangle_8cpp#variable-string) & ssStr) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[kB_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-kb-si)**  |
-| constexpr double | **[eV2J](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-ev2j)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[materialFile](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-materialfile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[materialName](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-materialname)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[crystalStructure](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-crystalstructure)**  |
-| const int | **[atomsPerUnitCell](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-atomsperunitcell)**  |
-| const double | **[T](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-t)**  |
-| const double | **[Tm](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-tm)**  |
-| const double | **[mu0_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu0-si)**  |
-| const double | **[mu1_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu1-si)**  |
-| const double | **[mu_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu-si)**  |
-| const double | **[nu](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-nu)**  |
-| const double | **[E_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-e-si)**  |
-| const double | **[rho_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-rho-si)**  |
-| const double | **[cs_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-cs-si)**  |
-| const double | **[b_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-b-si)**  |
-| const double | **[kB](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-kb)**  |
-| const double | **[mu](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu)**  |
-| const double | **[b](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-b)**  |
-| const double | **[cs](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-cs)**  |
-| const double | **[C1](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c1)**  |
-| const double | **[C2](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c2)**  |
-| const double | **[C3](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c3)**  |
-| const double | **[C4](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c4)**  |
-| const std::set< [std::string](Files/triangle_8cpp.md#variable-string) > | **[enabledSlipSystems](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-enabledslipsystems)**  |
-| const std::set< [std::string](Files/triangle_8cpp.md#variable-string) > | **[enabledSecondPhases](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-enabledsecondphases)**  |
+| constexpr double | **[kB_SI](structmodel_1_1_polycrystalline_material_base#variable-kb-si)**  |
+| constexpr double | **[eV2J](structmodel_1_1_polycrystalline_material_base#variable-ev2j)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[materialFile](structmodel_1_1_polycrystalline_material_base#variable-materialfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[materialName](structmodel_1_1_polycrystalline_material_base#variable-materialname)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[crystalStructure](structmodel_1_1_polycrystalline_material_base#variable-crystalstructure)**  |
+| const int | **[atomsPerUnitCell](structmodel_1_1_polycrystalline_material_base#variable-atomsperunitcell)**  |
+| const double | **[T](structmodel_1_1_polycrystalline_material_base#variable-t)**  |
+| const double | **[Tm](structmodel_1_1_polycrystalline_material_base#variable-tm)**  |
+| const double | **[mu0_SI](structmodel_1_1_polycrystalline_material_base#variable-mu0-si)**  |
+| const double | **[mu1_SI](structmodel_1_1_polycrystalline_material_base#variable-mu1-si)**  |
+| const double | **[mu_SI](structmodel_1_1_polycrystalline_material_base#variable-mu-si)**  |
+| const double | **[nu](structmodel_1_1_polycrystalline_material_base#variable-nu)**  |
+| const double | **[E_SI](structmodel_1_1_polycrystalline_material_base#variable-e-si)**  |
+| const double | **[rho_SI](structmodel_1_1_polycrystalline_material_base#variable-rho-si)**  |
+| const double | **[cs_SI](structmodel_1_1_polycrystalline_material_base#variable-cs-si)**  |
+| const double | **[b_SI](structmodel_1_1_polycrystalline_material_base#variable-b-si)**  |
+| const double | **[kB](structmodel_1_1_polycrystalline_material_base#variable-kb)**  |
+| const double | **[mu](structmodel_1_1_polycrystalline_material_base#variable-mu)**  |
+| const double | **[b](structmodel_1_1_polycrystalline_material_base#variable-b)**  |
+| const double | **[cs](structmodel_1_1_polycrystalline_material_base#variable-cs)**  |
+| const double | **[C1](structmodel_1_1_polycrystalline_material_base#variable-c1)**  |
+| const double | **[C2](structmodel_1_1_polycrystalline_material_base#variable-c2)**  |
+| const double | **[C3](structmodel_1_1_polycrystalline_material_base#variable-c3)**  |
+| const double | **[C4](structmodel_1_1_polycrystalline_material_base#variable-c4)**  |
+| const std::set< [std::string](triangle_8cpp#variable-string) > | **[enabledSlipSystems](structmodel_1_1_polycrystalline_material_base#variable-enabledslipsystems)**  |
+| const std::set< [std::string](triangle_8cpp#variable-string) > | **[enabledSecondPhases](structmodel_1_1_polycrystalline_material_base#variable-enabledsecondphases)**  |
 
 ## Public Functions Documentation
 
@@ -279,4 +279,4 @@ const std::set< std::string > enabledSecondPhases;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

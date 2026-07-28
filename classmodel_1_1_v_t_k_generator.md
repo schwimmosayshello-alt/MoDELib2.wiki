@@ -18,9 +18,9 @@ Inherits from MicrostructureGeneratorBase
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[VTKGenerator](Classes/classmodel_1_1_v_t_k_generator.md#function-vtkgenerator)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
-| void | **[generateIndividual](Classes/classmodel_1_1_v_t_k_generator.md#function-generateindividual)**([MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) override |
-| void | **[generateDensity](Classes/classmodel_1_1_v_t_k_generator.md#function-generatedensity)**([MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) override |
+| | **[VTKGenerator](classmodel_1_1_v_t_k_generator#function-vtkgenerator)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
+| void | **[generateIndividual](classmodel_1_1_v_t_k_generator#function-generateindividual)**([MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) override |
+| void | **[generateDensity](classmodel_1_1_v_t_k_generator#function-generatedensity)**([MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) override |
 
 ## Public Functions Documentation
 
@@ -53,4 +53,4 @@ void generateDensity(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

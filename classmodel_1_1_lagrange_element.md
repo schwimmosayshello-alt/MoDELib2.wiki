@@ -19,43 +19,43 @@ Inherits from std::vector< LagrangeNode< LagrangeElement< _dim, degree, Isoparam
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [LagrangeNode](Classes/structmodel_1_1_lagrange_node.md)< [ElementType](Classes/classmodel_1_1_lagrange_element.md) > | **[NodeType](Classes/classmodel_1_1_lagrange_element.md#typedef-nodetype)**  |
-| typedef Eigen::Matrix< double, 1, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim)+1 > | **[BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype)**  |
+| typedef [LagrangeNode](structmodel_1_1_lagrange_node)< [ElementType](classmodel_1_1_lagrange_element) > | **[NodeType](classmodel_1_1_lagrange_element#typedef-nodetype)**  |
+| typedef Eigen::Matrix< double, 1, [dim](classmodel_1_1_lagrange_element#variable-dim)+1 > | **[BaryType](classmodel_1_1_lagrange_element#typedef-barytype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dofPerNode](Classes/classmodel_1_1_lagrange_element.md#function-dofpernode)**(int c) |
-| Eigen::Matrix< double, 1, [nodesPerElement](Classes/classmodel_1_1_lagrange_element.md#variable-nodesperelement) > | **[sf](Classes/classmodel_1_1_lagrange_element.md#function-sf)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) |
-| template <typename TrialFunctionType \> <br>[TypeTraits](Classes/structmodel_1_1_type_traits.md)< TrialFunctionType >::ShapeFunctionMatrixType | **[sfm](Classes/classmodel_1_1_lagrange_element.md#function-sfm)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim)+1, [nodesPerElement](Classes/classmodel_1_1_lagrange_element.md#variable-nodesperelement) > | **[diff](Classes/classmodel_1_1_lagrange_element.md#function-diff)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), [nodesPerElement](Classes/classmodel_1_1_lagrange_element.md#variable-nodesperelement) > | **[gradS](Classes/classmodel_1_1_lagrange_element.md#function-grads)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) |
-| | **[LagrangeElement](Classes/classmodel_1_1_lagrange_element.md#function-lagrangeelement)**(const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim) > & s, std::deque< [NodeType](Classes/classmodel_1_1_lagrange_element.md#typedef-nodetype) > & nodeContainer, std::map< Eigen::Matrix< double, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), 1 >, [NodeType](Classes/classmodel_1_1_lagrange_element.md#typedef-nodetype) *const, [CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)< double, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), float > > & nodeFinder, std::map< size_t, const [NodeType](Classes/classmodel_1_1_lagrange_element.md#typedef-nodetype) *const > & mesh2femIDmap) |
-| template <typename TrialFunctionType \> <br>[TypeTraits](Classes/structmodel_1_1_type_traits.md)< TrialFunctionType >::ShapeFunctionGradMatrixType | **[sfmGrad](Classes/classmodel_1_1_lagrange_element.md#function-sfmgrad)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) const |
-| template <typename TrialFunctionType \> <br>[TypeTraits](Classes/structmodel_1_1_type_traits.md)< TrialFunctionType >::ShapeFunctionDefMatrixType | **[sfmDef](Classes/classmodel_1_1_lagrange_element.md#function-sfmdef)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) const |
-| const [NodeType](Classes/classmodel_1_1_lagrange_element.md#typedef-nodetype) & | **[node](Classes/classmodel_1_1_lagrange_element.md#function-node)**(const size_t & n) const |
-| [NodeType](Classes/classmodel_1_1_lagrange_element.md#typedef-nodetype) & | **[node](Classes/classmodel_1_1_lagrange_element.md#function-node)**(const size_t & n) |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), 1 > | **[position](Classes/classmodel_1_1_lagrange_element.md#function-position)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) const |
-| Eigen::Matrix< double, _dim, _dim > | **[Fs](Classes/classmodel_1_1_lagrange_element.md#function-fs)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) const |
-| double | **[absJ](Classes/classmodel_1_1_lagrange_element.md#function-absj)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) const |
-| Eigen::Matrix< double, _dim, _dim > | **[Gs](Classes/classmodel_1_1_lagrange_element.md#function-gs)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary) const |
-| Eigen::Matrix< double, [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), 1 > | **[jGN](Classes/classmodel_1_1_lagrange_element.md#function-jgn)**(const [BaryType](Classes/classmodel_1_1_lagrange_element.md#typedef-barytype) & bary, const int & n) const |
-| bool | **[isBoundaryElement](Classes/classmodel_1_1_lagrange_element.md#function-isboundaryelement)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< int > | **[boundaryFaces](Classes/classmodel_1_1_lagrange_element.md#function-boundaryfaces)**() const |
+| constexpr static int | **[dofPerNode](classmodel_1_1_lagrange_element#function-dofpernode)**(int c) |
+| Eigen::Matrix< double, 1, [nodesPerElement](classmodel_1_1_lagrange_element#variable-nodesperelement) > | **[sf](classmodel_1_1_lagrange_element#function-sf)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) |
+| template <typename TrialFunctionType \> <br>[TypeTraits](structmodel_1_1_type_traits)< TrialFunctionType >::ShapeFunctionMatrixType | **[sfm](classmodel_1_1_lagrange_element#function-sfm)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) |
+| Eigen::Matrix< double, [dim](classmodel_1_1_lagrange_element#variable-dim)+1, [nodesPerElement](classmodel_1_1_lagrange_element#variable-nodesperelement) > | **[diff](classmodel_1_1_lagrange_element#function-diff)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) |
+| Eigen::Matrix< double, [dim](classmodel_1_1_lagrange_element#variable-dim), [nodesPerElement](classmodel_1_1_lagrange_element#variable-nodesperelement) > | **[gradS](classmodel_1_1_lagrange_element#function-grads)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) |
+| | **[LagrangeElement](classmodel_1_1_lagrange_element#function-lagrangeelement)**(const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_lagrange_element#variable-dim), [dim](classmodel_1_1_lagrange_element#variable-dim) > & s, std::deque< [NodeType](classmodel_1_1_lagrange_element#typedef-nodetype) > & nodeContainer, std::map< Eigen::Matrix< double, [dim](classmodel_1_1_lagrange_element#variable-dim), 1 >, [NodeType](classmodel_1_1_lagrange_element#typedef-nodetype) *const, [CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)< double, [dim](classmodel_1_1_lagrange_element#variable-dim), float > > & nodeFinder, std::map< size_t, const [NodeType](classmodel_1_1_lagrange_element#typedef-nodetype) *const > & mesh2femIDmap) |
+| template <typename TrialFunctionType \> <br>[TypeTraits](structmodel_1_1_type_traits)< TrialFunctionType >::ShapeFunctionGradMatrixType | **[sfmGrad](classmodel_1_1_lagrange_element#function-sfmgrad)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) const |
+| template <typename TrialFunctionType \> <br>[TypeTraits](structmodel_1_1_type_traits)< TrialFunctionType >::ShapeFunctionDefMatrixType | **[sfmDef](classmodel_1_1_lagrange_element#function-sfmdef)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) const |
+| const [NodeType](classmodel_1_1_lagrange_element#typedef-nodetype) & | **[node](classmodel_1_1_lagrange_element#function-node)**(const size_t & n) const |
+| [NodeType](classmodel_1_1_lagrange_element#typedef-nodetype) & | **[node](classmodel_1_1_lagrange_element#function-node)**(const size_t & n) |
+| Eigen::Matrix< double, [dim](classmodel_1_1_lagrange_element#variable-dim), 1 > | **[position](classmodel_1_1_lagrange_element#function-position)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) const |
+| Eigen::Matrix< double, _dim, _dim > | **[Fs](classmodel_1_1_lagrange_element#function-fs)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) const |
+| double | **[absJ](classmodel_1_1_lagrange_element#function-absj)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) const |
+| Eigen::Matrix< double, _dim, _dim > | **[Gs](classmodel_1_1_lagrange_element#function-gs)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary) const |
+| Eigen::Matrix< double, [dim](classmodel_1_1_lagrange_element#variable-dim), 1 > | **[jGN](classmodel_1_1_lagrange_element#function-jgn)**(const [BaryType](classmodel_1_1_lagrange_element#typedef-barytype) & bary, const int & n) const |
+| bool | **[isBoundaryElement](classmodel_1_1_lagrange_element#function-isboundaryelement)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< int > | **[boundaryFaces](classmodel_1_1_lagrange_element#function-boundaryfaces)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim)**  |
-| constexpr static int | **[order](Classes/classmodel_1_1_lagrange_element.md#variable-order)**  |
-| constexpr static int | **[nodesPerElement](Classes/classmodel_1_1_lagrange_element.md#variable-nodesperelement)**  |
-| const Eigen::Matrix< int,[CombinationWithRepetition](Classes/structmodel_1_1_combination_with_repetition.md)< _dim+1, degree >::value, _dim+1 > | **[baryStarsAndBars](Classes/classmodel_1_1_lagrange_element.md#variable-barystarsandbars)**  |
-| const Eigen::Matrix< double, [CombinationWithRepetition](Classes/structmodel_1_1_combination_with_repetition.md)< _dim+1, degree >::value, _dim+1 > | **[baryNodalCoordinates](Classes/classmodel_1_1_lagrange_element.md#variable-barynodalcoordinates)**  |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, _dim+1, degree+1 > > | **[sfCoeffsVector](Classes/classmodel_1_1_lagrange_element.md#variable-sfcoeffsvector)**  |
-| const [Simplex](Classes/classmodel_1_1_simplex.md)< [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim), [dim](Classes/classmodel_1_1_lagrange_element.md#variable-dim) > & | **[simplex](Classes/classmodel_1_1_lagrange_element.md#variable-simplex)** <br>[A](Classes/class_a.md) const reference to the [Simplex]() that this element refers to.  |
-| Eigen::Matrix< double, _dim, [nodesPerElement](Classes/classmodel_1_1_lagrange_element.md#variable-nodesperelement) > | **[Xe](Classes/classmodel_1_1_lagrange_element.md#variable-xe)** <br>The matrix of nodal coordinates.  |
+| constexpr static int | **[dim](classmodel_1_1_lagrange_element#variable-dim)**  |
+| constexpr static int | **[order](classmodel_1_1_lagrange_element#variable-order)**  |
+| constexpr static int | **[nodesPerElement](classmodel_1_1_lagrange_element#variable-nodesperelement)**  |
+| const Eigen::Matrix< int,[CombinationWithRepetition](structmodel_1_1_combination_with_repetition)< _dim+1, degree >::value, _dim+1 > | **[baryStarsAndBars](classmodel_1_1_lagrange_element#variable-barystarsandbars)**  |
+| const Eigen::Matrix< double, [CombinationWithRepetition](structmodel_1_1_combination_with_repetition)< _dim+1, degree >::value, _dim+1 > | **[baryNodalCoordinates](classmodel_1_1_lagrange_element#variable-barynodalcoordinates)**  |
+| const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, _dim+1, degree+1 > > | **[sfCoeffsVector](classmodel_1_1_lagrange_element#variable-sfcoeffsvector)**  |
+| const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_lagrange_element#variable-dim), [dim](classmodel_1_1_lagrange_element#variable-dim) > & | **[simplex](classmodel_1_1_lagrange_element#variable-simplex)** <br>[A](class_a) const reference to the [Simplex]() that this element refers to.  |
+| Eigen::Matrix< double, _dim, [nodesPerElement](classmodel_1_1_lagrange_element#variable-nodesperelement) > | **[Xe](classmodel_1_1_lagrange_element#variable-xe)** <br>The matrix of nodal coordinates.  |
 
 ## Detailed Description
 
@@ -68,7 +68,7 @@ class model::LagrangeElement;
 
 Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex](). 
 
-The degrees of freedom for a [LagrangeElement](Classes/classmodel_1_1_lagrange_element.md) are the functinal values computed at the nodes ([LagrangeNode](Classes/structmodel_1_1_lagrange_node.md)). In a d-dimensional [Simplex](Classes/classmodel_1_1_simplex.md), each node is identified by a set of (d+1) positive integers \(I_k\) which satisfy the Diophantine equation: \[ \sum_{k=0}^{d+1}I_k=p \] These integeres are found using the [StarsAndBars](Classes/structmodel_1_1_stars_and_bars.md) algorithm. The baricentric (area) coordinate of node \(\{I_k\}\) are obtained as \(A_k=I_k/p\).
+The degrees of freedom for a [LagrangeElement](classmodel_1_1_lagrange_element) are the functinal values computed at the nodes ([LagrangeNode](structmodel_1_1_lagrange_node)). In a d-dimensional [Simplex](classmodel_1_1_simplex), each node is identified by a set of (d+1) positive integers \(I_k\) which satisfy the Diophantine equation: \[ \sum_{k=0}^{d+1}I_k=p \] These integeres are found using the [StarsAndBars](structmodel_1_1_stars_and_bars) algorithm. The baricentric (area) coordinate of node \(\{I_k\}\) are obtained as \(A_k=I_k/p\).
 
 The shape function of node \(\{I_k\}\) are: \[ N_{\{I_k\}}(A_0,\dots A_{d})=\prod_{k=0}^{d+1}\frac{1}{I_k!}\prod_{i=0}^{I_k-1}\left(pA_k-i\right) \] This can also be written as: \[ N_{\{I_k\}}(A_0,\dots A_{d})=\prod_{i=0}^{d+1}\left([c_{i0},\dots,c_{ip}]\cdot[A_i^0,\dots,A_i^p]\right) \] The matrix \(c_{ij}\) is stored in the field sfCoeffs; 
 
@@ -168,7 +168,7 @@ inline LagrangeElement(
 ```
 
 
-s[A](Classes/class_a.md) const reference to a [Simplex<dim,dim>](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md)
+s[A](class_a) const reference to a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4)
 
 
 ### function sfmGrad
@@ -198,7 +198,7 @@ inline TypeTraits< TrialFunctionType >::ShapeFunctionDefMatrixType sfmDef(
 
 barythe vector of barycentric coordinates 
 
-[A](Classes/class_a.md) matrix of the symmetric gradient of the shape-functions, evaluated at bary. Symmetric gradients are interpreted in egineering sense.
+[A](class_a) matrix of the symmetric gradient of the shape-functions, evaluated at bary. Symmetric gradients are interpreted in egineering sense.
 
 
 ### function node
@@ -212,7 +212,7 @@ inline const NodeType & node(
 
 thelocal node ID in the element 
 
-a reference to the n-th [LagrangeNode](Classes/structmodel_1_1_lagrange_node.md)
+a reference to the n-th [LagrangeNode](structmodel_1_1_lagrange_node)
 
 
 ### function node
@@ -226,7 +226,7 @@ inline NodeType & node(
 
 thelocal node ID in the element 
 
-a reference to the n-th [LagrangeNode](Classes/structmodel_1_1_lagrange_node.md)
+a reference to the n-th [LagrangeNode](structmodel_1_1_lagrange_node)
 
 
 ### function position
@@ -365,7 +365,7 @@ static const std::vector< Eigen::Matrix< double, _dim+1, degree+1 > > sfCoeffsVe
 const Simplex< dim, dim > & simplex;
 ```
 
-[A](Classes/class_a.md) const reference to the [Simplex]() that this element refers to. 
+[A](class_a) const reference to the [Simplex]() that this element refers to. 
 
 ### variable Xe
 
@@ -377,4 +377,4 @@ The matrix of nodal coordinates.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

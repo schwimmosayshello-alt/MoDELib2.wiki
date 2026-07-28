@@ -9,14 +9,14 @@ title: Object
 
  [More...](#detailed-description)
 
-Inherited by [Vehicle](Classes/struct_vehicle.md)
+Inherited by [Vehicle](struct_vehicle)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [Object](Classes/struct_object.md) * | **[objRef](Classes/struct_object.md#function-objref)**([Object](Classes/struct_object.md) * obj) |
-| [Object](Classes/struct_object.md) * | **[objUnref](Classes/struct_object.md#function-objunref)**([Object](Classes/struct_object.md) * obj) |
+| [Object](struct_object) * | **[objRef](struct_object#function-objref)**([Object](struct_object) * obj) |
+| [Object](struct_object) * | **[objUnref](struct_object#function-objunref)**([Object](struct_object) * obj) |
 
 ## Detailed Description
 
@@ -55,4 +55,4 @@ Decrements object reference count by one.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

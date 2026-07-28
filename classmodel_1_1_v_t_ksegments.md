@@ -18,28 +18,28 @@ Inherits from std::deque< Eigen::Matrix< double, 3, 1 > >, std::map< std::pair< 
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[VTKsegments](Classes/classmodel_1_1_v_t_ksegments.md#function-vtksegments)**(const [std::string](Files/triangle_8cpp.md#variable-string) & folderName) |
-| double | **[latticeParameter](Classes/classmodel_1_1_v_t_ksegments.md#function-latticeparameter)**() const |
-| void | **[ExternalController](Classes/classmodel_1_1_v_t_ksegments.md#function-externalcontroller)**() |
-| void | **[writeVTK](Classes/classmodel_1_1_v_t_ksegments.md#function-writevtk)**(const [std::string](Files/triangle_8cpp.md#variable-string) & vtkFilePrefix, std::map< std::pair< int, int >, std::pair< size_t, std::set< int >>> & segIDmap) const |
-| void | **[readVTK](Classes/classmodel_1_1_v_t_ksegments.md#function-readvtk)**(const [std::string](Files/triangle_8cpp.md#variable-string) & vtkFilePrefix) |
-| const std::deque< VectorDim > & | **[nodes](Classes/classmodel_1_1_v_t_ksegments.md#function-nodes)**() const |
-| std::deque< VectorDim > & | **[nodes](Classes/classmodel_1_1_v_t_ksegments.md#function-nodes)**() |
-| const std::map< std::pair< int, int >, [StressStraight](Classes/classmodel_1_1_stress_straight.md)< 3 > > & | **[segments](Classes/classmodel_1_1_v_t_ksegments.md#function-segments)**() const |
-| std::map< std::pair< int, int >, [StressStraight](Classes/classmodel_1_1_stress_straight.md)< 3 > > & | **[segments](Classes/classmodel_1_1_v_t_ksegments.md#function-segments)**() |
-| const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md)< 3, 0 > > & | **[quadraturePoints](Classes/classmodel_1_1_v_t_ksegments.md#function-quadraturepoints)**() const |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md)< 3, 0 > > & | **[quadraturePoints](Classes/classmodel_1_1_v_t_ksegments.md#function-quadraturepoints)**() |
+| | **[VTKsegments](classmodel_1_1_v_t_ksegments#function-vtksegments)**(const [std::string](triangle_8cpp#variable-string) & folderName) |
+| double | **[latticeParameter](classmodel_1_1_v_t_ksegments#function-latticeparameter)**() const |
+| void | **[ExternalController](classmodel_1_1_v_t_ksegments#function-externalcontroller)**() |
+| void | **[writeVTK](classmodel_1_1_v_t_ksegments#function-writevtk)**(const [std::string](triangle_8cpp#variable-string) & vtkFilePrefix, std::map< std::pair< int, int >, std::pair< size_t, std::set< int >>> & segIDmap) const |
+| void | **[readVTK](classmodel_1_1_v_t_ksegments#function-readvtk)**(const [std::string](triangle_8cpp#variable-string) & vtkFilePrefix) |
+| const std::deque< VectorDim > & | **[nodes](classmodel_1_1_v_t_ksegments#function-nodes)**() const |
+| std::deque< VectorDim > & | **[nodes](classmodel_1_1_v_t_ksegments#function-nodes)**() |
+| const std::map< std::pair< int, int >, [StressStraight](classmodel_1_1_stress_straight)< 3 > > & | **[segments](classmodel_1_1_v_t_ksegments#function-segments)**() const |
+| std::map< std::pair< int, int >, [StressStraight](classmodel_1_1_stress_straight)< 3 > > & | **[segments](classmodel_1_1_v_t_ksegments#function-segments)**() |
+| const [std::vector](infinite_displacement_8m#function-vector)< [DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point)< 3, 0 > > & | **[quadraturePoints](classmodel_1_1_v_t_ksegments#function-quadraturepoints)**() const |
+| [std::vector](infinite_displacement_8m#function-vector)< [DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point)< 3, 0 > > & | **[quadraturePoints](classmodel_1_1_v_t_ksegments#function-quadraturepoints)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [TextFileParser](Classes/classmodel_1_1_text_file_parser.md) | **[perser](Classes/classmodel_1_1_v_t_ksegments.md#variable-perser)**  |
-| const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) | **[material](Classes/classmodel_1_1_v_t_ksegments.md#variable-material)**  |
-| const double | **[quadPerLength](Classes/classmodel_1_1_v_t_ksegments.md#variable-quadperlength)**  |
-| const MatrixDim | **[C2G](Classes/classmodel_1_1_v_t_ksegments.md#variable-c2g)**  |
-| MatrixDim | **[externalStress](Classes/classmodel_1_1_v_t_ksegments.md#variable-externalstress)**  |
-| std::shared_ptr< [StochasticForceGenerator](Classes/structmodel_1_1_stochastic_force_generator.md) > | **[stochasticForceGenerator](Classes/classmodel_1_1_v_t_ksegments.md#variable-stochasticforcegenerator)**  |
+| [TextFileParser](classmodel_1_1_text_file_parser) | **[perser](classmodel_1_1_v_t_ksegments#variable-perser)**  |
+| const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) | **[material](classmodel_1_1_v_t_ksegments#variable-material)**  |
+| const double | **[quadPerLength](classmodel_1_1_v_t_ksegments#variable-quadperlength)**  |
+| const MatrixDim | **[C2G](classmodel_1_1_v_t_ksegments#variable-c2g)**  |
+| MatrixDim | **[externalStress](classmodel_1_1_v_t_ksegments#variable-externalstress)**  |
+| std::shared_ptr< [StochasticForceGenerator](structmodel_1_1_stochastic_force_generator) > | **[stochasticForceGenerator](classmodel_1_1_v_t_ksegments#variable-stochasticforcegenerator)**  |
 
 ## Public Functions Documentation
 
@@ -173,4 +173,4 @@ std::shared_ptr< StochasticForceGenerator > stochasticForceGenerator;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

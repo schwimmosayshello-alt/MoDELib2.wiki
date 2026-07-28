@@ -16,9 +16,9 @@ title: model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder+1 > & | **[uPow](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4.md#function-upow)**(const int & N) |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder > & | **[duPow](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4.md#function-dupow)**(const int & N) |
-| const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > & | **[dduPow](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4.md#function-ddupow)**(const int & N) |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder+1 > & | **[uPow](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4#function-upow)**(const int & N) |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder > & | **[duPow](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4#function-dupow)**(const int & N) |
+| const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > & | **[dduPow](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4#function-ddupow)**(const int & N) |
 
 ## Detailed Description
 
@@ -60,4 +60,4 @@ static inline const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > & dduPow(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

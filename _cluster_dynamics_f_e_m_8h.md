@@ -11,15 +11,15 @@ title: ClusterDynamics/ClusterDynamicsFEM.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::FluxMatrix](Classes/structmodel_1_1_flux_matrix.md)**  |
-| struct | **[model::InvDscaling](Classes/structmodel_1_1_inv_dscaling.md)**  |
-| struct | **[model::ClusterDynamicsFEM](Classes/structmodel_1_1_cluster_dynamics_f_e_m.md)**  |
+| struct | **[model::FluxMatrix](structmodel_1_1_flux_matrix)**  |
+| struct | **[model::InvDscaling](structmodel_1_1_inv_dscaling)**  |
+| struct | **[model::ClusterDynamicsFEM](structmodel_1_1_cluster_dynamics_f_e_m)**  |
 
 
 
@@ -180,4 +180,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

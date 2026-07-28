@@ -16,32 +16,32 @@ title: model::UniformController
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, voigtSize, 1 > | **[VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt)**  |
-| typedef Eigen::Matrix< double, voigtSize, voigtSize > | **[MatrixVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-matrixvoigt)**  |
+| typedef Eigen::Matrix< double, voigtSize, 1 > | **[VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt)**  |
+| typedef Eigen::Matrix< double, voigtSize, voigtSize > | **[MatrixVoigt](structmodel_1_1_uniform_controller#typedef-matrixvoigt)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[UniformController](Classes/structmodel_1_1_uniform_controller.md#function-uniformcontroller)**(const double & t0_in, const [MatrixVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-matrixvoigt) & A_in, const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) & alpha_in, const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) & g0_in, const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) & g0Dot_in, const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) & f0_in, const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) & f0Dot_in) |
-| [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[flux](Classes/structmodel_1_1_uniform_controller.md#function-flux)**(const double & t) const |
-| [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[grad](Classes/structmodel_1_1_uniform_controller.md#function-grad)**(const double & t) const |
+| | **[UniformController](structmodel_1_1_uniform_controller#function-uniformcontroller)**(const double & t0_in, const [MatrixVoigt](structmodel_1_1_uniform_controller#typedef-matrixvoigt) & A_in, const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) & alpha_in, const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) & g0_in, const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) & g0Dot_in, const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) & f0_in, const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) & f0Dot_in) |
+| [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[flux](structmodel_1_1_uniform_controller#function-flux)**(const double & t) const |
+| [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[grad](structmodel_1_1_uniform_controller#function-grad)**(const double & t) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[t0](Classes/structmodel_1_1_uniform_controller.md#variable-t0)**  |
-| const [MatrixVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-matrixvoigt) | **[A](Classes/structmodel_1_1_uniform_controller.md#variable-a)**  |
-| const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[alpha](Classes/structmodel_1_1_uniform_controller.md#variable-alpha)**  |
-| const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[g0](Classes/structmodel_1_1_uniform_controller.md#variable-g0)**  |
-| const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[g0Dot](Classes/structmodel_1_1_uniform_controller.md#variable-g0dot)**  |
-| const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[f0](Classes/structmodel_1_1_uniform_controller.md#variable-f0)**  |
-| const [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[f0Dot](Classes/structmodel_1_1_uniform_controller.md#variable-f0dot)**  |
-| const [MatrixVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-matrixvoigt) | **[D](Classes/structmodel_1_1_uniform_controller.md#variable-d)**  |
-| const [MatrixVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-matrixvoigt) | **[MG](Classes/structmodel_1_1_uniform_controller.md#variable-mg)**  |
-| const [MatrixVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-matrixvoigt) | **[MF](Classes/structmodel_1_1_uniform_controller.md#variable-mf)**  |
-| [VectorVoigt](Classes/structmodel_1_1_uniform_controller.md#typedef-vectorvoigt) | **[gs](Classes/structmodel_1_1_uniform_controller.md#variable-gs)**  |
+| const double | **[t0](structmodel_1_1_uniform_controller#variable-t0)**  |
+| const [MatrixVoigt](structmodel_1_1_uniform_controller#typedef-matrixvoigt) | **[A](structmodel_1_1_uniform_controller#variable-a)**  |
+| const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[alpha](structmodel_1_1_uniform_controller#variable-alpha)**  |
+| const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[g0](structmodel_1_1_uniform_controller#variable-g0)**  |
+| const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[g0Dot](structmodel_1_1_uniform_controller#variable-g0dot)**  |
+| const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[f0](structmodel_1_1_uniform_controller#variable-f0)**  |
+| const [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[f0Dot](structmodel_1_1_uniform_controller#variable-f0dot)**  |
+| const [MatrixVoigt](structmodel_1_1_uniform_controller#typedef-matrixvoigt) | **[D](structmodel_1_1_uniform_controller#variable-d)**  |
+| const [MatrixVoigt](structmodel_1_1_uniform_controller#typedef-matrixvoigt) | **[MG](structmodel_1_1_uniform_controller#variable-mg)**  |
+| const [MatrixVoigt](structmodel_1_1_uniform_controller#typedef-matrixvoigt) | **[MF](structmodel_1_1_uniform_controller#variable-mf)**  |
+| [VectorVoigt](structmodel_1_1_uniform_controller#typedef-vectorvoigt) | **[gs](structmodel_1_1_uniform_controller#variable-gs)**  |
 
 ## Detailed Description
 
@@ -182,4 +182,4 @@ VectorVoigt gs;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

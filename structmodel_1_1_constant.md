@@ -12,34 +12,34 @@ title: model::Constant
 
 `#include <Constant.h>`
 
-Inherits from [model::EvalFunction< Constant< T, _rows, _cols > >](Classes/structmodel_1_1_eval_function.md)
+Inherits from [model::EvalFunction< Constant< T, _rows, _cols > >](structmodel_1_1_eval_function)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Constant](Classes/structmodel_1_1_constant.md#function-constant)**(const T & c_in) |
-| template <typename ElementType ,typename BaryType \> <br>const T & | **[operator()](Classes/structmodel_1_1_constant.md#function-operator())**(const ElementType & , const BaryType & ) const |
+| | **[Constant](structmodel_1_1_constant#function-constant)**(const T & c_in) |
+| template <typename ElementType ,typename BaryType \> <br>const T & | **[operator()](structmodel_1_1_constant#function-operator())**(const ElementType & , const BaryType & ) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[rows](Classes/structmodel_1_1_constant.md#variable-rows)**  |
-| constexpr static int | **[cols](Classes/structmodel_1_1_constant.md#variable-cols)**  |
-| const T | **[c](Classes/structmodel_1_1_constant.md#variable-c)**  |
+| constexpr static int | **[rows](structmodel_1_1_constant#variable-rows)**  |
+| constexpr static int | **[cols](structmodel_1_1_constant#variable-cols)**  |
+| const T | **[c](structmodel_1_1_constant#variable-c)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::EvalFunction< Constant< T, _rows, _cols > >](Classes/structmodel_1_1_eval_function.md)**
+**Public Functions inherited from [model::EvalFunction< Constant< T, _rows, _cols > >](structmodel_1_1_eval_function)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() |
-| Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() |
-| const Derived & | **[derived](Classes/structmodel_1_1_eval_function.md#function-derived)**() const |
-| const Derived * | **[p_derived](Classes/structmodel_1_1_eval_function.md#function-p-derived)**() const |
-| | **[operator const Derived &](Classes/structmodel_1_1_eval_function.md#function-operator-const-derived-&)**() const |
+| Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() |
+| Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() |
+| const Derived & | **[derived](structmodel_1_1_eval_function#function-derived)**() const |
+| const Derived * | **[p_derived](structmodel_1_1_eval_function#function-p-derived)**() const |
+| | **[operator const Derived &](structmodel_1_1_eval_function#function-operator-const-derived-&)**() const |
 
 
 ## Detailed Description
@@ -106,4 +106,4 @@ const T c;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

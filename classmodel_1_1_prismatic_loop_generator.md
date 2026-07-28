@@ -16,8 +16,8 @@ title: model::PrismaticLoopGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PrismaticLoopGenerator](Classes/classmodel_1_1_prismatic_loop_generator.md#function-prismaticloopgenerator)**(const [PrismaticLoopDensitySpecification](Classes/structmodel_1_1_prismatic_loop_density_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
-| | **[PrismaticLoopGenerator](Classes/classmodel_1_1_prismatic_loop_generator.md#function-prismaticloopgenerator)**(const [PrismaticLoopIndividualSpecification](Classes/structmodel_1_1_prismatic_loop_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[PrismaticLoopGenerator](classmodel_1_1_prismatic_loop_generator#function-prismaticloopgenerator)**(const [PrismaticLoopDensitySpecification](structmodel_1_1_prismatic_loop_density_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
+| | **[PrismaticLoopGenerator](classmodel_1_1_prismatic_loop_generator#function-prismaticloopgenerator)**(const [PrismaticLoopIndividualSpecification](structmodel_1_1_prismatic_loop_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Functions Documentation
 
@@ -48,4 +48,4 @@ PrismaticLoopGenerator(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

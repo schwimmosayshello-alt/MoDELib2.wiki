@@ -12,25 +12,25 @@ title: model::RationalMatrix
 
 `#include <RationalMatrix.h>`
 
-Inherited by [model::BiCrystal< dim >](Classes/classmodel_1_1_bi_crystal.md), [model::LatticeTransitionMatrix< dim >](Classes/structmodel_1_1_lattice_transition_matrix.md)
+Inherited by [model::BiCrystal< dim >](classmodel_1_1_bi_crystal), [model::LatticeTransitionMatrix< dim >](structmodel_1_1_lattice_transition_matrix)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimD & R) |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimD & R) |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimI & Rn, const IntScalarType & Rd) |
-| MatrixDimD | **[asMatrix](Classes/classmodel_1_1_rational_matrix.md#function-asmatrix)**() const |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimD & R) |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimD & R) |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimI & Rn, const IntScalarType & Rd) |
+| MatrixDimD | **[asMatrix](classmodel_1_1_rational_matrix#function-asmatrix)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const MatrixInt & | **[integerMatrix](Classes/classmodel_1_1_rational_matrix.md#variable-integermatrix)**  |
-| const IntValueType & | **[sigma](Classes/classmodel_1_1_rational_matrix.md#variable-sigma)**  |
-| const MatrixDimI & | **[integerMatrix](Classes/classmodel_1_1_rational_matrix.md#variable-integermatrix)**  |
-| const IntScalarType & | **[mu](Classes/classmodel_1_1_rational_matrix.md#variable-mu)**  |
+| const MatrixInt & | **[integerMatrix](classmodel_1_1_rational_matrix#variable-integermatrix)**  |
+| const IntValueType & | **[sigma](classmodel_1_1_rational_matrix#variable-sigma)**  |
+| const MatrixDimI & | **[integerMatrix](classmodel_1_1_rational_matrix#variable-integermatrix)**  |
+| const IntScalarType & | **[mu](classmodel_1_1_rational_matrix#variable-mu)**  |
 
 ## Detailed Description
 
@@ -108,4 +108,4 @@ const IntScalarType & mu;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

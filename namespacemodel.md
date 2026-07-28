@@ -11,640 +11,640 @@ title: model
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::ClusterDynamics](Classes/structmodel_1_1_cluster_dynamics.md)**  |
-| struct | **[model::FluxMatrix](Classes/structmodel_1_1_flux_matrix.md)**  |
-| struct | **[model::InvDscaling](Classes/structmodel_1_1_inv_dscaling.md)**  |
-| struct | **[model::ClusterDynamicsFEM](Classes/structmodel_1_1_cluster_dynamics_f_e_m.md)**  |
-| class | **[model::FixedDirichletSolver](Classes/classmodel_1_1_fixed_dirichlet_solver.md)**  |
-| struct | **[model::SecondOrderReaction](Classes/structmodel_1_1_second_order_reaction.md)**  |
-| class | **[model::VTKsegments](Classes/classmodel_1_1_v_t_ksegments.md)**  |
-| class | **[model::CrackSystem](Classes/classmodel_1_1_crack_system.md)**  |
-| struct | **[model::BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md)**  |
-| struct | **[model::AthermalCrossSlipModel](Classes/structmodel_1_1_athermal_cross_slip_model.md)**  |
-| struct | **[model::EscaigCrossSlipModelHEX](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md)**  |
-| struct | **[model::DDtimeStepper](Classes/structmodel_1_1_d_dtime_stepper.md)**  |
-| class | **[model::DefectiveCrystal](Classes/classmodel_1_1_defective_crystal.md)**  |
-| struct | **[model::DislocationClimbSolverBase](Classes/structmodel_1_1_dislocation_climb_solver_base.md)**  |
-| struct | **[model::DislocationClimbSolverFactory](Classes/structmodel_1_1_dislocation_climb_solver_factory.md)**  |
-| class | **[model::DislocationCrossSlip](Classes/classmodel_1_1_dislocation_cross_slip.md)**  |
-| class | **[model::DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)**  |
-| struct | **[model::DislocationVelocitySolverBase](Classes/structmodel_1_1_dislocation_velocity_solver_base.md)**  |
-| struct | **[model::DislocationGlideSolverBase](Classes/structmodel_1_1_dislocation_glide_solver_base.md)**  |
-| class | **[model::DislocationJunctionFormation](Classes/classmodel_1_1_dislocation_junction_formation.md)**  |
-| class | **[model::DDconfigIO](Classes/classmodel_1_1_d_dconfig_i_o.md)**  |
-| struct | **[model::DislocationGlideSolverFactory](Classes/structmodel_1_1_dislocation_glide_solver_factory.md)**  |
-| class | **[model::DislocationLoop](Classes/classmodel_1_1_dislocation_loop.md)**  |
-| class | **[model::DislocationLoopLink](Classes/classmodel_1_1_dislocation_loop_link.md)**  |
-| class | **[model::DislocationLoopNode](Classes/classmodel_1_1_dislocation_loop_node.md)**  |
-| class | **[model::DislocationNetworkRemesh](Classes/classmodel_1_1_dislocation_network_remesh.md)** <br>Class template that handles the nodal remesh of the [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md).  |
-| class | **[model::DislocationNode](Classes/classmodel_1_1_dislocation_node.md)**  |
-| class | **[model::DislocationSegment](Classes/classmodel_1_1_dislocation_segment.md)**  |
-| struct | **[model::DislocationNetworkTraitsBase](Classes/structmodel_1_1_dislocation_network_traits_base.md)**  |
-| struct | **[model::TypeTraits< DislocationNetwork< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_network_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationLoop< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_loop_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationLoopNode< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_loop_node_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationLoopLink< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_loop_link_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationNode< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_node_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::TypeTraits< DislocationSegment< dim > >](Classes/structmodel_1_1_type_traits_3_01_dislocation_segment_3_01dim_01_4_01_4.md)**  |
-| class | **[model::DislocationNodeContraction](Classes/classmodel_1_1_dislocation_node_contraction.md)**  |
-| struct | **[model::DislocationNucleation](Classes/structmodel_1_1_dislocation_nucleation.md)**  |
-| struct | **[model::DislocationQuadraturePoint](Classes/structmodel_1_1_dislocation_quadrature_point.md)**  |
-| class | **[model::DislocationQuadraturePointContainer](Classes/classmodel_1_1_dislocation_quadrature_point_container.md)**  |
-| class | **[model::GalerkinClimbSolver](Classes/classmodel_1_1_galerkin_climb_solver.md)**  |
-| class | **[model::GalerkinGlideSolver](Classes/classmodel_1_1_galerkin_glide_solver.md)**  |
-| struct | **[model::MeshedDislocationLoop](Classes/structmodel_1_1_meshed_dislocation_loop.md)**  |
-| struct | **[model::DissociateSegment](Classes/structmodel_1_1_dissociate_segment.md)**  |
-| class | **[model::GrainBoundaryDissociation](Classes/classmodel_1_1_grain_boundary_dissociation.md)**  |
-| struct | **[model::GrainBoundaryTransmissionEnergyModel](Classes/structmodel_1_1_grain_boundary_transmission_energy_model.md)**  |
-| struct | **[model::GrainBoundaryTransmissionEnergyModel< 1 >](Classes/structmodel_1_1_grain_boundary_transmission_energy_model_3_011_01_4.md)**  |
-| class | **[model::GrainBoundaryTransmission](Classes/classmodel_1_1_grain_boundary_transmission.md)**  |
-| struct | **[model::TransmitSegment](Classes/structmodel_1_1_transmit_segment.md)**  |
-| class | **[model::PyGlideSolver](Classes/classmodel_1_1_py_glide_solver.md)**  |
-| class | **[model::SimplexBndNormal](Classes/classmodel_1_1_simplex_bnd_normal.md)**  |
-| struct | **[model::ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)**  |
-| struct | **[model::DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)**  |
-| struct | **[model::DislocationFieldBase](Classes/structmodel_1_1_dislocation_field_base.md)**  |
-| struct | **[model::DislocationLoopPatches](Classes/structmodel_1_1_dislocation_loop_patches.md)**  |
-| struct | **[model::ElasticDeformationFEM](Classes/structmodel_1_1_elastic_deformation_f_e_m.md)**  |
-| class | **[model::EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md)**  |
-| struct | **[model::InclusionMicrostructureBase](Classes/structmodel_1_1_inclusion_microstructure_base.md)**  |
-| struct | **[model::MicrostructureContainer](Classes/structmodel_1_1_microstructure_container.md)**  |
-| struct | **[model::MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)**  |
-| struct | **[model::Psi_I1](Classes/structmodel_1_1_psi___i1.md)**  |
-| class | **[model::PolyhedronInclusion](Classes/classmodel_1_1_polyhedron_inclusion.md)**  |
-| class | **[model::SphericalInclusion](Classes/classmodel_1_1_spherical_inclusion.md)**  |
-| class | **[model::StraightDislocationSegment](Classes/classmodel_1_1_straight_dislocation_segment.md)**  |
-| class | **[model::StressStraight](Classes/classmodel_1_1_stress_straight.md)**  |
-| struct | **[model::UniformController](Classes/structmodel_1_1_uniform_controller.md)**  |
-| struct | **[model::SymmetricVoigtTraits](Classes/structmodel_1_1_symmetric_voigt_traits.md)**  |
-| struct | **[model::VoigtTraits](Classes/structmodel_1_1_voigt_traits.md)**  |
-| struct | **[model::DDauxIO](Classes/structmodel_1_1_d_daux_i_o.md)**  |
-| struct | **[model::DDbaseIO](Classes/structmodel_1_1_d_dbase_i_o.md)**  |
-| struct | **[model::DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md)**  |
-| struct | **[model::DefectiveCrystalParameters](Classes/structmodel_1_1_defective_crystal_parameters.md)**  |
-| class | **[model::DislocationInjector](Classes/classmodel_1_1_dislocation_injector.md)**  |
-| struct | **[model::LinkingNumber](Classes/structmodel_1_1_linking_number.md)**  |
-| class | **[model::DislocationLinkingNumber](Classes/classmodel_1_1_dislocation_linking_number.md)**  |
-| struct | **[model::DislocationLoopIO](Classes/structmodel_1_1_dislocation_loop_i_o.md)**  |
-| struct | **[model::DislocationLoopLinkIO](Classes/structmodel_1_1_dislocation_loop_link_i_o.md)**  |
-| struct | **[model::DislocationLoopNodeIO](Classes/structmodel_1_1_dislocation_loop_node_i_o.md)**  |
-| struct | **[model::DislocationNodeIO](Classes/structmodel_1_1_dislocation_node_i_o.md)**  |
-| struct | **[model::DislocationQuadraturePointIO](Classes/structmodel_1_1_dislocation_quadrature_point_i_o.md)**  |
-| struct | **[model::DislocationSegmentIO](Classes/structmodel_1_1_dislocation_segment_i_o.md)**  |
-| struct | **[model::MeshNodeIO](Classes/structmodel_1_1_mesh_node_i_o.md)**  |
-| struct | **[model::PolyhedronInclusionEdgeIO](Classes/structmodel_1_1_polyhedron_inclusion_edge_i_o.md)**  |
-| struct | **[model::PolyhedronInclusionIO](Classes/structmodel_1_1_polyhedron_inclusion_i_o.md)**  |
-| struct | **[model::PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)**  |
-| struct | **[model::SphericalInclusionIO](Classes/structmodel_1_1_spherical_inclusion_i_o.md)**  |
-| struct | **[model::DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md)**  |
-| struct | **[model::StochasticForceGenerator](Classes/structmodel_1_1_stochastic_force_generator.md)**  |
-| struct | **[model::DislocationMobilityBase](Classes/structmodel_1_1_dislocation_mobility_base.md)**  |
-| struct | **[model::DislocationMobilityEdgeScrew](Classes/structmodel_1_1_dislocation_mobility_edge_screw.md)**  |
-| struct | **[model::DislocationMobilityInterpolated](Classes/structmodel_1_1_dislocation_mobility_interpolated.md)**  |
-| struct | **[model::DislocationMobilityKinkPair](Classes/structmodel_1_1_dislocation_mobility_kink_pair.md)**  |
-| struct | **[model::DislocationMobilityPy](Classes/structmodel_1_1_dislocation_mobility_py.md)**  |
-| struct | **[model::DislocationMobilitySelector](Classes/structmodel_1_1_dislocation_mobility_selector.md)**  |
-| struct | **[model::DislocationMobilityViscousDrag](Classes/structmodel_1_1_dislocation_mobility_viscous_drag.md)**  |
-| struct | **[model::GrainBoundaryMobility](Classes/structmodel_1_1_grain_boundary_mobility.md)**  |
-| struct | **[model::ElasticDeformation](Classes/structmodel_1_1_elastic_deformation.md)**  |
-| class | **[model::AtPoint](Classes/classmodel_1_1_at_point.md)**  |
-| class | **[model::AtXmax](Classes/classmodel_1_1_at_xmax.md)**  |
-| class | **[model::AtXmin](Classes/classmodel_1_1_at_xmin.md)**  |
-| struct | **[model::AxisRotation](Classes/structmodel_1_1_axis_rotation.md)**  |
-| struct | **[model::BilinearForm](Classes/structmodel_1_1_bilinear_form.md)**  |
-| class | **[model::WeakProblem](Classes/classmodel_1_1_weak_problem.md)**  |
-| struct | **[model::BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)**  |
-| struct | **[model::BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md)**  |
-| struct | **[model::BilinearWeakSum](Classes/structmodel_1_1_bilinear_weak_sum.md)** <br>[A](Classes/class_a.md) class template that performs the sum of two [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md).  |
-| class | **[model::BoundaryIntersection](Classes/classmodel_1_1_boundary_intersection.md)**  |
-| struct | **[model::Constant](Classes/structmodel_1_1_constant.md)**  |
-| struct | **[model::DirichletCondition](Classes/structmodel_1_1_dirichlet_condition.md)**  |
-| class | **[model::DiscontinuousLagrangeElement](Classes/classmodel_1_1_discontinuous_lagrange_element.md)** <br>Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex]().  |
-| struct | **[model::EntireDomain](Classes/structmodel_1_1_entire_domain.md)**  |
-| struct | **[model::EvalExpression](Classes/structmodel_1_1_eval_expression.md)**  |
-| struct | **[model::EvalFunction](Classes/structmodel_1_1_eval_function.md)**  |
-| class | **[model::ExpressionRef](Classes/classmodel_1_1_expression_ref.md)**  |
-| struct | **[model::ExternalAndInternalBoundary](Classes/structmodel_1_1_external_and_internal_boundary.md)**  |
-| struct | **[model::ExternalBoundary](Classes/structmodel_1_1_external_boundary.md)**  |
-| struct | **[model::FEMbaseEvaluation](Classes/structmodel_1_1_f_e_mbase_evaluation.md)**  |
-| struct | **[model::FEMdomainEvaluation](Classes/structmodel_1_1_f_e_mdomain_evaluation.md)**  |
-| struct | **[model::FEMfaceEvaluation](Classes/structmodel_1_1_f_e_mface_evaluation.md)**  |
-| struct | **[model::FEMnodeEvaluation](Classes/structmodel_1_1_f_e_mnode_evaluation.md)**  |
-| class | **[model::FiniteElement](Classes/classmodel_1_1_finite_element.md)**  |
-| struct | **[model::Fix](Classes/structmodel_1_1_fix.md)**  |
-| struct | **[model::IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)**  |
-| struct | **[model::IntegrationDomain< FiniteElementType, 0, qOrder, QuadratureRule >](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4.md)**  |
-| struct | **[model::IntegrationDomain< FiniteElementType, 1, qOrder, QuadratureRule >](Classes/structmodel_1_1_integration_domain_3_01_finite_element_type_00_011_00_01q_order_00_01_quadrature_rule_01_4.md)**  |
-| struct | **[model::IntegrationList](Classes/structmodel_1_1_integration_list.md)**  |
-| struct | **[model::IntegrationList< 0, PointType >](Classes/structmodel_1_1_integration_list_3_010_00_01_point_type_01_4.md)**  |
-| struct | **[model::IntegrationList< 1, PointType >](Classes/structmodel_1_1_integration_list_3_011_00_01_point_type_01_4.md)**  |
-| struct | **[model::IntegrationList< 2, PointType >](Classes/structmodel_1_1_integration_list_3_012_00_01_point_type_01_4.md)**  |
-| class | **[model::IsoparametricMapping](Classes/classmodel_1_1_isoparametric_mapping.md)** <br>Class template that defines the isoparametric coordinate transformation between actual and standared domain.  |
-| struct | **[model::JGNselector](Classes/structmodel_1_1_j_g_nselector.md)**  |
-| struct | **[model::JGNselector< 1 >](Classes/structmodel_1_1_j_g_nselector_3_011_01_4.md)**  |
-| class | **[model::LagrangeElement](Classes/classmodel_1_1_lagrange_element.md)** <br>Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex]().  |
-| struct | **[model::LagrangeNode](Classes/structmodel_1_1_lagrange_node.md)**  |
-| struct | **[model::LinearConstraint](Classes/structmodel_1_1_linear_constraint.md)**  |
-| struct | **[model::LinearForm](Classes/structmodel_1_1_linear_form.md)**  |
-| struct | **[model::LinearWeakAssembler](Classes/structmodel_1_1_linear_weak_assembler.md)**  |
-| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 0 >](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_010_01_4.md)**  |
-| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 1 >](Classes/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4.md)**  |
-| struct | **[model::LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md)** <br>[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase]().  |
-| struct | **[model::LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)**  |
-| struct | **[model::LinearWeakForm](Classes/structmodel_1_1_linear_weak_form.md)**  |
-| class | **[model::LinearWeakList](Classes/classmodel_1_1_linear_weak_list.md)**  |
-| struct | **[model::LinearWeakSum](Classes/structmodel_1_1_linear_weak_sum.md)** <br>[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase]().  |
-| class | **[model::LowerCorner](Classes/classmodel_1_1_lower_corner.md)**  |
-| class | **[model::MidPlane](Classes/classmodel_1_1_mid_plane.md)**  |
-| struct | **[model::MulticomponentExpander](Classes/structmodel_1_1_multicomponent_expander.md)**  |
-| struct | **[model::MulticomponentExpander< 1 >](Classes/structmodel_1_1_multicomponent_expander_3_011_01_4.md)**  |
-| class | **[model::OnMaxAxis](Classes/classmodel_1_1_on_max_axis.md)**  |
-| struct | **[model::SubDomain](Classes/structmodel_1_1_sub_domain.md)**  |
-| struct | **[model::SubDomain< FiniteElementType, 0 >](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_010_01_4.md)**  |
-| struct | **[model::SubDomain< FiniteElementType, 1 >](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md)**  |
-| struct | **[model::SymTensorToVoigt](Classes/structmodel_1_1_sym_tensor_to_voigt.md)**  |
-| struct | **[model::TensorToVoigt](Classes/structmodel_1_1_tensor_to_voigt.md)**  |
-| struct | **[model::TestExpression](Classes/structmodel_1_1_test_expression.md)**  |
-| class | **[model::TrialBase](Classes/classmodel_1_1_trial_base.md)** <br>[A](Classes/class_a.md) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
-| struct | **[model::TrialDef](Classes/structmodel_1_1_trial_def.md)**  |
-| struct | **[model::TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)**  |
-| struct | **[model::TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)** <br>[A](Classes/class_a.md) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
-| class | **[model::TrialFunction](Classes/classmodel_1_1_trial_function.md)**  |
-| struct | **[model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType > >](Classes/structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4.md)**  |
-| class | **[model::TrialGrad](Classes/classmodel_1_1_trial_grad.md)**  |
-| struct | **[model::TrialProdRows](Classes/structmodel_1_1_trial_prod_rows.md)**  |
-| struct | **[model::TrialProdRows< 1, 1, rows2 >](Classes/structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4.md)**  |
-| struct | **[model::TrialProdRows< 1, 1, 1 >](Classes/structmodel_1_1_trial_prod_rows_3_011_00_011_00_011_01_4.md)**  |
-| struct | **[model::TrialProd](Classes/structmodel_1_1_trial_prod.md)**  |
-| class | **[model::TrialSum](Classes/classmodel_1_1_trial_sum.md)** <br>[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md).  |
-| struct | **[model::CatmullRom](Classes/structmodel_1_1_catmull_rom.md)**  |
-| class | **[model::CatmullRomSplineSegment](Classes/classmodel_1_1_catmull_rom_spline_segment.md)**  |
-| struct | **[model::FillC2H0](Classes/structmodel_1_1_fill_c2_h0.md)**  |
-| struct | **[model::FillC2H0< P, i, i >](Classes/structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_01i_01_4.md)**  |
-| struct | **[model::FillC2H0< P, i, 0 >](Classes/structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_010_01_4.md)**  |
-| struct | **[model::FillC2H0< P, 0, 0 >](Classes/structmodel_1_1_fill_c2_h0_3_01_p_00_010_00_010_01_4.md)**  |
-| struct | **[model::FillC2H1](Classes/structmodel_1_1_fill_c2_h1.md)**  |
-| struct | **[model::FillC2H1< P, i, 0 >](Classes/structmodel_1_1_fill_c2_h1_3_01_p_00_01i_00_010_01_4.md)**  |
-| struct | **[model::FillC2H1< P, 0, 0 >](Classes/structmodel_1_1_fill_c2_h1_3_01_p_00_010_00_010_01_4.md)**  |
-| class | **[model::Coeff2Hermite](Classes/classmodel_1_1_coeff2_hermite.md)** <br>Class template that performs the transformation between the polynomial coefficient matrix \( \mathbf{C}=\left[\mathbf{c}_0\ \mathbf{c}_1\ \ldots \ \mathbf{c}_P\right]\) and the [Hermite]() coefficient matrix \( \mathbf{H}=\left[\mathbf{r}(0),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(0),\ \mathbf{r}(1),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(1)\right]\) of a spline \(\mathbf{r}(u)=\sum_{i=0}^P\mathbf{c}_it^i\) of odd degree \(P\), parametrized in \([0\ 1]\).  |
-| class | **[model::reverse_range](Classes/classmodel_1_1reverse__range.md)**  |
-| struct | **[model::HullPoint](Classes/structmodel_1_1_hull_point.md)**  |
-| struct | **[model::ConvexHull](Classes/structmodel_1_1_convex_hull.md)**  |
-| struct | **[model::ConvexHull< 2, T >](Classes/structmodel_1_1_convex_hull_3_012_00_01_t_01_4.md)**  |
-| struct | **[model::FiniteLineSegment](Classes/structmodel_1_1_finite_line_segment.md)**  |
-| struct | **[model::Hermite](Classes/structmodel_1_1_hermite.md)**  |
-| struct | **[model::Line](Classes/structmodel_1_1_line.md)**  |
-| class | **[model::LineLineIntersection](Classes/classmodel_1_1_line_line_intersection.md)**  |
-| class | **[model::LineSegmentIntersection](Classes/classmodel_1_1_line_segment_intersection.md)**  |
-| class | **[model::LineSimplexIntersection](Classes/classmodel_1_1_line_simplex_intersection.md)**  |
-| class | **[model::ParametricCurve](Classes/classmodel_1_1_parametric_curve.md)** <br>Class template that computes tangent, curvature and torsion of a parametric curve \(\mathbf{r}(u)\) in arbitrary dimension.  |
-| class | **[model::PlanarSplineImplicitization](Classes/classmodel_1_1_planar_spline_implicitization.md)** <br>Class template that determines the implicit equation det \(\left(\mathbf{M}_xX+\mathbf{M}_yY+\mathbf{M}_c\right)=0\) of a planar spline of arbitrary degree and computes intersections with other splines of also arbitrary degree.  |
-| struct | **[model::LocalToGlobal](Classes/structmodel_1_1_local_to_global.md)**  |
-| struct | **[model::LocalToGlobal< 1 >](Classes/structmodel_1_1_local_to_global_3_011_01_4.md)**  |
-| struct | **[model::LocalToGlobal< 2 >](Classes/structmodel_1_1_local_to_global_3_012_01_4.md)**  |
-| struct | **[model::LocalToGlobal< 3 >](Classes/structmodel_1_1_local_to_global_3_013_01_4.md)**  |
-| struct | **[model::Plane](Classes/structmodel_1_1_plane.md)**  |
-| struct | **[model::PlaneLineIntersection](Classes/structmodel_1_1_plane_line_intersection.md)**  |
-| struct | **[model::PlanePlaneIntersection](Classes/structmodel_1_1_plane_plane_intersection.md)**  |
-| struct | **[model::PlaneSegmentIntersection](Classes/structmodel_1_1_plane_segment_intersection.md)**  |
-| struct | **[model::PlanesIntersection](Classes/structmodel_1_1_planes_intersection.md)**  |
-| struct | **[model::Polygon2D](Classes/structmodel_1_1_polygon2_d.md)**  |
-| struct | **[model::SegmentSegmentDistance](Classes/structmodel_1_1_segment_segment_distance.md)**  |
-| struct | **[model::SplineBase](Classes/structmodel_1_1_spline_base.md)**  |
-| class | **[model::SplineNode](Classes/classmodel_1_1_spline_node.md)**  |
-| class | **[model::SplineNode< Derived, dim, 0, Hermite >](Classes/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4.md)**  |
-| class | **[model::SplineSegment](Classes/classmodel_1_1_spline_segment.md)**  |
-| class | **[model::SplineSegmentBase](Classes/classmodel_1_1_spline_segment_base.md)**  |
-| struct | **[model::SplineSegmentBase< dim, 0 >](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md)**  |
-| struct | **[model::SplineSegmentBase< dim, 1 >](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_011_01_4.md)**  |
-| class | **[model::SutherlandHodgman](Classes/classmodel_1_1_sutherland_hodgman.md)**  |
-| struct | **[model::SweepPlane](Classes/structmodel_1_1_sweep_plane.md)**  |
-| struct | **[model::AnalyticalSolidSolutionNoise](Classes/structmodel_1_1_analytical_solid_solution_noise.md)**  |
-| struct | **[model::GlidePlane](Classes/structmodel_1_1_glide_plane.md)**  |
-| struct | **[model::GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md)**  |
-| struct | **[model::GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)**  |
-| struct | **[model::GlidePlaneNoise](Classes/structmodel_1_1_glide_plane_noise.md)**  |
-| struct | **[model::GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md)**  |
-| struct | **[model::MDSolidSolutionNoise](Classes/structmodel_1_1_m_d_solid_solution_noise.md)**  |
-| struct | **[model::MDStackingFaultNoise](Classes/structmodel_1_1_m_d_stacking_fault_noise.md)**  |
-| struct | **[model::NoiseTraitsBase](Classes/structmodel_1_1_noise_traits_base.md)**  |
-| struct | **[model::NoiseTraits](Classes/structmodel_1_1_noise_traits.md)**  |
-| struct | **[model::NoiseTraits< 1 >](Classes/structmodel_1_1_noise_traits_3_011_01_4.md)**  |
-| struct | **[model::PeriodicGlidePlaneFactory](Classes/structmodel_1_1_periodic_glide_plane_factory.md)**  |
-| struct | **[model::PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)**  |
-| class | **[model::PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)**  |
-| struct | **[model::PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)**  |
-| class | **[model::PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)**  |
-| struct | **[model::PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)**  |
-| struct | **[model::NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md)**  |
-| struct | **[model::PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md)**  |
-| struct | **[model::InclusionMicrostructure](Classes/structmodel_1_1_inclusion_microstructure.md)**  |
-| class | **[model::BinaryFileReader](Classes/classmodel_1_1_binary_file_reader.md)** <br>[A](Classes/class_a.md) class template that reads generic binary files containing arrays of DataType elements.  |
-| struct | **[model::IDreaderKeySelector](Classes/structmodel_1_1_i_dreader_key_selector.md)**  |
-| struct | **[model::IDreaderKeySelector< 1 >](Classes/structmodel_1_1_i_dreader_key_selector_3_011_01_4.md)**  |
-| class | **[model::IDreader](Classes/classmodel_1_1_i_dreader.md)** <br>[A](Classes/class_a.md) class template.  |
-| struct | **[model::StrUtilities](Classes/structmodel_1_1_str_utilities.md)**  |
-| struct | **[model::StringToScalar](Classes/structmodel_1_1_string_to_scalar.md)**  |
-| struct | **[model::StringToScalar< int >](Classes/structmodel_1_1_string_to_scalar_3_01int_01_4.md)**  |
-| struct | **[model::StringToScalar< long >](Classes/structmodel_1_1_string_to_scalar_3_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< long long >](Classes/structmodel_1_1_string_to_scalar_3_01long_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< unsigned long >](Classes/structmodel_1_1_string_to_scalar_3_01unsigned_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< unsigned long long >](Classes/structmodel_1_1_string_to_scalar_3_01unsigned_01long_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< float >](Classes/structmodel_1_1_string_to_scalar_3_01float_01_4.md)**  |
-| struct | **[model::StringToScalar< double >](Classes/structmodel_1_1_string_to_scalar_3_01double_01_4.md)**  |
-| struct | **[model::StringToScalar< long double >](Classes/structmodel_1_1_string_to_scalar_3_01long_01double_01_4.md)**  |
-| class | **[model::TextFileParser](Classes/classmodel_1_1_text_file_parser.md)**  |
-| class | **[model::CSL](Classes/classmodel_1_1_c_s_l.md)**  |
-| class | **[model::DSCL](Classes/classmodel_1_1_d_s_c_l.md)**  |
-| class | **[model::Lattice](Classes/classmodel_1_1_lattice.md)**  |
-| struct | **[model::LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)**  |
-| struct | **[model::LatticeGCD](Classes/structmodel_1_1_lattice_g_c_d.md)**  |
-| struct | **[model::LatticeLine](Classes/structmodel_1_1_lattice_line.md)**  |
-| class | **[model::LatticeVector](Classes/classmodel_1_1_lattice_vector.md)**  |
-| class | **[model::ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)**  |
-| struct | **[model::ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)**  |
-| struct | **[model::LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)**  |
-| struct | **[model::LatticePlane](Classes/structmodel_1_1_lattice_plane.md)**  |
-| struct | **[model::LatticeTransitionMatrix](Classes/structmodel_1_1_lattice_transition_matrix.md)**  |
-| class | **[model::LLL](Classes/classmodel_1_1_l_l_l.md)**  |
-| struct | **[model::PeriodicLatticeInterpolant](Classes/structmodel_1_1_periodic_lattice_interpolant.md)**  |
-| struct | **[model::RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)**  |
-| class | **[model::RationalMatrix](Classes/classmodel_1_1_rational_matrix.md)**  |
-| class | **[model::RationalOrthogonalApproximation](Classes/classmodel_1_1_rational_orthogonal_approximation.md)**  |
-| class | **[model::RLLL](Classes/classmodel_1_1_r_l_l_l.md)**  |
-| class | **[model::BiCrystal](Classes/classmodel_1_1_bi_crystal.md)**  |
-| struct | **[model::LatticeCore](Classes/structmodel_1_1_lattice_core.md)**  |
-| class | **[model::LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)**  |
-| class | **[model::ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)**  |
-| struct | **[model::LatticePlaneBase](Classes/structmodel_1_1_lattice_plane_base.md)**  |
-| class | **[model::LatticeVector< 3 >](Classes/classmodel_1_1_lattice_vector_3_013_01_4.md)**  |
-| class | **[model::ReciprocalLatticeVector< 3 >](Classes/classmodel_1_1_reciprocal_lattice_vector_3_013_01_4.md)**  |
-| class | **[model::Loop](Classes/classmodel_1_1_loop.md)**  |
-| class | **[model::LoopLink](Classes/classmodel_1_1_loop_link.md)**  |
-| struct | **[model::NullFlow](Classes/structmodel_1_1_null_flow.md)**  |
-| class | **[model::LoopNetwork](Classes/classmodel_1_1_loop_network.md)**  |
-| class | **[model::LoopNode](Classes/classmodel_1_1_loop_node.md)**  |
-| class | **[model::NetworkBase](Classes/classmodel_1_1_network_base.md)**  |
-| class | **[model::NetworkLink](Classes/classmodel_1_1_network_link.md)**  |
-| class | **[model::NetworkNode](Classes/classmodel_1_1_network_node.md)**  |
-| class | **[model::BestRationalApproximation](Classes/classmodel_1_1_best_rational_approximation.md)**  |
-| struct | **[model::CombinationWithoutRepetition](Classes/structmodel_1_1_combination_without_repetition.md)**  |
-| struct | **[model::CombinationWithoutRepetition< k, k >](Classes/structmodel_1_1_combination_without_repetition_3_01k_00_01k_01_4.md)**  |
-| struct | **[model::CombinationWithoutRepetition< N, 1 >](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition](Classes/structmodel_1_1_combination_with_repetition.md)**  |
-| struct | **[model::CombinationWithRepetition< 1, k >](Classes/structmodel_1_1_combination_with_repetition_3_011_00_01k_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< _N, 1 >](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< 1, 1 >](Classes/structmodel_1_1_combination_with_repetition_3_011_00_011_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< _N, 0 >](Classes/structmodel_1_1_combination_with_repetition_3_01___n_00_010_01_4.md)**  |
-| struct | **[model::CombinationWithRepetition< 1, 0 >](Classes/structmodel_1_1_combination_with_repetition_3_011_00_010_01_4.md)**  |
-| struct | **[model::CTM](Classes/structmodel_1_1_c_t_m.md)**  |
-| class | **[model::DiophantineSolver](Classes/classmodel_1_1_diophantine_solver.md)**  |
-| struct | **[model::FourierInterpolant](Classes/structmodel_1_1_fourier_interpolant.md)**  |
-| class | **[model::GramMatrix](Classes/classmodel_1_1_gram_matrix.md)**  |
-| struct | **[model::GramSchmidt](Classes/structmodel_1_1_gram_schmidt.md)**  |
-| struct | **[model::IntegerMath](Classes/structmodel_1_1_integer_math.md)**  |
-| struct | **[model::ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md)**  |
-| class | **[model::InterpolantBase](Classes/classmodel_1_1_interpolant_base.md)**  |
-| class | **[model::LagrangeInterpolant](Classes/classmodel_1_1_lagrange_interpolant.md)**  |
-| class | **[model::LinearInterpolant](Classes/classmodel_1_1_linear_interpolant.md)**  |
-| class | **[model::MatrixCompanion](Classes/classmodel_1_1_matrix_companion.md)**  |
-| class | **[model::MatrixCompanion< 1 >](Classes/classmodel_1_1_matrix_companion_3_011_01_4.md)**  |
-| class | **[model::NullSpaceSolver](Classes/classmodel_1_1_null_space_solver.md)**  |
-| struct | **[model::PermutationWithoutRepetition](Classes/structmodel_1_1_permutation_without_repetition.md)**  |
-| struct | **[model::PermutationWithoutRepetition< 1 >](Classes/structmodel_1_1_permutation_without_repetition_3_011_01_4.md)**  |
-| struct | **[model::PermutationWithRepetition](Classes/structmodel_1_1_permutation_with_repetition.md)**  |
-| struct | **[model::PermutationWithRepetition< 1 >](Classes/structmodel_1_1_permutation_with_repetition_3_011_01_4.md)**  |
-| struct | **[model::Rational](Classes/classmodel_1_1_rational.md)**  |
-| class | **[model::SchurComplementSolver](Classes/classmodel_1_1_schur_complement_solver.md)** <br>Solves the system of equations in block-form:  |
-| class | **[model::SmithDecomposition](Classes/classmodel_1_1_smith_decomposition.md)**  |
-| class | **[model::SmithDecomposition< 1 >](Classes/classmodel_1_1_smith_decomposition_3_011_01_4.md)**  |
-| class | **[model::SparseNullSpace](Classes/classmodel_1_1_sparse_null_space.md)**  |
-| struct | **[model::StarsAndBars](Classes/structmodel_1_1_stars_and_bars.md)**  |
-| struct | **[model::StarsAndBars< N, k, k >](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_01k_00_01k_01_4.md)**  |
-| struct | **[model::StarsAndBars< N, 0, 0 >](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4.md)**  |
-| struct | **[model::StarsAndBars< 1, k, j >](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4.md)**  |
-| struct | **[model::StarsAndBars< 1, k, k >](Classes/structmodel_1_1_stars_and_bars_3_011_00_01k_00_01k_01_4.md)**  |
-| struct | **[model::StarsAndBars< 1, 0, 0 >](Classes/structmodel_1_1_stars_and_bars_3_011_00_010_00_010_01_4.md)**  |
-| struct | **[model::UniformPeriodicGrid](Classes/structmodel_1_1_uniform_periodic_grid.md)**  |
-| struct | **[model::BarycentricTraits](Classes/structmodel_1_1_barycentric_traits.md)**  |
-| struct | **[model::BoundarySimplex](Classes/structmodel_1_1_boundary_simplex.md)**  |
-| struct | **[model::BoundarySimplex< dim, 1 >](Classes/structmodel_1_1_boundary_simplex_3_01dim_00_011_01_4.md)**  |
-| struct | **[model::BoundarySimplex< dim, 0 >](Classes/structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4.md)**  |
-| struct | **[model::GmshPhysicalName](Classes/structmodel_1_1_gmsh_physical_name.md)**  |
-| struct | **[model::GmshElement](Classes/structmodel_1_1_gmsh_element.md)**  |
-| class | **[model::GmshReader](Classes/classmodel_1_1_gmsh_reader.md)**  |
-| class | **[model::MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)** <br>Class template representing a straight line at the intersection of PlanarMeshFaces.  |
-| struct | **[model::BoundingMeshSegments](Classes/structmodel_1_1_bounding_mesh_segments.md)**  |
-| struct | **[model::MeshLine](Classes/structmodel_1_1_mesh_line.md)**  |
-| struct | **[model::MeshPlane](Classes/structmodel_1_1_mesh_plane.md)**  |
-| struct | **[model::MeshRegion](Classes/structmodel_1_1_mesh_region.md)**  |
-| struct | **[model::MeshRegionBoundary](Classes/structmodel_1_1_mesh_region_boundary.md)**  |
-| struct | **[model::MeshRegionObserver](Classes/structmodel_1_1_mesh_region_observer.md)**  |
-| struct | **[model::PlanarMeshFace](Classes/structmodel_1_1_planar_mesh_face.md)**  |
-| class | **[model::Simplex](Classes/classmodel_1_1_simplex.md)**  |
-| struct | **[model::SimplexBase](Classes/structmodel_1_1_simplex_base.md)**  |
-| class | **[model::SimplexChild](Classes/classmodel_1_1_simplex_child.md)**  |
-| struct | **[model::SimplexObserver](Classes/structmodel_1_1_simplex_observer.md)**  |
-| struct | **[model::SimplexParent](Classes/structmodel_1_1_simplex_parent.md)**  |
-| struct | **[model::SimplexReaderBase](Classes/structmodel_1_1_simplex_reader_base.md)**  |
-| struct | **[model::SimplexReader](Classes/structmodel_1_1_simplex_reader.md)**  |
-| struct | **[model::SimplexID](Classes/structmodel_1_1_simplex_i_d.md)**  |
-| struct | **[model::SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)**  |
-| struct | **[model::SimplexVolume](Classes/structmodel_1_1_simplex_volume.md)**  |
-| class | **[model::SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)**  |
-| class | **[model::Simplex< dim, 0 >](Classes/classmodel_1_1_simplex_3_01dim_00_010_01_4.md)**  |
-| class | **[model::Simplex< dim, dim >](Classes/classmodel_1_1_simplex_3_01dim_00_01dim_01_4.md)**  |
-| struct | **[model::SimplexObserverBase](Classes/structmodel_1_1_simplex_observer_base.md)**  |
-| struct | **[model::SimplexObserverRecursion](Classes/structmodel_1_1_simplex_observer_recursion.md)**  |
-| struct | **[model::SimplexObserverRecursion< dim, 0 >](Classes/structmodel_1_1_simplex_observer_recursion_3_01dim_00_010_01_4.md)**  |
-| struct | **[model::SimplexReader< 3 >](Classes/structmodel_1_1_simplex_reader_3_013_01_4.md)**  |
-| struct | **[model::SimplexTraits< dim, 0 >](Classes/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4.md)**  |
-| struct | **[model::SimplexVolume< dim, 0 >](Classes/structmodel_1_1_simplex_volume_3_01dim_00_010_01_4.md)**  |
-| class | **[model::TriangularMesh](Classes/classmodel_1_1_triangular_mesh.md)**  |
-| class | **[model::CircularCrackGenerator](Classes/classmodel_1_1_circular_crack_generator.md)**  |
-| struct | **[model::CircularCrackIndividualSpecification](Classes/structmodel_1_1_circular_crack_individual_specification.md)**  |
-| class | **[model::CrackMeshGenerator](Classes/classmodel_1_1_crack_mesh_generator.md)**  |
-| struct | **[model::CrackMeshIndividualSpecification](Classes/structmodel_1_1_crack_mesh_individual_specification.md)**  |
-| struct | **[model::FrankLoopsDensitySpecification](Classes/structmodel_1_1_frank_loops_density_specification.md)**  |
-| class | **[model::FrankLoopsGenerator](Classes/classmodel_1_1_frank_loops_generator.md)**  |
-| struct | **[model::FrankLoopsIndividualSpecification](Classes/structmodel_1_1_frank_loops_individual_specification.md)**  |
-| struct | **[model::PolyPoint](Classes/structmodel_1_1_poly_point.md)**  |
-| class | **[model::MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md)**  |
-| struct | **[model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md)**  |
-| struct | **[model::PeriodicDipoleDensitySpecification](Classes/structmodel_1_1_periodic_dipole_density_specification.md)**  |
-| class | **[model::PeriodicDipoleGenerator](Classes/classmodel_1_1_periodic_dipole_generator.md)**  |
-| struct | **[model::PeriodicDipoleIndividualSpecification](Classes/structmodel_1_1_periodic_dipole_individual_specification.md)**  |
-| class | **[model::PlanarLoopGenerator](Classes/classmodel_1_1_planar_loop_generator.md)**  |
-| struct | **[model::PlanarLoopIndividualSpecification](Classes/structmodel_1_1_planar_loop_individual_specification.md)**  |
-| struct | **[model::PolyhedronInclusionIndividualSpecification](Classes/structmodel_1_1_polyhedron_inclusion_individual_specification.md)**  |
-| class | **[model::PolyhedronInclusionsGenerator](Classes/classmodel_1_1_polyhedron_inclusions_generator.md)**  |
-| struct | **[model::PrismaticLoopDensitySpecification](Classes/structmodel_1_1_prismatic_loop_density_specification.md)**  |
-| class | **[model::PrismaticLoopGenerator](Classes/classmodel_1_1_prismatic_loop_generator.md)**  |
-| struct | **[model::PrismaticLoopIndividualSpecification](Classes/structmodel_1_1_prismatic_loop_individual_specification.md)**  |
-| struct | **[model::ShearLoopDensitySpecification](Classes/structmodel_1_1_shear_loop_density_specification.md)**  |
-| class | **[model::ShearLoopGenerator](Classes/classmodel_1_1_shear_loop_generator.md)**  |
-| struct | **[model::ShearLoopIndividualSpecification](Classes/structmodel_1_1_shear_loop_individual_specification.md)**  |
-| struct | **[model::SphericalInclusionDensitySpecification](Classes/structmodel_1_1_spherical_inclusion_density_specification.md)**  |
-| struct | **[model::SphericalInclusionIndividualSpecification](Classes/structmodel_1_1_spherical_inclusion_individual_specification.md)**  |
-| class | **[model::SphericalInclusionsGenerator](Classes/classmodel_1_1_spherical_inclusions_generator.md)**  |
-| struct | **[model::StackingFaultTetrahedraDensitySpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_density_specification.md)**  |
-| class | **[model::StackingFaultTetrahedraGenerator](Classes/classmodel_1_1_stacking_fault_tetrahedra_generator.md)**  |
-| struct | **[model::StackingFaultTetrahedraIndividualSpecification](Classes/structmodel_1_1_stacking_fault_tetrahedra_individual_specification.md)**  |
-| class | **[model::VTKGenerator](Classes/classmodel_1_1_v_t_k_generator.md)**  |
-| class | **[model::LPTpartitioner](Classes/classmodel_1_1_l_p_tpartitioner.md)** <br>Template implementation of the Longest Processing Time (LPT) algorithm for task partiotioning.  |
-| class | **[model::ModelMPIbase](Classes/classmodel_1_1_model_m_p_ibase.md)**  |
-| struct | **[model::MPIcout](Classes/structmodel_1_1_m_p_icout.md)**  |
-| struct | **[model::FieldBase](Classes/structmodel_1_1_field_base.md)**  |
-| struct | **[model::FieldPoint](Classes/structmodel_1_1_field_point.md)** <br>[A](Classes/class_a.md) class template that contains the underlying FieldType data of the Derived particle.  |
-| struct | **[model::FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md)**  |
-| struct | **[model::FieldPoint< Derived, _dim >](Classes/structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4.md)**  |
-| struct | **[model::FieldPointBase](Classes/structmodel_1_1_field_point_base.md)** <br>[A](Classes/class_a.md) class template that contains the underlying FieldType data of the Derived particle.  |
-| struct | **[model::ParticleSystem](Classes/structmodel_1_1_particle_system.md)** <br>Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them.  |
-| class | **[model::ParticleSystemBase](Classes/classmodel_1_1_particle_system_base.md)**  |
-| class | **[model::ParticleSystemParallel](Classes/classmodel_1_1_particle_system_parallel.md)** <br>Parallel Version (openMPI + openMP)  |
-| class | **[model::ParticleSystemSerial](Classes/classmodel_1_1_particle_system_serial.md)** <br>Serial Version (openMP only)  |
-| struct | **[model::PointSource](Classes/structmodel_1_1_point_source.md)** <br>[A](Classes/class_a.md) class template that...  |
-| struct | **[model::PointSource< Derived, _dim, FieldType, MoreFieldTypes... >](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4.md)**  |
-| struct | **[model::PointSource< Derived, _dim >](Classes/structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4.md)**  |
-| struct | **[model::SingleFieldPoint](Classes/structmodel_1_1_single_field_point.md)**  |
-| struct | **[model::SingleSourcePoint](Classes/structmodel_1_1_single_source_point.md)**  |
-| struct | **[model::BCClattice](Classes/structmodel_1_1_b_c_clattice.md)**  |
-| struct | **[model::BCClattice< 3 >](Classes/structmodel_1_1_b_c_clattice_3_013_01_4.md)**  |
-| struct | **[model::CubicFluoriteCrystal](Classes/structmodel_1_1_cubic_fluorite_crystal.md)**  |
-| struct | **[model::CubicFluoriteCrystal< 3 >](Classes/structmodel_1_1_cubic_fluorite_crystal_3_013_01_4.md)**  |
-| struct | **[model::FCClattice](Classes/structmodel_1_1_f_c_clattice.md)**  |
-| struct | **[model::FCClattice< 3 >](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md)**  |
-| struct | **[model::GammaSurface](Classes/structmodel_1_1_gamma_surface.md)**  |
-| class | **[model::GrainBoundary](Classes/classmodel_1_1_grain_boundary.md)**  |
-| class | **[model::Grain](Classes/classmodel_1_1_grain.md)**  |
-| struct | **[model::HEXlattice](Classes/structmodel_1_1_h_e_xlattice.md)**  |
-| struct | **[model::HEXlattice< 3 >](Classes/structmodel_1_1_h_e_xlattice_3_013_01_4.md)**  |
-| class | **[model::Isotropic](Classes/classmodel_1_1_isotropic.md)**  |
-| class | **[model::Polycrystal](Classes/classmodel_1_1_polycrystal.md)**  |
-| struct | **[model::PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md)**  |
-| struct | **[model::SecondPhase](Classes/structmodel_1_1_second_phase.md)**  |
-| struct | **[model::SingleCrystalSelector](Classes/structmodel_1_1_single_crystal_selector.md)**  |
-| struct | **[model::SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)**  |
-| struct | **[model::TypeTraits< SingleCrystalBase< dim > >](Classes/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4.md)**  |
-| struct | **[model::SlipSystem](Classes/structmodel_1_1_slip_system.md)**  |
-| struct | **[model::GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md)** <br>Class template defining the [GaussLegendre]() rules for determination of quadrature abscissas and weights.  |
-| struct | **[model::GaussLegendre< 1, qOrder >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01q_order_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 1 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_011_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 10 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0110_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 1024 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_011024_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 112 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01112_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 12 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0112_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 128 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01128_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 1280 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_011280_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 14 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0114_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 1536 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_011536_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 16 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0116_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 160 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01160_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 1792 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_011792_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 192 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01192_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 2 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_012_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 20 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0120_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 2048 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_012048_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 224 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01224_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 24 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0124_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 256 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01256_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 28 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0128_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 3 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_013_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 32 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0132_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 320 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01320_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 384 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01384_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 4 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_014_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 40 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0140_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 448 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01448_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 48 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0148_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 5 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_015_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 512 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01512_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 56 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0156_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 6 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_016_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 64 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0164_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 640 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01640_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 7 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_017_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 768 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01768_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 8 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_018_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 80 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0180_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 896 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_01896_01_4.md)**  |
-| struct | **[model::GaussLegendre< 1, 96 >](Classes/structmodel_1_1_gauss_legendre_3_011_00_0196_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 1 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_011_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 12 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_0112_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 13 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_0113_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 16 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_0116_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 19 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_0119_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 3 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_013_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 37 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_0137_01_4.md)**  |
-| struct | **[model::GaussLegendre< 2, 4 >](Classes/structmodel_1_1_gauss_legendre_3_012_00_014_01_4.md)**  |
-| struct | **[model::GaussLegendre< 3, 1 >](Classes/structmodel_1_1_gauss_legendre_3_013_00_011_01_4.md)**  |
-| struct | **[model::GaussLegendre< 3, 4 >](Classes/structmodel_1_1_gauss_legendre_3_013_00_014_01_4.md)**  |
-| struct | **[model::GaussLegendre< 3, 5 >](Classes/structmodel_1_1_gauss_legendre_3_013_00_015_01_4.md)**  |
-| struct | **[model::GaussLegendreRecursiveRelation](Classes/structmodel_1_1_gauss_legendre_recursive_relation.md)** <br>The P_n(x) = (2n-1)/n * x * P_(n-1) - (n-1)/n * P_(n-2)  |
-| struct | **[model::NonUniformOpen](Classes/structmodel_1_1_non_uniform_open.md)** <br>Class template defining the quadrature rules for determination of quadrature abscissas and weights implemented specifically for discretization of segments with QPs.  |
-| struct | **[model::NonUniformOpen< 1, qOrder >](Classes/structmodel_1_1_non_uniform_open_3_011_00_01q_order_01_4.md)** <br>NonUniformOpen<1,N> places quadrature points at the segments such that their density is high near the end points low away from the end points.  |
-| class | **[model::QuadPow](Classes/classmodel_1_1_quad_pow.md)**  |
-| struct | **[model::QuadPowDynamic](Classes/structmodel_1_1_quad_pow_dynamic.md)**  |
-| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder, otherOrders... >](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md)**  |
-| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4.md)**  |
-| struct | **[model::VectorDimTypeSelector](Classes/structmodel_1_1_vector_dim_type_selector.md)**  |
-| struct | **[model::VectorDimTypeSelector< 1, qOrder >](Classes/structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4.md)**  |
-| struct | **[model::Quadrature](Classes/structmodel_1_1_quadrature.md)** <br>[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  |
-| struct | **[model::QuadratureDynamic](Classes/structmodel_1_1_quadrature_dynamic.md)**  |
-| struct | **[model::QuadratureDynamic< dim, QuadratureRule, order, otherOrders... >](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_00_01other_orders_8_8_8_01_4.md)**  |
-| struct | **[model::QuadratureDynamic< dim, QuadratureRule, order >](Classes/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4.md)**  |
-| struct | **[model::QuadratureRecursiveRelation](Classes/structmodel_1_1_quadrature_recursive_relation.md)** <br>[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  |
-| struct | **[model::UniformOpen](Classes/structmodel_1_1_uniform_open.md)** <br>Class template defining the [GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md) rules for determination of quadrature abscissas and weights.  |
-| struct | **[model::UniformOpen< 1, qOrder >](Classes/structmodel_1_1_uniform_open_3_011_00_01q_order_01_4.md)** <br>UniformOpen<1,N> places quadrature points at the barycenter of equal subdivisions of size 1/N of the unit interval, that is q_i = 0.5/N + i/N (1=0...N-1)  |
-| struct | **[model::UniformOpen< 2, qOrder >](Classes/structmodel_1_1_uniform_open_3_012_00_01q_order_01_4.md)** <br>UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar subdivisions of the unit triangle.  |
-| struct | **[model::CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)**  |
-| struct | **[model::CompareVectorsByComponent< T, 1, PrecisionType >](Classes/structmodel_1_1_compare_vectors_by_component_3_01_t_00_011_00_01_precision_type_01_4.md)**  |
-| class | **[model::CRTP](Classes/classmodel_1_1_c_r_t_p.md)** <br>Implementation of the Curiously Recurring Template Pattern ([CRTP]()). [CRTP]() achieves static polyphormism by offerings access to the derived class within the base class.  |
-| struct | **[model::EnvVariable](Classes/structmodel_1_1_env_variable.md)** <br>[A](Classes/class_a.md) simple class used to extract environment variables.  |
-| struct | **[model::EqualIteratorRange](Classes/structmodel_1_1_equal_iterator_range.md)**  |
-| class | **[model::InstanceCount](Classes/classmodel_1_1_instance_count.md)** <br>[A](Classes/class_a.md) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
-| struct | **[model::NumericPrecision](Classes/structmodel_1_1_numeric_precision.md)**  |
-| struct | **[model::NumericPrecision< double >](Classes/structmodel_1_1_numeric_precision_3_01double_01_4.md)**  |
-| struct | **[model::NumericPrecision< float >](Classes/structmodel_1_1_numeric_precision_3_01float_01_4.md)**  |
-| struct | **[model::KeyConstructableSharedPtrFactory](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md)**  |
-| class | **[model::StaticID](Classes/classmodel_1_1_static_i_d.md)** <br>[A](Classes/class_a.md) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
-| struct | **[model::TypeTraits](Classes/structmodel_1_1_type_traits.md)**  |
-| struct | **[model::WeakPtrFactory](Classes/structmodel_1_1_weak_ptr_factory.md)**  |
-| struct | **[model::KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**  |
-| struct | **[model::ChartActor](Classes/structmodel_1_1_chart_actor.md)**  |
-| struct | **[model::FieldDataPnt](Classes/structmodel_1_1_field_data_pnt.md)**  |
-| struct | **[model::DDLineField](Classes/structmodel_1_1_d_d_line_field.md)**  |
-| struct | **[model::DDPlaneField](Classes/structmodel_1_1_d_d_plane_field.md)**  |
-| struct | **[model::DDFieldWidget](Classes/structmodel_1_1_d_d_field_widget.md)**  |
-| struct | **[model::DDqtMainWindow](Classes/structmodel_1_1_d_dqt_main_window.md)**  |
-| struct | **[model::DDqtVTKwidget](Classes/structmodel_1_1_d_dqt_v_t_kwidget.md)**  |
-| struct | **[model::DefectiveCrystalActor](Classes/structmodel_1_1_defective_crystal_actor.md)**  |
-| struct | **[model::SingleGlidePlaneActor](Classes/structmodel_1_1_single_glide_plane_actor.md)**  |
-| struct | **[model::GlidePlaneActor](Classes/structmodel_1_1_glide_plane_actor.md)**  |
-| struct | **[model::InclusionActor](Classes/structmodel_1_1_inclusion_actor.md)**  |
-| struct | **[model::NetworkLinkActor](Classes/structmodel_1_1_network_link_actor.md)**  |
-| struct | **[model::NetworkLoopActor](Classes/structmodel_1_1_network_loop_actor.md)**  |
-| struct | **[model::NetworkNodeActor](Classes/structmodel_1_1_network_node_actor.md)**  |
-| struct | **[model::QuadratureActor](Classes/structmodel_1_1_quadrature_actor.md)**  |
-| struct | **[model::SimplicialMeshActor](Classes/structmodel_1_1_simplicial_mesh_actor.md)**  |
-| class | **[model::SlipSystemButton](Classes/classmodel_1_1_slip_system_button.md)**  |
-| struct | **[model::SlipSystemTab](Classes/structmodel_1_1_slip_system_tab.md)**  |
-| struct | **[model::Vector2Color](Classes/structmodel_1_1_vector2_color.md)**  |
+| struct | **[model::ClusterDynamics](structmodel_1_1_cluster_dynamics)**  |
+| struct | **[model::FluxMatrix](structmodel_1_1_flux_matrix)**  |
+| struct | **[model::InvDscaling](structmodel_1_1_inv_dscaling)**  |
+| struct | **[model::ClusterDynamicsFEM](structmodel_1_1_cluster_dynamics_f_e_m)**  |
+| class | **[model::FixedDirichletSolver](classmodel_1_1_fixed_dirichlet_solver)**  |
+| struct | **[model::SecondOrderReaction](structmodel_1_1_second_order_reaction)**  |
+| class | **[model::VTKsegments](classmodel_1_1_v_t_ksegments)**  |
+| class | **[model::CrackSystem](classmodel_1_1_crack_system)**  |
+| struct | **[model::BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model)**  |
+| struct | **[model::AthermalCrossSlipModel](structmodel_1_1_athermal_cross_slip_model)**  |
+| struct | **[model::EscaigCrossSlipModelHEX](structmodel_1_1_escaig_cross_slip_model_h_e_x)**  |
+| struct | **[model::DDtimeStepper](structmodel_1_1_d_dtime_stepper)**  |
+| class | **[model::DefectiveCrystal](classmodel_1_1_defective_crystal)**  |
+| struct | **[model::DislocationClimbSolverBase](structmodel_1_1_dislocation_climb_solver_base)**  |
+| struct | **[model::DislocationClimbSolverFactory](structmodel_1_1_dislocation_climb_solver_factory)**  |
+| class | **[model::DislocationCrossSlip](classmodel_1_1_dislocation_cross_slip)**  |
+| class | **[model::DislocationNetwork](classmodel_1_1_dislocation_network)**  |
+| struct | **[model::DislocationVelocitySolverBase](structmodel_1_1_dislocation_velocity_solver_base)**  |
+| struct | **[model::DislocationGlideSolverBase](structmodel_1_1_dislocation_glide_solver_base)**  |
+| class | **[model::DislocationJunctionFormation](classmodel_1_1_dislocation_junction_formation)**  |
+| class | **[model::DDconfigIO](classmodel_1_1_d_dconfig_i_o)**  |
+| struct | **[model::DislocationGlideSolverFactory](structmodel_1_1_dislocation_glide_solver_factory)**  |
+| class | **[model::DislocationLoop](classmodel_1_1_dislocation_loop)**  |
+| class | **[model::DislocationLoopLink](classmodel_1_1_dislocation_loop_link)**  |
+| class | **[model::DislocationLoopNode](classmodel_1_1_dislocation_loop_node)**  |
+| class | **[model::DislocationNetworkRemesh](classmodel_1_1_dislocation_network_remesh)** <br>Class template that handles the nodal remesh of the [DislocationNetwork](classmodel_1_1_dislocation_network).  |
+| class | **[model::DislocationNode](classmodel_1_1_dislocation_node)**  |
+| class | **[model::DislocationSegment](classmodel_1_1_dislocation_segment)**  |
+| struct | **[model::DislocationNetworkTraitsBase](structmodel_1_1_dislocation_network_traits_base)**  |
+| struct | **[model::TypeTraits< DislocationNetwork< dim > >](structmodel_1_1_type_traits_3_01_dislocation_network_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationLoop< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationLoopNode< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_node_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationLoopLink< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_link_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationNode< dim > >](structmodel_1_1_type_traits_3_01_dislocation_node_3_01dim_01_4_01_4)**  |
+| struct | **[model::TypeTraits< DislocationSegment< dim > >](structmodel_1_1_type_traits_3_01_dislocation_segment_3_01dim_01_4_01_4)**  |
+| class | **[model::DislocationNodeContraction](classmodel_1_1_dislocation_node_contraction)**  |
+| struct | **[model::DislocationNucleation](structmodel_1_1_dislocation_nucleation)**  |
+| struct | **[model::DislocationQuadraturePoint](structmodel_1_1_dislocation_quadrature_point)**  |
+| class | **[model::DislocationQuadraturePointContainer](classmodel_1_1_dislocation_quadrature_point_container)**  |
+| class | **[model::GalerkinClimbSolver](classmodel_1_1_galerkin_climb_solver)**  |
+| class | **[model::GalerkinGlideSolver](classmodel_1_1_galerkin_glide_solver)**  |
+| struct | **[model::MeshedDislocationLoop](structmodel_1_1_meshed_dislocation_loop)**  |
+| struct | **[model::DissociateSegment](structmodel_1_1_dissociate_segment)**  |
+| class | **[model::GrainBoundaryDissociation](classmodel_1_1_grain_boundary_dissociation)**  |
+| struct | **[model::GrainBoundaryTransmissionEnergyModel](structmodel_1_1_grain_boundary_transmission_energy_model)**  |
+| struct | **[model::GrainBoundaryTransmissionEnergyModel< 1 >](structmodel_1_1_grain_boundary_transmission_energy_model_3_011_01_4)**  |
+| class | **[model::GrainBoundaryTransmission](classmodel_1_1_grain_boundary_transmission)**  |
+| struct | **[model::TransmitSegment](structmodel_1_1_transmit_segment)**  |
+| class | **[model::PyGlideSolver](classmodel_1_1_py_glide_solver)**  |
+| class | **[model::SimplexBndNormal](classmodel_1_1_simplex_bnd_normal)**  |
+| struct | **[model::ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)**  |
+| struct | **[model::DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)**  |
+| struct | **[model::DislocationFieldBase](structmodel_1_1_dislocation_field_base)**  |
+| struct | **[model::DislocationLoopPatches](structmodel_1_1_dislocation_loop_patches)**  |
+| struct | **[model::ElasticDeformationFEM](structmodel_1_1_elastic_deformation_f_e_m)**  |
+| class | **[model::EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base)**  |
+| struct | **[model::InclusionMicrostructureBase](structmodel_1_1_inclusion_microstructure_base)**  |
+| struct | **[model::MicrostructureContainer](structmodel_1_1_microstructure_container)**  |
+| struct | **[model::MicrostructureBase](structmodel_1_1_microstructure_base)**  |
+| struct | **[model::Psi_I1](structmodel_1_1_psi___i1)**  |
+| class | **[model::PolyhedronInclusion](classmodel_1_1_polyhedron_inclusion)**  |
+| class | **[model::SphericalInclusion](classmodel_1_1_spherical_inclusion)**  |
+| class | **[model::StraightDislocationSegment](classmodel_1_1_straight_dislocation_segment)**  |
+| class | **[model::StressStraight](classmodel_1_1_stress_straight)**  |
+| struct | **[model::UniformController](structmodel_1_1_uniform_controller)**  |
+| struct | **[model::SymmetricVoigtTraits](structmodel_1_1_symmetric_voigt_traits)**  |
+| struct | **[model::VoigtTraits](structmodel_1_1_voigt_traits)**  |
+| struct | **[model::DDauxIO](structmodel_1_1_d_daux_i_o)**  |
+| struct | **[model::DDbaseIO](structmodel_1_1_d_dbase_i_o)**  |
+| struct | **[model::DDtraitsIO](structmodel_1_1_d_dtraits_i_o)**  |
+| struct | **[model::DefectiveCrystalParameters](structmodel_1_1_defective_crystal_parameters)**  |
+| class | **[model::DislocationInjector](classmodel_1_1_dislocation_injector)**  |
+| struct | **[model::LinkingNumber](structmodel_1_1_linking_number)**  |
+| class | **[model::DislocationLinkingNumber](classmodel_1_1_dislocation_linking_number)**  |
+| struct | **[model::DislocationLoopIO](structmodel_1_1_dislocation_loop_i_o)**  |
+| struct | **[model::DislocationLoopLinkIO](structmodel_1_1_dislocation_loop_link_i_o)**  |
+| struct | **[model::DislocationLoopNodeIO](structmodel_1_1_dislocation_loop_node_i_o)**  |
+| struct | **[model::DislocationNodeIO](structmodel_1_1_dislocation_node_i_o)**  |
+| struct | **[model::DislocationQuadraturePointIO](structmodel_1_1_dislocation_quadrature_point_i_o)**  |
+| struct | **[model::DislocationSegmentIO](structmodel_1_1_dislocation_segment_i_o)**  |
+| struct | **[model::MeshNodeIO](structmodel_1_1_mesh_node_i_o)**  |
+| struct | **[model::PolyhedronInclusionEdgeIO](structmodel_1_1_polyhedron_inclusion_edge_i_o)**  |
+| struct | **[model::PolyhedronInclusionIO](structmodel_1_1_polyhedron_inclusion_i_o)**  |
+| struct | **[model::PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)**  |
+| struct | **[model::SphericalInclusionIO](structmodel_1_1_spherical_inclusion_i_o)**  |
+| struct | **[model::DislocationMobility](structmodel_1_1_dislocation_mobility)**  |
+| struct | **[model::StochasticForceGenerator](structmodel_1_1_stochastic_force_generator)**  |
+| struct | **[model::DislocationMobilityBase](structmodel_1_1_dislocation_mobility_base)**  |
+| struct | **[model::DislocationMobilityEdgeScrew](structmodel_1_1_dislocation_mobility_edge_screw)**  |
+| struct | **[model::DislocationMobilityInterpolated](structmodel_1_1_dislocation_mobility_interpolated)**  |
+| struct | **[model::DislocationMobilityKinkPair](structmodel_1_1_dislocation_mobility_kink_pair)**  |
+| struct | **[model::DislocationMobilityPy](structmodel_1_1_dislocation_mobility_py)**  |
+| struct | **[model::DislocationMobilitySelector](structmodel_1_1_dislocation_mobility_selector)**  |
+| struct | **[model::DislocationMobilityViscousDrag](structmodel_1_1_dislocation_mobility_viscous_drag)**  |
+| struct | **[model::GrainBoundaryMobility](structmodel_1_1_grain_boundary_mobility)**  |
+| struct | **[model::ElasticDeformation](structmodel_1_1_elastic_deformation)**  |
+| class | **[model::AtPoint](classmodel_1_1_at_point)**  |
+| class | **[model::AtXmax](classmodel_1_1_at_xmax)**  |
+| class | **[model::AtXmin](classmodel_1_1_at_xmin)**  |
+| struct | **[model::AxisRotation](structmodel_1_1_axis_rotation)**  |
+| struct | **[model::BilinearForm](structmodel_1_1_bilinear_form)**  |
+| class | **[model::WeakProblem](classmodel_1_1_weak_problem)**  |
+| struct | **[model::BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)**  |
+| struct | **[model::BilinearWeakForm](structmodel_1_1_bilinear_weak_form)**  |
+| struct | **[model::BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  |
+| class | **[model::BoundaryIntersection](classmodel_1_1_boundary_intersection)**  |
+| struct | **[model::Constant](structmodel_1_1_constant)**  |
+| struct | **[model::DirichletCondition](structmodel_1_1_dirichlet_condition)**  |
+| class | **[model::DiscontinuousLagrangeElement](classmodel_1_1_discontinuous_lagrange_element)** <br>Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex]().  |
+| struct | **[model::EntireDomain](structmodel_1_1_entire_domain)**  |
+| struct | **[model::EvalExpression](structmodel_1_1_eval_expression)**  |
+| struct | **[model::EvalFunction](structmodel_1_1_eval_function)**  |
+| class | **[model::ExpressionRef](classmodel_1_1_expression_ref)**  |
+| struct | **[model::ExternalAndInternalBoundary](structmodel_1_1_external_and_internal_boundary)**  |
+| struct | **[model::ExternalBoundary](structmodel_1_1_external_boundary)**  |
+| struct | **[model::FEMbaseEvaluation](structmodel_1_1_f_e_mbase_evaluation)**  |
+| struct | **[model::FEMdomainEvaluation](structmodel_1_1_f_e_mdomain_evaluation)**  |
+| struct | **[model::FEMfaceEvaluation](structmodel_1_1_f_e_mface_evaluation)**  |
+| struct | **[model::FEMnodeEvaluation](structmodel_1_1_f_e_mnode_evaluation)**  |
+| class | **[model::FiniteElement](classmodel_1_1_finite_element)**  |
+| struct | **[model::Fix](structmodel_1_1_fix)**  |
+| struct | **[model::IntegrationDomain](structmodel_1_1_integration_domain)**  |
+| struct | **[model::IntegrationDomain< FiniteElementType, 0, qOrder, QuadratureRule >](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4)**  |
+| struct | **[model::IntegrationDomain< FiniteElementType, 1, qOrder, QuadratureRule >](structmodel_1_1_integration_domain_3_01_finite_element_type_00_011_00_01q_order_00_01_quadrature_rule_01_4)**  |
+| struct | **[model::IntegrationList](structmodel_1_1_integration_list)**  |
+| struct | **[model::IntegrationList< 0, PointType >](structmodel_1_1_integration_list_3_010_00_01_point_type_01_4)**  |
+| struct | **[model::IntegrationList< 1, PointType >](structmodel_1_1_integration_list_3_011_00_01_point_type_01_4)**  |
+| struct | **[model::IntegrationList< 2, PointType >](structmodel_1_1_integration_list_3_012_00_01_point_type_01_4)**  |
+| class | **[model::IsoparametricMapping](classmodel_1_1_isoparametric_mapping)** <br>Class template that defines the isoparametric coordinate transformation between actual and standared domain.  |
+| struct | **[model::JGNselector](structmodel_1_1_j_g_nselector)**  |
+| struct | **[model::JGNselector< 1 >](structmodel_1_1_j_g_nselector_3_011_01_4)**  |
+| class | **[model::LagrangeElement](classmodel_1_1_lagrange_element)** <br>Class template for a Lagrange finite element of degree p on a d-dimensional [Simplex]().  |
+| struct | **[model::LagrangeNode](structmodel_1_1_lagrange_node)**  |
+| struct | **[model::LinearConstraint](structmodel_1_1_linear_constraint)**  |
+| struct | **[model::LinearForm](structmodel_1_1_linear_form)**  |
+| struct | **[model::LinearWeakAssembler](structmodel_1_1_linear_weak_assembler)**  |
+| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 0 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_010_01_4)**  |
+| struct | **[model::LinearWeakAssembler< LinearWeakFormType, 1 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4)**  |
+| struct | **[model::LinearWeakDiff](structmodel_1_1_linear_weak_diff)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  |
+| struct | **[model::LinearWeakExpression](structmodel_1_1_linear_weak_expression)**  |
+| struct | **[model::LinearWeakForm](structmodel_1_1_linear_weak_form)**  |
+| class | **[model::LinearWeakList](classmodel_1_1_linear_weak_list)**  |
+| struct | **[model::LinearWeakSum](structmodel_1_1_linear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  |
+| class | **[model::LowerCorner](classmodel_1_1_lower_corner)**  |
+| class | **[model::MidPlane](classmodel_1_1_mid_plane)**  |
+| struct | **[model::MulticomponentExpander](structmodel_1_1_multicomponent_expander)**  |
+| struct | **[model::MulticomponentExpander< 1 >](structmodel_1_1_multicomponent_expander_3_011_01_4)**  |
+| class | **[model::OnMaxAxis](classmodel_1_1_on_max_axis)**  |
+| struct | **[model::SubDomain](structmodel_1_1_sub_domain)**  |
+| struct | **[model::SubDomain< FiniteElementType, 0 >](structmodel_1_1_sub_domain_3_01_finite_element_type_00_010_01_4)**  |
+| struct | **[model::SubDomain< FiniteElementType, 1 >](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4)**  |
+| struct | **[model::SymTensorToVoigt](structmodel_1_1_sym_tensor_to_voigt)**  |
+| struct | **[model::TensorToVoigt](structmodel_1_1_tensor_to_voigt)**  |
+| struct | **[model::TestExpression](structmodel_1_1_test_expression)**  |
+| class | **[model::TrialBase](classmodel_1_1_trial_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
+| struct | **[model::TrialDef](structmodel_1_1_trial_def)**  |
+| struct | **[model::TrialDomainView](structmodel_1_1_trial_domain_view)**  |
+| struct | **[model::TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
+| class | **[model::TrialFunction](classmodel_1_1_trial_function)**  |
+| struct | **[model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType > >](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4)**  |
+| class | **[model::TrialGrad](classmodel_1_1_trial_grad)**  |
+| struct | **[model::TrialProdRows](structmodel_1_1_trial_prod_rows)**  |
+| struct | **[model::TrialProdRows< 1, 1, rows2 >](structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4)**  |
+| struct | **[model::TrialProdRows< 1, 1, 1 >](structmodel_1_1_trial_prod_rows_3_011_00_011_00_011_01_4)**  |
+| struct | **[model::TrialProd](structmodel_1_1_trial_prod)**  |
+| class | **[model::TrialSum](classmodel_1_1_trial_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  |
+| struct | **[model::CatmullRom](structmodel_1_1_catmull_rom)**  |
+| class | **[model::CatmullRomSplineSegment](classmodel_1_1_catmull_rom_spline_segment)**  |
+| struct | **[model::FillC2H0](structmodel_1_1_fill_c2_h0)**  |
+| struct | **[model::FillC2H0< P, i, i >](structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_01i_01_4)**  |
+| struct | **[model::FillC2H0< P, i, 0 >](structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_010_01_4)**  |
+| struct | **[model::FillC2H0< P, 0, 0 >](structmodel_1_1_fill_c2_h0_3_01_p_00_010_00_010_01_4)**  |
+| struct | **[model::FillC2H1](structmodel_1_1_fill_c2_h1)**  |
+| struct | **[model::FillC2H1< P, i, 0 >](structmodel_1_1_fill_c2_h1_3_01_p_00_01i_00_010_01_4)**  |
+| struct | **[model::FillC2H1< P, 0, 0 >](structmodel_1_1_fill_c2_h1_3_01_p_00_010_00_010_01_4)**  |
+| class | **[model::Coeff2Hermite](classmodel_1_1_coeff2_hermite)** <br>Class template that performs the transformation between the polynomial coefficient matrix \( \mathbf{C}=\left[\mathbf{c}_0\ \mathbf{c}_1\ \ldots \ \mathbf{c}_P\right]\) and the [Hermite]() coefficient matrix \( \mathbf{H}=\left[\mathbf{r}(0),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(0),\ \mathbf{r}(1),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(1)\right]\) of a spline \(\mathbf{r}(u)=\sum_{i=0}^P\mathbf{c}_it^i\) of odd degree \(P\), parametrized in \([0\ 1]\).  |
+| class | **[model::reverse_range](classmodel_1_1reverse__range)**  |
+| struct | **[model::HullPoint](structmodel_1_1_hull_point)**  |
+| struct | **[model::ConvexHull](structmodel_1_1_convex_hull)**  |
+| struct | **[model::ConvexHull< 2, T >](structmodel_1_1_convex_hull_3_012_00_01_t_01_4)**  |
+| struct | **[model::FiniteLineSegment](structmodel_1_1_finite_line_segment)**  |
+| struct | **[model::Hermite](structmodel_1_1_hermite)**  |
+| struct | **[model::Line](structmodel_1_1_line)**  |
+| class | **[model::LineLineIntersection](classmodel_1_1_line_line_intersection)**  |
+| class | **[model::LineSegmentIntersection](classmodel_1_1_line_segment_intersection)**  |
+| class | **[model::LineSimplexIntersection](classmodel_1_1_line_simplex_intersection)**  |
+| class | **[model::ParametricCurve](classmodel_1_1_parametric_curve)** <br>Class template that computes tangent, curvature and torsion of a parametric curve \(\mathbf{r}(u)\) in arbitrary dimension.  |
+| class | **[model::PlanarSplineImplicitization](classmodel_1_1_planar_spline_implicitization)** <br>Class template that determines the implicit equation det \(\left(\mathbf{M}_xX+\mathbf{M}_yY+\mathbf{M}_c\right)=0\) of a planar spline of arbitrary degree and computes intersections with other splines of also arbitrary degree.  |
+| struct | **[model::LocalToGlobal](structmodel_1_1_local_to_global)**  |
+| struct | **[model::LocalToGlobal< 1 >](structmodel_1_1_local_to_global_3_011_01_4)**  |
+| struct | **[model::LocalToGlobal< 2 >](structmodel_1_1_local_to_global_3_012_01_4)**  |
+| struct | **[model::LocalToGlobal< 3 >](structmodel_1_1_local_to_global_3_013_01_4)**  |
+| struct | **[model::Plane](structmodel_1_1_plane)**  |
+| struct | **[model::PlaneLineIntersection](structmodel_1_1_plane_line_intersection)**  |
+| struct | **[model::PlanePlaneIntersection](structmodel_1_1_plane_plane_intersection)**  |
+| struct | **[model::PlaneSegmentIntersection](structmodel_1_1_plane_segment_intersection)**  |
+| struct | **[model::PlanesIntersection](structmodel_1_1_planes_intersection)**  |
+| struct | **[model::Polygon2D](structmodel_1_1_polygon2_d)**  |
+| struct | **[model::SegmentSegmentDistance](structmodel_1_1_segment_segment_distance)**  |
+| struct | **[model::SplineBase](structmodel_1_1_spline_base)**  |
+| class | **[model::SplineNode](classmodel_1_1_spline_node)**  |
+| class | **[model::SplineNode< Derived, dim, 0, Hermite >](classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4)**  |
+| class | **[model::SplineSegment](classmodel_1_1_spline_segment)**  |
+| class | **[model::SplineSegmentBase](classmodel_1_1_spline_segment_base)**  |
+| struct | **[model::SplineSegmentBase< dim, 0 >](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4)**  |
+| struct | **[model::SplineSegmentBase< dim, 1 >](structmodel_1_1_spline_segment_base_3_01dim_00_011_01_4)**  |
+| class | **[model::SutherlandHodgman](classmodel_1_1_sutherland_hodgman)**  |
+| struct | **[model::SweepPlane](structmodel_1_1_sweep_plane)**  |
+| struct | **[model::AnalyticalSolidSolutionNoise](structmodel_1_1_analytical_solid_solution_noise)**  |
+| struct | **[model::GlidePlane](structmodel_1_1_glide_plane)**  |
+| struct | **[model::GlidePlaneBase](structmodel_1_1_glide_plane_base)**  |
+| struct | **[model::GlidePlaneFactory](structmodel_1_1_glide_plane_factory)**  |
+| struct | **[model::GlidePlaneNoise](structmodel_1_1_glide_plane_noise)**  |
+| struct | **[model::GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base)**  |
+| struct | **[model::MDSolidSolutionNoise](structmodel_1_1_m_d_solid_solution_noise)**  |
+| struct | **[model::MDStackingFaultNoise](structmodel_1_1_m_d_stacking_fault_noise)**  |
+| struct | **[model::NoiseTraitsBase](structmodel_1_1_noise_traits_base)**  |
+| struct | **[model::NoiseTraits](structmodel_1_1_noise_traits)**  |
+| struct | **[model::NoiseTraits< 1 >](structmodel_1_1_noise_traits_3_011_01_4)**  |
+| struct | **[model::PeriodicGlidePlaneFactory](structmodel_1_1_periodic_glide_plane_factory)**  |
+| struct | **[model::PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)**  |
+| class | **[model::PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)**  |
+| struct | **[model::PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)**  |
+| class | **[model::PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)**  |
+| struct | **[model::PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)**  |
+| struct | **[model::NodalConnectivity](structmodel_1_1_nodal_connectivity)**  |
+| struct | **[model::PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o)**  |
+| struct | **[model::InclusionMicrostructure](structmodel_1_1_inclusion_microstructure)**  |
+| class | **[model::BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>[A](class_a) class template that reads generic binary files containing arrays of DataType elements.  |
+| struct | **[model::IDreaderKeySelector](structmodel_1_1_i_dreader_key_selector)**  |
+| struct | **[model::IDreaderKeySelector< 1 >](structmodel_1_1_i_dreader_key_selector_3_011_01_4)**  |
+| class | **[model::IDreader](classmodel_1_1_i_dreader)** <br>[A](class_a) class template.  |
+| struct | **[model::StrUtilities](structmodel_1_1_str_utilities)**  |
+| struct | **[model::StringToScalar](structmodel_1_1_string_to_scalar)**  |
+| struct | **[model::StringToScalar< int >](structmodel_1_1_string_to_scalar_3_01int_01_4)**  |
+| struct | **[model::StringToScalar< long >](structmodel_1_1_string_to_scalar_3_01long_01_4)**  |
+| struct | **[model::StringToScalar< long long >](structmodel_1_1_string_to_scalar_3_01long_01long_01_4)**  |
+| struct | **[model::StringToScalar< unsigned long >](structmodel_1_1_string_to_scalar_3_01unsigned_01long_01_4)**  |
+| struct | **[model::StringToScalar< unsigned long long >](structmodel_1_1_string_to_scalar_3_01unsigned_01long_01long_01_4)**  |
+| struct | **[model::StringToScalar< float >](structmodel_1_1_string_to_scalar_3_01float_01_4)**  |
+| struct | **[model::StringToScalar< double >](structmodel_1_1_string_to_scalar_3_01double_01_4)**  |
+| struct | **[model::StringToScalar< long double >](structmodel_1_1_string_to_scalar_3_01long_01double_01_4)**  |
+| class | **[model::TextFileParser](classmodel_1_1_text_file_parser)**  |
+| class | **[model::CSL](classmodel_1_1_c_s_l)**  |
+| class | **[model::DSCL](classmodel_1_1_d_s_c_l)**  |
+| class | **[model::Lattice](classmodel_1_1_lattice)**  |
+| struct | **[model::LatticeDirection](structmodel_1_1_lattice_direction)**  |
+| struct | **[model::LatticeGCD](structmodel_1_1_lattice_g_c_d)**  |
+| struct | **[model::LatticeLine](structmodel_1_1_lattice_line)**  |
+| class | **[model::LatticeVector](classmodel_1_1_lattice_vector)**  |
+| class | **[model::ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)**  |
+| struct | **[model::ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)**  |
+| struct | **[model::LatticePlaneKey](structmodel_1_1_lattice_plane_key)**  |
+| struct | **[model::LatticePlane](structmodel_1_1_lattice_plane)**  |
+| struct | **[model::LatticeTransitionMatrix](structmodel_1_1_lattice_transition_matrix)**  |
+| class | **[model::LLL](classmodel_1_1_l_l_l)**  |
+| struct | **[model::PeriodicLatticeInterpolant](structmodel_1_1_periodic_lattice_interpolant)**  |
+| struct | **[model::RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)**  |
+| class | **[model::RationalMatrix](classmodel_1_1_rational_matrix)**  |
+| class | **[model::RationalOrthogonalApproximation](classmodel_1_1_rational_orthogonal_approximation)**  |
+| class | **[model::RLLL](classmodel_1_1_r_l_l_l)**  |
+| class | **[model::BiCrystal](classmodel_1_1_bi_crystal)**  |
+| struct | **[model::LatticeCore](structmodel_1_1_lattice_core)**  |
+| class | **[model::LatticeVectorBase](classmodel_1_1_lattice_vector_base)**  |
+| class | **[model::ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)**  |
+| struct | **[model::LatticePlaneBase](structmodel_1_1_lattice_plane_base)**  |
+| class | **[model::LatticeVector< 3 >](classmodel_1_1_lattice_vector_3_013_01_4)**  |
+| class | **[model::ReciprocalLatticeVector< 3 >](classmodel_1_1_reciprocal_lattice_vector_3_013_01_4)**  |
+| class | **[model::Loop](classmodel_1_1_loop)**  |
+| class | **[model::LoopLink](classmodel_1_1_loop_link)**  |
+| struct | **[model::NullFlow](structmodel_1_1_null_flow)**  |
+| class | **[model::LoopNetwork](classmodel_1_1_loop_network)**  |
+| class | **[model::LoopNode](classmodel_1_1_loop_node)**  |
+| class | **[model::NetworkBase](classmodel_1_1_network_base)**  |
+| class | **[model::NetworkLink](classmodel_1_1_network_link)**  |
+| class | **[model::NetworkNode](classmodel_1_1_network_node)**  |
+| class | **[model::BestRationalApproximation](classmodel_1_1_best_rational_approximation)**  |
+| struct | **[model::CombinationWithoutRepetition](structmodel_1_1_combination_without_repetition)**  |
+| struct | **[model::CombinationWithoutRepetition< k, k >](structmodel_1_1_combination_without_repetition_3_01k_00_01k_01_4)**  |
+| struct | **[model::CombinationWithoutRepetition< N, 1 >](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4)**  |
+| struct | **[model::CombinationWithRepetition](structmodel_1_1_combination_with_repetition)**  |
+| struct | **[model::CombinationWithRepetition< 1, k >](structmodel_1_1_combination_with_repetition_3_011_00_01k_01_4)**  |
+| struct | **[model::CombinationWithRepetition< _N, 1 >](structmodel_1_1_combination_with_repetition_3_01___n_00_011_01_4)**  |
+| struct | **[model::CombinationWithRepetition< 1, 1 >](structmodel_1_1_combination_with_repetition_3_011_00_011_01_4)**  |
+| struct | **[model::CombinationWithRepetition< _N, 0 >](structmodel_1_1_combination_with_repetition_3_01___n_00_010_01_4)**  |
+| struct | **[model::CombinationWithRepetition< 1, 0 >](structmodel_1_1_combination_with_repetition_3_011_00_010_01_4)**  |
+| struct | **[model::CTM](structmodel_1_1_c_t_m)**  |
+| class | **[model::DiophantineSolver](classmodel_1_1_diophantine_solver)**  |
+| struct | **[model::FourierInterpolant](structmodel_1_1_fourier_interpolant)**  |
+| class | **[model::GramMatrix](classmodel_1_1_gram_matrix)**  |
+| struct | **[model::GramSchmidt](structmodel_1_1_gram_schmidt)**  |
+| struct | **[model::IntegerMath](structmodel_1_1_integer_math)**  |
+| struct | **[model::ExtrapolationMethod](structmodel_1_1_extrapolation_method)**  |
+| class | **[model::InterpolantBase](classmodel_1_1_interpolant_base)**  |
+| class | **[model::LagrangeInterpolant](classmodel_1_1_lagrange_interpolant)**  |
+| class | **[model::LinearInterpolant](classmodel_1_1_linear_interpolant)**  |
+| class | **[model::MatrixCompanion](classmodel_1_1_matrix_companion)**  |
+| class | **[model::MatrixCompanion< 1 >](classmodel_1_1_matrix_companion_3_011_01_4)**  |
+| class | **[model::NullSpaceSolver](classmodel_1_1_null_space_solver)**  |
+| struct | **[model::PermutationWithoutRepetition](structmodel_1_1_permutation_without_repetition)**  |
+| struct | **[model::PermutationWithoutRepetition< 1 >](structmodel_1_1_permutation_without_repetition_3_011_01_4)**  |
+| struct | **[model::PermutationWithRepetition](structmodel_1_1_permutation_with_repetition)**  |
+| struct | **[model::PermutationWithRepetition< 1 >](structmodel_1_1_permutation_with_repetition_3_011_01_4)**  |
+| struct | **[model::Rational](classmodel_1_1_rational)**  |
+| class | **[model::SchurComplementSolver](classmodel_1_1_schur_complement_solver)** <br>Solves the system of equations in block-form:  |
+| class | **[model::SmithDecomposition](classmodel_1_1_smith_decomposition)**  |
+| class | **[model::SmithDecomposition< 1 >](classmodel_1_1_smith_decomposition_3_011_01_4)**  |
+| class | **[model::SparseNullSpace](classmodel_1_1_sparse_null_space)**  |
+| struct | **[model::StarsAndBars](structmodel_1_1_stars_and_bars)**  |
+| struct | **[model::StarsAndBars< N, k, k >](structmodel_1_1_stars_and_bars_3_01_n_00_01k_00_01k_01_4)**  |
+| struct | **[model::StarsAndBars< N, 0, 0 >](structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4)**  |
+| struct | **[model::StarsAndBars< 1, k, j >](structmodel_1_1_stars_and_bars_3_011_00_01k_00_01j_01_4)**  |
+| struct | **[model::StarsAndBars< 1, k, k >](structmodel_1_1_stars_and_bars_3_011_00_01k_00_01k_01_4)**  |
+| struct | **[model::StarsAndBars< 1, 0, 0 >](structmodel_1_1_stars_and_bars_3_011_00_010_00_010_01_4)**  |
+| struct | **[model::UniformPeriodicGrid](structmodel_1_1_uniform_periodic_grid)**  |
+| struct | **[model::BarycentricTraits](structmodel_1_1_barycentric_traits)**  |
+| struct | **[model::BoundarySimplex](structmodel_1_1_boundary_simplex)**  |
+| struct | **[model::BoundarySimplex< dim, 1 >](structmodel_1_1_boundary_simplex_3_01dim_00_011_01_4)**  |
+| struct | **[model::BoundarySimplex< dim, 0 >](structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4)**  |
+| struct | **[model::GmshPhysicalName](structmodel_1_1_gmsh_physical_name)**  |
+| struct | **[model::GmshElement](structmodel_1_1_gmsh_element)**  |
+| class | **[model::GmshReader](classmodel_1_1_gmsh_reader)**  |
+| class | **[model::MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)** <br>Class template representing a straight line at the intersection of PlanarMeshFaces.  |
+| struct | **[model::BoundingMeshSegments](structmodel_1_1_bounding_mesh_segments)**  |
+| struct | **[model::MeshLine](structmodel_1_1_mesh_line)**  |
+| struct | **[model::MeshPlane](structmodel_1_1_mesh_plane)**  |
+| struct | **[model::MeshRegion](structmodel_1_1_mesh_region)**  |
+| struct | **[model::MeshRegionBoundary](structmodel_1_1_mesh_region_boundary)**  |
+| struct | **[model::MeshRegionObserver](structmodel_1_1_mesh_region_observer)**  |
+| struct | **[model::PlanarMeshFace](structmodel_1_1_planar_mesh_face)**  |
+| class | **[model::Simplex](classmodel_1_1_simplex)**  |
+| struct | **[model::SimplexBase](structmodel_1_1_simplex_base)**  |
+| class | **[model::SimplexChild](classmodel_1_1_simplex_child)**  |
+| struct | **[model::SimplexObserver](structmodel_1_1_simplex_observer)**  |
+| struct | **[model::SimplexParent](structmodel_1_1_simplex_parent)**  |
+| struct | **[model::SimplexReaderBase](structmodel_1_1_simplex_reader_base)**  |
+| struct | **[model::SimplexReader](structmodel_1_1_simplex_reader)**  |
+| struct | **[model::SimplexID](structmodel_1_1_simplex_i_d)**  |
+| struct | **[model::SimplexTraits](structmodel_1_1_simplex_traits)**  |
+| struct | **[model::SimplexVolume](structmodel_1_1_simplex_volume)**  |
+| class | **[model::SimplicialMesh](classmodel_1_1_simplicial_mesh)**  |
+| class | **[model::Simplex< dim, 0 >](classmodel_1_1_simplex_3_01dim_00_010_01_4)**  |
+| class | **[model::Simplex< dim, dim >](classmodel_1_1_simplex_3_01dim_00_01dim_01_4)**  |
+| struct | **[model::SimplexObserverBase](structmodel_1_1_simplex_observer_base)**  |
+| struct | **[model::SimplexObserverRecursion](structmodel_1_1_simplex_observer_recursion)**  |
+| struct | **[model::SimplexObserverRecursion< dim, 0 >](structmodel_1_1_simplex_observer_recursion_3_01dim_00_010_01_4)**  |
+| struct | **[model::SimplexReader< 3 >](structmodel_1_1_simplex_reader_3_013_01_4)**  |
+| struct | **[model::SimplexTraits< dim, 0 >](structmodel_1_1_simplex_traits_3_01dim_00_010_01_4)**  |
+| struct | **[model::SimplexVolume< dim, 0 >](structmodel_1_1_simplex_volume_3_01dim_00_010_01_4)**  |
+| class | **[model::TriangularMesh](classmodel_1_1_triangular_mesh)**  |
+| class | **[model::CircularCrackGenerator](classmodel_1_1_circular_crack_generator)**  |
+| struct | **[model::CircularCrackIndividualSpecification](structmodel_1_1_circular_crack_individual_specification)**  |
+| class | **[model::CrackMeshGenerator](classmodel_1_1_crack_mesh_generator)**  |
+| struct | **[model::CrackMeshIndividualSpecification](structmodel_1_1_crack_mesh_individual_specification)**  |
+| struct | **[model::FrankLoopsDensitySpecification](structmodel_1_1_frank_loops_density_specification)**  |
+| class | **[model::FrankLoopsGenerator](classmodel_1_1_frank_loops_generator)**  |
+| struct | **[model::FrankLoopsIndividualSpecification](structmodel_1_1_frank_loops_individual_specification)**  |
+| struct | **[model::PolyPoint](structmodel_1_1_poly_point)**  |
+| class | **[model::MicrostructureGenerator](classmodel_1_1_microstructure_generator)**  |
+| struct | **[model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base)**  |
+| struct | **[model::PeriodicDipoleDensitySpecification](structmodel_1_1_periodic_dipole_density_specification)**  |
+| class | **[model::PeriodicDipoleGenerator](classmodel_1_1_periodic_dipole_generator)**  |
+| struct | **[model::PeriodicDipoleIndividualSpecification](structmodel_1_1_periodic_dipole_individual_specification)**  |
+| class | **[model::PlanarLoopGenerator](classmodel_1_1_planar_loop_generator)**  |
+| struct | **[model::PlanarLoopIndividualSpecification](structmodel_1_1_planar_loop_individual_specification)**  |
+| struct | **[model::PolyhedronInclusionIndividualSpecification](structmodel_1_1_polyhedron_inclusion_individual_specification)**  |
+| class | **[model::PolyhedronInclusionsGenerator](classmodel_1_1_polyhedron_inclusions_generator)**  |
+| struct | **[model::PrismaticLoopDensitySpecification](structmodel_1_1_prismatic_loop_density_specification)**  |
+| class | **[model::PrismaticLoopGenerator](classmodel_1_1_prismatic_loop_generator)**  |
+| struct | **[model::PrismaticLoopIndividualSpecification](structmodel_1_1_prismatic_loop_individual_specification)**  |
+| struct | **[model::ShearLoopDensitySpecification](structmodel_1_1_shear_loop_density_specification)**  |
+| class | **[model::ShearLoopGenerator](classmodel_1_1_shear_loop_generator)**  |
+| struct | **[model::ShearLoopIndividualSpecification](structmodel_1_1_shear_loop_individual_specification)**  |
+| struct | **[model::SphericalInclusionDensitySpecification](structmodel_1_1_spherical_inclusion_density_specification)**  |
+| struct | **[model::SphericalInclusionIndividualSpecification](structmodel_1_1_spherical_inclusion_individual_specification)**  |
+| class | **[model::SphericalInclusionsGenerator](classmodel_1_1_spherical_inclusions_generator)**  |
+| struct | **[model::StackingFaultTetrahedraDensitySpecification](structmodel_1_1_stacking_fault_tetrahedra_density_specification)**  |
+| class | **[model::StackingFaultTetrahedraGenerator](classmodel_1_1_stacking_fault_tetrahedra_generator)**  |
+| struct | **[model::StackingFaultTetrahedraIndividualSpecification](structmodel_1_1_stacking_fault_tetrahedra_individual_specification)**  |
+| class | **[model::VTKGenerator](classmodel_1_1_v_t_k_generator)**  |
+| class | **[model::LPTpartitioner](classmodel_1_1_l_p_tpartitioner)** <br>Template implementation of the Longest Processing Time (LPT) algorithm for task partiotioning.  |
+| class | **[model::ModelMPIbase](classmodel_1_1_model_m_p_ibase)**  |
+| struct | **[model::MPIcout](structmodel_1_1_m_p_icout)**  |
+| struct | **[model::FieldBase](structmodel_1_1_field_base)**  |
+| struct | **[model::FieldPoint](structmodel_1_1_field_point)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  |
+| struct | **[model::FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)**  |
+| struct | **[model::FieldPoint< Derived, _dim >](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4)**  |
+| struct | **[model::FieldPointBase](structmodel_1_1_field_point_base)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  |
+| struct | **[model::ParticleSystem](structmodel_1_1_particle_system)** <br>Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them.  |
+| class | **[model::ParticleSystemBase](classmodel_1_1_particle_system_base)**  |
+| class | **[model::ParticleSystemParallel](classmodel_1_1_particle_system_parallel)** <br>Parallel Version (openMPI + openMP)  |
+| class | **[model::ParticleSystemSerial](classmodel_1_1_particle_system_serial)** <br>Serial Version (openMP only)  |
+| struct | **[model::PointSource](structmodel_1_1_point_source)** <br>[A](class_a) class template that...  |
+| struct | **[model::PointSource< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)**  |
+| struct | **[model::PointSource< Derived, _dim >](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4)**  |
+| struct | **[model::SingleFieldPoint](structmodel_1_1_single_field_point)**  |
+| struct | **[model::SingleSourcePoint](structmodel_1_1_single_source_point)**  |
+| struct | **[model::BCClattice](structmodel_1_1_b_c_clattice)**  |
+| struct | **[model::BCClattice< 3 >](structmodel_1_1_b_c_clattice_3_013_01_4)**  |
+| struct | **[model::CubicFluoriteCrystal](structmodel_1_1_cubic_fluorite_crystal)**  |
+| struct | **[model::CubicFluoriteCrystal< 3 >](structmodel_1_1_cubic_fluorite_crystal_3_013_01_4)**  |
+| struct | **[model::FCClattice](structmodel_1_1_f_c_clattice)**  |
+| struct | **[model::FCClattice< 3 >](structmodel_1_1_f_c_clattice_3_013_01_4)**  |
+| struct | **[model::GammaSurface](structmodel_1_1_gamma_surface)**  |
+| class | **[model::GrainBoundary](classmodel_1_1_grain_boundary)**  |
+| class | **[model::Grain](classmodel_1_1_grain)**  |
+| struct | **[model::HEXlattice](structmodel_1_1_h_e_xlattice)**  |
+| struct | **[model::HEXlattice< 3 >](structmodel_1_1_h_e_xlattice_3_013_01_4)**  |
+| class | **[model::Isotropic](classmodel_1_1_isotropic)**  |
+| class | **[model::Polycrystal](classmodel_1_1_polycrystal)**  |
+| struct | **[model::PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base)**  |
+| struct | **[model::SecondPhase](structmodel_1_1_second_phase)**  |
+| struct | **[model::SingleCrystalSelector](structmodel_1_1_single_crystal_selector)**  |
+| struct | **[model::SingleCrystalBase](structmodel_1_1_single_crystal_base)**  |
+| struct | **[model::TypeTraits< SingleCrystalBase< dim > >](structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4)**  |
+| struct | **[model::SlipSystem](structmodel_1_1_slip_system)**  |
+| struct | **[model::GaussLegendre](structmodel_1_1_gauss_legendre)** <br>Class template defining the [GaussLegendre]() rules for determination of quadrature abscissas and weights.  |
+| struct | **[model::GaussLegendre< 1, qOrder >](structmodel_1_1_gauss_legendre_3_011_00_01q_order_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 1 >](structmodel_1_1_gauss_legendre_3_011_00_011_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 10 >](structmodel_1_1_gauss_legendre_3_011_00_0110_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 1024 >](structmodel_1_1_gauss_legendre_3_011_00_011024_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 112 >](structmodel_1_1_gauss_legendre_3_011_00_01112_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 12 >](structmodel_1_1_gauss_legendre_3_011_00_0112_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 128 >](structmodel_1_1_gauss_legendre_3_011_00_01128_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 1280 >](structmodel_1_1_gauss_legendre_3_011_00_011280_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 14 >](structmodel_1_1_gauss_legendre_3_011_00_0114_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 1536 >](structmodel_1_1_gauss_legendre_3_011_00_011536_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 16 >](structmodel_1_1_gauss_legendre_3_011_00_0116_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 160 >](structmodel_1_1_gauss_legendre_3_011_00_01160_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 1792 >](structmodel_1_1_gauss_legendre_3_011_00_011792_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 192 >](structmodel_1_1_gauss_legendre_3_011_00_01192_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 2 >](structmodel_1_1_gauss_legendre_3_011_00_012_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 20 >](structmodel_1_1_gauss_legendre_3_011_00_0120_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 2048 >](structmodel_1_1_gauss_legendre_3_011_00_012048_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 224 >](structmodel_1_1_gauss_legendre_3_011_00_01224_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 24 >](structmodel_1_1_gauss_legendre_3_011_00_0124_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 256 >](structmodel_1_1_gauss_legendre_3_011_00_01256_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 28 >](structmodel_1_1_gauss_legendre_3_011_00_0128_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 3 >](structmodel_1_1_gauss_legendre_3_011_00_013_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 32 >](structmodel_1_1_gauss_legendre_3_011_00_0132_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 320 >](structmodel_1_1_gauss_legendre_3_011_00_01320_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 384 >](structmodel_1_1_gauss_legendre_3_011_00_01384_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 4 >](structmodel_1_1_gauss_legendre_3_011_00_014_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 40 >](structmodel_1_1_gauss_legendre_3_011_00_0140_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 448 >](structmodel_1_1_gauss_legendre_3_011_00_01448_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 48 >](structmodel_1_1_gauss_legendre_3_011_00_0148_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 5 >](structmodel_1_1_gauss_legendre_3_011_00_015_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 512 >](structmodel_1_1_gauss_legendre_3_011_00_01512_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 56 >](structmodel_1_1_gauss_legendre_3_011_00_0156_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 6 >](structmodel_1_1_gauss_legendre_3_011_00_016_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 64 >](structmodel_1_1_gauss_legendre_3_011_00_0164_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 640 >](structmodel_1_1_gauss_legendre_3_011_00_01640_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 7 >](structmodel_1_1_gauss_legendre_3_011_00_017_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 768 >](structmodel_1_1_gauss_legendre_3_011_00_01768_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 8 >](structmodel_1_1_gauss_legendre_3_011_00_018_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 80 >](structmodel_1_1_gauss_legendre_3_011_00_0180_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 896 >](structmodel_1_1_gauss_legendre_3_011_00_01896_01_4)**  |
+| struct | **[model::GaussLegendre< 1, 96 >](structmodel_1_1_gauss_legendre_3_011_00_0196_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 1 >](structmodel_1_1_gauss_legendre_3_012_00_011_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 12 >](structmodel_1_1_gauss_legendre_3_012_00_0112_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 13 >](structmodel_1_1_gauss_legendre_3_012_00_0113_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 16 >](structmodel_1_1_gauss_legendre_3_012_00_0116_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 19 >](structmodel_1_1_gauss_legendre_3_012_00_0119_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 3 >](structmodel_1_1_gauss_legendre_3_012_00_013_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 37 >](structmodel_1_1_gauss_legendre_3_012_00_0137_01_4)**  |
+| struct | **[model::GaussLegendre< 2, 4 >](structmodel_1_1_gauss_legendre_3_012_00_014_01_4)**  |
+| struct | **[model::GaussLegendre< 3, 1 >](structmodel_1_1_gauss_legendre_3_013_00_011_01_4)**  |
+| struct | **[model::GaussLegendre< 3, 4 >](structmodel_1_1_gauss_legendre_3_013_00_014_01_4)**  |
+| struct | **[model::GaussLegendre< 3, 5 >](structmodel_1_1_gauss_legendre_3_013_00_015_01_4)**  |
+| struct | **[model::GaussLegendreRecursiveRelation](structmodel_1_1_gauss_legendre_recursive_relation)** <br>The P_n(x) = (2n-1)/n * x * P_(n-1) - (n-1)/n * P_(n-2)  |
+| struct | **[model::NonUniformOpen](structmodel_1_1_non_uniform_open)** <br>Class template defining the quadrature rules for determination of quadrature abscissas and weights implemented specifically for discretization of segments with QPs.  |
+| struct | **[model::NonUniformOpen< 1, qOrder >](structmodel_1_1_non_uniform_open_3_011_00_01q_order_01_4)** <br>NonUniformOpen<1,N> places quadrature points at the segments such that their density is high near the end points low away from the end points.  |
+| class | **[model::QuadPow](classmodel_1_1_quad_pow)**  |
+| struct | **[model::QuadPowDynamic](structmodel_1_1_quad_pow_dynamic)**  |
+| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder, otherOrders... >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4)**  |
+| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4)**  |
+| struct | **[model::VectorDimTypeSelector](structmodel_1_1_vector_dim_type_selector)**  |
+| struct | **[model::VectorDimTypeSelector< 1, qOrder >](structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4)**  |
+| struct | **[model::Quadrature](structmodel_1_1_quadrature)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  |
+| struct | **[model::QuadratureDynamic](structmodel_1_1_quadrature_dynamic)**  |
+| struct | **[model::QuadratureDynamic< dim, QuadratureRule, order, otherOrders... >](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_00_01other_orders_8_8_8_01_4)**  |
+| struct | **[model::QuadratureDynamic< dim, QuadratureRule, order >](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4)**  |
+| struct | **[model::QuadratureRecursiveRelation](structmodel_1_1_quadrature_recursive_relation)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  |
+| struct | **[model::UniformOpen](structmodel_1_1_uniform_open)** <br>Class template defining the [GaussLegendre](structmodel_1_1_gauss_legendre) rules for determination of quadrature abscissas and weights.  |
+| struct | **[model::UniformOpen< 1, qOrder >](structmodel_1_1_uniform_open_3_011_00_01q_order_01_4)** <br>UniformOpen<1,N> places quadrature points at the barycenter of equal subdivisions of size 1/N of the unit interval, that is q_i = 0.5/N + i/N (1=0...N-1)  |
+| struct | **[model::UniformOpen< 2, qOrder >](structmodel_1_1_uniform_open_3_012_00_01q_order_01_4)** <br>UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar subdivisions of the unit triangle.  |
+| struct | **[model::CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)**  |
+| struct | **[model::CompareVectorsByComponent< T, 1, PrecisionType >](structmodel_1_1_compare_vectors_by_component_3_01_t_00_011_00_01_precision_type_01_4)**  |
+| class | **[model::CRTP](classmodel_1_1_c_r_t_p)** <br>Implementation of the Curiously Recurring Template Pattern ([CRTP]()). [CRTP]() achieves static polyphormism by offerings access to the derived class within the base class.  |
+| struct | **[model::EnvVariable](structmodel_1_1_env_variable)** <br>[A](class_a) simple class used to extract environment variables.  |
+| struct | **[model::EqualIteratorRange](structmodel_1_1_equal_iterator_range)**  |
+| class | **[model::InstanceCount](classmodel_1_1_instance_count)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
+| struct | **[model::NumericPrecision](structmodel_1_1_numeric_precision)**  |
+| struct | **[model::NumericPrecision< double >](structmodel_1_1_numeric_precision_3_01double_01_4)**  |
+| struct | **[model::NumericPrecision< float >](structmodel_1_1_numeric_precision_3_01float_01_4)**  |
+| struct | **[model::KeyConstructableSharedPtrFactory](structmodel_1_1_key_constructable_shared_ptr_factory)**  |
+| class | **[model::StaticID](classmodel_1_1_static_i_d)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
+| struct | **[model::TypeTraits](structmodel_1_1_type_traits)**  |
+| struct | **[model::WeakPtrFactory](structmodel_1_1_weak_ptr_factory)**  |
+| struct | **[model::KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)**  |
+| struct | **[model::ChartActor](structmodel_1_1_chart_actor)**  |
+| struct | **[model::FieldDataPnt](structmodel_1_1_field_data_pnt)**  |
+| struct | **[model::DDLineField](structmodel_1_1_d_d_line_field)**  |
+| struct | **[model::DDPlaneField](structmodel_1_1_d_d_plane_field)**  |
+| struct | **[model::DDFieldWidget](structmodel_1_1_d_d_field_widget)**  |
+| struct | **[model::DDqtMainWindow](structmodel_1_1_d_dqt_main_window)**  |
+| struct | **[model::DDqtVTKwidget](structmodel_1_1_d_dqt_v_t_kwidget)**  |
+| struct | **[model::DefectiveCrystalActor](structmodel_1_1_defective_crystal_actor)**  |
+| struct | **[model::SingleGlidePlaneActor](structmodel_1_1_single_glide_plane_actor)**  |
+| struct | **[model::GlidePlaneActor](structmodel_1_1_glide_plane_actor)**  |
+| struct | **[model::InclusionActor](structmodel_1_1_inclusion_actor)**  |
+| struct | **[model::NetworkLinkActor](structmodel_1_1_network_link_actor)**  |
+| struct | **[model::NetworkLoopActor](structmodel_1_1_network_loop_actor)**  |
+| struct | **[model::NetworkNodeActor](structmodel_1_1_network_node_actor)**  |
+| struct | **[model::QuadratureActor](structmodel_1_1_quadrature_actor)**  |
+| struct | **[model::SimplicialMeshActor](structmodel_1_1_simplicial_mesh_actor)**  |
+| class | **[model::SlipSystemButton](classmodel_1_1_slip_system_button)**  |
+| struct | **[model::SlipSystemTab](structmodel_1_1_slip_system_tab)**  |
+| struct | **[model::Vector2Color](structmodel_1_1_vector2_color)**  |
 
 ## Types
 
 |                | Name           |
 | -------------- | -------------- |
-| template <int dim\> <br>using [LatticePlaneKey](Classes/structmodel_1_1_lattice_plane_key.md)< dim > | **[GlidePlaneKey](Namespaces/namespacemodel.md#using-glideplanekey)**  |
+| template <int dim\> <br>using [LatticePlaneKey](structmodel_1_1_lattice_plane_key)< dim > | **[GlidePlaneKey](namespacemodel#using-glideplanekey)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T1 ,typename T2 \> <br>[BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > & testExp, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > & trialExp) |
-| template <typename T1 ,typename T2 \> <br>[BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > && testExp, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > & trialExp) |
-| template <typename T1 ,typename T2 \> <br>[BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > & testExp, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > && trialExp) |
-| template <typename T1 ,typename T2 \> <br>[BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > && testExp, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > && trialExp) |
-| template <typename B ,typename L \> <br>[WeakProblem](Classes/classmodel_1_1_weak_problem.md)< [B](Classes/class_b.md), L > | **[operator==](Namespaces/namespacemodel.md#function-operator==)**(const [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< [B](Classes/class_b.md) > & bwe, const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< L > & lwe) |
-| template <typename B ,typename L \> <br>[WeakProblem](Classes/classmodel_1_1_weak_problem.md)< [B](Classes/class_b.md), L > | **[operator==](Namespaces/namespacemodel.md#function-operator==)**([BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< [B](Classes/class_b.md) > && bwe, const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< L > & lwe) |
-| template <typename B ,typename L \> <br>[WeakProblem](Classes/classmodel_1_1_weak_problem.md)< [B](Classes/class_b.md), L > | **[operator==](Namespaces/namespacemodel.md#function-operator==)**(const [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< [B](Classes/class_b.md) > & bwe, [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< L > && lwe) |
-| template <typename B ,typename L \> <br>[WeakProblem](Classes/classmodel_1_1_weak_problem.md)< [B](Classes/class_b.md), L > | **[operator==](Namespaces/namespacemodel.md#function-operator==)**([BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< [B](Classes/class_b.md) > && bwe, [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< L > && lwe) |
-| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md)< [BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 >, [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const [BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 > & biForm, const [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
-| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[BilinearWeakForm](Classes/structmodel_1_1_bilinear_weak_form.md)< [BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 >, [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**([BilinearForm](Classes/structmodel_1_1_bilinear_form.md)< T1, T2 > && biForm, const [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
-| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](Classes/structmodel_1_1_bilinear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**(const [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T1 > & op1, const [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](Classes/structmodel_1_1_bilinear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**([BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T1 > && op1, const [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](Classes/structmodel_1_1_bilinear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**(const [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T1 > & op1, [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T2 > && op2) |
-| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](Classes/structmodel_1_1_bilinear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**([BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T1 > && op1, [BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)< T2 > && op2) |
-| template <int rows,int cols\> <br>[Constant](Classes/structmodel_1_1_constant.md)< Eigen::Matrix< double, rows, cols >, rows, cols > | **[make_constant](Namespaces/namespacemodel.md#function-make-constant)**(const Eigen::Matrix< double, rows, cols > & c) |
-| [Constant](Classes/structmodel_1_1_constant.md)< double, 1, 1 > | **[make_constant](Namespaces/namespacemodel.md#function-make-constant)**(const double & c) |
-| template <typename T1 ,typename T2 \> <br>[LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > & testExp, const [EvalFunction](Classes/structmodel_1_1_eval_function.md)< T2 > & evalFunc) |
-| template <typename T1 ,typename T2 \> <br>[LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > && testExp, const [EvalFunction](Classes/structmodel_1_1_eval_function.md)< T2 > & evalFunc) |
-| template <typename T1 ,typename T2 \> <br>[LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > & testExp, [EvalFunction](Classes/structmodel_1_1_eval_function.md)< T2 > && evalFunc) |
-| template <typename T1 ,typename T2 \> <br>[LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T1 > && testExp, [EvalFunction](Classes/structmodel_1_1_eval_function.md)< T2 > && evalFunc) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md)< T1, T2 > | **[operator-](Namespaces/namespacemodel.md#function-operator-)**(const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > & op1, const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md)< T1, T2 > | **[operator-](Namespaces/namespacemodel.md#function-operator-)**([LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > && op1, const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md)< T1, T2 > | **[operator-](Namespaces/namespacemodel.md#function-operator-)**(const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > & op1, [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > && op2) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](Classes/structmodel_1_1_linear_weak_diff.md)< T1, T2 > | **[operator-](Namespaces/namespacemodel.md#function-operator-)**([LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > && op1, [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > && op2) |
-| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[LinearWeakForm](Classes/structmodel_1_1_linear_weak_form.md)< [LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 >, [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const [LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 > & linearForm, const [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
-| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[LinearWeakForm](Classes/structmodel_1_1_linear_weak_form.md)< [LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 >, [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**([LinearForm](Classes/structmodel_1_1_linear_form.md)< T1, T2 > && linearForm, const [IntegrationDomain](Classes/structmodel_1_1_integration_domain.md)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
-| template <typename T ,int dimMinusDomainDim,typename PointType \> <br>[LinearWeakList](Classes/classmodel_1_1_linear_weak_list.md)< T, [IntegrationList](Classes/structmodel_1_1_integration_list.md)< dimMinusDomainDim, PointType > > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**(const [TestExpression](Classes/structmodel_1_1_test_expression.md)< T > & testExpr, const [IntegrationList](Classes/structmodel_1_1_integration_list.md)< dimMinusDomainDim, PointType > & list) |
-| template <typename T ,int dimMinusDomainDim,typename PointType \> <br>[LinearWeakList](Classes/classmodel_1_1_linear_weak_list.md)< T, [IntegrationList](Classes/structmodel_1_1_integration_list.md)< dimMinusDomainDim, PointType > > | **[operator,](Namespaces/namespacemodel.md#function-operator,)**([TestExpression](Classes/structmodel_1_1_test_expression.md)< T > && testExpr, const [IntegrationList](Classes/structmodel_1_1_integration_list.md)< dimMinusDomainDim, PointType > & list) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](Classes/structmodel_1_1_linear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**(const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > & op1, const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](Classes/structmodel_1_1_linear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**([LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > && op1, const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](Classes/structmodel_1_1_linear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**(const [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > & op1, [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > && op2) |
-| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](Classes/structmodel_1_1_linear_weak_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**([LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T1 > && op1, [LinearWeakExpression](Classes/structmodel_1_1_linear_weak_expression.md)< T2 > && op2) |
-| template <typename T \> <br>[TrialDef](Classes/structmodel_1_1_trial_def.md)< T > | **[def](Namespaces/namespacemodel.md#function-def)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T > & x) |
-| template <typename T \> <br>[TrialDef](Classes/structmodel_1_1_trial_def.md)< T > | **[def](Namespaces/namespacemodel.md#function-def)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T > && x) |
-| template <typename T ,typename TrialExpressionType \> <br>T & | **[operator<<](Namespaces/namespacemodel.md#function-operator<<)**(T & os, const [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< TrialExpressionType, 0 > & dv) |
-| template <typename T ,typename TrialExpressionType \> <br>T & | **[operator<<](Namespaces/namespacemodel.md#function-operator<<)**(T & os, const [TrialDomainView](Classes/structmodel_1_1_trial_domain_view.md)< TrialExpressionType, 1 > & dv) |
-| template <typename Derived \> <br>[TestExpression](Classes/structmodel_1_1_test_expression.md)< Derived > | **[test](Namespaces/namespacemodel.md#function-test)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & trial) |
-| template <typename Derived \> <br>[TestExpression](Classes/structmodel_1_1_test_expression.md)< Derived > | **[test](Namespaces/namespacemodel.md#function-test)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && trial) |
-| template <typename Derived \> <br>[EvalExpression](Classes/structmodel_1_1_eval_expression.md)< Derived > | **[eval](Namespaces/namespacemodel.md#function-eval)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & trial) |
-| template <typename Derived \> <br>[EvalExpression](Classes/structmodel_1_1_eval_expression.md)< Derived > | **[eval](Namespaces/namespacemodel.md#function-eval)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && trial) |
-| template <typename Derived \> <br>[TrialGrad](Classes/classmodel_1_1_trial_grad.md)< Derived > | **[grad](Namespaces/namespacemodel.md#function-grad)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > & x) |
-| template <typename Derived \> <br>[TrialGrad](Classes/classmodel_1_1_trial_grad.md)< Derived > | **[grad](Namespaces/namespacemodel.md#function-grad)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< Derived > && x) |
-| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< DerivedEval, DerivedTrial > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const [EvalFunction](Classes/structmodel_1_1_eval_function.md)< DerivedEval > & evalFunc, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< DerivedTrial > & trialExp) |
-| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< DerivedEval, DerivedTrial > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**([EvalFunction](Classes/structmodel_1_1_eval_function.md)< DerivedEval > && evalFunc, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< DerivedTrial > & trialExp) |
-| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< DerivedEval, DerivedTrial > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const [EvalFunction](Classes/structmodel_1_1_eval_function.md)< DerivedEval > & evalFunc, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< DerivedTrial > && trialExp) |
-| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< DerivedEval, DerivedTrial > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**([EvalFunction](Classes/structmodel_1_1_eval_function.md)< DerivedEval > && evalFunc, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< DerivedTrial > && trialExp) |
-| template <typename DerivedTrial \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< [Constant](Classes/structmodel_1_1_constant.md)< double, 1, 1 >, DerivedTrial > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const double & d, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< DerivedTrial > & trialExp) |
-| template <typename DerivedTrial \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< [Constant](Classes/structmodel_1_1_constant.md)< double, 1, 1 >, DerivedTrial > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const double & d, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< DerivedTrial > && trialExp) |
-| template <int rows1,int cols1,typename T2 \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< [Constant](Classes/structmodel_1_1_constant.md)< Eigen::Matrix< double, rows1, cols1 >, rows1, cols1 >, T2 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const Eigen::Matrix< double, rows1, cols1 > & c, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > & op2) |
-| template <int rows1,int cols1,typename T2 \> <br>[TrialProd](Classes/structmodel_1_1_trial_prod.md)< [Constant](Classes/structmodel_1_1_constant.md)< Eigen::Matrix< double, rows1, cols1 >, rows1, cols1 >, T2 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const Eigen::Matrix< double, rows1, cols1 > & c, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > && op2) |
-| template <typename T1 ,typename T2 \> <br>[TrialSum](Classes/classmodel_1_1_trial_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T1 > & op1, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[TrialSum](Classes/classmodel_1_1_trial_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T1 > && op1, const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > & op2) |
-| template <typename T1 ,typename T2 \> <br>[TrialSum](Classes/classmodel_1_1_trial_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**(const [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T1 > & op1, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > && op2) |
-| template <typename T1 ,typename T2 \> <br>[TrialSum](Classes/classmodel_1_1_trial_sum.md)< T1, T2 > | **[operator+](Namespaces/namespacemodel.md#function-operator+)**([TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T1 > && op1, [TrialExpressionBase](Classes/structmodel_1_1_trial_expression_base.md)< T2 > && op2) |
-| template <typename T \> <br>[reverse_range](Classes/classmodel_1_1reverse__range.md)< T > | **[reverse_iterate](Namespaces/namespacemodel.md#function-reverse-iterate)**(T & x) |
-| template <int dim,class T \> <br>T & | **[operator<<](Namespaces/namespacemodel.md#function-operator<<)**(T & os, const [PeriodicPlanePatchIO](Classes/structmodel_1_1_periodic_plane_patch_i_o.md)< dim > & ds) |
-| template <typename T1 ,typename T2 ,typename T3 ,typename T4 \> <br>void | **[printIntersections](Namespaces/namespacemodel.md#function-printintersections)**(const T1 & ppi, const T2 & usedPatches, const T3 & lastPatch, int & removeMe, const T4 & untwinnedEdges) |
-| template <int dim\> <br>[LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const long int & scalar, const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > & L) |
-| template <int dim\> <br>[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const long int & scalar, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & L) |
-| template <int dim\> <br>[ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const long int & scalar, const [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > & L) |
-| template <int dim\> <br>[LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim >::IntScalarType & scalar, const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< dim > & L) |
-| template <int dim\> <br>[RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim >::IntScalarType & scalar, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > & L) |
-| template <int dim\> <br>[ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< dim > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< dim >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< dim > & L) |
-| template <int dim,class T \> <br>T & | **[operator<<](Namespaces/namespacemodel.md#function-operator<<)**(T & os, const [MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)< dim > & seg) |
-| template <int dim,class T \> <br>T & | **[operator<<](Namespaces/namespacemodel.md#function-operator<<)**(T & os, const [BoundingMeshSegments](Classes/structmodel_1_1_bounding_mesh_segments.md)< dim > & bls) |
-| template <int dim,class T \> <br>T & | **[operator<<](Namespaces/namespacemodel.md#function-operator<<)**(T & os, const [MeshPlane](Classes/structmodel_1_1_mesh_plane.md)< dim > & gp) |
-| template <int dim\> <br>double | **[getEwaldLength](Namespaces/namespacemodel.md#function-getewaldlength)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, 1 >> & periodicBasis, const double & EwaldLengthFactor) |
-| template <int dim\> <br>double | **[getEwaldLength](Namespaces/namespacemodel.md#function-getewaldlength)**(const Eigen::Matrix< double, dim, Eigen::Dynamic > & B, const double & EwaldLengthFactor) |
-| template <int dim\> <br>bool | **[checkIfFullyPeriodicDomain](Namespaces/namespacemodel.md#function-checkiffullyperiodicdomain)**(const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > & mesh) |
-| template <int dim\> <br>[std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, dim, 1 > > | **[getPeriodicShifts](Namespaces/namespacemodel.md#function-getperiodicshifts)**(const Eigen::Matrix< double, dim, Eigen::Dynamic > & shiftVectors, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< int > & periodicImageSize) |
-| bool | **[kd](Namespaces/namespacemodel.md#function-kd)**(const int & i, const int & j) |
-| template <int dim\> <br>std::unique_ptr< [UniformController](Classes/structmodel_1_1_uniform_controller.md)< [SymmetricVoigtTraits](Classes/structmodel_1_1_symmetric_voigt_traits.md)< dim >::voigtSize > > | **[getUniformEDcontroller](Namespaces/namespacemodel.md#function-getuniformedcontroller)**(const [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & ddBase) |
-| template [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< 3 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const long int & scalar, const [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< 3 > & L) |
-| template [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const long int & scalar, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > & L) |
-| template [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< 3 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const long int & scalar, const [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< 3 > & L) |
-| template [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 1 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 1 >::IntScalarType & scalar, const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 1 > & L) |
-| template [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 2 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 2 >::IntScalarType & scalar, const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 2 > & L) |
-| template [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 3 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 3 >::IntScalarType & scalar, const [LatticeVectorBase](Classes/classmodel_1_1_lattice_vector_base.md)< 3 > & L) |
-| template [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 1 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 1 >::IntScalarType & scalar, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 1 > & L) |
-| template [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 2 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 2 >::IntScalarType & scalar, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 2 > & L) |
-| template [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 >::IntScalarType & scalar, const [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< 3 > & L) |
-| template [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 1 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 1 >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 1 > & L) |
-| template [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 2 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 2 >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 2 > & L) |
-| template [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 3 > | **[operator*](Namespaces/namespacemodel.md#function-operator*)**(const typename [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 3 >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](Classes/classmodel_1_1_reciprocal_lattice_vector_base.md)< 3 > & L) |
-| template <typename FloatType \> <br>[std::string](Files/triangle_8cpp.md#variable-string) | **[to_string_exact](Namespaces/namespacemodel.md#function-to-string-exact)**(const FloatType & x, const int & n) |
+| template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testExp, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > & trialExp) |
+| template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testExp, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > & trialExp) |
+| template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testExp, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && trialExp) |
+| template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testExp, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && trialExp) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > & bwe, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > & lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > && bwe, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > & lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > & bwe, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > && lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > && bwe, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > && lwe) |
+| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[BilinearWeakForm](structmodel_1_1_bilinear_weak_form)< [BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 >, [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](namespacemodel#function-operator*)**(const [BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > & biForm, const [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
+| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[BilinearWeakForm](structmodel_1_1_bilinear_weak_form)< [BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 >, [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](namespacemodel#function-operator*)**([BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > && biForm, const [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
+| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T1 > & op1, const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T1 > && op1, const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T1 > & op1, [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T2 > && op2) |
+| template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T1 > && op1, [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T2 > && op2) |
+| template <int rows,int cols\> <br>[Constant](structmodel_1_1_constant)< Eigen::Matrix< double, rows, cols >, rows, cols > | **[make_constant](namespacemodel#function-make-constant)**(const Eigen::Matrix< double, rows, cols > & c) |
+| [Constant](structmodel_1_1_constant)< double, 1, 1 > | **[make_constant](namespacemodel#function-make-constant)**(const double & c) |
+| template <typename T1 ,typename T2 \> <br>[LinearForm](structmodel_1_1_linear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testExp, const [EvalFunction](structmodel_1_1_eval_function)< T2 > & evalFunc) |
+| template <typename T1 ,typename T2 \> <br>[LinearForm](structmodel_1_1_linear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testExp, const [EvalFunction](structmodel_1_1_eval_function)< T2 > & evalFunc) |
+| template <typename T1 ,typename T2 \> <br>[LinearForm](structmodel_1_1_linear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testExp, [EvalFunction](structmodel_1_1_eval_function)< T2 > && evalFunc) |
+| template <typename T1 ,typename T2 \> <br>[LinearForm](structmodel_1_1_linear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testExp, [EvalFunction](structmodel_1_1_eval_function)< T2 > && evalFunc) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](structmodel_1_1_linear_weak_diff)< T1, T2 > | **[operator-](namespacemodel#function-operator-)**(const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > & op1, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](structmodel_1_1_linear_weak_diff)< T1, T2 > | **[operator-](namespacemodel#function-operator-)**([LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > && op1, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](structmodel_1_1_linear_weak_diff)< T1, T2 > | **[operator-](namespacemodel#function-operator-)**(const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > & op1, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > && op2) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakDiff](structmodel_1_1_linear_weak_diff)< T1, T2 > | **[operator-](namespacemodel#function-operator-)**([LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > && op1, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > && op2) |
+| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[LinearWeakForm](structmodel_1_1_linear_weak_form)< [LinearForm](structmodel_1_1_linear_form)< T1, T2 >, [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](namespacemodel#function-operator*)**(const [LinearForm](structmodel_1_1_linear_form)< T1, T2 > & linearForm, const [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
+| template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[LinearWeakForm](structmodel_1_1_linear_weak_form)< [LinearForm](structmodel_1_1_linear_form)< T1, T2 >, [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](namespacemodel#function-operator*)**([LinearForm](structmodel_1_1_linear_form)< T1, T2 > && linearForm, const [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
+| template <typename T ,int dimMinusDomainDim,typename PointType \> <br>[LinearWeakList](classmodel_1_1_linear_weak_list)< T, [IntegrationList](structmodel_1_1_integration_list)< dimMinusDomainDim, PointType > > | **[operator,](namespacemodel#function-operator,)**(const [TestExpression](structmodel_1_1_test_expression)< T > & testExpr, const [IntegrationList](structmodel_1_1_integration_list)< dimMinusDomainDim, PointType > & list) |
+| template <typename T ,int dimMinusDomainDim,typename PointType \> <br>[LinearWeakList](classmodel_1_1_linear_weak_list)< T, [IntegrationList](structmodel_1_1_integration_list)< dimMinusDomainDim, PointType > > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T > && testExpr, const [IntegrationList](structmodel_1_1_integration_list)< dimMinusDomainDim, PointType > & list) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](structmodel_1_1_linear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > & op1, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](structmodel_1_1_linear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**([LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > && op1, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](structmodel_1_1_linear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > & op1, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > && op2) |
+| template <typename T1 ,typename T2 \> <br>[LinearWeakSum](structmodel_1_1_linear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**([LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T1 > && op1, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< T2 > && op2) |
+| template <typename T \> <br>[TrialDef](structmodel_1_1_trial_def)< T > | **[def](namespacemodel#function-def)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T > & x) |
+| template <typename T \> <br>[TrialDef](structmodel_1_1_trial_def)< T > | **[def](namespacemodel#function-def)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< T > && x) |
+| template <typename T ,typename TrialExpressionType \> <br>T & | **[operator<<](namespacemodel#function-operator<<)**(T & os, const [TrialDomainView](structmodel_1_1_trial_domain_view)< TrialExpressionType, 0 > & dv) |
+| template <typename T ,typename TrialExpressionType \> <br>T & | **[operator<<](namespacemodel#function-operator<<)**(T & os, const [TrialDomainView](structmodel_1_1_trial_domain_view)< TrialExpressionType, 1 > & dv) |
+| template <typename Derived \> <br>[TestExpression](structmodel_1_1_test_expression)< Derived > | **[test](namespacemodel#function-test)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & trial) |
+| template <typename Derived \> <br>[TestExpression](structmodel_1_1_test_expression)< Derived > | **[test](namespacemodel#function-test)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && trial) |
+| template <typename Derived \> <br>[EvalExpression](structmodel_1_1_eval_expression)< Derived > | **[eval](namespacemodel#function-eval)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & trial) |
+| template <typename Derived \> <br>[EvalExpression](structmodel_1_1_eval_expression)< Derived > | **[eval](namespacemodel#function-eval)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && trial) |
+| template <typename Derived \> <br>[TrialGrad](classmodel_1_1_trial_grad)< Derived > | **[grad](namespacemodel#function-grad)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > & x) |
+| template <typename Derived \> <br>[TrialGrad](classmodel_1_1_trial_grad)< Derived > | **[grad](namespacemodel#function-grad)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< Derived > && x) |
+| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](structmodel_1_1_trial_prod)< DerivedEval, DerivedTrial > | **[operator*](namespacemodel#function-operator*)**(const [EvalFunction](structmodel_1_1_eval_function)< DerivedEval > & evalFunc, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< DerivedTrial > & trialExp) |
+| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](structmodel_1_1_trial_prod)< DerivedEval, DerivedTrial > | **[operator*](namespacemodel#function-operator*)**([EvalFunction](structmodel_1_1_eval_function)< DerivedEval > && evalFunc, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< DerivedTrial > & trialExp) |
+| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](structmodel_1_1_trial_prod)< DerivedEval, DerivedTrial > | **[operator*](namespacemodel#function-operator*)**(const [EvalFunction](structmodel_1_1_eval_function)< DerivedEval > & evalFunc, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< DerivedTrial > && trialExp) |
+| template <typename DerivedEval ,typename DerivedTrial \> <br>[TrialProd](structmodel_1_1_trial_prod)< DerivedEval, DerivedTrial > | **[operator*](namespacemodel#function-operator*)**([EvalFunction](structmodel_1_1_eval_function)< DerivedEval > && evalFunc, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< DerivedTrial > && trialExp) |
+| template <typename DerivedTrial \> <br>[TrialProd](structmodel_1_1_trial_prod)< [Constant](structmodel_1_1_constant)< double, 1, 1 >, DerivedTrial > | **[operator*](namespacemodel#function-operator*)**(const double & d, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< DerivedTrial > & trialExp) |
+| template <typename DerivedTrial \> <br>[TrialProd](structmodel_1_1_trial_prod)< [Constant](structmodel_1_1_constant)< double, 1, 1 >, DerivedTrial > | **[operator*](namespacemodel#function-operator*)**(const double & d, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< DerivedTrial > && trialExp) |
+| template <int rows1,int cols1,typename T2 \> <br>[TrialProd](structmodel_1_1_trial_prod)< [Constant](structmodel_1_1_constant)< Eigen::Matrix< double, rows1, cols1 >, rows1, cols1 >, T2 > | **[operator*](namespacemodel#function-operator*)**(const Eigen::Matrix< double, rows1, cols1 > & c, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > & op2) |
+| template <int rows1,int cols1,typename T2 \> <br>[TrialProd](structmodel_1_1_trial_prod)< [Constant](structmodel_1_1_constant)< Eigen::Matrix< double, rows1, cols1 >, rows1, cols1 >, T2 > | **[operator*](namespacemodel#function-operator*)**(const Eigen::Matrix< double, rows1, cols1 > & c, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && op2) |
+| template <typename T1 ,typename T2 \> <br>[TrialSum](classmodel_1_1_trial_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T1 > & op1, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[TrialSum](classmodel_1_1_trial_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< T1 > && op1, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > & op2) |
+| template <typename T1 ,typename T2 \> <br>[TrialSum](classmodel_1_1_trial_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T1 > & op1, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && op2) |
+| template <typename T1 ,typename T2 \> <br>[TrialSum](classmodel_1_1_trial_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**([TrialExpressionBase](structmodel_1_1_trial_expression_base)< T1 > && op1, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && op2) |
+| template <typename T \> <br>[reverse_range](classmodel_1_1reverse__range)< T > | **[reverse_iterate](namespacemodel#function-reverse-iterate)**(T & x) |
+| template <int dim,class T \> <br>T & | **[operator<<](namespacemodel#function-operator<<)**(T & os, const [PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o)< dim > & ds) |
+| template <typename T1 ,typename T2 ,typename T3 ,typename T4 \> <br>void | **[printIntersections](namespacemodel#function-printintersections)**(const T1 & ppi, const T2 & usedPatches, const T3 & lastPatch, int & removeMe, const T4 & untwinnedEdges) |
+| template <int dim\> <br>[LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[operator*](namespacemodel#function-operator*)**(const long int & scalar, const [LatticeVector](classmodel_1_1_lattice_vector)< dim > & L) |
+| template <int dim\> <br>[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator*](namespacemodel#function-operator*)**(const long int & scalar, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & L) |
+| template <int dim\> <br>[ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[operator*](namespacemodel#function-operator*)**(const long int & scalar, const [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > & L) |
+| template <int dim\> <br>[LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > | **[operator*](namespacemodel#function-operator*)**(const typename [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim >::IntScalarType & scalar, const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< dim > & L) |
+| template <int dim\> <br>[RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[operator*](namespacemodel#function-operator*)**(const typename [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim >::IntScalarType & scalar, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > & L) |
+| template <int dim\> <br>[ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< dim > | **[operator*](namespacemodel#function-operator*)**(const typename [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< dim >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< dim > & L) |
+| template <int dim,class T \> <br>T & | **[operator<<](namespacemodel#function-operator<<)**(T & os, const [MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)< dim > & seg) |
+| template <int dim,class T \> <br>T & | **[operator<<](namespacemodel#function-operator<<)**(T & os, const [BoundingMeshSegments](structmodel_1_1_bounding_mesh_segments)< dim > & bls) |
+| template <int dim,class T \> <br>T & | **[operator<<](namespacemodel#function-operator<<)**(T & os, const [MeshPlane](structmodel_1_1_mesh_plane)< dim > & gp) |
+| template <int dim\> <br>double | **[getEwaldLength](namespacemodel#function-getewaldlength)**(const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & periodicBasis, const double & EwaldLengthFactor) |
+| template <int dim\> <br>double | **[getEwaldLength](namespacemodel#function-getewaldlength)**(const Eigen::Matrix< double, dim, Eigen::Dynamic > & B, const double & EwaldLengthFactor) |
+| template <int dim\> <br>bool | **[checkIfFullyPeriodicDomain](namespacemodel#function-checkiffullyperiodicdomain)**(const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > & mesh) |
+| template <int dim\> <br>[std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 > > | **[getPeriodicShifts](namespacemodel#function-getperiodicshifts)**(const Eigen::Matrix< double, dim, Eigen::Dynamic > & shiftVectors, const [std::vector](infinite_displacement_8m#function-vector)< int > & periodicImageSize) |
+| bool | **[kd](namespacemodel#function-kd)**(const int & i, const int & j) |
+| template <int dim\> <br>std::unique_ptr< [UniformController](structmodel_1_1_uniform_controller)< [SymmetricVoigtTraits](structmodel_1_1_symmetric_voigt_traits)< dim >::voigtSize > > | **[getUniformEDcontroller](namespacemodel#function-getuniformedcontroller)**(const [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & ddBase) |
+| template [LatticeVector](classmodel_1_1_lattice_vector)< 3 > | **[operator*](namespacemodel#function-operator*)**(const long int & scalar, const [LatticeVector](classmodel_1_1_lattice_vector)< 3 > & L) |
+| template [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > | **[operator*](namespacemodel#function-operator*)**(const long int & scalar, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > & L) |
+| template [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< 3 > | **[operator*](namespacemodel#function-operator*)**(const long int & scalar, const [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< 3 > & L) |
+| template [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 1 > | **[operator*](namespacemodel#function-operator*)**(const typename [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 1 >::IntScalarType & scalar, const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 1 > & L) |
+| template [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 2 > | **[operator*](namespacemodel#function-operator*)**(const typename [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 2 >::IntScalarType & scalar, const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 2 > & L) |
+| template [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 3 > | **[operator*](namespacemodel#function-operator*)**(const typename [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 3 >::IntScalarType & scalar, const [LatticeVectorBase](classmodel_1_1_lattice_vector_base)< 3 > & L) |
+| template [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 1 > | **[operator*](namespacemodel#function-operator*)**(const typename [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 1 >::IntScalarType & scalar, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 1 > & L) |
+| template [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 2 > | **[operator*](namespacemodel#function-operator*)**(const typename [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 2 >::IntScalarType & scalar, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 2 > & L) |
+| template [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > | **[operator*](namespacemodel#function-operator*)**(const typename [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 >::IntScalarType & scalar, const [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< 3 > & L) |
+| template [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 1 > | **[operator*](namespacemodel#function-operator*)**(const typename [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 1 >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 1 > & L) |
+| template [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 2 > | **[operator*](namespacemodel#function-operator*)**(const typename [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 2 >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 2 > & L) |
+| template [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 3 > | **[operator*](namespacemodel#function-operator*)**(const typename [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 3 >::IntScalarType & scalar, const [ReciprocalLatticeVectorBase](classmodel_1_1_reciprocal_lattice_vector_base)< 3 > & L) |
+| template <typename FloatType \> <br>[std::string](triangle_8cpp#variable-string) | **[to_string_exact](namespacemodel#function-to-string-exact)**(const FloatType & x, const int & n) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [MPIcout](Classes/structmodel_1_1_m_p_icout.md) | **[cout](Namespaces/namespacemodel.md#variable-cout)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[defaultColor](Namespaces/namespacemodel.md#variable-defaultcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[redColor](Namespaces/namespacemodel.md#variable-redcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[redBoldColor](Namespaces/namespacemodel.md#variable-redboldcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[greenColor](Namespaces/namespacemodel.md#variable-greencolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[greenBoldColor](Namespaces/namespacemodel.md#variable-greenboldcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[yellowColor](Namespaces/namespacemodel.md#variable-yellowcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[yellowBoldColor](Namespaces/namespacemodel.md#variable-yellowboldcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[blueColor](Namespaces/namespacemodel.md#variable-bluecolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[blueBoldColor](Namespaces/namespacemodel.md#variable-blueboldcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[magentaColor](Namespaces/namespacemodel.md#variable-magentacolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[magentaBoldColor](Namespaces/namespacemodel.md#variable-magentaboldcolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[cyanColor](Namespaces/namespacemodel.md#variable-cyancolor)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[cyanBoldColor](Namespaces/namespacemodel.md#variable-cyanboldcolor)**  |
+| [MPIcout](structmodel_1_1_m_p_icout) | **[cout](namespacemodel#variable-cout)**  |
+| [std::string](triangle_8cpp#variable-string) | **[defaultColor](namespacemodel#variable-defaultcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[redColor](namespacemodel#variable-redcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[redBoldColor](namespacemodel#variable-redboldcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[greenColor](namespacemodel#variable-greencolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[greenBoldColor](namespacemodel#variable-greenboldcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[yellowColor](namespacemodel#variable-yellowcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[yellowBoldColor](namespacemodel#variable-yellowboldcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[blueColor](namespacemodel#variable-bluecolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[blueBoldColor](namespacemodel#variable-blueboldcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[magentaColor](namespacemodel#variable-magentacolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[magentaBoldColor](namespacemodel#variable-magentaboldcolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[cyanColor](namespacemodel#variable-cyancolor)**  |
+| [std::string](triangle_8cpp#variable-string) | **[cyanBoldColor](namespacemodel#variable-cyanboldcolor)**  |
 
 ## Types Documentation
 
@@ -1762,4 +1762,4 @@ static std::string cyanBoldColor = "\033[1;36m";
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

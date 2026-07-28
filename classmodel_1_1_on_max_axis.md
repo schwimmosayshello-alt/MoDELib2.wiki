@@ -16,8 +16,8 @@ title: model::OnMaxAxis
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType \> <br>| **[OnMaxAxis](Classes/classmodel_1_1_on_max_axis.md#function-onmaxaxis)**(const FiniteElementType & fe) |
-| template <typename NodeType \> <br>bool | **[operator()](Classes/classmodel_1_1_on_max_axis.md#function-operator())**(const NodeType & node) const |
+| template <typename FiniteElementType \> <br>| **[OnMaxAxis](classmodel_1_1_on_max_axis#function-onmaxaxis)**(const FiniteElementType & fe) |
+| template <typename NodeType \> <br>bool | **[operator()](classmodel_1_1_on_max_axis#function-operator())**(const NodeType & node) const |
 
 ## Detailed Description
 
@@ -50,4 +50,4 @@ inline bool operator()(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

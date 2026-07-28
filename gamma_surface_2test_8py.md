@@ -11,7 +11,7 @@ title: gammaSurface/gammaSurface/test.py
 
 | Name           |
 | -------------- |
-| **[test](Namespaces/namespacetest.md)**  |
+| **[test](namespacetest)**  |
 
 
 
@@ -104,4 +104,4 @@ for planeKey, planeValue in singleCrystal.planeNormals().items(): # loop over la
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

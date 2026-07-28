@@ -11,14 +11,14 @@ title: DislocationDynamics/DislocationClimbSolverFactory.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationClimbSolverBase](Classes/structmodel_1_1_dislocation_climb_solver_base.md)**  |
-| struct | **[model::DislocationClimbSolverFactory](Classes/structmodel_1_1_dislocation_climb_solver_factory.md)**  |
+| struct | **[model::DislocationClimbSolverBase](structmodel_1_1_dislocation_climb_solver_base)**  |
+| struct | **[model::DislocationClimbSolverFactory](structmodel_1_1_dislocation_climb_solver_factory)**  |
 
 
 
@@ -88,4 +88,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

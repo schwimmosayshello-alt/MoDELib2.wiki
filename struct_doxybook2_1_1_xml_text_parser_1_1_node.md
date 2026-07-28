@@ -16,16 +16,16 @@ title: Doxybook2::XmlTextParser::Node
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class| **[Type](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#enum-type)** { UNKNOWN = -1, TEXT = 0, PARA, PARAS, BOLD, EMPHASIS, STRIKE, HRULER, IMAGE, ULINK, REF, COMPUTEROUTPUT, LISTITEM, SIMPLESEC, ITEMIZEDLIST, VARIABLELIST, ORDEREDLIST, PARAMETERLIST, PARAMETERNAME, PARAMETERITEM, PARAMETERDESCRIPTION, PARAMETERNAMELIST, XREFSECT, XREFTITLE, XREFDESCRIPTION, PROGRAMLISTING, CODELINE, TERM, VARLISTENTRY, ANCHOR, SP, HIGHTLIGHT, SECT1, SECT2, SECT3, SECT4, SECT5, SECT6, TITLE, SUPERSCRIPT, NONBREAKSPACE, TABLE, TABLE_ROW, TABLE_CELL, VERBATIM, SQUO, NDASH, MDASH, LINEBREAK, ONLYFOR, FORMULA, BLOCKQUOTE} |
+| enum class| **[Type](struct_doxybook2_1_1_xml_text_parser_1_1_node#enum-type)** { UNKNOWN = -1, TEXT = 0, PARA, PARAS, BOLD, EMPHASIS, STRIKE, HRULER, IMAGE, ULINK, REF, COMPUTEROUTPUT, LISTITEM, SIMPLESEC, ITEMIZEDLIST, VARIABLELIST, ORDEREDLIST, PARAMETERLIST, PARAMETERNAME, PARAMETERITEM, PARAMETERDESCRIPTION, PARAMETERNAMELIST, XREFSECT, XREFTITLE, XREFDESCRIPTION, PROGRAMLISTING, CODELINE, TERM, VARLISTENTRY, ANCHOR, SP, HIGHTLIGHT, SECT1, SECT2, SECT3, SECT4, SECT5, SECT6, TITLE, SUPERSCRIPT, NONBREAKSPACE, TABLE, TABLE_ROW, TABLE_CELL, VERBATIM, SQUO, NDASH, MDASH, LINEBREAK, ONLYFOR, FORMULA, BLOCKQUOTE} |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [Type](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#enum-type) | **[type](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#variable-type)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< [Node](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md) > | **[children](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#variable-children)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[data](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#variable-data)**  |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[extra](Classes/struct_doxybook2_1_1_xml_text_parser_1_1_node.md#variable-extra)**  |
+| [Type](struct_doxybook2_1_1_xml_text_parser_1_1_node#enum-type) | **[type](struct_doxybook2_1_1_xml_text_parser_1_1_node#variable-type)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< [Node](struct_doxybook2_1_1_xml_text_parser_1_1_node) > | **[children](struct_doxybook2_1_1_xml_text_parser_1_1_node#variable-children)**  |
+| [std::string](triangle_8cpp#variable-string) | **[data](struct_doxybook2_1_1_xml_text_parser_1_1_node#variable-data)**  |
+| [std::string](triangle_8cpp#variable-string) | **[extra](struct_doxybook2_1_1_xml_text_parser_1_1_node#variable-extra)**  |
 
 ## Public Types Documentation
 
@@ -121,4 +121,4 @@ std::string extra;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

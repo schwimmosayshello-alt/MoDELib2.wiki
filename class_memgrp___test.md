@@ -13,16 +13,16 @@ title: Memgrp_Test
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[func1InGroup1](Classes/class_memgrp___test.md#function-func1ingroup1)**() |
-| void | **[func2InGroup1](Classes/class_memgrp___test.md#function-func2ingroup1)**() |
-| void | **[func1InGroup2](Classes/class_memgrp___test.md#function-func1ingroup2)**() |
-| void | **[ungroupedFunction](Classes/class_memgrp___test.md#function-ungroupedfunction)**() |
+| void | **[func1InGroup1](class_memgrp___test#function-func1ingroup1)**() |
+| void | **[func2InGroup1](class_memgrp___test#function-func2ingroup1)**() |
+| void | **[func1InGroup2](class_memgrp___test#function-func1ingroup2)**() |
+| void | **[ungroupedFunction](class_memgrp___test#function-ungroupedfunction)**() |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[func2InGroup2](Classes/class_memgrp___test.md#function-func2ingroup2)**() |
+| void | **[func2InGroup2](class_memgrp___test#function-func2ingroup2)**() |
 
 ## Detailed Description
 
@@ -31,7 +31,7 @@ class Memgrp_Test;
 ```
 
 
-[A](Classes/class_a.md) class. Details 
+[A](class_a) class. Details 
 
 ## Public Functions Documentation
 
@@ -86,4 +86,4 @@ Function 2 in group 2. Details.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

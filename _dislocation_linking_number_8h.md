@@ -11,14 +11,14 @@ title: DislocationDynamicsIO/DislocationLinkingNumber.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LinkingNumber](Classes/structmodel_1_1_linking_number.md)**  |
-| class | **[model::DislocationLinkingNumber](Classes/classmodel_1_1_dislocation_linking_number.md)**  |
+| struct | **[model::LinkingNumber](structmodel_1_1_linking_number)**  |
+| class | **[model::DislocationLinkingNumber](classmodel_1_1_dislocation_linking_number)**  |
 
 
 
@@ -385,4 +385,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

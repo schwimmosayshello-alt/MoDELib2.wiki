@@ -12,89 +12,89 @@ title: model::PeriodicPlaneNode
 
 `#include <PeriodicGlidePlane.h>`
 
-Inherits from [model::StaticID< PeriodicPlaneNode< dim > >](Classes/classmodel_1_1_static_i_d.md), Eigen::Matrix< double, dim-1, 1 >, [model::StaticID< PeriodicPlaneNode< dim > >](Classes/classmodel_1_1_static_i_d.md), Eigen::Matrix< double, dim-1, 1 >
+Inherits from [model::StaticID< PeriodicPlaneNode< dim > >](classmodel_1_1_static_i_d), Eigen::Matrix< double, dim-1, 1 >, [model::StaticID< PeriodicPlaneNode< dim > >](classmodel_1_1_static_i_d), Eigen::Matrix< double, dim-1, 1 >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/classmodel_1_1_periodic_plane_node.md#typedef-vectorlowerdim)**  |
-| typedef [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim > | **[PeriodicPlaneNodeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplanenodetype)**  |
-| typedef [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > | **[PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype)**  |
-| typedef [NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md)< dim > | **[NodalConnectivityType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitytype)**  |
-| typedef std::map< size_t, [NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md)< dim > > | **[NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype)**  |
-| typedef std::set< [PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype) * > | **[InOutEdgeContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-inoutedgecontainertype)**  |
-| typedef [VectorLowerDim](Classes/classmodel_1_1_periodic_plane_node.md#typedef-vectorlowerdim) | **[KeyType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-keytype)**  |
-| typedef [CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)< double, dim-1, float > | **[CompareType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-comparetype)**  |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/classmodel_1_1_periodic_plane_node.md#typedef-vectorlowerdim)**  |
-| typedef [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim > | **[PeriodicPlaneNodeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplanenodetype)**  |
-| typedef [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > | **[PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype)**  |
-| typedef [NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md)< dim > | **[NodalConnectivityType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitytype)**  |
-| typedef std::map< size_t, [NodalConnectivity](Classes/structmodel_1_1_nodal_connectivity.md)< dim > > | **[NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype)**  |
-| typedef std::set< [PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype) * > | **[InOutEdgeContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-inoutedgecontainertype)**  |
-| typedef [VectorLowerDim](Classes/classmodel_1_1_periodic_plane_node.md#typedef-vectorlowerdim) | **[KeyType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-keytype)**  |
-| typedef [CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)< double, dim-1, float > | **[CompareType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-comparetype)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](classmodel_1_1_periodic_plane_node#typedef-vectorlowerdim)**  |
+| typedef [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim > | **[PeriodicPlaneNodeType](classmodel_1_1_periodic_plane_node#typedef-periodicplanenodetype)**  |
+| typedef [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > | **[PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype)**  |
+| typedef [NodalConnectivity](structmodel_1_1_nodal_connectivity)< dim > | **[NodalConnectivityType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitytype)**  |
+| typedef std::map< size_t, [NodalConnectivity](structmodel_1_1_nodal_connectivity)< dim > > | **[NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype)**  |
+| typedef std::set< [PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype) * > | **[InOutEdgeContainerType](classmodel_1_1_periodic_plane_node#typedef-inoutedgecontainertype)**  |
+| typedef [VectorLowerDim](classmodel_1_1_periodic_plane_node#typedef-vectorlowerdim) | **[KeyType](classmodel_1_1_periodic_plane_node#typedef-keytype)**  |
+| typedef [CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)< double, dim-1, float > | **[CompareType](classmodel_1_1_periodic_plane_node#typedef-comparetype)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](classmodel_1_1_periodic_plane_node#typedef-vectorlowerdim)**  |
+| typedef [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim > | **[PeriodicPlaneNodeType](classmodel_1_1_periodic_plane_node#typedef-periodicplanenodetype)**  |
+| typedef [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > | **[PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype)**  |
+| typedef [NodalConnectivity](structmodel_1_1_nodal_connectivity)< dim > | **[NodalConnectivityType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitytype)**  |
+| typedef std::map< size_t, [NodalConnectivity](structmodel_1_1_nodal_connectivity)< dim > > | **[NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype)**  |
+| typedef std::set< [PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype) * > | **[InOutEdgeContainerType](classmodel_1_1_periodic_plane_node#typedef-inoutedgecontainertype)**  |
+| typedef [VectorLowerDim](classmodel_1_1_periodic_plane_node#typedef-vectorlowerdim) | **[KeyType](classmodel_1_1_periodic_plane_node#typedef-keytype)**  |
+| typedef [CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)< double, dim-1, float > | **[CompareType](classmodel_1_1_periodic_plane_node#typedef-comparetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md#function-periodicplanenode)**([PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)< dim > * const , const [VectorLowerDim](Classes/classmodel_1_1_periodic_plane_node.md#typedef-vectorlowerdim) & pos) |
-| void | **[addLink](Classes/classmodel_1_1_periodic_plane_node.md#function-addlink)**([PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype) *const link) |
-| void | **[removeLink](Classes/classmodel_1_1_periodic_plane_node.md#function-removelink)**([PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype) *const link) |
-| const [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-patchconnectivities)**() const |
-| [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-patchconnectivities)**() |
-| const [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-neighborconnectivities)**() const |
-| [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-neighborconnectivities)**() |
-| [InOutEdgeContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-inoutedgecontainertype) | **[inEdges](Classes/classmodel_1_1_periodic_plane_node.md#function-inedges)**() const |
-| [InOutEdgeContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-inoutedgecontainertype) | **[outEdges](Classes/classmodel_1_1_periodic_plane_node.md#function-outedges)**() const |
-| | **[PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md#function-periodicplanenode)**([PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)< dim > * const , const [VectorLowerDim](Classes/classmodel_1_1_periodic_plane_node.md#typedef-vectorlowerdim) & pos) |
-| void | **[addLink](Classes/classmodel_1_1_periodic_plane_node.md#function-addlink)**([PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype) *const link) |
-| void | **[removeLink](Classes/classmodel_1_1_periodic_plane_node.md#function-removelink)**([PeriodicPlaneEdgeType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-periodicplaneedgetype) *const link) |
-| const [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-patchconnectivities)**() const |
-| [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-patchconnectivities)**() |
-| const [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-neighborconnectivities)**() const |
-| [NodalConnectivityContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](Classes/classmodel_1_1_periodic_plane_node.md#function-neighborconnectivities)**() |
-| [InOutEdgeContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-inoutedgecontainertype) | **[inEdges](Classes/classmodel_1_1_periodic_plane_node.md#function-inedges)**() const |
-| [InOutEdgeContainerType](Classes/classmodel_1_1_periodic_plane_node.md#typedef-inoutedgecontainertype) | **[outEdges](Classes/classmodel_1_1_periodic_plane_node.md#function-outedges)**() const |
+| | **[PeriodicPlaneNode](classmodel_1_1_periodic_plane_node#function-periodicplanenode)**([PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)< dim > * const , const [VectorLowerDim](classmodel_1_1_periodic_plane_node#typedef-vectorlowerdim) & pos) |
+| void | **[addLink](classmodel_1_1_periodic_plane_node#function-addlink)**([PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype) *const link) |
+| void | **[removeLink](classmodel_1_1_periodic_plane_node#function-removelink)**([PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype) *const link) |
+| const [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](classmodel_1_1_periodic_plane_node#function-patchconnectivities)**() const |
+| [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](classmodel_1_1_periodic_plane_node#function-patchconnectivities)**() |
+| const [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](classmodel_1_1_periodic_plane_node#function-neighborconnectivities)**() const |
+| [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](classmodel_1_1_periodic_plane_node#function-neighborconnectivities)**() |
+| [InOutEdgeContainerType](classmodel_1_1_periodic_plane_node#typedef-inoutedgecontainertype) | **[inEdges](classmodel_1_1_periodic_plane_node#function-inedges)**() const |
+| [InOutEdgeContainerType](classmodel_1_1_periodic_plane_node#typedef-inoutedgecontainertype) | **[outEdges](classmodel_1_1_periodic_plane_node#function-outedges)**() const |
+| | **[PeriodicPlaneNode](classmodel_1_1_periodic_plane_node#function-periodicplanenode)**([PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)< dim > * const , const [VectorLowerDim](classmodel_1_1_periodic_plane_node#typedef-vectorlowerdim) & pos) |
+| void | **[addLink](classmodel_1_1_periodic_plane_node#function-addlink)**([PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype) *const link) |
+| void | **[removeLink](classmodel_1_1_periodic_plane_node#function-removelink)**([PeriodicPlaneEdgeType](classmodel_1_1_periodic_plane_node#typedef-periodicplaneedgetype) *const link) |
+| const [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](classmodel_1_1_periodic_plane_node#function-patchconnectivities)**() const |
+| [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[patchConnectivities](classmodel_1_1_periodic_plane_node#function-patchconnectivities)**() |
+| const [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](classmodel_1_1_periodic_plane_node#function-neighborconnectivities)**() const |
+| [NodalConnectivityContainerType](classmodel_1_1_periodic_plane_node#typedef-nodalconnectivitycontainertype) & | **[neighborConnectivities](classmodel_1_1_periodic_plane_node#function-neighborconnectivities)**() |
+| [InOutEdgeContainerType](classmodel_1_1_periodic_plane_node#typedef-inoutedgecontainertype) | **[inEdges](classmodel_1_1_periodic_plane_node#function-inedges)**() const |
+| [InOutEdgeContainerType](classmodel_1_1_periodic_plane_node#typedef-inoutedgecontainertype) | **[outEdges](classmodel_1_1_periodic_plane_node#function-outedges)**() const |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< PeriodicPlaneNode< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< PeriodicPlaneNode< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< PeriodicPlaneNode< dim > >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
-
-**Public Functions inherited from [model::StaticID< PeriodicPlaneNode< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::StaticID< PeriodicPlaneNode< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
-**Public Attributes inherited from [model::StaticID< PeriodicPlaneNode< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< PeriodicPlaneNode< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< PeriodicPlaneNode< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -362,4 +362,4 @@ InOutEdgeContainerType outEdges() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -18,7 +18,7 @@ Inherits from std::deque< std::pair< IterType, IterType > >
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[EqualIteratorRange](Classes/structmodel_1_1_equal_iterator_range.md#function-equaliteratorrange)**(const IterType & first, const IterType & last, const size_t & nRanges, const bool & checkRanges =false) |
+| | **[EqualIteratorRange](structmodel_1_1_equal_iterator_range#function-equaliteratorrange)**(const IterType & first, const IterType & last, const size_t & nRanges, const bool & checkRanges =false) |
 
 ## Detailed Description
 
@@ -43,4 +43,4 @@ inline EqualIteratorRange(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

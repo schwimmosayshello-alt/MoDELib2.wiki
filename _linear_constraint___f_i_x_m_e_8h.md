@@ -11,13 +11,13 @@ title: FEM/LinearConstraint_FIXME.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LinearConstraint](Classes/structmodel_1_1_linear_constraint.md)**  |
+| struct | **[model::LinearConstraint](structmodel_1_1_linear_constraint)**  |
 
 
 
@@ -149,4 +149,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

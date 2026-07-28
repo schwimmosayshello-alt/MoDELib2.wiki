@@ -12,66 +12,66 @@ title: model::CircularCrackIndividualSpecification
 
 `#include <CircularCrackIndividualSpecification.h>`
 
-Inherits from [model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md), [model::StaticID< MicrostructureSpecificationBase >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base), [model::StaticID< MicrostructureSpecificationBase >](classmodel_1_1_static_i_d)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_circular_crack_individual_specification.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_circular_crack_individual_specification#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CircularCrackIndividualSpecification](Classes/structmodel_1_1_circular_crack_individual_specification.md#function-circularcrackindividualspecification)**() |
-| | **[CircularCrackIndividualSpecification](Classes/structmodel_1_1_circular_crack_individual_specification.md#function-circularcrackindividualspecification)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
+| | **[CircularCrackIndividualSpecification](structmodel_1_1_circular_crack_individual_specification#function-circularcrackindividualspecification)**() |
+| | **[CircularCrackIndividualSpecification](structmodel_1_1_circular_crack_individual_specification#function-circularcrackindividualspecification)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< double > | **[radii](Classes/structmodel_1_1_circular_crack_individual_specification.md#variable-radii)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< int > | **[nodesNumbers](Classes/structmodel_1_1_circular_crack_individual_specification.md#variable-nodesnumbers)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< double > | **[meshSizes](Classes/structmodel_1_1_circular_crack_individual_specification.md#variable-meshsizes)**  |
-| Eigen::Matrix< double, Eigen::Dynamic, 3 > | **[centers](Classes/structmodel_1_1_circular_crack_individual_specification.md#variable-centers)**  |
-| Eigen::Matrix< double, Eigen::Dynamic, 3 > | **[normals](Classes/structmodel_1_1_circular_crack_individual_specification.md#variable-normals)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< double > | **[radii](structmodel_1_1_circular_crack_individual_specification#variable-radii)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< int > | **[nodesNumbers](structmodel_1_1_circular_crack_individual_specification#variable-nodesnumbers)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< double > | **[meshSizes](structmodel_1_1_circular_crack_individual_specification#variable-meshsizes)**  |
+| Eigen::Matrix< double, Eigen::Dynamic, 3 > | **[centers](structmodel_1_1_circular_crack_individual_specification#variable-centers)**  |
+| Eigen::Matrix< double, Eigen::Dynamic, 3 > | **[normals](structmodel_1_1_circular_crack_individual_specification#variable-normals)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md)**
+**Public Functions inherited from [model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md#function-microstructurespecificationbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & type_in, const [std::string](Files/triangle_8cpp.md#variable-string) & style_in) |
-| | **[MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md#function-microstructurespecificationbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & type_in, const [std::string](Files/triangle_8cpp.md#variable-string) & style_in, const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
+| | **[MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base#function-microstructurespecificationbase)**(const [std::string](triangle_8cpp#variable-string) & type_in, const [std::string](triangle_8cpp#variable-string) & style_in) |
+| | **[MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base#function-microstructurespecificationbase)**(const [std::string](triangle_8cpp#variable-string) & type_in, const [std::string](triangle_8cpp#variable-string) & style_in, const [std::string](triangle_8cpp#variable-string) & fileName) |
 
-**Public Attributes inherited from [model::MicrostructureSpecificationBase](Classes/structmodel_1_1_microstructure_specification_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[type](Classes/structmodel_1_1_microstructure_specification_base.md#variable-type)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[style](Classes/structmodel_1_1_microstructure_specification_base.md#variable-style)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[tag](Classes/structmodel_1_1_microstructure_specification_base.md#variable-tag)**  |
-| const std::unique_ptr< [TextFileParser](Classes/classmodel_1_1_text_file_parser.md) > | **[parser](Classes/structmodel_1_1_microstructure_specification_base.md#variable-parser)**  |
-
-**Public Functions inherited from [model::StaticID< MicrostructureSpecificationBase >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::MicrostructureSpecificationBase](structmodel_1_1_microstructure_specification_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| const [std::string](triangle_8cpp#variable-string) | **[type](structmodel_1_1_microstructure_specification_base#variable-type)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[style](structmodel_1_1_microstructure_specification_base#variable-style)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[tag](structmodel_1_1_microstructure_specification_base#variable-tag)**  |
+| const std::unique_ptr< [TextFileParser](classmodel_1_1_text_file_parser) > | **[parser](structmodel_1_1_microstructure_specification_base#variable-parser)**  |
 
-**Public Attributes inherited from [model::StaticID< MicrostructureSpecificationBase >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< MicrostructureSpecificationBase >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< MicrostructureSpecificationBase >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Public Types Documentation
@@ -140,4 +140,4 @@ Eigen::Matrix< double, Eigen::Dynamic, 3 > normals;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

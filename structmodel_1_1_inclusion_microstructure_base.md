@@ -14,32 +14,32 @@ title: model::InclusionMicrostructureBase
 
 Inherits from std::map< size_t, std::shared_ptr< EshelbyInclusionBase< dim > > >, std::map< size_t, PolyhedronInclusionNodeIO< dim > >
 
-Inherited by [model::InclusionMicrostructure< dim >](Classes/structmodel_1_1_inclusion_microstructure.md)
+Inherited by [model::InclusionMicrostructure< dim >](structmodel_1_1_inclusion_microstructure)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[VectorDim](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-vectordim) | **[VectorDim](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-vectordim)**  |
-| typedef [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim >::[MatrixDim](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-matrixdim)**  |
-| typedef std::map< size_t, std::shared_ptr< [EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md)< dim > > > | **[EshelbyInclusionContainerType](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-eshelbyinclusioncontainertype)**  |
-| typedef std::map< size_t, [PolyhedronInclusionNodeIO](Classes/structmodel_1_1_polyhedron_inclusion_node_i_o.md)< dim > > | **[PolyhedronInclusionNodeContainerType](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-polyhedroninclusionnodecontainertype)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[VectorDim](structmodel_1_1_inclusion_microstructure_base#typedef-vectordim) | **[VectorDim](structmodel_1_1_inclusion_microstructure_base#typedef-vectordim)**  |
+| typedef [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim >::[MatrixDim](structmodel_1_1_inclusion_microstructure_base#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_inclusion_microstructure_base#typedef-matrixdim)**  |
+| typedef std::map< size_t, std::shared_ptr< [EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base)< dim > > > | **[EshelbyInclusionContainerType](structmodel_1_1_inclusion_microstructure_base#typedef-eshelbyinclusioncontainertype)**  |
+| typedef std::map< size_t, [PolyhedronInclusionNodeIO](structmodel_1_1_polyhedron_inclusion_node_i_o)< dim > > | **[PolyhedronInclusionNodeContainerType](structmodel_1_1_inclusion_microstructure_base#typedef-polyhedroninclusionnodecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InclusionMicrostructureBase](Classes/structmodel_1_1_inclusion_microstructure_base.md#function-inclusionmicrostructurebase)**([DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & ddBase_in) |
-| const [EshelbyInclusionContainerType](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-eshelbyinclusioncontainertype) & | **[eshelbyInclusions](Classes/structmodel_1_1_inclusion_microstructure_base.md#function-eshelbyinclusions)**() const |
-| [EshelbyInclusionContainerType](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-eshelbyinclusioncontainertype) & | **[eshelbyInclusions](Classes/structmodel_1_1_inclusion_microstructure_base.md#function-eshelbyinclusions)**() |
-| const [PolyhedronInclusionNodeContainerType](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-polyhedroninclusionnodecontainertype) & | **[polyhedronInclusionNodes](Classes/structmodel_1_1_inclusion_microstructure_base.md#function-polyhedroninclusionnodes)**() const |
-| [PolyhedronInclusionNodeContainerType](Classes/structmodel_1_1_inclusion_microstructure_base.md#typedef-polyhedroninclusionnodecontainertype) & | **[polyhedronInclusionNodes](Classes/structmodel_1_1_inclusion_microstructure_base.md#function-polyhedroninclusionnodes)**() |
+| | **[InclusionMicrostructureBase](structmodel_1_1_inclusion_microstructure_base#function-inclusionmicrostructurebase)**([DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & ddBase_in) |
+| const [EshelbyInclusionContainerType](structmodel_1_1_inclusion_microstructure_base#typedef-eshelbyinclusioncontainertype) & | **[eshelbyInclusions](structmodel_1_1_inclusion_microstructure_base#function-eshelbyinclusions)**() const |
+| [EshelbyInclusionContainerType](structmodel_1_1_inclusion_microstructure_base#typedef-eshelbyinclusioncontainertype) & | **[eshelbyInclusions](structmodel_1_1_inclusion_microstructure_base#function-eshelbyinclusions)**() |
+| const [PolyhedronInclusionNodeContainerType](structmodel_1_1_inclusion_microstructure_base#typedef-polyhedroninclusionnodecontainertype) & | **[polyhedronInclusionNodes](structmodel_1_1_inclusion_microstructure_base#function-polyhedroninclusionnodes)**() const |
+| [PolyhedronInclusionNodeContainerType](structmodel_1_1_inclusion_microstructure_base#typedef-polyhedroninclusionnodecontainertype) & | **[polyhedronInclusionNodes](structmodel_1_1_inclusion_microstructure_base#function-polyhedroninclusionnodes)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [DislocationDynamicsBase](Classes/structmodel_1_1_dislocation_dynamics_base.md)< dim > & | **[ddBase](Classes/structmodel_1_1_inclusion_microstructure_base.md#variable-ddbase)**  |
+| [DislocationDynamicsBase](structmodel_1_1_dislocation_dynamics_base)< dim > & | **[ddBase](structmodel_1_1_inclusion_microstructure_base#variable-ddbase)**  |
 
 ## Detailed Description
 
@@ -128,4 +128,4 @@ DislocationDynamicsBase< dim > & ddBase;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

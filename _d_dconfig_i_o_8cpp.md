@@ -11,7 +11,7 @@ title: DislocationDynamicsIO/DDconfigIO.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -1000,4 +1000,4 @@ std::map<size_t,std::vector<size_t>> DDconfigIO<dim>::loopNodeSequence() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

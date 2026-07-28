@@ -16,29 +16,29 @@ title: model::FCClattice< 3 >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim), 1 > | **[VectorDimD](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< long int, [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim), 1 > | **[VectorDimI](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-vectordimi)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > | **[LatticeVectorType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-latticevectortype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > >::[LatticeType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-latticetype) | **[LatticeType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-latticetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > >::[MatrixDim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-matrixdim)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > >::[PlaneNormalContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-planenormalcontainertype) | **[PlaneNormalContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-planenormalcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > >::[SlipSystemContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-slipsystemcontainertype) | **[SlipSystemContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-slipsystemcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > >::[SecondPhaseContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-secondphasecontainertype) | **[SecondPhaseContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-secondphasecontainertype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim), 1 > | **[VectorDimD](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< long int, [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim), 1 > | **[VectorDimI](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-vectordimi)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > | **[LatticeVectorType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-latticevectortype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > >::[LatticeType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-latticetype) | **[LatticeType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-latticetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > >::[MatrixDim](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-matrixdim)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > >::[PlaneNormalContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-planenormalcontainertype) | **[PlaneNormalContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-planenormalcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > >::[SlipSystemContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-slipsystemcontainertype) | **[SlipSystemContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-slipsystemcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > >::[SecondPhaseContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-secondphasecontainertype) | **[SecondPhaseContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-secondphasecontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< double, [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim), [dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim) > | **[getLatticeBasis](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#function-getlatticebasis)**() |
-| [PlaneNormalContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-planenormalcontainertype) | **[planeNormals](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#function-planenormals)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [LatticeType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-latticetype) & lat) |
-| [SlipSystemContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-slipsystemcontainertype) | **[slipSystems](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#function-slipsystems)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [LatticeType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-latticetype) & lat, const [PlaneNormalContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-planenormalcontainertype) & plN) |
-| [SecondPhaseContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-secondphasecontainertype) | **[secondPhases](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#function-secondphases)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [LatticeType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-latticetype) & lat, const [PlaneNormalContainerType](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#typedef-planenormalcontainertype) & plN) |
+| Eigen::Matrix< double, [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim), [dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim) > | **[getLatticeBasis](structmodel_1_1_f_c_clattice_3_013_01_4#function-getlatticebasis)**() |
+| [PlaneNormalContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-planenormalcontainertype) | **[planeNormals](structmodel_1_1_f_c_clattice_3_013_01_4#function-planenormals)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [LatticeType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-latticetype) & lat) |
+| [SlipSystemContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-slipsystemcontainertype) | **[slipSystems](structmodel_1_1_f_c_clattice_3_013_01_4#function-slipsystems)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [LatticeType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-latticetype) & lat, const [PlaneNormalContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-planenormalcontainertype) & plN) |
+| [SecondPhaseContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-secondphasecontainertype) | **[secondPhases](structmodel_1_1_f_c_clattice_3_013_01_4#function-secondphases)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [LatticeType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-latticetype) & lat, const [PlaneNormalContainerType](structmodel_1_1_f_c_clattice_3_013_01_4#typedef-planenormalcontainertype) & plN) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_f_c_clattice_3_013_01_4.md#variable-dim)**  |
+| constexpr int | **[dim](structmodel_1_1_f_c_clattice_3_013_01_4#variable-dim)**  |
 
 ## Public Types Documentation
 
@@ -159,4 +159,4 @@ static constexpr int dim =3;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,7 +16,7 @@ title: model::JGNselector
 
 |                | Name           |
 | -------------- | -------------- |
-| template <int dim\> <br>Eigen::Matrix< double, dim, 1 > | **[jGN](Classes/structmodel_1_1_j_g_nselector.md#function-jgn)**(const Eigen::Matrix< double, dim, 1 > & jgn) |
+| template <int dim\> <br>Eigen::Matrix< double, dim, 1 > | **[jGN](structmodel_1_1_j_g_nselector#function-jgn)**(const Eigen::Matrix< double, dim, 1 > & jgn) |
 
 ## Detailed Description
 
@@ -39,4 +39,4 @@ static inline Eigen::Matrix< double, dim, 1 > jGN(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

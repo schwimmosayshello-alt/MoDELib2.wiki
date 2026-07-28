@@ -16,9 +16,9 @@ title: model::SparseNullSpace
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SparseNullSpace](Classes/classmodel_1_1_sparse_null_space.md#function-sparsenullspace)**(const SparseMatrixType & C, const Scalar & tol =Eigen::NumTraits< Scalar >::dummy_precision()) |
-| const SparseMatrixType & | **[matrixZ](Classes/classmodel_1_1_sparse_null_space.md#function-matrixz)**() const |
-| const SparseMatrixType & | **[matrixY](Classes/classmodel_1_1_sparse_null_space.md#function-matrixy)**() const |
+| | **[SparseNullSpace](classmodel_1_1_sparse_null_space#function-sparsenullspace)**(const SparseMatrixType & C, const Scalar & tol =Eigen::NumTraits< Scalar >::dummy_precision()) |
+| const SparseMatrixType & | **[matrixZ](classmodel_1_1_sparse_null_space#function-matrixz)**() const |
+| const SparseMatrixType & | **[matrixY](classmodel_1_1_sparse_null_space#function-matrixy)**() const |
 
 ## Detailed Description
 
@@ -28,7 +28,7 @@ class model::SparseNullSpace;
 ```
 
 
-Class template for the calculation of the null space of a sparse matrix based on the sparse QR decomposition. The input matrix [C](Classes/class_c.md) is decomposed as [C](Classes/class_c.md)=[Y Z], where Y is a full-rank matrix and Z is a ba
+Class template for the calculation of the null space of a sparse matrix based on the sparse QR decomposition. The input matrix [C](class_c) is decomposed as [C](class_c)=[Y Z], where Y is a full-rank matrix and Z is a ba
 
 The solution strategy for this 
 
@@ -63,4 +63,4 @@ inline const SparseMatrixType & matrixY() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -6,7 +6,7 @@ summary: class C2 in group 1
 
 # C2
 
-**Module:** **[The First Group](Modules/group__group1.md)**
+**Module:** **[The First Group](group__group1)**
 
 
 
@@ -14,4 +14,4 @@ class [C2]() in group 1
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

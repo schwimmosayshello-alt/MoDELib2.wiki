@@ -11,13 +11,13 @@ title: Lattices/Lattices/LatticeVector.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::LatticeVector](Classes/classmodel_1_1_lattice_vector.md)**  |
+| class | **[model::LatticeVector](classmodel_1_1_lattice_vector)**  |
 
 
 
@@ -94,4 +94,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

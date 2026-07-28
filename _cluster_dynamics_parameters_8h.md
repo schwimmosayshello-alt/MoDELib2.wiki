@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/ClusterDynamicsParameters.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::ClusterDynamicsParameters](Classes/structmodel_1_1_cluster_dynamics_parameters.md)**  |
+| struct | **[model::ClusterDynamicsParameters](structmodel_1_1_cluster_dynamics_parameters)**  |
 
 
 
@@ -158,4 +158,4 @@ struct ClusterDynamicsParameters
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

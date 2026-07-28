@@ -16,8 +16,8 @@ title: model::CatmullRom
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T \> <br>Eigen::Matrix< double, T::dim, 1 > | **[loopTangent](Classes/structmodel_1_1_catmull_rom.md#function-looptangent)**(const std::set< [LoopLink](Classes/classmodel_1_1_loop_link.md)< T > * > & segmentSet) |
-| template <typename T \> <br>std::map< size_t, std::pair< double, Eigen::Matrix< double, T::dim, 1 > > > | **[loopTangentCoeffs](Classes/structmodel_1_1_catmull_rom.md#function-looptangentcoeffs)**(const std::set< [LoopLink](Classes/classmodel_1_1_loop_link.md)< T > * > & segmentSet) |
+| template <typename T \> <br>Eigen::Matrix< double, T::dim, 1 > | **[loopTangent](structmodel_1_1_catmull_rom#function-looptangent)**(const std::set< [LoopLink](classmodel_1_1_loop_link)< T > * > & segmentSet) |
+| template <typename T \> <br>std::map< size_t, std::pair< double, Eigen::Matrix< double, T::dim, 1 > > > | **[loopTangentCoeffs](structmodel_1_1_catmull_rom#function-looptangentcoeffs)**(const std::set< [LoopLink](classmodel_1_1_loop_link)< T > * > & segmentSet) |
 
 ## Public Functions Documentation
 
@@ -46,4 +46,4 @@ a map<snID,pair>, where snID is the NetworkComponent ID of a node, pair.second i
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

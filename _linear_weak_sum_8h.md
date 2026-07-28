@@ -11,13 +11,13 @@ title: FEM/LinearWeakSum.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::LinearWeakSum](Classes/structmodel_1_1_linear_weak_sum.md)** <br>[A](Classes/class_a.md) class template that performs the sum of two [TrialExpressionBase]().  |
+| struct | **[model::LinearWeakSum](structmodel_1_1_linear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  |
 
 
 
@@ -128,4 +128,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

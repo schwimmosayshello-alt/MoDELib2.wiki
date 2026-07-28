@@ -13,8 +13,8 @@ title: CoordStruct
 
 |                | Name           |
 | -------------- | -------------- |
-| float | **[x](Classes/struct_coord_struct.md#variable-x)**  |
-| float | **[y](Classes/struct_coord_struct.md#variable-y)**  |
+| float | **[x](struct_coord_struct#variable-x)**  |
+| float | **[y](struct_coord_struct#variable-y)**  |
 
 ## Detailed Description
 
@@ -23,7 +23,7 @@ struct CoordStruct;
 ```
 
 
-[A](Classes/class_a.md) coordinate pair. 
+[A](class_a) coordinate pair. 
 
 ## Public Attributes Documentation
 
@@ -49,4 +49,4 @@ The y coordinate
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

@@ -11,13 +11,13 @@ title: include/DDqtMainWindow.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DDqtMainWindow](Classes/structmodel_1_1_d_dqt_main_window.md)**  |
+| struct | **[model::DDqtMainWindow](structmodel_1_1_d_dqt_main_window)**  |
 
 
 
@@ -82,4 +82,4 @@ struct DDqtMainWindow : public QMainWindow
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

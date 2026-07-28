@@ -11,15 +11,15 @@ title: DislocationDynamics/CrossSlipModels.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md)**  |
-| struct | **[model::AthermalCrossSlipModel](Classes/structmodel_1_1_athermal_cross_slip_model.md)**  |
-| struct | **[model::EscaigCrossSlipModelHEX](Classes/structmodel_1_1_escaig_cross_slip_model_h_e_x.md)**  |
+| struct | **[model::BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model)**  |
+| struct | **[model::AthermalCrossSlipModel](structmodel_1_1_athermal_cross_slip_model)**  |
+| struct | **[model::EscaigCrossSlipModelHEX](structmodel_1_1_escaig_cross_slip_model_h_e_x)**  |
 
 
 
@@ -171,4 +171,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -18,26 +18,26 @@ Inherits from std::set< const Simplex< dim, dim-1 > * >, std::map< int, std::sha
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim-1 > | **[SimplexType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-simplextype)**  |
-| typedef [PlanarMeshFace](Classes/structmodel_1_1_planar_mesh_face.md)< dim > | **[PlanarMeshFaceType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-planarmeshfacetype)**  |
-| typedef std::map< int, std::shared_ptr< [PlanarMeshFaceType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-planarmeshfacetype) > > | **[MeshFacesContainerType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-meshfacescontainertype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, dim-1 > | **[SimplexType](structmodel_1_1_mesh_region_boundary#typedef-simplextype)**  |
+| typedef [PlanarMeshFace](structmodel_1_1_planar_mesh_face)< dim > | **[PlanarMeshFaceType](structmodel_1_1_mesh_region_boundary#typedef-planarmeshfacetype)**  |
+| typedef std::map< int, std::shared_ptr< [PlanarMeshFaceType](structmodel_1_1_mesh_region_boundary#typedef-planarmeshfacetype) > > | **[MeshFacesContainerType](structmodel_1_1_mesh_region_boundary#typedef-meshfacescontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MeshRegionBoundary](Classes/structmodel_1_1_mesh_region_boundary.md#function-meshregionboundary)**(const std::pair< size_t, size_t > & rbndID) |
-| void | **[update](Classes/structmodel_1_1_mesh_region_boundary.md#function-update)**() |
-| const std::set< const [SimplexType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-simplextype) * > & | **[simplices](Classes/structmodel_1_1_mesh_region_boundary.md#function-simplices)**() const |
-| std::set< const [SimplexType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-simplextype) * > & | **[simplices](Classes/structmodel_1_1_mesh_region_boundary.md#function-simplices)**() |
-| const [MeshFacesContainerType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-meshfacescontainertype) & | **[faces](Classes/structmodel_1_1_mesh_region_boundary.md#function-faces)**() const |
-| [MeshFacesContainerType](Classes/structmodel_1_1_mesh_region_boundary.md#typedef-meshfacescontainertype) & | **[faces](Classes/structmodel_1_1_mesh_region_boundary.md#function-faces)**() |
+| | **[MeshRegionBoundary](structmodel_1_1_mesh_region_boundary#function-meshregionboundary)**(const std::pair< size_t, size_t > & rbndID) |
+| void | **[update](structmodel_1_1_mesh_region_boundary#function-update)**() |
+| const std::set< const [SimplexType](structmodel_1_1_mesh_region_boundary#typedef-simplextype) * > & | **[simplices](structmodel_1_1_mesh_region_boundary#function-simplices)**() const |
+| std::set< const [SimplexType](structmodel_1_1_mesh_region_boundary#typedef-simplextype) * > & | **[simplices](structmodel_1_1_mesh_region_boundary#function-simplices)**() |
+| const [MeshFacesContainerType](structmodel_1_1_mesh_region_boundary#typedef-meshfacescontainertype) & | **[faces](structmodel_1_1_mesh_region_boundary#function-faces)**() const |
+| [MeshFacesContainerType](structmodel_1_1_mesh_region_boundary#typedef-meshfacescontainertype) & | **[faces](structmodel_1_1_mesh_region_boundary#function-faces)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const std::pair< int, int > | **[regionBndID](Classes/structmodel_1_1_mesh_region_boundary.md#variable-regionbndid)**  |
+| const std::pair< int, int > | **[regionBndID](structmodel_1_1_mesh_region_boundary#variable-regionbndid)**  |
 
 ## Detailed Description
 
@@ -126,4 +126,4 @@ const std::pair< int, int > regionBndID;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,14 +11,14 @@ title: Mesh/MeshBoundarySegment.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::MeshBoundarySegment](Classes/classmodel_1_1_mesh_boundary_segment.md)** <br>Class template representing a straight line at the intersection of PlanarMeshFaces.  |
-| struct | **[model::BoundingMeshSegments](Classes/structmodel_1_1_bounding_mesh_segments.md)**  |
+| class | **[model::MeshBoundarySegment](classmodel_1_1_mesh_boundary_segment)** <br>Class template representing a straight line at the intersection of PlanarMeshFaces.  |
+| struct | **[model::BoundingMeshSegments](structmodel_1_1_bounding_mesh_segments)**  |
 
 
 
@@ -136,4 +136,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

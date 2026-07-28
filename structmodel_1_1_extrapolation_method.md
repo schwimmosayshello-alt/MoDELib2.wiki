@@ -16,15 +16,15 @@ title: model::ExtrapolationMethod
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md#function-extrapolationmethod)**() |
-| | **[ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md#function-extrapolationmethod)**(const int & t, const double & p) |
+| | **[ExtrapolationMethod](structmodel_1_1_extrapolation_method#function-extrapolationmethod)**() |
+| | **[ExtrapolationMethod](structmodel_1_1_extrapolation_method#function-extrapolationmethod)**(const int & t, const double & p) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[type](Classes/structmodel_1_1_extrapolation_method.md#variable-type)**  |
-| double | **[period](Classes/structmodel_1_1_extrapolation_method.md#variable-period)**  |
+| int | **[type](structmodel_1_1_extrapolation_method#variable-type)**  |
+| double | **[period](structmodel_1_1_extrapolation_method#variable-period)**  |
 
 ## Public Functions Documentation
 
@@ -63,4 +63,4 @@ double period;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

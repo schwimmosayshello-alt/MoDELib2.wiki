@@ -11,7 +11,7 @@ title: mdSolidSolutionCorrelations/mdSolidSolutionCorrelations/main.py
 
 | Name           |
 | -------------- |
-| **[main](Namespaces/namespacemain.md)**  |
+| **[main](namespacemain)**  |
 
 
 
@@ -83,7 +83,7 @@ MDSolidSolution_parameters = {
             "comment": "grid spacing in each direction",
         },
     },
-    "copy_to": "inputFiles/MDSolidSolution.txt",
+    "copy_to": "inputMDSolidSolution.txt",
 }
 
 Material_parameters = {
@@ -94,7 +94,7 @@ Material_parameters = {
         "atomsPerUnitCell": "1",
         "dislocationMobilityType": "default",
     },
-    "copy_to": "inputFiles/FeCrAl_Fe.txt",
+    "copy_to": "inputFeCrAl_Fe.txt",
 }
 
 Polycrystal_parameters = {
@@ -143,7 +143,7 @@ def processInitialConfigurations() -> None:
     # Copy all template files
     print("\033[1;32mCopying template files...\033[0m")
     for key, src_path in file_templates.items():
-        dest = f"inputFiles/{src_path.name}"
+        dest = f"input{src_path.name}"
         shutil.copy2(src_path.resolve(), dest)
         # shutil.copy2(src_path, dest)
         print(f"Created {dest}")
@@ -151,10 +151,10 @@ def processInitialConfigurations() -> None:
     print("\033[1;32mCreating  noiseFile\033[0m")
     # copy noise file into inputFiles
     shutil.copy2(
-        MDSolidSolution_parameters["variables"]["correlationFile_xz"], "inputFiles/"
+        MDSolidSolution_parameters["variables"]["correlationFile_xz"], "input"
     )
     shutil.copy2(
-        MDSolidSolution_parameters["variables"]["correlationFile_yz"], "inputFiles/"
+        MDSolidSolution_parameters["variables"]["correlationFile_yz"], "input"
     )
     # copy declared variables to the configuration txt file
     for param, value in MDSolidSolution_parameters["variables"].items():
@@ -232,7 +232,7 @@ def main() -> int:
     simulationDir = os.path.abspath(".")
     ddBase = pyMoDELib.DislocationDynamicsBase(simulationDir)
 
-    matFile = "inputFiles/FeCrAl_Fe.txt"
+    matFile = "inputFeCrAl_Fe.txt"
     absoluteTemp = 1
     mat = pyMoDELib.PolycrystallineMaterialBase(matFile, absoluteTemp)
     b_SI = getValueInFile(f"{matFile}", "b_SI")
@@ -240,8 +240,8 @@ def main() -> int:
     rho_SI = getValueInFile(f"{matFile}", "rho_SI")
 
     tag = "1"
-    originalCorrFile_xz = "./inputFiles/MoDELCompatible_FeCr8_xz.vtk"
-    originalCorrFile_yz = "./inputFiles/MoDELCompatible_FeCr8_yz.vtk"
+    originalCorrFile_xz = "./inputMoDELCompatible_FeCr8_xz.vtk"
+    originalCorrFile_yz = "./inputMoDELCompatible_FeCr8_yz.vtk"
     seed = 1
     gridSize = np.array([100, 100, 1])
     gridSpacing = np.array([1e-10, 1e-10, 1e-10]) / b_SI
@@ -294,4 +294,4 @@ if __name__ == "__main__":
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

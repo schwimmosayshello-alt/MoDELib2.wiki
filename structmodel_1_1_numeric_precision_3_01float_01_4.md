@@ -16,7 +16,7 @@ title: model::NumericPrecision< float >
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[epsilon](Classes/structmodel_1_1_numeric_precision_3_01float_01_4.md#variable-epsilon)**  |
+| constexpr double | **[epsilon](structmodel_1_1_numeric_precision_3_01float_01_4#variable-epsilon)**  |
 
 ## Public Attributes Documentation
 
@@ -29,4 +29,4 @@ static constexpr double epsilon =FLT_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

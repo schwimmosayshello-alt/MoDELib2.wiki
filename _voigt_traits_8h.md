@@ -11,14 +11,14 @@ title: DislocationDynamicsBase/VoigtTraits.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::SymmetricVoigtTraits](Classes/structmodel_1_1_symmetric_voigt_traits.md)**  |
-| struct | **[model::VoigtTraits](Classes/structmodel_1_1_voigt_traits.md)**  |
+| struct | **[model::SymmetricVoigtTraits](structmodel_1_1_symmetric_voigt_traits)**  |
+| struct | **[model::VoigtTraits](structmodel_1_1_voigt_traits)**  |
 
 
 
@@ -114,4 +114,4 @@ struct VoigtTraits
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

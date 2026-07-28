@@ -12,38 +12,38 @@ title: model::TypeTraits< DislocationNode< dim > >
 
 `#include <DislocationNetworkTraits.h>`
 
-Inherits from [model::DislocationNetworkTraitsBase< dim >](Classes/structmodel_1_1_dislocation_network_traits_base.md)
+Inherits from [model::DislocationNetworkTraitsBase< dim >](structmodel_1_1_dislocation_network_traits_base)
 
 ## Additional inherited members
 
-**Public Types inherited from [model::DislocationNetworkTraitsBase< dim >](Classes/structmodel_1_1_dislocation_network_traits_base.md)**
+**Public Types inherited from [model::DislocationNetworkTraitsBase< dim >](structmodel_1_1_dislocation_network_traits_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[MeshLocation](Classes/structmodel_1_1_dislocation_network_traits_base.md#enum-meshlocation)** { outsideMesh, insideMesh, onMeshBoundary, onRegionBoundary} |
-| typedef [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[LoopNetworkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-loopnetworktype)**  |
-| typedef [DislocationLoop](Classes/classmodel_1_1_dislocation_loop.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[LoopType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-looptype)**  |
-| typedef [DislocationLoopNode](Classes/classmodel_1_1_dislocation_loop_node.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[LoopNodeType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-loopnodetype)**  |
-| typedef [DislocationLoopLink](Classes/classmodel_1_1_dislocation_loop_link.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[LoopLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-looplinktype)**  |
-| typedef [DislocationNode](Classes/classmodel_1_1_dislocation_node.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[NetworkNodeType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networknodetype)**  |
-| typedef [DislocationSegment](Classes/classmodel_1_1_dislocation_segment.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[NetworkLinkType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-networklinktype)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[LatticeVectorType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-latticevectortype)**  |
-| typedef [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[ReciprocalLatticeVectorType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-reciprocallatticevectortype)**  |
-| typedef [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[ReciprocalLatticeDirectionType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-reciprocallatticedirectiontype)**  |
-| typedef [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[RationalLatticeDirectionType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-rationallatticedirectiontype)**  |
-| typedef [RationalLatticeDirectionType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-rationallatticedirectiontype) | **[FlowType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-flowtype)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim), 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim)-1, 1 > | **[VectorLowerDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-vectorlowerdim)**  |
-| typedef Eigen::Matrix< double, [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim), [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[MatrixDim](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-matrixdim)**  |
-| typedef [Grain](Classes/classmodel_1_1_grain.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[GrainType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-graintype)**  |
-| typedef [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[GlidePlaneType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-glideplanetype)**  |
-| typedef [PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)< [dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim) > | **[PeriodicGlidePlaneType](Classes/structmodel_1_1_dislocation_network_traits_base.md#typedef-periodicglideplanetype)**  |
+| enum| **[MeshLocation](structmodel_1_1_dislocation_network_traits_base#enum-meshlocation)** { outsideMesh, insideMesh, onMeshBoundary, onRegionBoundary} |
+| typedef [DislocationNetwork](classmodel_1_1_dislocation_network)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[LoopNetworkType](structmodel_1_1_dislocation_network_traits_base#typedef-loopnetworktype)**  |
+| typedef [DislocationLoop](classmodel_1_1_dislocation_loop)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[LoopType](structmodel_1_1_dislocation_network_traits_base#typedef-looptype)**  |
+| typedef [DislocationLoopNode](classmodel_1_1_dislocation_loop_node)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[LoopNodeType](structmodel_1_1_dislocation_network_traits_base#typedef-loopnodetype)**  |
+| typedef [DislocationLoopLink](classmodel_1_1_dislocation_loop_link)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[LoopLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-looplinktype)**  |
+| typedef [DislocationNode](classmodel_1_1_dislocation_node)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[NetworkNodeType](structmodel_1_1_dislocation_network_traits_base#typedef-networknodetype)**  |
+| typedef [DislocationSegment](classmodel_1_1_dislocation_segment)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[NetworkLinkType](structmodel_1_1_dislocation_network_traits_base#typedef-networklinktype)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[LatticeVectorType](structmodel_1_1_dislocation_network_traits_base#typedef-latticevectortype)**  |
+| typedef [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[ReciprocalLatticeVectorType](structmodel_1_1_dislocation_network_traits_base#typedef-reciprocallatticevectortype)**  |
+| typedef [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[ReciprocalLatticeDirectionType](structmodel_1_1_dislocation_network_traits_base#typedef-reciprocallatticedirectiontype)**  |
+| typedef [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[RationalLatticeDirectionType](structmodel_1_1_dislocation_network_traits_base#typedef-rationallatticedirectiontype)**  |
+| typedef [RationalLatticeDirectionType](structmodel_1_1_dislocation_network_traits_base#typedef-rationallatticedirectiontype) | **[FlowType](structmodel_1_1_dislocation_network_traits_base#typedef-flowtype)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim), 1 > | **[VectorDim](structmodel_1_1_dislocation_network_traits_base#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim)-1, 1 > | **[VectorLowerDim](structmodel_1_1_dislocation_network_traits_base#typedef-vectorlowerdim)**  |
+| typedef Eigen::Matrix< double, [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim), [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[MatrixDim](structmodel_1_1_dislocation_network_traits_base#typedef-matrixdim)**  |
+| typedef [Grain](classmodel_1_1_grain)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[GrainType](structmodel_1_1_dislocation_network_traits_base#typedef-graintype)**  |
+| typedef [GlidePlane](structmodel_1_1_glide_plane)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[GlidePlaneType](structmodel_1_1_dislocation_network_traits_base#typedef-glideplanetype)**  |
+| typedef [PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)< [dim](structmodel_1_1_dislocation_network_traits_base#variable-dim) > | **[PeriodicGlidePlaneType](structmodel_1_1_dislocation_network_traits_base#typedef-periodicglideplanetype)**  |
 
-**Public Attributes inherited from [model::DislocationNetworkTraitsBase< dim >](Classes/structmodel_1_1_dislocation_network_traits_base.md)**
+**Public Attributes inherited from [model::DislocationNetworkTraitsBase< dim >](structmodel_1_1_dislocation_network_traits_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_dislocation_network_traits_base.md#variable-dim)**  |
+| constexpr int | **[dim](structmodel_1_1_dislocation_network_traits_base#variable-dim)**  |
 
 
 ## Detailed Description
@@ -55,4 +55,4 @@ struct model::TypeTraits< DislocationNode< dim > >;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

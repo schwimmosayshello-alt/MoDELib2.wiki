@@ -12,86 +12,86 @@ title: model::Polycrystal
 
 `#include <Polycrystal.h>`
 
-Inherits from [model::PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md)
+Inherits from [model::PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > | **[SimplicialMeshType](Classes/classmodel_1_1_polycrystal.md#typedef-simplicialmeshtype)**  |
-| typedef [MeshRegion](Classes/structmodel_1_1_mesh_region.md)< dim > | **[MeshRegionType](Classes/classmodel_1_1_polycrystal.md#typedef-meshregiontype)**  |
-| typedef [MeshRegionObserver](Classes/structmodel_1_1_mesh_region_observer.md)< [MeshRegionType](Classes/classmodel_1_1_polycrystal.md#typedef-meshregiontype) > | **[MeshRegionObserverType](Classes/classmodel_1_1_polycrystal.md#typedef-meshregionobservertype)**  |
-| typedef [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[LatticeVectorType](Classes/classmodel_1_1_polycrystal.md#typedef-latticevectortype)**  |
-| typedef [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[ReciprocalLatticeVectorType](Classes/classmodel_1_1_polycrystal.md#typedef-reciprocallatticevectortype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/classmodel_1_1_polycrystal.md#typedef-vectordim)**  |
-| typedef [Grain](Classes/classmodel_1_1_grain.md)< dim > | **[GrainType](Classes/classmodel_1_1_polycrystal.md#typedef-graintype)**  |
-| typedef [GrainBoundary](Classes/classmodel_1_1_grain_boundary.md)< dim > | **[GrainBoundaryType](Classes/classmodel_1_1_polycrystal.md#typedef-grainboundarytype)**  |
-| typedef std::map< size_t, std::shared_ptr< [Grain](Classes/classmodel_1_1_grain.md)< dim > > > | **[GrainContainerType](Classes/classmodel_1_1_polycrystal.md#typedef-graincontainertype)**  |
+| typedef [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > | **[SimplicialMeshType](classmodel_1_1_polycrystal#typedef-simplicialmeshtype)**  |
+| typedef [MeshRegion](structmodel_1_1_mesh_region)< dim > | **[MeshRegionType](classmodel_1_1_polycrystal#typedef-meshregiontype)**  |
+| typedef [MeshRegionObserver](structmodel_1_1_mesh_region_observer)< [MeshRegionType](classmodel_1_1_polycrystal#typedef-meshregiontype) > | **[MeshRegionObserverType](classmodel_1_1_polycrystal#typedef-meshregionobservertype)**  |
+| typedef [LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[LatticeVectorType](classmodel_1_1_polycrystal#typedef-latticevectortype)**  |
+| typedef [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[ReciprocalLatticeVectorType](classmodel_1_1_polycrystal#typedef-reciprocallatticevectortype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](classmodel_1_1_polycrystal#typedef-vectordim)**  |
+| typedef [Grain](classmodel_1_1_grain)< dim > | **[GrainType](classmodel_1_1_polycrystal#typedef-graintype)**  |
+| typedef [GrainBoundary](classmodel_1_1_grain_boundary)< dim > | **[GrainBoundaryType](classmodel_1_1_polycrystal#typedef-grainboundarytype)**  |
+| typedef std::map< size_t, std::shared_ptr< [Grain](classmodel_1_1_grain)< dim > > > | **[GrainContainerType](classmodel_1_1_polycrystal#typedef-graincontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Polycrystal](Classes/classmodel_1_1_polycrystal.md#function-polycrystal)**(const [std::string](Files/triangle_8cpp.md#variable-string) & polyFile, const [SimplicialMeshType](Classes/classmodel_1_1_polycrystal.md#typedef-simplicialmeshtype) & mesh_in) |
-| const std::shared_ptr< [GrainType](Classes/classmodel_1_1_polycrystal.md#typedef-graintype) > & | **[grain](Classes/classmodel_1_1_polycrystal.md#function-grain)**(const size_t & k) const |
-| const [GrainBoundaryType](Classes/classmodel_1_1_polycrystal.md#typedef-grainboundarytype) & | **[grainBoundary](Classes/classmodel_1_1_polycrystal.md#function-grainboundary)**(const size_t & i, const size_t & j) const |
-| [LatticeVectorType](Classes/classmodel_1_1_polycrystal.md#typedef-latticevectortype) | **[latticeVectorFromPosition](Classes/classmodel_1_1_polycrystal.md#function-latticevectorfromposition)**(const [VectorDim](Classes/classmodel_1_1_polycrystal.md#typedef-vectordim) & p, const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim > *const guess) const |
-| [LatticeVectorType](Classes/classmodel_1_1_polycrystal.md#typedef-latticevectortype) | **[latticeVectorFromPosition](Classes/classmodel_1_1_polycrystal.md#function-latticevectorfromposition)**(const [VectorDim](Classes/classmodel_1_1_polycrystal.md#typedef-vectordim) & p) const |
-| [ReciprocalLatticeVectorType](Classes/classmodel_1_1_polycrystal.md#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVectorFromPosition](Classes/classmodel_1_1_polycrystal.md#function-reciprocallatticevectorfromposition)**(const [VectorDim](Classes/classmodel_1_1_polycrystal.md#typedef-vectordim) & p, const [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim > *const guess) const |
-| [ReciprocalLatticeVectorType](Classes/classmodel_1_1_polycrystal.md#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVectorFromPosition](Classes/classmodel_1_1_polycrystal.md#function-reciprocallatticevectorfromposition)**(const [VectorDim](Classes/classmodel_1_1_polycrystal.md#typedef-vectordim) & p) const |
-| [VectorDim](Classes/classmodel_1_1_polycrystal.md#typedef-vectordim) | **[randomPoint](Classes/classmodel_1_1_polycrystal.md#function-randompoint)**() const |
-| std::pair< [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim >, int > | **[randomLatticePointInMesh](Classes/classmodel_1_1_polycrystal.md#function-randomlatticepointinmesh)**() const |
+| | **[Polycrystal](classmodel_1_1_polycrystal#function-polycrystal)**(const [std::string](triangle_8cpp#variable-string) & polyFile, const [SimplicialMeshType](classmodel_1_1_polycrystal#typedef-simplicialmeshtype) & mesh_in) |
+| const std::shared_ptr< [GrainType](classmodel_1_1_polycrystal#typedef-graintype) > & | **[grain](classmodel_1_1_polycrystal#function-grain)**(const size_t & k) const |
+| const [GrainBoundaryType](classmodel_1_1_polycrystal#typedef-grainboundarytype) & | **[grainBoundary](classmodel_1_1_polycrystal#function-grainboundary)**(const size_t & i, const size_t & j) const |
+| [LatticeVectorType](classmodel_1_1_polycrystal#typedef-latticevectortype) | **[latticeVectorFromPosition](classmodel_1_1_polycrystal#function-latticevectorfromposition)**(const [VectorDim](classmodel_1_1_polycrystal#typedef-vectordim) & p, const [Simplex](classmodel_1_1_simplex)< dim, dim > *const guess) const |
+| [LatticeVectorType](classmodel_1_1_polycrystal#typedef-latticevectortype) | **[latticeVectorFromPosition](classmodel_1_1_polycrystal#function-latticevectorfromposition)**(const [VectorDim](classmodel_1_1_polycrystal#typedef-vectordim) & p) const |
+| [ReciprocalLatticeVectorType](classmodel_1_1_polycrystal#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVectorFromPosition](classmodel_1_1_polycrystal#function-reciprocallatticevectorfromposition)**(const [VectorDim](classmodel_1_1_polycrystal#typedef-vectordim) & p, const [Simplex](classmodel_1_1_simplex)< dim, dim > *const guess) const |
+| [ReciprocalLatticeVectorType](classmodel_1_1_polycrystal#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVectorFromPosition](classmodel_1_1_polycrystal#function-reciprocallatticevectorfromposition)**(const [VectorDim](classmodel_1_1_polycrystal#typedef-vectordim) & p) const |
+| [VectorDim](classmodel_1_1_polycrystal#typedef-vectordim) | **[randomPoint](classmodel_1_1_polycrystal#function-randompoint)**() const |
+| std::pair< [LatticeVector](classmodel_1_1_lattice_vector)< dim >, int > | **[randomLatticePointInMesh](classmodel_1_1_polycrystal#function-randomlatticepointinmesh)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [SimplicialMeshType](Classes/classmodel_1_1_polycrystal.md#typedef-simplicialmeshtype) & | **[mesh](Classes/classmodel_1_1_polycrystal.md#variable-mesh)**  |
-| const std::map< size_t, std::shared_ptr< [Grain](Classes/classmodel_1_1_grain.md)< dim > > > | **[grains](Classes/classmodel_1_1_polycrystal.md#variable-grains)**  |
-| const std::map< std::pair< size_t, size_t >, const [GrainBoundaryType](Classes/classmodel_1_1_polycrystal.md#typedef-grainboundarytype) *const  > | **[grainBoundaries](Classes/classmodel_1_1_polycrystal.md#variable-grainboundaries)**  |
-| const double | **[Omega](Classes/classmodel_1_1_polycrystal.md#variable-omega)**  |
+| const [SimplicialMeshType](classmodel_1_1_polycrystal#typedef-simplicialmeshtype) & | **[mesh](classmodel_1_1_polycrystal#variable-mesh)**  |
+| const std::map< size_t, std::shared_ptr< [Grain](classmodel_1_1_grain)< dim > > > | **[grains](classmodel_1_1_polycrystal#variable-grains)**  |
+| const std::map< std::pair< size_t, size_t >, const [GrainBoundaryType](classmodel_1_1_polycrystal#typedef-grainboundarytype) *const  > | **[grainBoundaries](classmodel_1_1_polycrystal#variable-grainboundaries)**  |
+| const double | **[Omega](classmodel_1_1_polycrystal#variable-omega)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md)**
+**Public Functions inherited from [model::PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) & | **[getMaterialFile](Classes/structmodel_1_1_polycrystalline_material_base.md#function-getmaterialfile)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName) |
-| | **[PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md#function-polycrystallinematerialbase)**(const [std::string](Files/triangle_8cpp.md#variable-string) & fileName, const double & absoluteTemperature) |
-| bool | **[isEnabledPlane](Classes/structmodel_1_1_polycrystalline_material_base.md#function-isenabledplane)**(const [std::string](Files/triangle_8cpp.md#variable-string) & planeStr) const |
-| bool | **[isEnabledSlipSystem](Classes/structmodel_1_1_polycrystalline_material_base.md#function-isenabledslipsystem)**(const [std::string](Files/triangle_8cpp.md#variable-string) & ssStr) const |
+| const [std::string](triangle_8cpp#variable-string) & | **[getMaterialFile](structmodel_1_1_polycrystalline_material_base#function-getmaterialfile)**(const [std::string](triangle_8cpp#variable-string) & fileName) |
+| | **[PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base#function-polycrystallinematerialbase)**(const [std::string](triangle_8cpp#variable-string) & fileName, const double & absoluteTemperature) |
+| bool | **[isEnabledPlane](structmodel_1_1_polycrystalline_material_base#function-isenabledplane)**(const [std::string](triangle_8cpp#variable-string) & planeStr) const |
+| bool | **[isEnabledSlipSystem](structmodel_1_1_polycrystalline_material_base#function-isenabledslipsystem)**(const [std::string](triangle_8cpp#variable-string) & ssStr) const |
 
-**Public Attributes inherited from [model::PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md)**
+**Public Attributes inherited from [model::PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[kB_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-kb-si)**  |
-| constexpr double | **[eV2J](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-ev2j)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[materialFile](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-materialfile)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[materialName](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-materialname)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[crystalStructure](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-crystalstructure)**  |
-| const int | **[atomsPerUnitCell](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-atomsperunitcell)**  |
-| const double | **[T](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-t)**  |
-| const double | **[Tm](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-tm)**  |
-| const double | **[mu0_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu0-si)**  |
-| const double | **[mu1_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu1-si)**  |
-| const double | **[mu_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu-si)**  |
-| const double | **[nu](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-nu)**  |
-| const double | **[E_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-e-si)**  |
-| const double | **[rho_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-rho-si)**  |
-| const double | **[cs_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-cs-si)**  |
-| const double | **[b_SI](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-b-si)**  |
-| const double | **[kB](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-kb)**  |
-| const double | **[mu](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-mu)**  |
-| const double | **[b](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-b)**  |
-| const double | **[cs](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-cs)**  |
-| const double | **[C1](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c1)**  |
-| const double | **[C2](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c2)**  |
-| const double | **[C3](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c3)**  |
-| const double | **[C4](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-c4)**  |
-| const std::set< [std::string](Files/triangle_8cpp.md#variable-string) > | **[enabledSlipSystems](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-enabledslipsystems)**  |
-| const std::set< [std::string](Files/triangle_8cpp.md#variable-string) > | **[enabledSecondPhases](Classes/structmodel_1_1_polycrystalline_material_base.md#variable-enabledsecondphases)**  |
+| constexpr double | **[kB_SI](structmodel_1_1_polycrystalline_material_base#variable-kb-si)**  |
+| constexpr double | **[eV2J](structmodel_1_1_polycrystalline_material_base#variable-ev2j)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[materialFile](structmodel_1_1_polycrystalline_material_base#variable-materialfile)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[materialName](structmodel_1_1_polycrystalline_material_base#variable-materialname)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[crystalStructure](structmodel_1_1_polycrystalline_material_base#variable-crystalstructure)**  |
+| const int | **[atomsPerUnitCell](structmodel_1_1_polycrystalline_material_base#variable-atomsperunitcell)**  |
+| const double | **[T](structmodel_1_1_polycrystalline_material_base#variable-t)**  |
+| const double | **[Tm](structmodel_1_1_polycrystalline_material_base#variable-tm)**  |
+| const double | **[mu0_SI](structmodel_1_1_polycrystalline_material_base#variable-mu0-si)**  |
+| const double | **[mu1_SI](structmodel_1_1_polycrystalline_material_base#variable-mu1-si)**  |
+| const double | **[mu_SI](structmodel_1_1_polycrystalline_material_base#variable-mu-si)**  |
+| const double | **[nu](structmodel_1_1_polycrystalline_material_base#variable-nu)**  |
+| const double | **[E_SI](structmodel_1_1_polycrystalline_material_base#variable-e-si)**  |
+| const double | **[rho_SI](structmodel_1_1_polycrystalline_material_base#variable-rho-si)**  |
+| const double | **[cs_SI](structmodel_1_1_polycrystalline_material_base#variable-cs-si)**  |
+| const double | **[b_SI](structmodel_1_1_polycrystalline_material_base#variable-b-si)**  |
+| const double | **[kB](structmodel_1_1_polycrystalline_material_base#variable-kb)**  |
+| const double | **[mu](structmodel_1_1_polycrystalline_material_base#variable-mu)**  |
+| const double | **[b](structmodel_1_1_polycrystalline_material_base#variable-b)**  |
+| const double | **[cs](structmodel_1_1_polycrystalline_material_base#variable-cs)**  |
+| const double | **[C1](structmodel_1_1_polycrystalline_material_base#variable-c1)**  |
+| const double | **[C2](structmodel_1_1_polycrystalline_material_base#variable-c2)**  |
+| const double | **[C3](structmodel_1_1_polycrystalline_material_base#variable-c3)**  |
+| const double | **[C4](structmodel_1_1_polycrystalline_material_base#variable-c4)**  |
+| const std::set< [std::string](triangle_8cpp#variable-string) > | **[enabledSlipSystems](structmodel_1_1_polycrystalline_material_base#variable-enabledslipsystems)**  |
+| const std::set< [std::string](triangle_8cpp#variable-string) > | **[enabledSecondPhases](structmodel_1_1_polycrystalline_material_base#variable-enabledsecondphases)**  |
 
 
 ## Detailed Description
@@ -281,4 +281,4 @@ const double Omega;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

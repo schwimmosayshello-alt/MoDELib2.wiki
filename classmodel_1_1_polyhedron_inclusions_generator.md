@@ -16,13 +16,13 @@ title: model::PolyhedronInclusionsGenerator
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PolyhedronInclusionsGenerator](Classes/classmodel_1_1_polyhedron_inclusions_generator.md#function-polyhedroninclusionsgenerator)**(const [PolyhedronInclusionIndividualSpecification](Classes/structmodel_1_1_polyhedron_inclusion_individual_specification.md) & spec, [MicrostructureGenerator](Classes/classmodel_1_1_microstructure_generator.md) & mg) |
+| | **[PolyhedronInclusionsGenerator](classmodel_1_1_polyhedron_inclusions_generator#function-polyhedroninclusionsgenerator)**(const [PolyhedronInclusionIndividualSpecification](structmodel_1_1_polyhedron_inclusion_individual_specification) & spec, [MicrostructureGenerator](classmodel_1_1_microstructure_generator) & mg) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const bool | **[allowOverlap](Classes/classmodel_1_1_polyhedron_inclusions_generator.md#variable-allowoverlap)**  |
+| const bool | **[allowOverlap](classmodel_1_1_polyhedron_inclusions_generator#variable-allowoverlap)**  |
 
 ## Public Functions Documentation
 
@@ -47,4 +47,4 @@ const bool allowOverlap;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,20 +12,20 @@ title: model::SingleFieldPoint
 
 `#include <SingleFieldPoint.h>`
 
-Inherits from [model::FieldPoint< SingleFieldPoint< Field >, Field::dim, Field >](Classes/structmodel_1_1_field_point.md)
+Inherits from [model::FieldPoint< SingleFieldPoint< Field >, Field::dim, Field >](structmodel_1_1_field_point)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SingleFieldPoint](Classes/structmodel_1_1_single_field_point.md#function-singlefieldpoint)**(const Eigen::Matrix< double, Field::dim, 1 > & Pin, const bool & enabled) |
-| Field::MatrixType | **[field](Classes/structmodel_1_1_single_field_point.md#function-field)**() const |
+| | **[SingleFieldPoint](structmodel_1_1_single_field_point#function-singlefieldpoint)**(const Eigen::Matrix< double, Field::dim, 1 > & Pin, const bool & enabled) |
+| Field::MatrixType | **[field](structmodel_1_1_single_field_point#function-field)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::Matrix< double, Field::dim, 1 > | **[P](Classes/structmodel_1_1_single_field_point.md#variable-p)**  |
+| const Eigen::Matrix< double, Field::dim, 1 > | **[P](structmodel_1_1_single_field_point#variable-p)**  |
 
 ## Detailed Description
 
@@ -64,4 +64,4 @@ const Eigen::Matrix< double, Field::dim, 1 > P;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -12,48 +12,48 @@ title: model::AthermalCrossSlipModel
 
 `#include <CrossSlipModels.h>`
 
-Inherits from [model::BaseCrossSlipModel< DislocationNetworkType >](Classes/structmodel_1_1_base_cross_slip_model.md)
+Inherits from [model::BaseCrossSlipModel< DislocationNetworkType >](structmodel_1_1_base_cross_slip_model)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) > | **[TraitsType](Classes/structmodel_1_1_athermal_cross_slip_model.md#typedef-traitstype)**  |
-| typedef TraitsType::NetworkLinkType | **[NetworkLinkType](Classes/structmodel_1_1_athermal_cross_slip_model.md#typedef-networklinktype)**  |
-| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](Classes/structmodel_1_1_athermal_cross_slip_model.md#typedef-networknodetype)**  |
-| typedef std::tuple< std::shared_ptr< [NetworkNodeType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networknodetype) >, std::shared_ptr< [NetworkNodeType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networknodetype) >, size_t, size_t > | **[CrossSlipTupleType](Classes/structmodel_1_1_athermal_cross_slip_model.md#typedef-crosssliptupletype)**  |
-| typedef std::deque< [CrossSlipTupleType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-crosssliptupletype) > | **[CrossSlipContainerType](Classes/structmodel_1_1_athermal_cross_slip_model.md#typedef-crossslipcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) > | **[TraitsType](structmodel_1_1_athermal_cross_slip_model#typedef-traitstype)**  |
+| typedef TraitsType::NetworkLinkType | **[NetworkLinkType](structmodel_1_1_athermal_cross_slip_model#typedef-networklinktype)**  |
+| typedef TraitsType::NetworkNodeType | **[NetworkNodeType](structmodel_1_1_athermal_cross_slip_model#typedef-networknodetype)**  |
+| typedef std::tuple< std::shared_ptr< [NetworkNodeType](structmodel_1_1_base_cross_slip_model#typedef-networknodetype) >, std::shared_ptr< [NetworkNodeType](structmodel_1_1_base_cross_slip_model#typedef-networknodetype) >, size_t, size_t > | **[CrossSlipTupleType](structmodel_1_1_athermal_cross_slip_model#typedef-crosssliptupletype)**  |
+| typedef std::deque< [CrossSlipTupleType](structmodel_1_1_base_cross_slip_model#typedef-crosssliptupletype) > | **[CrossSlipContainerType](structmodel_1_1_athermal_cross_slip_model#typedef-crossslipcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[AthermalCrossSlipModel](Classes/structmodel_1_1_athermal_cross_slip_model.md#function-athermalcrossslipmodel)**(const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO) |
-| virtual void | **[addToCrossSlip](Classes/structmodel_1_1_athermal_cross_slip_model.md#function-addtocrossslip)**(const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link, [CrossSlipContainerType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-crossslipcontainertype) & crossSlipDeq) override |
-| virtual std::pair< bool, std::pair< int, int > > | **[isCrossSlipLink](Classes/structmodel_1_1_athermal_cross_slip_model.md#function-iscrosssliplink)**(const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link) override |
+| | **[AthermalCrossSlipModel](structmodel_1_1_athermal_cross_slip_model#function-athermalcrossslipmodel)**(const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO) |
+| virtual void | **[addToCrossSlip](structmodel_1_1_athermal_cross_slip_model#function-addtocrossslip)**(const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link, [CrossSlipContainerType](structmodel_1_1_base_cross_slip_model#typedef-crossslipcontainertype) & crossSlipDeq) override |
+| virtual std::pair< bool, std::pair< int, int > > | **[isCrossSlipLink](structmodel_1_1_athermal_cross_slip_model#function-iscrosssliplink)**(const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link) override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[dim](Classes/structmodel_1_1_athermal_cross_slip_model.md#variable-dim)**  |
+| constexpr int | **[dim](structmodel_1_1_athermal_cross_slip_model#variable-dim)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](Classes/structmodel_1_1_base_cross_slip_model.md)**
+**Public Functions inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](structmodel_1_1_base_cross_slip_model)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md#function-basecrossslipmodel)**(const [DDtraitsIO](Classes/structmodel_1_1_d_dtraits_i_o.md) & traitsIO) |
-| virtual | **[~BaseCrossSlipModel](Classes/structmodel_1_1_base_cross_slip_model.md#function-~basecrossslipmodel)**() =default |
-| std::pair< bool, int > | **[isBaseCrossSlipLink](Classes/structmodel_1_1_base_cross_slip_model.md#function-isbasecrosssliplink)**(const [NetworkLinkType](Classes/structmodel_1_1_base_cross_slip_model.md#typedef-networklinktype) & link) const |
+| | **[BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model#function-basecrossslipmodel)**(const [DDtraitsIO](structmodel_1_1_d_dtraits_i_o) & traitsIO) |
+| virtual | **[~BaseCrossSlipModel](structmodel_1_1_base_cross_slip_model#function-~basecrossslipmodel)**() =default |
+| std::pair< bool, int > | **[isBaseCrossSlipLink](structmodel_1_1_base_cross_slip_model#function-isbasecrosssliplink)**(const [NetworkLinkType](structmodel_1_1_base_cross_slip_model#typedef-networklinktype) & link) const |
 
-**Public Attributes inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](Classes/structmodel_1_1_base_cross_slip_model.md)**
+**Public Attributes inherited from [model::BaseCrossSlipModel< DislocationNetworkType >](structmodel_1_1_base_cross_slip_model)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[crossSlipDeg](Classes/structmodel_1_1_base_cross_slip_model.md#variable-crossslipdeg)**  |
-| const double | **[sinCrossSlip](Classes/structmodel_1_1_base_cross_slip_model.md#variable-sincrossslip)**  |
+| const double | **[crossSlipDeg](structmodel_1_1_base_cross_slip_model#variable-crossslipdeg)**  |
+| const double | **[sinCrossSlip](structmodel_1_1_base_cross_slip_model#variable-sincrossslip)**  |
 
 
 ## Detailed Description
@@ -121,7 +121,7 @@ virtual void addToCrossSlip(
 ```
 
 
-**Reimplements**: [model::BaseCrossSlipModel::addToCrossSlip](Classes/structmodel_1_1_base_cross_slip_model.md#function-addtocrossslip)
+**Reimplements**: [model::BaseCrossSlipModel::addToCrossSlip](structmodel_1_1_base_cross_slip_model#function-addtocrossslip)
 
 
 ### function isCrossSlipLink
@@ -133,7 +133,7 @@ virtual std::pair< bool, std::pair< int, int > > isCrossSlipLink(
 ```
 
 
-**Reimplements**: [model::BaseCrossSlipModel::isCrossSlipLink](Classes/structmodel_1_1_base_cross_slip_model.md#function-iscrosssliplink)
+**Reimplements**: [model::BaseCrossSlipModel::isCrossSlipLink](structmodel_1_1_base_cross_slip_model#function-iscrosssliplink)
 
 
 ## Public Attributes Documentation
@@ -147,4 +147,4 @@ static constexpr int dim =TraitsType::dim;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

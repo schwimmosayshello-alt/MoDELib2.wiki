@@ -16,24 +16,24 @@ title: model::SingleGlidePlaneActor
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [CompareVectorsByComponent](Classes/structmodel_1_1_compare_vectors_by_component.md)< double, 2, float > | **[CompareType](Classes/structmodel_1_1_single_glide_plane_actor.md#typedef-comparetype)**  |
+| typedef [CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)< double, 2, float > | **[CompareType](structmodel_1_1_single_glide_plane_actor#typedef-comparetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SingleGlidePlaneActor](Classes/structmodel_1_1_single_glide_plane_actor.md#function-singleglideplaneactor)**(const std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< 3 >> & glidePlane_in) |
-| void | **[appendClosedPolygon](Classes/structmodel_1_1_single_glide_plane_actor.md#function-appendclosedpolygon)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, 2, 1 >> & newPoints) |
+| | **[SingleGlidePlaneActor](structmodel_1_1_single_glide_plane_actor#function-singleglideplaneactor)**(const std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< 3 >> & glidePlane_in) |
+| void | **[appendClosedPolygon](structmodel_1_1_single_glide_plane_actor#function-appendclosedpolygon)**(const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, 2, 1 >> & newPoints) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| std::map< Eigen::Matrix< double, 2, 1 >, int, [CompareType](Classes/structmodel_1_1_single_glide_plane_actor.md#typedef-comparetype) > | **[uniquePointsIDs](Classes/structmodel_1_1_single_glide_plane_actor.md#variable-uniquepointsids)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< double, 2, 1 > > | **[points](Classes/structmodel_1_1_single_glide_plane_actor.md#variable-points)**  |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< Eigen::Matrix< int, 2, 1 > > | **[segments](Classes/structmodel_1_1_single_glide_plane_actor.md#variable-segments)**  |
-| const std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< 3 > > & | **[glidePlane](Classes/structmodel_1_1_single_glide_plane_actor.md#variable-glideplane)**  |
-| std::shared_ptr< [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) > | **[planeBase](Classes/structmodel_1_1_single_glide_plane_actor.md#variable-planebase)**  |
+| std::map< Eigen::Matrix< double, 2, 1 >, int, [CompareType](structmodel_1_1_single_glide_plane_actor#typedef-comparetype) > | **[uniquePointsIDs](structmodel_1_1_single_glide_plane_actor#variable-uniquepointsids)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, 2, 1 > > | **[points](structmodel_1_1_single_glide_plane_actor#variable-points)**  |
+| [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< int, 2, 1 > > | **[segments](structmodel_1_1_single_glide_plane_actor#variable-segments)**  |
+| const std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< 3 > > & | **[glidePlane](structmodel_1_1_single_glide_plane_actor#variable-glideplane)**  |
+| std::shared_ptr< [GlidePlaneBase](structmodel_1_1_glide_plane_base) > | **[planeBase](structmodel_1_1_single_glide_plane_actor#variable-planebase)**  |
 
 ## Public Types Documentation
 
@@ -103,4 +103,4 @@ std::shared_ptr< GlidePlaneBase > planeBase;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

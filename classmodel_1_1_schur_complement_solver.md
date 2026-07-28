@@ -17,17 +17,17 @@ Solves the system of equations in block-form:  [More...](#detailed-description)
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SchurComplementSolver](Classes/classmodel_1_1_schur_complement_solver.md#function-schurcomplementsolver)**(const Eigen::MatrixXd & KQQ, const Eigen::MatrixXd & KPQ, const Eigen::VectorXd & Fq, const Eigen::VectorXd & Fp) |
-| | **[SchurComplementSolver](Classes/classmodel_1_1_schur_complement_solver.md#function-schurcomplementsolver)**(const Eigen::MatrixXd & KQQ, const Eigen::MatrixXd & KPQ, const Eigen::VectorXd & Fq) |
+| | **[SchurComplementSolver](classmodel_1_1_schur_complement_solver#function-schurcomplementsolver)**(const Eigen::MatrixXd & KQQ, const Eigen::MatrixXd & KPQ, const Eigen::VectorXd & Fq, const Eigen::VectorXd & Fp) |
+| | **[SchurComplementSolver](classmodel_1_1_schur_complement_solver#function-schurcomplementsolver)**(const Eigen::MatrixXd & KQQ, const Eigen::MatrixXd & KPQ, const Eigen::VectorXd & Fq) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const Eigen::LLT< Eigen::MatrixXd > | **[llt](Classes/classmodel_1_1_schur_complement_solver.md#variable-llt)** <br>The LLT decomposition of KQQ.  |
-| const Eigen::PartialPivLU< Eigen::MatrixXd > | **[pplu](Classes/classmodel_1_1_schur_complement_solver.md#variable-pplu)** <br>the partial-pivot LU decomposition of KPQ*inv(KQQ)*KPQ^T  |
-| Eigen::VectorXd | **[L](Classes/classmodel_1_1_schur_complement_solver.md#variable-l)** <br>The vector of Lagrange multipliers.  |
-| Eigen::VectorXd | **[X](Classes/classmodel_1_1_schur_complement_solver.md#variable-x)** <br>The solution vector.  |
+| const Eigen::LLT< Eigen::MatrixXd > | **[llt](classmodel_1_1_schur_complement_solver#variable-llt)** <br>The LLT decomposition of KQQ.  |
+| const Eigen::PartialPivLU< Eigen::MatrixXd > | **[pplu](classmodel_1_1_schur_complement_solver#variable-pplu)** <br>the partial-pivot LU decomposition of KPQ*inv(KQQ)*KPQ^T  |
+| Eigen::VectorXd | **[L](classmodel_1_1_schur_complement_solver#variable-l)** <br>The vector of Lagrange multipliers.  |
+| Eigen::VectorXd | **[X](classmodel_1_1_schur_complement_solver#variable-x)** <br>The solution vector.  |
 
 ## Detailed Description
 
@@ -111,4 +111,4 @@ The solution vector.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

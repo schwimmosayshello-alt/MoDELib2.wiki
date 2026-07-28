@@ -16,28 +16,28 @@ title: model::SimplexTraits
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order) > | **[SimplexType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplextype)**  |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order)+1 > | **[ParentSimplexType](Classes/structmodel_1_1_simplex_traits.md#typedef-parentsimplextype)**  |
-| typedef std::array< std::shared_ptr< [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 > >, [nFaces](Classes/structmodel_1_1_simplex_traits.md#variable-nfaces) > | **[BaseArrayType](Classes/structmodel_1_1_simplex_traits.md#typedef-basearraytype)**  |
-| typedef [SimplexID](Classes/structmodel_1_1_simplex_i_d.md)< [nVertices](Classes/structmodel_1_1_simplex_traits.md#variable-nvertices) >::[ScalarIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-scalaridtype) | **[ScalarIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-scalaridtype)**  |
-| typedef [SimplexID](Classes/structmodel_1_1_simplex_i_d.md)< [nVertices](Classes/structmodel_1_1_simplex_traits.md#variable-nvertices) > | **[SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order) > | **[SimplexType](structmodel_1_1_simplex_traits#typedef-simplextype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order)+1 > | **[ParentSimplexType](structmodel_1_1_simplex_traits#typedef-parentsimplextype)**  |
+| typedef std::array< std::shared_ptr< [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order)-1 > >, [nFaces](structmodel_1_1_simplex_traits#variable-nfaces) > | **[BaseArrayType](structmodel_1_1_simplex_traits#typedef-basearraytype)**  |
+| typedef [SimplexID](structmodel_1_1_simplex_i_d)< [nVertices](structmodel_1_1_simplex_traits#variable-nvertices) >::[ScalarIDType](structmodel_1_1_simplex_traits#typedef-scalaridtype) | **[ScalarIDType](structmodel_1_1_simplex_traits#typedef-scalaridtype)**  |
+| typedef [SimplexID](structmodel_1_1_simplex_i_d)< [nVertices](structmodel_1_1_simplex_traits#variable-nvertices) > | **[SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) | **[sortID](Classes/structmodel_1_1_simplex_traits.md#function-sortid)**(const [SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) & vIN) |
-| [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 >::[SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) | **[faceID](Classes/structmodel_1_1_simplex_traits.md#function-faceid)**(const [SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) & xID, const size_t & j) |
-| std::array< std::shared_ptr< typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 >::[SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) >, [nFaces](Classes/structmodel_1_1_simplex_traits.md#variable-nfaces) > | **[faceIDs](Classes/structmodel_1_1_simplex_traits.md#function-faceids)**(const [SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) & xID) |
-| size_t | **[faceOrder](Classes/structmodel_1_1_simplex_traits.md#function-faceorder)**(const [SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) & parentID, const typename [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 >::[SimplexIDType](Classes/structmodel_1_1_simplex_traits.md#typedef-simplexidtype) & childID) |
+| [SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) | **[sortID](structmodel_1_1_simplex_traits#function-sortid)**(const [SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) & vIN) |
+| [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)-1 >::[SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) | **[faceID](structmodel_1_1_simplex_traits#function-faceid)**(const [SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) & xID, const size_t & j) |
+| std::array< std::shared_ptr< typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)-1 >::[SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) >, [nFaces](structmodel_1_1_simplex_traits#variable-nfaces) > | **[faceIDs](structmodel_1_1_simplex_traits#function-faceids)**(const [SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) & xID) |
+| size_t | **[faceOrder](structmodel_1_1_simplex_traits#function-faceorder)**(const [SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) & parentID, const typename [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)-1 >::[SimplexIDType](structmodel_1_1_simplex_traits#typedef-simplexidtype) & childID) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[nVertices](Classes/structmodel_1_1_simplex_traits.md#variable-nvertices)**  |
-| constexpr int | **[nEdges](Classes/structmodel_1_1_simplex_traits.md#variable-nedges)**  |
-| constexpr int | **[nFaces](Classes/structmodel_1_1_simplex_traits.md#variable-nfaces)**  |
+| constexpr int | **[nVertices](structmodel_1_1_simplex_traits#variable-nvertices)**  |
+| constexpr int | **[nEdges](structmodel_1_1_simplex_traits#variable-nedges)**  |
+| constexpr int | **[nFaces](structmodel_1_1_simplex_traits#variable-nfaces)**  |
 
 ## Detailed Description
 
@@ -105,11 +105,11 @@ static inline SimplexTraits< dim, order-1 >::SimplexIDType faceID(
 ```
 
 
-xIDthe ID of the parent [Simplex](Classes/classmodel_1_1_simplex.md)
+xIDthe ID of the parent [Simplex](classmodel_1_1_simplex)
 
-jthe j-th face of the parent [Simplex](Classes/classmodel_1_1_simplex.md)
+jthe j-th face of the parent [Simplex](classmodel_1_1_simplex)
 
-the ID of the child [Simplex](Classes/classmodel_1_1_simplex.md) which is the j-th face of xID
+the ID of the child [Simplex](classmodel_1_1_simplex) which is the j-th face of xID
 
 
 ### function faceIDs
@@ -156,4 +156,4 @@ static constexpr int nFaces =nVertices;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

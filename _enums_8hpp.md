@@ -11,7 +11,7 @@ title: Doxybook/Enums.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 
 
@@ -126,4 +126,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

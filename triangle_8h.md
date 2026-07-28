@@ -11,16 +11,16 @@ title: Mesh/triangle.h
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[triangulateio](Classes/structtriangulateio.md)**  |
+| struct | **[triangulateio](structtriangulateio)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[triangulate](Files/triangle_8h.md#function-triangulate)**(const char * triswitches, struct [triangulateio](Classes/structtriangulateio.md) * in, struct [triangulateio](Classes/structtriangulateio.md) * out, struct [triangulateio](Classes/structtriangulateio.md) * vorout) |
-| void | **[trifree](Files/triangle_8h.md#function-trifree)**(void * memptr) |
-| void | **[triangulate](Files/triangle_8h.md#function-triangulate)**() |
-| void | **[trifree](Files/triangle_8h.md#function-trifree)**() |
+| void | **[triangulate](triangle_8h#function-triangulate)**(const char * triswitches, struct [triangulateio](structtriangulateio) * in, struct [triangulateio](structtriangulateio) * out, struct [triangulateio](structtriangulateio) * vorout) |
+| void | **[trifree](triangle_8h#function-trifree)**(void * memptr) |
+| void | **[triangulate](triangle_8h#function-triangulate)**() |
+| void | **[trifree](triangle_8h#function-trifree)**() |
 
 
 ## Functions Documentation
@@ -366,4 +366,4 @@ void trifree();
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

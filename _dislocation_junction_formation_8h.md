@@ -11,13 +11,13 @@ title: DislocationDynamics/DislocationJunctionFormation.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::DislocationJunctionFormation](Classes/classmodel_1_1_dislocation_junction_formation.md)**  |
+| class | **[model::DislocationJunctionFormation](classmodel_1_1_dislocation_junction_formation)**  |
 
 
 
@@ -100,4 +100,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

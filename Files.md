@@ -80,7 +80,7 @@
         * **file [relates_8cpp](relates_8cpp#file-relates.cpp)** 
         * **file [restypedef_8cpp](restypedef_8cpp#file-restypedef.cpp)** 
         * **file [strip__example_8py](strip__example_8py#file-strip-example.py)** 
-        * **file [structcmd_8h](structcmd_8h#file-structcmd.h)** <br>[A](Classes/class_a) Documented file. 
+        * **file [structcmd_8h](structcmd_8h#file-structcmd.h)** <br>[A](class_a) Documented file. 
         * **file [tag_8cpp](tag_8cpp#file-tag.cpp)** 
         * **file [templ_8cpp](templ_8cpp#file-templ.cpp)** 
 * **file [gammaSurface.dox](gamma_surface_8dox#file-gammasurface.dox)** 
@@ -794,4 +794,4 @@
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -13,7 +13,7 @@ title: pag_example
 
 _Filename: include_test.cpp_
 
-First we create an object `t` of the [Include_Test](Classes/class_include___test.md) class. ```cpp
+First we create an object `t` of the [Include_Test](class_include___test) class. ```cpp
 
 ```
 
@@ -33,4 +33,4 @@ _Filename: include_test.cpp_
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

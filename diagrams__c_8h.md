@@ -11,7 +11,7 @@ title: examples/diagrams_c.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[C](Classes/class_c.md)**  |
+| class | **[C](class_c)**  |
 
 
 
@@ -30,4 +30,4 @@ class C : public A { public: D *m_d; };
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

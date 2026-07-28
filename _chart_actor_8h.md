@@ -11,13 +11,13 @@ title: include/ChartActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::ChartActor](Classes/structmodel_1_1_chart_actor.md)**  |
+| struct | **[model::ChartActor](structmodel_1_1_chart_actor)**  |
 
 
 
@@ -133,4 +133,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

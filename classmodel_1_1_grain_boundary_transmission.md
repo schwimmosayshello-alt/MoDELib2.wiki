@@ -16,14 +16,14 @@ title: model::GrainBoundaryTransmission
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GrainBoundaryTransmission](Classes/classmodel_1_1_grain_boundary_transmission.md#function-grainboundarytransmission)**([DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN_in) |
-| size_t | **[directTransmit](Classes/classmodel_1_1_grain_boundary_transmission.md#function-directtransmit)**() |
+| | **[GrainBoundaryTransmission](classmodel_1_1_grain_boundary_transmission#function-grainboundarytransmission)**([DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN_in) |
+| size_t | **[directTransmit](classmodel_1_1_grain_boundary_transmission#function-directtransmit)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[grainBoundaryTransmissionModel](Classes/classmodel_1_1_grain_boundary_transmission.md#variable-grainboundarytransmissionmodel)**  |
+| const size_t | **[grainBoundaryTransmissionModel](classmodel_1_1_grain_boundary_transmission#variable-grainboundarytransmissionmodel)**  |
 
 ## Detailed Description
 
@@ -61,4 +61,4 @@ const size_t grainBoundaryTransmissionModel;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

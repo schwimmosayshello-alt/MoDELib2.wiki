@@ -11,16 +11,16 @@ title: Doxybook/Xml.hpp
 
 | Name           |
 | -------------- |
-| **[tinyxml2](Namespaces/namespacetinyxml2.md)**  |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[tinyxml2](namespacetinyxml2)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxybook2::Xml](Classes/class_doxybook2_1_1_xml.md)**  |
-| class | **[Doxybook2::Xml::Node](Classes/class_doxybook2_1_1_xml_1_1_node.md)**  |
-| class | **[Doxybook2::Xml::Element](Classes/class_doxybook2_1_1_xml_1_1_element.md)**  |
+| class | **[Doxybook2::Xml](class_doxybook2_1_1_xml)**  |
+| class | **[Doxybook2::Xml::Node](class_doxybook2_1_1_xml_1_1_node)**  |
+| class | **[Doxybook2::Xml::Element](class_doxybook2_1_1_xml_1_1_element)**  |
 
 
 
@@ -120,4 +120,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

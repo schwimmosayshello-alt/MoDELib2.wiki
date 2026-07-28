@@ -16,14 +16,14 @@ title: model::CombinationWithoutRepetition< N, 1 >
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[@11](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md#enum-@11)** { k =1} |
-| enum| **[@12](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md#enum-@12)** { value =Binomial<N,k>::value} |
+| enum| **[@11](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4#enum-@11)** { k =1} |
+| enum| **[@12](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4#enum-@12)** { value =Binomial<N,k>::value} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T \> <br>Eigen::Matrix< T, [value](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md#enumvalue-value), [k](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md#enumvalue-k) > | **[combine](Classes/structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4.md#function-combine)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & pool) |
+| template <typename T \> <br>Eigen::Matrix< T, [value](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4#enumvalue-value), [k](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4#enumvalue-k) > | **[combine](structmodel_1_1_combination_without_repetition_3_01_n_00_011_01_4#function-combine)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & pool) |
 
 ## Detailed Description
 
@@ -69,4 +69,4 @@ poola row vector of N values
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

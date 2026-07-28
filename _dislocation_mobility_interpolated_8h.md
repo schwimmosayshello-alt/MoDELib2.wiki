@@ -11,13 +11,13 @@ title: DislocationMobilities/DislocationMobilityInterpolated.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::DislocationMobilityInterpolated](Classes/structmodel_1_1_dislocation_mobility_interpolated.md)**  |
+| struct | **[model::DislocationMobilityInterpolated](structmodel_1_1_dislocation_mobility_interpolated)**  |
 
 
 
@@ -72,4 +72,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

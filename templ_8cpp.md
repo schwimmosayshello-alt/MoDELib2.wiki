@@ -11,9 +11,9 @@ title: examples/templ.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Test](Classes/class_test.md)** <br>This is a test class.  |
-| class | **[Test< void *, 200 >](Classes/class_test_3_01void_01_5_00_01200_01_4.md)**  |
-| class | **[Test< T * >](Classes/class_test_3_01_t_01_5_01_4.md)**  |
+| class | **[Test](class_test)** <br>This is a test class.  |
+| class | **[Test< void *, 200 >](class_test_3_01void_01_5_00_01200_01_4)**  |
+| class | **[Test< T * >](class_test_3_01_t_01_5_01_4)**  |
 
 
 
@@ -53,4 +53,4 @@ template<> Test<void *,200>::Test() {}
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

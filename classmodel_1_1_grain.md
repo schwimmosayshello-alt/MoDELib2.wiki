@@ -12,102 +12,102 @@ title: model::Grain
 
 `#include <Grain.h>`
 
-Inherits from [model::SingleCrystalBase< dim >](Classes/structmodel_1_1_single_crystal_base.md), std::map< std::pair< size_t, size_t >, const std::shared_ptr< GrainBoundary< dim > > >, [model::Lattice< dim >](Classes/classmodel_1_1_lattice.md), [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::SingleCrystalBase< dim >](structmodel_1_1_single_crystal_base), std::map< std::pair< size_t, size_t >, const std::shared_ptr< GrainBoundary< dim > > >, [model::Lattice< dim >](classmodel_1_1_lattice), [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Grain](Classes/classmodel_1_1_grain.md#function-grain)**(const [MeshRegionType](Classes/structmodel_1_1_mesh_region.md) & region_in, const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [std::string](Files/triangle_8cpp.md#variable-string) & polyFile) |
-| const GrainBoundaryContainerType & | **[grainBoundaries](Classes/classmodel_1_1_grain.md#function-grainboundaries)**() const |
-| GrainBoundaryContainerType & | **[grainBoundaries](Classes/classmodel_1_1_grain.md#function-grainboundaries)**() |
-| std::deque< const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) * > | **[conjugatePlaneNormal](Classes/classmodel_1_1_grain.md#function-conjugateplanenormal)**(const [LatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-latticevectortype) & B, const [ReciprocalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticedirectiontype) & N) const |
+| | **[Grain](classmodel_1_1_grain#function-grain)**(const [MeshRegionType](structmodel_1_1_mesh_region) & region_in, const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [std::string](triangle_8cpp#variable-string) & polyFile) |
+| const GrainBoundaryContainerType & | **[grainBoundaries](classmodel_1_1_grain#function-grainboundaries)**() const |
+| GrainBoundaryContainerType & | **[grainBoundaries](classmodel_1_1_grain#function-grainboundaries)**() |
+| std::deque< const [GlidePlaneBase](structmodel_1_1_glide_plane_base) * > | **[conjugatePlaneNormal](classmodel_1_1_grain#function-conjugateplanenormal)**(const [LatticeVectorType](classmodel_1_1_lattice#typedef-latticevectortype) & B, const [ReciprocalLatticeDirectionType](classmodel_1_1_lattice#typedef-reciprocallatticedirectiontype) & N) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[roundTol](Classes/classmodel_1_1_grain.md#variable-roundtol)**  |
-| const [MeshRegionType](Classes/structmodel_1_1_mesh_region.md) & | **[region](Classes/classmodel_1_1_grain.md#variable-region)**  |
-| const size_t & | **[grainID](Classes/classmodel_1_1_grain.md#variable-grainid)**  |
+| constexpr double | **[roundTol](classmodel_1_1_grain#variable-roundtol)**  |
+| const [MeshRegionType](structmodel_1_1_mesh_region) & | **[region](classmodel_1_1_grain#variable-region)**  |
+| const size_t & | **[grainID](classmodel_1_1_grain#variable-grainid)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::SingleCrystalBase< dim >](Classes/structmodel_1_1_single_crystal_base.md)**
+**Public Types inherited from [model::SingleCrystalBase< dim >](structmodel_1_1_single_crystal_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[MatrixDim](Classes/structmodel_1_1_single_crystal_base.md#typedef-matrixdim) | **[MatrixDim](Classes/structmodel_1_1_single_crystal_base.md#typedef-matrixdim)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-planenormalcontainertype) | **[PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-planenormalcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[SlipSystemContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-slipsystemcontainertype) | **[SlipSystemContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-slipsystemcontainertype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< dim > >::[SecondPhaseContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-secondphasecontainertype) | **[SecondPhaseContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-secondphasecontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[MatrixDim](structmodel_1_1_single_crystal_base#typedef-matrixdim) | **[MatrixDim](structmodel_1_1_single_crystal_base#typedef-matrixdim)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[PlaneNormalContainerType](structmodel_1_1_single_crystal_base#typedef-planenormalcontainertype) | **[PlaneNormalContainerType](structmodel_1_1_single_crystal_base#typedef-planenormalcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[SlipSystemContainerType](structmodel_1_1_single_crystal_base#typedef-slipsystemcontainertype) | **[SlipSystemContainerType](structmodel_1_1_single_crystal_base#typedef-slipsystemcontainertype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< dim > >::[SecondPhaseContainerType](structmodel_1_1_single_crystal_base#typedef-secondphasecontainertype) | **[SecondPhaseContainerType](structmodel_1_1_single_crystal_base#typedef-secondphasecontainertype)**  |
 
-**Public Functions inherited from [model::SingleCrystalBase< dim >](Classes/structmodel_1_1_single_crystal_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md#function-singlecrystalbase)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [MatrixDim](Classes/structmodel_1_1_single_crystal_base.md#typedef-matrixdim) & Q) |
-| const [PlaneNormalContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-planenormalcontainertype) & | **[planeNormals](Classes/structmodel_1_1_single_crystal_base.md#function-planenormals)**() const |
-| const [SlipSystemContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-slipsystemcontainertype) & | **[slipSystems](Classes/structmodel_1_1_single_crystal_base.md#function-slipsystems)**() const |
-| const [SecondPhaseContainerType](Classes/structmodel_1_1_single_crystal_base.md#typedef-secondphasecontainertype) & | **[secondPhases](Classes/structmodel_1_1_single_crystal_base.md#function-secondphases)**() const |
-| const [GlidePlaneBase](Classes/structmodel_1_1_glide_plane_base.md) & | **[planeBase](Classes/structmodel_1_1_single_crystal_base.md#function-planebase)**(const size_t & planeID) const |
-| const [SlipSystem](Classes/structmodel_1_1_slip_system.md) & | **[slipSystem](Classes/structmodel_1_1_single_crystal_base.md#function-slipsystem)**(const size_t & ssID) const |
-| const [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim > & | **[secondPhase](Classes/structmodel_1_1_single_crystal_base.md#function-secondphase)**(const size_t & spID) const |
-
-**Public Types inherited from [model::Lattice< dim >](Classes/classmodel_1_1_lattice.md)**
+**Public Functions inherited from [model::SingleCrystalBase< dim >](structmodel_1_1_single_crystal_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[RationalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-rationallatticedirectiontype)**  |
-| typedef [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[ReciprocalLatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticevectortype)**  |
+| | **[SingleCrystalBase](structmodel_1_1_single_crystal_base#function-singlecrystalbase)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [MatrixDim](structmodel_1_1_single_crystal_base#typedef-matrixdim) & Q) |
+| const [PlaneNormalContainerType](structmodel_1_1_single_crystal_base#typedef-planenormalcontainertype) & | **[planeNormals](structmodel_1_1_single_crystal_base#function-planenormals)**() const |
+| const [SlipSystemContainerType](structmodel_1_1_single_crystal_base#typedef-slipsystemcontainertype) & | **[slipSystems](structmodel_1_1_single_crystal_base#function-slipsystems)**() const |
+| const [SecondPhaseContainerType](structmodel_1_1_single_crystal_base#typedef-secondphasecontainertype) & | **[secondPhases](structmodel_1_1_single_crystal_base#function-secondphases)**() const |
+| const [GlidePlaneBase](structmodel_1_1_glide_plane_base) & | **[planeBase](structmodel_1_1_single_crystal_base#function-planebase)**(const size_t & planeID) const |
+| const [SlipSystem](structmodel_1_1_slip_system) & | **[slipSystem](structmodel_1_1_single_crystal_base#function-slipsystem)**(const size_t & ssID) const |
+| const [SecondPhase](structmodel_1_1_second_phase)< dim > & | **[secondPhase](structmodel_1_1_single_crystal_base#function-secondphase)**(const size_t & spID) const |
 
-**Public Functions inherited from [model::Lattice< dim >](Classes/classmodel_1_1_lattice.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[getLatticeBasis](Classes/classmodel_1_1_lattice.md#function-getlatticebasis)**(const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & A, const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & Q) |
-| Eigen::Matrix< long int, dim, 1 > | **[rationalApproximation](Classes/classmodel_1_1_lattice.md#function-rationalapproximation)**([VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) nd) |
-| | **[Lattice](Classes/classmodel_1_1_lattice.md#function-lattice)**(const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & A, const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & Q) |
-| [LatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-latticevectortype) | **[snapToLattice](Classes/classmodel_1_1_lattice.md#function-snaptolattice)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [LatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-latticedirectiontype) | **[latticeDirection](Classes/classmodel_1_1_lattice.md#function-latticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [ReciprocalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticedirectiontype) | **[reciprocalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-reciprocallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [RationalLatticeDirectionType](Classes/classmodel_1_1_lattice.md#typedef-rationallatticedirectiontype) | **[rationalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-rationallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & maxDen =1000) const |
-| [LatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-latticevectortype) | **[latticeVector](Classes/classmodel_1_1_lattice.md#function-latticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-| [ReciprocalLatticeVectorType](Classes/classmodel_1_1_lattice.md#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVector](Classes/classmodel_1_1_lattice.md#function-reciprocallatticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-| | **[Lattice](Classes/classmodel_1_1_lattice.md#function-lattice)**(const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & A, const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) & Q =MatrixDimD::Identity()) |
-| [LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > | **[latticeDirection](Classes/classmodel_1_1_lattice.md#function-latticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| template <typename OtherDerived \> <br>[LatticeDirection](Classes/structmodel_1_1_lattice_direction.md)< dim > | **[latticeDirection](Classes/classmodel_1_1_lattice.md#function-latticedirection)**(const Eigen::MatrixBase< OtherDerived > & other) const |
-| [ReciprocalLatticeDirection](Classes/structmodel_1_1_reciprocal_lattice_direction.md)< dim > | **[reciprocalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-reciprocallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d) const |
-| [RationalLatticeDirection](Classes/structmodel_1_1_rational_lattice_direction.md)< dim > | **[rationalLatticeDirection](Classes/classmodel_1_1_lattice.md#function-rationallatticedirection)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](Classes/classmodel_1_1_best_rational_approximation.md#typedef-longinttype) & maxDen =1000) const |
-| template <typename OtherDerived \> <br>[LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[latticeVector](Classes/classmodel_1_1_lattice.md#function-latticevector)**(const Eigen::MatrixBase< OtherDerived > & other) const |
-| [LatticeVector](Classes/classmodel_1_1_lattice_vector.md)< dim > | **[latticeVector](Classes/classmodel_1_1_lattice.md#function-latticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-| [ReciprocalLatticeVector](Classes/classmodel_1_1_reciprocal_lattice_vector.md)< dim > | **[reciprocalLatticeVector](Classes/classmodel_1_1_lattice.md#function-reciprocallatticevector)**(const [VectorDimD](Classes/classmodel_1_1_lattice.md#typedef-vectordimd) & p) const |
-
-**Public Attributes inherited from [model::Lattice< dim >](Classes/classmodel_1_1_lattice.md)**
+**Public Types inherited from [model::Lattice< dim >](classmodel_1_1_lattice)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[latticeBasis](Classes/classmodel_1_1_lattice.md#variable-latticebasis)**  |
-| const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[reciprocalBasis](Classes/classmodel_1_1_lattice.md#variable-reciprocalbasis)**  |
-| const [MatrixDimD](Classes/classmodel_1_1_lattice.md#typedef-matrixdimd) | **[C2G](Classes/classmodel_1_1_lattice.md#variable-c2g)**  |
+| typedef [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[RationalLatticeDirectionType](classmodel_1_1_lattice#typedef-rationallatticedirectiontype)**  |
+| typedef [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[ReciprocalLatticeVectorType](classmodel_1_1_lattice#typedef-reciprocallatticevectortype)**  |
 
-**Public Functions inherited from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
-
-**Public Attributes inherited from [model::StaticID< Lattice< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::Lattice< dim >](classmodel_1_1_lattice)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[getLatticeBasis](classmodel_1_1_lattice#function-getlatticebasis)**(const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & A, const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & Q) |
+| Eigen::Matrix< long int, dim, 1 > | **[rationalApproximation](classmodel_1_1_lattice#function-rationalapproximation)**([VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) nd) |
+| | **[Lattice](classmodel_1_1_lattice#function-lattice)**(const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & A, const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & Q) |
+| [LatticeVectorType](classmodel_1_1_lattice#typedef-latticevectortype) | **[snapToLattice](classmodel_1_1_lattice#function-snaptolattice)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [LatticeDirectionType](classmodel_1_1_lattice#typedef-latticedirectiontype) | **[latticeDirection](classmodel_1_1_lattice#function-latticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [ReciprocalLatticeDirectionType](classmodel_1_1_lattice#typedef-reciprocallatticedirectiontype) | **[reciprocalLatticeDirection](classmodel_1_1_lattice#function-reciprocallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [RationalLatticeDirectionType](classmodel_1_1_lattice#typedef-rationallatticedirectiontype) | **[rationalLatticeDirection](classmodel_1_1_lattice#function-rationallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & maxDen =1000) const |
+| [LatticeVectorType](classmodel_1_1_lattice#typedef-latticevectortype) | **[latticeVector](classmodel_1_1_lattice#function-latticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+| [ReciprocalLatticeVectorType](classmodel_1_1_lattice#typedef-reciprocallatticevectortype) | **[reciprocalLatticeVector](classmodel_1_1_lattice#function-reciprocallatticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+| | **[Lattice](classmodel_1_1_lattice#function-lattice)**(const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & A, const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) & Q =MatrixDimD::Identity()) |
+| [LatticeDirection](structmodel_1_1_lattice_direction)< dim > | **[latticeDirection](classmodel_1_1_lattice#function-latticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| template <typename OtherDerived \> <br>[LatticeDirection](structmodel_1_1_lattice_direction)< dim > | **[latticeDirection](classmodel_1_1_lattice#function-latticedirection)**(const Eigen::MatrixBase< OtherDerived > & other) const |
+| [ReciprocalLatticeDirection](structmodel_1_1_reciprocal_lattice_direction)< dim > | **[reciprocalLatticeDirection](classmodel_1_1_lattice#function-reciprocallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d) const |
+| [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)< dim > | **[rationalLatticeDirection](classmodel_1_1_lattice#function-rationallatticedirection)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & d, const typename [BestRationalApproximation::LongIntType](classmodel_1_1_best_rational_approximation#typedef-longinttype) & maxDen =1000) const |
+| template <typename OtherDerived \> <br>[LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[latticeVector](classmodel_1_1_lattice#function-latticevector)**(const Eigen::MatrixBase< OtherDerived > & other) const |
+| [LatticeVector](classmodel_1_1_lattice_vector)< dim > | **[latticeVector](classmodel_1_1_lattice#function-latticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+| [ReciprocalLatticeVector](classmodel_1_1_reciprocal_lattice_vector)< dim > | **[reciprocalLatticeVector](classmodel_1_1_lattice#function-reciprocallatticevector)**(const [VectorDimD](classmodel_1_1_lattice#typedef-vectordimd) & p) const |
+
+**Public Attributes inherited from [model::Lattice< dim >](classmodel_1_1_lattice)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[latticeBasis](classmodel_1_1_lattice#variable-latticebasis)**  |
+| const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[reciprocalBasis](classmodel_1_1_lattice#variable-reciprocalbasis)**  |
+| const [MatrixDimD](classmodel_1_1_lattice#typedef-matrixdimd) | **[C2G](classmodel_1_1_lattice#variable-c2g)**  |
+
+**Public Functions inherited from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< Lattice< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -179,4 +179,4 @@ const size_t & grainID;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

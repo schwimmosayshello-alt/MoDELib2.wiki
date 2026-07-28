@@ -6,7 +6,7 @@ summary: class C5 in the third group.
 
 # C5
 
-**Module:** **[The Third Group](Modules/group__group3.md)**
+**Module:** **[The Third Group](group__group3)**
 
 
 
@@ -14,4 +14,4 @@ class [C5]() in [the third group]().
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

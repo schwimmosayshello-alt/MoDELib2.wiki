@@ -12,59 +12,59 @@ title: model::BiCrystal
 
 `#include <BiCrystal.h>`
 
-Inherits from [model::RationalMatrix< dim >](Classes/classmodel_1_1_rational_matrix.md), [model::SmithDecomposition< dim >](Classes/classmodel_1_1_smith_decomposition.md)
+Inherits from [model::RationalMatrix< dim >](classmodel_1_1_rational_matrix), [model::SmithDecomposition< dim >](classmodel_1_1_smith_decomposition)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[BiCrystal](Classes/classmodel_1_1_bi_crystal.md#function-bicrystal)**(const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & A, const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & B, const bool & useRLLL =true) |
+| | **[BiCrystal](classmodel_1_1_bi_crystal#function-bicrystal)**(const [Lattice](classmodel_1_1_lattice)< dim > & A, const [Lattice](classmodel_1_1_lattice)< dim > & B, const bool & useRLLL =true) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & | **[A](Classes/classmodel_1_1_bi_crystal.md#variable-a)**  |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > & | **[B](Classes/classmodel_1_1_bi_crystal.md#variable-b)**  |
-| const MatrixDimI | **[M](Classes/classmodel_1_1_bi_crystal.md#variable-m)**  |
-| const MatrixDimI | **[N](Classes/classmodel_1_1_bi_crystal.md#variable-n)**  |
-| const int | **[sigmaA](Classes/classmodel_1_1_bi_crystal.md#variable-sigmaa)**  |
-| const int | **[sigmaB](Classes/classmodel_1_1_bi_crystal.md#variable-sigmab)**  |
-| const int | **[sigma](Classes/classmodel_1_1_bi_crystal.md#variable-sigma)**  |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > | **[csl](Classes/classmodel_1_1_bi_crystal.md#variable-csl)**  |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > | **[dscl](Classes/classmodel_1_1_bi_crystal.md#variable-dscl)**  |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > | **[Ap](Classes/classmodel_1_1_bi_crystal.md#variable-ap)**  |
-| const [Lattice](Classes/classmodel_1_1_lattice.md)< dim > | **[Bp](Classes/classmodel_1_1_bi_crystal.md#variable-bp)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > & | **[A](classmodel_1_1_bi_crystal#variable-a)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > & | **[B](classmodel_1_1_bi_crystal#variable-b)**  |
+| const MatrixDimI | **[M](classmodel_1_1_bi_crystal#variable-m)**  |
+| const MatrixDimI | **[N](classmodel_1_1_bi_crystal#variable-n)**  |
+| const int | **[sigmaA](classmodel_1_1_bi_crystal#variable-sigmaa)**  |
+| const int | **[sigmaB](classmodel_1_1_bi_crystal#variable-sigmab)**  |
+| const int | **[sigma](classmodel_1_1_bi_crystal#variable-sigma)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > | **[csl](classmodel_1_1_bi_crystal#variable-csl)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > | **[dscl](classmodel_1_1_bi_crystal#variable-dscl)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > | **[Ap](classmodel_1_1_bi_crystal#variable-ap)**  |
+| const [Lattice](classmodel_1_1_lattice)< dim > | **[Bp](classmodel_1_1_bi_crystal#variable-bp)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::RationalMatrix< dim >](Classes/classmodel_1_1_rational_matrix.md)**
+**Public Functions inherited from [model::RationalMatrix< dim >](classmodel_1_1_rational_matrix)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimD & R) |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimD & R) |
-| | **[RationalMatrix](Classes/classmodel_1_1_rational_matrix.md#function-rationalmatrix)**(const MatrixDimI & Rn, const IntScalarType & Rd) |
-| MatrixDimD | **[asMatrix](Classes/classmodel_1_1_rational_matrix.md#function-asmatrix)**() const |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimD & R) |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimD & R) |
+| | **[RationalMatrix](classmodel_1_1_rational_matrix#function-rationalmatrix)**(const MatrixDimI & Rn, const IntScalarType & Rd) |
+| MatrixDimD | **[asMatrix](classmodel_1_1_rational_matrix#function-asmatrix)**() const |
 
-**Public Attributes inherited from [model::RationalMatrix< dim >](Classes/classmodel_1_1_rational_matrix.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const MatrixInt & | **[integerMatrix](Classes/classmodel_1_1_rational_matrix.md#variable-integermatrix)**  |
-| const MatrixDimI & | **[integerMatrix](Classes/classmodel_1_1_rational_matrix.md#variable-integermatrix)**  |
-| const IntScalarType & | **[mu](Classes/classmodel_1_1_rational_matrix.md#variable-mu)**  |
-
-**Public Functions inherited from [model::SmithDecomposition< dim >](Classes/classmodel_1_1_smith_decomposition.md)**
+**Public Attributes inherited from [model::RationalMatrix< dim >](classmodel_1_1_rational_matrix)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SmithDecomposition](Classes/classmodel_1_1_smith_decomposition.md#function-smithdecomposition)**(const MatrixNi & A) |
-| const MatrixNi & | **[matrixU](Classes/classmodel_1_1_smith_decomposition.md#function-matrixu)**() const |
-| const MatrixNi & | **[matrixD](Classes/classmodel_1_1_smith_decomposition.md#function-matrixd)**() const |
-| const MatrixNi & | **[matrixV](Classes/classmodel_1_1_smith_decomposition.md#function-matrixv)**() const |
-| const MatrixNi & | **[matrixX](Classes/classmodel_1_1_smith_decomposition.md#function-matrixx)**() const |
-| const MatrixNi & | **[matrixY](Classes/classmodel_1_1_smith_decomposition.md#function-matrixy)**() const |
+| const MatrixInt & | **[integerMatrix](classmodel_1_1_rational_matrix#variable-integermatrix)**  |
+| const MatrixDimI & | **[integerMatrix](classmodel_1_1_rational_matrix#variable-integermatrix)**  |
+| const IntScalarType & | **[mu](classmodel_1_1_rational_matrix#variable-mu)**  |
+
+**Public Functions inherited from [model::SmithDecomposition< dim >](classmodel_1_1_smith_decomposition)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[SmithDecomposition](classmodel_1_1_smith_decomposition#function-smithdecomposition)**(const MatrixNi & A) |
+| const MatrixNi & | **[matrixU](classmodel_1_1_smith_decomposition#function-matrixu)**() const |
+| const MatrixNi & | **[matrixD](classmodel_1_1_smith_decomposition#function-matrixd)**() const |
+| const MatrixNi & | **[matrixV](classmodel_1_1_smith_decomposition#function-matrixv)**() const |
+| const MatrixNi & | **[matrixX](classmodel_1_1_smith_decomposition#function-matrixx)**() const |
+| const MatrixNi & | **[matrixY](classmodel_1_1_smith_decomposition#function-matrixy)**() const |
 
 
 ## Detailed Description
@@ -75,7 +75,7 @@ class model::BiCrystal;
 ```
 
 
-Class template that computes the Coincident Site [Lattice](Classes/classmodel_1_1_lattice.md) ([CSL](Classes/classmodel_1_1_c_s_l.md)) of two parent lattices using the Smith decomposition method [1].
+Class template that computes the Coincident Site [Lattice](classmodel_1_1_lattice) ([CSL](classmodel_1_1_c_s_l)) of two parent lattices using the Smith decomposition method [1].
 
 [1] Coincidence Lattices and Associated Shear Transformations 
 
@@ -173,4 +173,4 @@ const Lattice< dim > Bp;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

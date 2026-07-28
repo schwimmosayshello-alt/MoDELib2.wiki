@@ -11,13 +11,13 @@ title: include/Vector2Color.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::Vector2Color](Classes/structmodel_1_1_vector2_color.md)**  |
+| struct | **[model::Vector2Color](structmodel_1_1_vector2_color)**  |
 
 
 
@@ -80,4 +80,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,14 +16,14 @@ title: model::StarsAndBars
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< int, [r1](Classes/structmodel_1_1_stars_and_bars.md#variable-r1)+[r2](Classes/structmodel_1_1_stars_and_bars.md#variable-r2), [N](Files/test_straight_exp_8m.md#variable-n) > | **[sAb](Classes/structmodel_1_1_stars_and_bars.md#function-sab)**() |
+| Eigen::Matrix< int, [r1](structmodel_1_1_stars_and_bars#variable-r1)+[r2](structmodel_1_1_stars_and_bars#variable-r2), [N](test_straight_exp_8m#variable-n) > | **[sAb](structmodel_1_1_stars_and_bars#function-sab)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[r1](Classes/structmodel_1_1_stars_and_bars.md#variable-r1)**  |
-| constexpr int | **[r2](Classes/structmodel_1_1_stars_and_bars.md#variable-r2)**  |
+| constexpr int | **[r1](structmodel_1_1_stars_and_bars#variable-r1)**  |
+| constexpr int | **[r2](structmodel_1_1_stars_and_bars#variable-r2)**  |
 
 ## Detailed Description
 
@@ -69,4 +69,4 @@ static constexpr int r2 =CombinationWithRepetition<N-1,k-j>::value;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

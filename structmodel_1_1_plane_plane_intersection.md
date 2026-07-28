@@ -16,27 +16,27 @@ title: model::PlanePlaneIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[IntersectionType](Classes/structmodel_1_1_plane_plane_intersection.md#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT} |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd)**  |
-| typedef std::tuple< [IntersectionType](Classes/structmodel_1_1_plane_plane_intersection.md#enum-intersectiontype), [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd), [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) > | **[SolutionType](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-solutiontype)**  |
+| enum| **[IntersectionType](structmodel_1_1_plane_plane_intersection#enum-intersectiontype)** { PARALLEL, COINCIDENT, INCIDENT} |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd)**  |
+| typedef std::tuple< [IntersectionType](structmodel_1_1_plane_plane_intersection#enum-intersectiontype), [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd), [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) > | **[SolutionType](structmodel_1_1_plane_plane_intersection#typedef-solutiontype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[checkIntersection](Classes/structmodel_1_1_plane_plane_intersection.md#function-checkintersection)**(const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & C, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & p1, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & n1, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & p2, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & n2, const double & tol) |
-| [SolutionType](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-solutiontype) | **[findIntersection](Classes/structmodel_1_1_plane_plane_intersection.md#function-findintersection)**(const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & p1, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & N1, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & p2, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & N2, const double & tol) |
-| | **[PlanePlaneIntersection](Classes/structmodel_1_1_plane_plane_intersection.md#function-planeplaneintersection)**(const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & p1, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & n1, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & p2, const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & n2, const double & tolerance =FLT_EPSILON) |
-| | **[PlanePlaneIntersection](Classes/structmodel_1_1_plane_plane_intersection.md#function-planeplaneintersection)**(const [Plane](Classes/structmodel_1_1_plane.md)< dim > & plane0, const [Plane](Classes/structmodel_1_1_plane.md)< dim > & plane1, const double & tolerance =FLT_EPSILON) |
+| bool | **[checkIntersection](structmodel_1_1_plane_plane_intersection#function-checkintersection)**(const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & C, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & p1, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & n1, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & p2, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & n2, const double & tol) |
+| [SolutionType](structmodel_1_1_plane_plane_intersection#typedef-solutiontype) | **[findIntersection](structmodel_1_1_plane_plane_intersection#function-findintersection)**(const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & p1, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & N1, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & p2, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & N2, const double & tol) |
+| | **[PlanePlaneIntersection](structmodel_1_1_plane_plane_intersection#function-planeplaneintersection)**(const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & p1, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & n1, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & p2, const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & n2, const double & tolerance =FLT_EPSILON) |
+| | **[PlanePlaneIntersection](structmodel_1_1_plane_plane_intersection#function-planeplaneintersection)**(const [Plane](structmodel_1_1_plane)< dim > & plane0, const [Plane](structmodel_1_1_plane)< dim > & plane1, const double & tolerance =FLT_EPSILON) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [SolutionType](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-solutiontype) | **[sol](Classes/structmodel_1_1_plane_plane_intersection.md#variable-sol)**  |
-| const [IntersectionType](Classes/structmodel_1_1_plane_plane_intersection.md#enum-intersectiontype) & | **[type](Classes/structmodel_1_1_plane_plane_intersection.md#variable-type)**  |
-| const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & | **[P](Classes/structmodel_1_1_plane_plane_intersection.md#variable-p)**  |
-| const [VectorDimD](Classes/structmodel_1_1_plane_plane_intersection.md#typedef-vectordimd) & | **[d](Classes/structmodel_1_1_plane_plane_intersection.md#variable-d)**  |
+| const [SolutionType](structmodel_1_1_plane_plane_intersection#typedef-solutiontype) | **[sol](structmodel_1_1_plane_plane_intersection#variable-sol)**  |
+| const [IntersectionType](structmodel_1_1_plane_plane_intersection#enum-intersectiontype) & | **[type](structmodel_1_1_plane_plane_intersection#variable-type)**  |
+| const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & | **[P](structmodel_1_1_plane_plane_intersection#variable-p)**  |
+| const [VectorDimD](structmodel_1_1_plane_plane_intersection#typedef-vectordimd) & | **[d](structmodel_1_1_plane_plane_intersection#variable-d)**  |
 
 ## Detailed Description
 
@@ -157,4 +157,4 @@ const VectorDimD & d;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

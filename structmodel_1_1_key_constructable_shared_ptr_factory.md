@@ -12,39 +12,39 @@ title: model::KeyConstructableSharedPtrFactory
 
 `#include <SharedPtrFactories.h>`
 
-Inherits from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md), std::map< ValueType::KeyType, const std::shared_ptr< ValueType >, ValueType::CompareType >
+Inherits from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p), std::map< ValueType::KeyType, const std::shared_ptr< ValueType >, ValueType::CompareType >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-keytype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-sharedptrtype)**  |
-| typedef std::map< [KeyType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-keytype), const [SharedPtrType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-sharedptrtype) > | **[MapType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-maptype)**  |
-| typedef MapType::size_type | **[SizeType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-sizetype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-keytype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-sharedptrtype)**  |
+| typedef std::map< [KeyType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-keytype), const [SharedPtrType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-sharedptrtype) > | **[MapType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-maptype)**  |
+| typedef MapType::size_type | **[SizeType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-sizetype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-sharedptrtype) | **[get](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#function-get)**(const [KeyType](Classes/structmodel_1_1_key_constructable_shared_ptr_factory.md#typedef-keytype) & key) |
+| [SharedPtrType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-sharedptrtype) | **[get](structmodel_1_1_key_constructable_shared_ptr_factory#function-get)**(const [KeyType](structmodel_1_1_key_constructable_shared_ptr_factory#typedef-keytype) & key) |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Public Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[CRTP](Classes/classmodel_1_1_c_r_t_p.md#function-crtp)**()<br>The default constructor.  |
+| | **[CRTP](classmodel_1_1_c_r_t_p#function-crtp)**()<br>The default constructor.  |
 
-**Protected Functions inherited from [model::CRTP< Derived >](Classes/classmodel_1_1_c_r_t_p.md)**
+**Protected Functions inherited from [model::CRTP< Derived >](classmodel_1_1_c_r_t_p)**
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**()<br>[A](Classes/class_a.md) reference to the derived object.  |
-| Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**()<br>[A](Classes/class_a.md) pointer to the derived object.  |
-| const Derived & | **[derived](Classes/classmodel_1_1_c_r_t_p.md#function-derived)**() const<br>[A](Classes/class_a.md) reference to the const derived object.  |
-| const Derived * | **[p_derived](Classes/classmodel_1_1_c_r_t_p.md#function-p-derived)**() const<br>[A](Classes/class_a.md) pointer to the const derived object.  |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
 
 
 ## Detailed Description
@@ -98,4 +98,4 @@ inline SharedPtrType get(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

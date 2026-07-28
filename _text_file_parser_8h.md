@@ -11,22 +11,22 @@ title: IO/TextFileParser.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::StringToScalar](Classes/structmodel_1_1_string_to_scalar.md)**  |
-| struct | **[model::StringToScalar< int >](Classes/structmodel_1_1_string_to_scalar_3_01int_01_4.md)**  |
-| struct | **[model::StringToScalar< long >](Classes/structmodel_1_1_string_to_scalar_3_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< long long >](Classes/structmodel_1_1_string_to_scalar_3_01long_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< unsigned long >](Classes/structmodel_1_1_string_to_scalar_3_01unsigned_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< unsigned long long >](Classes/structmodel_1_1_string_to_scalar_3_01unsigned_01long_01long_01_4.md)**  |
-| struct | **[model::StringToScalar< float >](Classes/structmodel_1_1_string_to_scalar_3_01float_01_4.md)**  |
-| struct | **[model::StringToScalar< double >](Classes/structmodel_1_1_string_to_scalar_3_01double_01_4.md)**  |
-| struct | **[model::StringToScalar< long double >](Classes/structmodel_1_1_string_to_scalar_3_01long_01double_01_4.md)**  |
-| class | **[model::TextFileParser](Classes/classmodel_1_1_text_file_parser.md)**  |
+| struct | **[model::StringToScalar](structmodel_1_1_string_to_scalar)**  |
+| struct | **[model::StringToScalar< int >](structmodel_1_1_string_to_scalar_3_01int_01_4)**  |
+| struct | **[model::StringToScalar< long >](structmodel_1_1_string_to_scalar_3_01long_01_4)**  |
+| struct | **[model::StringToScalar< long long >](structmodel_1_1_string_to_scalar_3_01long_01long_01_4)**  |
+| struct | **[model::StringToScalar< unsigned long >](structmodel_1_1_string_to_scalar_3_01unsigned_01long_01_4)**  |
+| struct | **[model::StringToScalar< unsigned long long >](structmodel_1_1_string_to_scalar_3_01unsigned_01long_01long_01_4)**  |
+| struct | **[model::StringToScalar< float >](structmodel_1_1_string_to_scalar_3_01float_01_4)**  |
+| struct | **[model::StringToScalar< double >](structmodel_1_1_string_to_scalar_3_01double_01_4)**  |
+| struct | **[model::StringToScalar< long double >](structmodel_1_1_string_to_scalar_3_01long_01double_01_4)**  |
+| class | **[model::TextFileParser](classmodel_1_1_text_file_parser)**  |
 
 
 
@@ -586,4 +586,4 @@ public:
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

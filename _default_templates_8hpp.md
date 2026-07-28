@@ -11,13 +11,13 @@ title: Doxybook/DefaultTemplates.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[Doxybook2::DefaultTemplate](Classes/struct_doxybook2_1_1_default_template.md)**  |
+| struct | **[Doxybook2::DefaultTemplate](struct_doxybook2_1_1_default_template)**  |
 
 
 
@@ -45,4 +45,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

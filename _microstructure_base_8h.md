@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/MicrostructureBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::MicrostructureBase](Classes/structmodel_1_1_microstructure_base.md)**  |
+| struct | **[model::MicrostructureBase](structmodel_1_1_microstructure_base)**  |
 
 
 
@@ -104,4 +104,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

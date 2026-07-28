@@ -12,51 +12,51 @@ title: model::PeriodicGlidePlaneFactory
 
 `#include <PeriodicGlidePlaneFactory.h>`
 
-Inherits from [model::KeyConstructableWeakPtrFactory< PeriodicGlidePlaneFactory< dim >, PeriodicGlidePlane< dim > >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md), std::map< ValueType::KeyType, const std::weak_ptr< ValueType >, std::less< typename ValueType::KeyType > >
+Inherits from [model::KeyConstructableWeakPtrFactory< PeriodicGlidePlaneFactory< dim >, PeriodicGlidePlane< dim > >](structmodel_1_1_key_constructable_weak_ptr_factory), std::map< ValueType::KeyType, const std::weak_ptr< ValueType >, std::less< typename ValueType::KeyType > >
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-vectordim)**  |
-| typedef [PeriodicGlidePlaneFactory](Classes/structmodel_1_1_periodic_glide_plane_factory.md)< dim > | **[PeriodicGlidePlaneFactoryType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanefactorytype)**  |
-| typedef [PeriodicGlidePlane](Classes/classmodel_1_1_periodic_glide_plane.md)< dim > | **[PeriodicGlidePlaneType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanetype)**  |
-| typedef [KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)< [PeriodicGlidePlaneFactoryType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanefactorytype), [PeriodicGlidePlaneType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanetype) > | **[BaseType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-basetype)**  |
-| typedef [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim > | **[GlidePlaneType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-glideplanetype)**  |
-| typedef [GlidePlaneType::KeyType](Classes/structmodel_1_1_glide_plane.md#typedef-keytype) | **[GlidePlaneKeyType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-glideplanekeytype)**  |
-| typedef std::shared_ptr< [PeriodicGlidePlaneType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanetype) > | **[PeriodicGlidePlaneSharedPtrType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanesharedptrtype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_glide_plane_factory#typedef-vectordim)**  |
+| typedef [PeriodicGlidePlaneFactory](structmodel_1_1_periodic_glide_plane_factory)< dim > | **[PeriodicGlidePlaneFactoryType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanefactorytype)**  |
+| typedef [PeriodicGlidePlane](classmodel_1_1_periodic_glide_plane)< dim > | **[PeriodicGlidePlaneType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanetype)**  |
+| typedef [KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)< [PeriodicGlidePlaneFactoryType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanefactorytype), [PeriodicGlidePlaneType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanetype) > | **[BaseType](structmodel_1_1_periodic_glide_plane_factory#typedef-basetype)**  |
+| typedef [GlidePlane](structmodel_1_1_glide_plane)< dim > | **[GlidePlaneType](structmodel_1_1_periodic_glide_plane_factory#typedef-glideplanetype)**  |
+| typedef [GlidePlaneType::KeyType](structmodel_1_1_glide_plane#typedef-keytype) | **[GlidePlaneKeyType](structmodel_1_1_periodic_glide_plane_factory#typedef-glideplanekeytype)**  |
+| typedef std::shared_ptr< [PeriodicGlidePlaneType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanetype) > | **[PeriodicGlidePlaneSharedPtrType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanesharedptrtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PeriodicGlidePlaneFactory](Classes/structmodel_1_1_periodic_glide_plane_factory.md#function-periodicglideplanefactory)**(const [Polycrystal](Classes/classmodel_1_1_polycrystal.md)< dim > & poly_in, [GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim > & glidePlaneFactory_in) |
-| [PeriodicGlidePlaneSharedPtrType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-periodicglideplanesharedptrtype) | **[get](Classes/structmodel_1_1_periodic_glide_plane_factory.md#function-get)**(const [GlidePlaneKeyType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-glideplanekeytype) & temp) |
-| [BaseType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-basetype) & | **[periodicGlidePlanes](Classes/structmodel_1_1_periodic_glide_plane_factory.md#function-periodicglideplanes)**() |
-| const [BaseType](Classes/structmodel_1_1_periodic_glide_plane_factory.md#typedef-basetype) & | **[periodicGlidePlanes](Classes/structmodel_1_1_periodic_glide_plane_factory.md#function-periodicglideplanes)**() const |
+| | **[PeriodicGlidePlaneFactory](structmodel_1_1_periodic_glide_plane_factory#function-periodicglideplanefactory)**(const [Polycrystal](classmodel_1_1_polycrystal)< dim > & poly_in, [GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim > & glidePlaneFactory_in) |
+| [PeriodicGlidePlaneSharedPtrType](structmodel_1_1_periodic_glide_plane_factory#typedef-periodicglideplanesharedptrtype) | **[get](structmodel_1_1_periodic_glide_plane_factory#function-get)**(const [GlidePlaneKeyType](structmodel_1_1_periodic_glide_plane_factory#typedef-glideplanekeytype) & temp) |
+| [BaseType](structmodel_1_1_periodic_glide_plane_factory#typedef-basetype) & | **[periodicGlidePlanes](structmodel_1_1_periodic_glide_plane_factory#function-periodicglideplanes)**() |
+| const [BaseType](structmodel_1_1_periodic_glide_plane_factory#typedef-basetype) & | **[periodicGlidePlanes](structmodel_1_1_periodic_glide_plane_factory#function-periodicglideplanes)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [Polycrystal](Classes/classmodel_1_1_polycrystal.md)< dim > & | **[poly](Classes/structmodel_1_1_periodic_glide_plane_factory.md#variable-poly)**  |
-| [GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim > & | **[glidePlaneFactory](Classes/structmodel_1_1_periodic_glide_plane_factory.md#variable-glideplanefactory)**  |
+| const [Polycrystal](classmodel_1_1_polycrystal)< dim > & | **[poly](structmodel_1_1_periodic_glide_plane_factory#variable-poly)**  |
+| [GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim > & | **[glidePlaneFactory](structmodel_1_1_periodic_glide_plane_factory#variable-glideplanefactory)**  |
 
 ## Additional inherited members
 
-**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicGlidePlaneFactory< dim >, PeriodicGlidePlane< dim > >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicGlidePlaneFactory< dim >, PeriodicGlidePlane< dim > >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
 
-**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicGlidePlaneFactory< dim >, PeriodicGlidePlane< dim > >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicGlidePlaneFactory< dim >, PeriodicGlidePlane< dim > >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
 
 
 ## Detailed Description
@@ -170,4 +170,4 @@ GlidePlaneFactory< dim > & glidePlaneFactory;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

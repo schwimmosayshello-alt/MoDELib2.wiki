@@ -11,7 +11,7 @@ title: interpolation1D
 
 | Name           |
 | -------------- |
-| **[interpolation1D/interpolation1D/test.py](Files/interpolation1_d_2test_8py.md#file-interpolation1d/test.py)**  |
+| **[interpolation1D/interpolation1D/test.py](interpolation1_d_2test_8py#file-interpolation1d/test.py)**  |
 
 
 
@@ -20,4 +20,4 @@ title: interpolation1D
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

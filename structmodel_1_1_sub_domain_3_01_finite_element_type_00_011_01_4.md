@@ -18,21 +18,21 @@ Inherits from std::deque< std::pair< const FiniteElementType::ElementType *const
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [SubDomain](Classes/structmodel_1_1_sub_domain.md)< FiniteElementType, 1 > | **[SubDomainType](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md#typedef-subdomaintype)**  |
+| typedef [SubDomain](structmodel_1_1_sub_domain)< FiniteElementType, 1 > | **[SubDomainType](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4#typedef-subdomaintype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const FiniteElementType::ElementType & | **[element](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md#function-element)**(const size_t & k) const |
+| const FiniteElementType::ElementType & | **[element](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4#function-element)**(const size_t & k) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr static int | **[dim](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md#variable-dim)**  |
-| constexpr static int | **[dimMinusDomainDim](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md#variable-dimminusdomaindim)**  |
-| constexpr static int | **[domainDim](Classes/structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4.md#variable-domaindim)**  |
+| constexpr static int | **[dim](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4#variable-dim)**  |
+| constexpr static int | **[dimMinusDomainDim](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4#variable-dimminusdomaindim)**  |
+| constexpr static int | **[domainDim](structmodel_1_1_sub_domain_3_01_finite_element_type_00_011_01_4#variable-domaindim)**  |
 
 ## Detailed Description
 
@@ -86,4 +86,4 @@ static constexpr static int domainDim =dim-dimMinusDomainDim;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

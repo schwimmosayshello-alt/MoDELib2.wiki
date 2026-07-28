@@ -11,13 +11,13 @@ title: include/QuadratureActor.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::QuadratureActor](Classes/structmodel_1_1_quadrature_actor.md)**  |
+| struct | **[model::QuadratureActor](structmodel_1_1_quadrature_actor)**  |
 
 
 
@@ -143,4 +143,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,12 +16,12 @@ title: model::SplineBase
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[chordal](Classes/structmodel_1_1_spline_base.md#variable-chordal)**  |
-| constexpr double | **[centripetal](Classes/structmodel_1_1_spline_base.md#variable-centripetal)**  |
-| constexpr double | **[uniform](Classes/structmodel_1_1_spline_base.md#variable-uniform)**  |
-| constexpr int | **[Ncoeff](Classes/structmodel_1_1_spline_base.md#variable-ncoeff)**  |
-| constexpr int | **[pOrder](Classes/structmodel_1_1_spline_base.md#variable-porder)**  |
-| constexpr int | **[Ndof](Classes/structmodel_1_1_spline_base.md#variable-ndof)**  |
+| constexpr double | **[chordal](structmodel_1_1_spline_base#variable-chordal)**  |
+| constexpr double | **[centripetal](structmodel_1_1_spline_base#variable-centripetal)**  |
+| constexpr double | **[uniform](structmodel_1_1_spline_base#variable-uniform)**  |
+| constexpr int | **[Ncoeff](structmodel_1_1_spline_base#variable-ncoeff)**  |
+| constexpr int | **[pOrder](structmodel_1_1_spline_base#variable-porder)**  |
+| constexpr int | **[Ndof](structmodel_1_1_spline_base#variable-ndof)**  |
 
 ## Detailed Description
 
@@ -77,4 +77,4 @@ static constexpr int Ndof = dim*Ncoeff;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,38 +16,38 @@ title: model::SplineSegmentBase< dim, 0 >
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff), 1 > | **[VectorNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-vectorncoeff)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff) > | **[RowNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeff)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff)-1 > | **[RowNcoeffu](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeffu)**  |
-| typedef Eigen::Matrix< double, 1, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff)-2 > | **[RowNcoeffuu](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeffuu)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff), [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff) > | **[MatrixNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-matrixncoeff)**  |
-| typedef Eigen::Matrix< double, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff), dim > | **[MatrixNcoeffDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-matrixncoeffdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-matrixdim)**  |
-| typedef std::map< size_t, std::pair< [VectorNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-vectorncoeff), [VectorDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-vectordim) >, std::less< size_t > > | **[H2PmapType](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-h2pmaptype)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff), 1 > | **[VectorNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-vectorncoeff)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff) > | **[RowNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeff)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff)-1 > | **[RowNcoeffu](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeffu)**  |
+| typedef Eigen::Matrix< double, 1, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff)-2 > | **[RowNcoeffuu](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeffuu)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff), [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff) > | **[MatrixNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-matrixncoeff)**  |
+| typedef Eigen::Matrix< double, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff), dim > | **[MatrixNcoeffDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-matrixncoeffdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-matrixdim)**  |
+| typedef std::map< size_t, std::pair< [VectorNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-vectorncoeff), [VectorDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-vectordim) >, std::less< size_t > > | **[H2PmapType](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-h2pmaptype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [RowNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeff) | **[powers](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-powers)**(const double & uin) |
-| [RowNcoeffu](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeffu) | **[powersDiff1](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-powersdiff1)**(const double & ) |
-| [RowNcoeffuu](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeffuu) | **[powersDiff2](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-powersdiff2)**(const double & ) |
-| [MatrixNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-matrixncoeff) | **[sfCoeffs](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-sfcoeffs)**(const double & ) |
-| [RowNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeff) | **[sf](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-sf)**(const double & uin, const double & g) |
-| [RowNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeff) | **[sfDiff1](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-sfdiff1)**(const double & uin, const double & g) |
-| [RowNcoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-rowncoeff) | **[sfDiff2](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-sfdiff2)**(const double & uin, const double & g) |
-| template <typename LinkType \> <br>[MatrixNcoeffDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-matrixncoeffdim) | **[hermiteDofs](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-hermitedofs)**(const LinkType & link) |
-| template <typename LinkType \> <br>[VectorDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-vectordim) | **[sourceT](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-sourcet)**(const LinkType & ) |
-| template <typename LinkType \> <br>[VectorDim](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#typedef-vectordim) | **[sinkT](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-sinkt)**(const LinkType & ) |
-| template <typename LinkType \> <br>Eigen::Matrix< double, dim, [Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff) > | **[hermiteCoefficients](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#function-hermitecoefficients)**(const LinkType & link) |
+| [RowNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeff) | **[powers](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-powers)**(const double & uin) |
+| [RowNcoeffu](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeffu) | **[powersDiff1](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-powersdiff1)**(const double & ) |
+| [RowNcoeffuu](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeffuu) | **[powersDiff2](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-powersdiff2)**(const double & ) |
+| [MatrixNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-matrixncoeff) | **[sfCoeffs](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-sfcoeffs)**(const double & ) |
+| [RowNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeff) | **[sf](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-sf)**(const double & uin, const double & g) |
+| [RowNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeff) | **[sfDiff1](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-sfdiff1)**(const double & uin, const double & g) |
+| [RowNcoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-rowncoeff) | **[sfDiff2](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-sfdiff2)**(const double & uin, const double & g) |
+| template <typename LinkType \> <br>[MatrixNcoeffDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-matrixncoeffdim) | **[hermiteDofs](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-hermitedofs)**(const LinkType & link) |
+| template <typename LinkType \> <br>[VectorDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-vectordim) | **[sourceT](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-sourcet)**(const LinkType & ) |
+| template <typename LinkType \> <br>[VectorDim](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#typedef-vectordim) | **[sinkT](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-sinkt)**(const LinkType & ) |
+| template <typename LinkType \> <br>Eigen::Matrix< double, dim, [Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff) > | **[hermiteCoefficients](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#function-hermitecoefficients)**(const LinkType & link) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[corder](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-corder)**  |
-| constexpr int | **[Ncoeff](Classes/structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4.md#variable-ncoeff)**  |
+| constexpr int | **[corder](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-corder)**  |
+| constexpr int | **[Ncoeff](structmodel_1_1_spline_segment_base_3_01dim_00_010_01_4#variable-ncoeff)**  |
 
 ## Detailed Description
 
@@ -159,7 +159,7 @@ static inline MatrixNcoeff sfCoeffs(
 ```
 
 
-The matrix of shape function coefficients in [Hermite](Classes/structmodel_1_1_hermite.md) form of this spline segment.
+The matrix of shape function coefficients in [Hermite](structmodel_1_1_hermite) form of this spline segment.
 
 
 ### function sf
@@ -202,7 +202,7 @@ static inline MatrixNcoeffDim hermiteDofs(
 ```
 
 
-The matrix of [Hermite](Classes/structmodel_1_1_hermite.md) dofs of this spline segment. [P0x P0y P0z;P1x P1y P1z]
+The matrix of [Hermite](structmodel_1_1_hermite) dofs of this spline segment. [P0x P0y P0z;P1x P1y P1z]
 
 
 ### function sourceT
@@ -253,4 +253,4 @@ static constexpr int Ncoeff = 2*(corder+1);
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

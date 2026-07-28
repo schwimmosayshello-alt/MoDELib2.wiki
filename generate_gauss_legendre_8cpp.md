@@ -11,8 +11,8 @@ title: QuadratureGeneration/generateGaussLegendre.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[modelHeader](Files/generate_gauss_legendre_8cpp.md#function-modelheader)**() |
-| int | **[main](Files/generate_gauss_legendre_8cpp.md#function-main)**(int argc, char * argv[]) |
+| [std::string](triangle_8cpp#variable-string) | **[modelHeader](generate_gauss_legendre_8cpp#function-modelheader)**() |
+| int | **[main](generate_gauss_legendre_8cpp#function-main)**(int argc, char * argv[]) |
 
 
 ## Functions Documentation
@@ -176,4 +176,4 @@ int main(int argc, char *argv[])
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -11,13 +11,13 @@ title: LoopNetwork/NetworkBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::NetworkBase](Classes/classmodel_1_1_network_base.md)**  |
+| class | **[model::NetworkBase](classmodel_1_1_network_base)**  |
 
 
 
@@ -121,4 +121,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

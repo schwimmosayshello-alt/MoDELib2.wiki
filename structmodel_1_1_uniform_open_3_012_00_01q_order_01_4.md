@@ -17,7 +17,7 @@ UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar sub
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< double, 3, qOrder > | **[abcsissasAndWeights](Classes/structmodel_1_1_uniform_open_3_012_00_01q_order_01_4.md#function-abcsissasandweights)**() |
+| Eigen::Matrix< double, 3, qOrder > | **[abcsissasAndWeights](structmodel_1_1_uniform_open_3_012_00_01q_order_01_4#function-abcsissasandweights)**() |
 
 ## Detailed Description
 
@@ -38,4 +38,4 @@ static inline Eigen::Matrix< double, 3, qOrder > abcsissasAndWeights()
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

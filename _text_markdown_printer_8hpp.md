@@ -11,13 +11,13 @@ title: Doxybook/TextMarkdownPrinter.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxybook2::TextMarkdownPrinter](Classes/class_doxybook2_1_1_text_markdown_printer.md)**  |
+| class | **[Doxybook2::TextMarkdownPrinter](class_doxybook2_1_1_text_markdown_printer)**  |
 
 
 
@@ -71,4 +71,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -11,7 +11,7 @@ title: annealing/plotLoops.py
 
 | Name           |
 | -------------- |
-| **[plotLoops](Namespaces/namespaceplot_loops.md)**  |
+| **[plotLoops](namespaceplot_loops)**  |
 
 
 
@@ -33,9 +33,9 @@ fig, axs = plt.subplots(1,1)
 
 
 simulationDir=os.path.abspath(".")
-materialFile=getStringInFile('inputFiles/polycrystal.txt','materialFile')
-#b_SI=getValueInFile('inputFiles/'+materialFile,'b_SI')
-#cs_SI=getValueInFile('inputFiles/'+materialFile,'cs_SI')
+materialFile=getStringInFile('inputpolycrystal.txt','materialFile')
+#b_SI=getValueInFile('input'+materialFile,'b_SI')
+#cs_SI=getValueInFile('input'+materialFile,'cs_SI')
 
 F,Flabels=readFfile(simulationDir+'/F')
 ddBase=pyMoDELib.DislocationDynamicsBase(simulationDir)
@@ -70,4 +70,4 @@ fig.savefig("loopRadii.pdf", bbox_inches='tight', format='pdf')
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

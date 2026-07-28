@@ -12,25 +12,25 @@ this file in group 3
 
 | Name           |
 | -------------- |
-| **[N1](Namespaces/namespace_n1.md)**  |
+| **[N1](namespace_n1)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[C1](Classes/class_c1.md)** <br>class [C1]() in group 1  |
-| class | **[C2](Classes/class_c2.md)** <br>class [C2]() in group 1  |
-| class | **[C3](Classes/class_c3.md)** <br>class [C3]() in group 2  |
-| class | **[C4](Classes/class_c4.md)** <br>class [C4]() in group 2  |
-| class | **[C5](Classes/class_c5.md)** <br>class [C5]() in [the third group]().  |
+| class | **[C1](class_c1)** <br>class [C1]() in group 1  |
+| class | **[C2](class_c2)** <br>class [C2]() in group 1  |
+| class | **[C3](class_c3)** <br>class [C3]() in group 2  |
+| class | **[C4](class_c4)** <br>class [C4]() in group 2  |
+| class | **[C5](class_c5)** <br>class [C5]() in [the third group]().  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[func](Modules/group__group1.md#function-func)**() |
-| void | **[func2](Modules/group__group1.md#function-func2)**() |
-| void | **[func3](Modules/group__group1.md#function-func3)**() |
+| void | **[func](group__group1#function-func)**() |
+| void | **[func2](group__group1#function-func2)**() |
+| void | **[func3](group__group1#function-func3)**() |
 
 
 ## Functions Documentation
@@ -96,4 +96,4 @@ void func3() {}
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

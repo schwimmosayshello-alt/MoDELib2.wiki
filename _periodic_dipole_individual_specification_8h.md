@@ -11,13 +11,13 @@ title: MicrostructureGeneration/PeriodicDipoleIndividualSpecification.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::PeriodicDipoleIndividualSpecification](Classes/structmodel_1_1_periodic_dipole_individual_specification.md)**  |
+| struct | **[model::PeriodicDipoleIndividualSpecification](structmodel_1_1_periodic_dipole_individual_specification)**  |
 
 
 
@@ -67,4 +67,4 @@ struct PeriodicDipoleIndividualSpecification : public MicrostructureSpecificatio
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

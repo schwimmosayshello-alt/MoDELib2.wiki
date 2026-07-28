@@ -16,13 +16,13 @@ title: Doxybook2::Doxygen
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Doxygen](Classes/class_doxybook2_1_1_doxygen.md#function-doxygen)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config) |
-| virtual | **[~Doxygen](Classes/class_doxybook2_1_1_doxygen.md#function-~doxygen)**() =default |
-| void | **[load](Classes/class_doxybook2_1_1_doxygen.md#function-load)**(const [std::string](Files/triangle_8cpp.md#variable-string) & inputDir) |
-| void | **[finalize](Classes/class_doxybook2_1_1_doxygen.md#function-finalize)**(const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & plainPrinter, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & markdownPrinter) |
-| const [Node](Classes/class_doxybook2_1_1_node.md) & | **[getIndex](Classes/class_doxybook2_1_1_doxygen.md#function-getindex)**() const |
-| [NodePtr](Namespaces/namespace_doxybook2.md#typedef-nodeptr) | **[find](Classes/class_doxybook2_1_1_doxygen.md#function-find)**(const [std::string](Files/triangle_8cpp.md#variable-string) & refid) const |
-| const [NodeCacheMap](Namespaces/namespace_doxybook2.md#typedef-nodecachemap) & | **[getCache](Classes/class_doxybook2_1_1_doxygen.md#function-getcache)**() const |
+| | **[Doxygen](class_doxybook2_1_1_doxygen#function-doxygen)**(const [Config](struct_doxybook2_1_1_config) & config) |
+| virtual | **[~Doxygen](class_doxybook2_1_1_doxygen#function-~doxygen)**() =default |
+| void | **[load](class_doxybook2_1_1_doxygen#function-load)**(const [std::string](triangle_8cpp#variable-string) & inputDir) |
+| void | **[finalize](class_doxybook2_1_1_doxygen#function-finalize)**(const [TextPrinter](class_doxybook2_1_1_text_printer) & plainPrinter, const [TextPrinter](class_doxybook2_1_1_text_printer) & markdownPrinter) |
+| const [Node](class_doxybook2_1_1_node) & | **[getIndex](class_doxybook2_1_1_doxygen#function-getindex)**() const |
+| [NodePtr](namespace_doxybook2#typedef-nodeptr) | **[find](class_doxybook2_1_1_doxygen#function-find)**(const [std::string](triangle_8cpp#variable-string) & refid) const |
+| const [NodeCacheMap](namespace_doxybook2#typedef-nodecachemap) & | **[getCache](class_doxybook2_1_1_doxygen#function-getcache)**() const |
 
 ## Public Functions Documentation
 
@@ -86,4 +86,4 @@ inline const NodeCacheMap & getCache() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,1543 +11,1543 @@ title: Mesh/triangle.cpp
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[otri](Classes/structotri.md)**  |
-| struct | **[osub](Classes/structosub.md)**  |
-| struct | **[badsubseg](Classes/structbadsubseg.md)**  |
-| struct | **[badtriang](Classes/structbadtriang.md)**  |
-| struct | **[flipstacker](Classes/structflipstacker.md)**  |
-| struct | **[event](Classes/structevent.md)**  |
-| struct | **[splaynode](Classes/structsplaynode.md)**  |
-| struct | **[memorypool](Classes/structmemorypool.md)**  |
-| struct | **[mesh](Classes/structmesh.md)**  |
-| struct | **[behavior](Classes/structbehavior.md)**  |
+| struct | **[otri](structotri)**  |
+| struct | **[osub](structosub)**  |
+| struct | **[badsubseg](structbadsubseg)**  |
+| struct | **[badtriang](structbadtriang)**  |
+| struct | **[flipstacker](structflipstacker)**  |
+| struct | **[event](structevent)**  |
+| struct | **[splaynode](structsplaynode)**  |
+| struct | **[memorypool](structmemorypool)**  |
+| struct | **[mesh](structmesh)**  |
+| struct | **[behavior](structbehavior)**  |
 
 ## Types
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[locateresult](Files/triangle_8cpp.md#enum-locateresult)** { INTRIANGLE, ONEDGE, ONVERTEX, OUTSIDE} |
-| enum| **[insertvertexresult](Files/triangle_8cpp.md#enum-insertvertexresult)** { SUCCESSFULVERTEX, ENCROACHINGVERTEX, VIOLATINGVERTEX, DUPLICATEVERTEX} |
-| enum| **[finddirectionresult](Files/triangle_8cpp.md#enum-finddirectionresult)** { WITHIN, LEFTCOLLINEAR, RIGHTCOLLINEAR} |
-| typedef REAL ** | **[triangle](Files/triangle_8cpp.md#typedef-triangle)**  |
-| typedef REAL ** | **[subseg](Files/triangle_8cpp.md#typedef-subseg)**  |
-| typedef REAL * | **[vertex](Files/triangle_8cpp.md#typedef-vertex)**  |
+| enum| **[locateresult](triangle_8cpp#enum-locateresult)** { INTRIANGLE, ONEDGE, ONVERTEX, OUTSIDE} |
+| enum| **[insertvertexresult](triangle_8cpp#enum-insertvertexresult)** { SUCCESSFULVERTEX, ENCROACHINGVERTEX, VIOLATINGVERTEX, DUPLICATEVERTEX} |
+| enum| **[finddirectionresult](triangle_8cpp#enum-finddirectionresult)** { WITHIN, LEFTCOLLINEAR, RIGHTCOLLINEAR} |
+| typedef REAL ** | **[triangle](triangle_8cpp#typedef-triangle)**  |
+| typedef REAL ** | **[subseg](triangle_8cpp#typedef-subseg)**  |
+| typedef REAL * | **[vertex](triangle_8cpp#typedef-vertex)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| char * | **[readline](Files/triangle_8cpp.md#function-readline)**() |
-| char * | **[findfield](Files/triangle_8cpp.md#function-findfield)**() |
-| int | **[triunsuitable](Files/triangle_8cpp.md#function-triunsuitable)**() |
-| int | **[triunsuitable](Files/triangle_8cpp.md#function-triunsuitable)**([vertex](Files/triangle_8cpp.md#typedef-vertex) triorg, [vertex](Files/triangle_8cpp.md#typedef-vertex) tridest, [vertex](Files/triangle_8cpp.md#typedef-vertex) triapex, REAL ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([maxlen](Files/triangle_8cpp.md#variable-maxlen) , 0.05 *([triorg](Files/triangle_8cpp.md#variable-triorg)[0] *[triorg](Files/triangle_8cpp.md#variable-triorg)[0]+[triorg](Files/triangle_8cpp.md#variable-triorg)[1] *[triorg](Files/triangle_8cpp.md#variable-triorg)[1])+0. 02) |
-| void | **[triexit](Files/triangle_8cpp.md#function-triexit)**(int status) |
-| VOID * | **[trimalloc](Files/triangle_8cpp.md#function-trimalloc)**(int size) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([memptr](Files/triangle_8cpp.md#variable-memptr)  ==(VOID *) NULL) |
-| | **[return](Files/triangle_8cpp.md#function-return)**([memptr](Files/triangle_8cpp.md#variable-memptr) ) |
-| void | **[trifree](Files/triangle_8cpp.md#function-trifree)**(void * memptr) |
-| void | **[syntax](Files/triangle_8cpp.md#function-syntax)**() |
-| void | **[info](Files/triangle_8cpp.md#function-info)**() |
-| void | **[internalerror](Files/triangle_8cpp.md#function-internalerror)**() |
-| void | **[parsecommandline](Files/triangle_8cpp.md#function-parsecommandline)**(int argc, const char ** argv, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[for](Files/triangle_8cpp.md#function-for)**() |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)-> innodefilename[0] =='\0') |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![strcmp](Files/relates_8cpp.md#function-strcmp)(&->[->[innodefilename](Files/triangle_8cpp.md#variable-innodefilename) - 5] , ".node" ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![strcmp](Files/relates_8cpp.md#function-strcmp)(&->[->[innodefilename](Files/triangle_8cpp.md#variable-innodefilename) - 5] , ".poly" ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![strcmp](Files/relates_8cpp.md#function-strcmp)(&->[->[innodefilename](Files/triangle_8cpp.md#variable-innodefilename) - 4] , ".ele" ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![strcmp](Files/relates_8cpp.md#function-strcmp)(&->[->[innodefilename](Files/triangle_8cpp.md#variable-innodefilename) - 5] , ".area" ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)-> goodangle ==1.0) |
-| [b](Files/triangle_8cpp.md#variable-b)[goodangle](Files/triangle_8cpp.md#variable-goodangle) * | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->refine &&[b](Files/triangle_8cpp.md#variable-b)-> noiterationnum) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![b](Files/triangle_8cpp.md#variable-b)->refine &&![b](Files/triangle_8cpp.md#variable-b)-> poly) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->refine||![b](Files/triangle_8cpp.md#variable-b)-> poly) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->weighted && b->poly||b->quality) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->jettison &&[b](Files/triangle_8cpp.md#variable-b)->nonodewritten &&![b](Files/triangle_8cpp.md#variable-b)-> quiet) |
-| | **[strcpy](Files/triangle_8cpp.md#function-strcpy)**([b](Files/triangle_8cpp.md#variable-b)-> inpolyfilename, [b](Files/triangle_8cpp.md#variable-b)-> innodefilename) |
-| | **[strcpy](Files/triangle_8cpp.md#function-strcpy)**([workstring](Files/triangle_8cpp.md#variable-workstring) , [b](Files/triangle_8cpp.md#variable-b)-> innodefilename) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([workstring](Files/triangle_8cpp.md#variable-workstring) ! [j] ='\0') |
-| | **[if](Files/triangle_8cpp.md#function-if)**([increment](Files/triangle_8cpp.md#variable-increment) , 0 ) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([increment](Files/triangle_8cpp.md#variable-increment)  ==0) |
-| | **[sprintf](Files/triangle_8cpp.md#function-sprintf)**([b](Files/triangle_8cpp.md#variable-b)-> outnodefilename, [workstring](Files/triangle_8cpp.md#variable-workstring) , [meshnumber](Files/triangle_8cpp.md#variable-meshnumber)+ 1) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> outnodefilename, ".node" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> outpolyfilename, ".poly" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> outelefilename, ".ele" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> edgefilename, ".edge" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> vnodefilename, ".v.node" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> vedgefilename, ".v.edge" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> neighborfilename, ".neigh" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> offfilename, ".off" ) |
-| | **[strcat](Files/triangle_8cpp.md#function-strcat)**([b](Files/triangle_8cpp.md#variable-b)-> areafilename, ".area" ) |
-| void | **[printtriangle](Files/triangle_8cpp.md#function-printtriangle)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * t) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**("triangle [x](Files/triangle_8cpp.md#variable-x)%lx with orientation %d:\n" , (unsigned long) [t](Files/triangle_8cpp.md#variable-t)-> tri, [t](Files/triangle_8cpp.md#variable-t)-> orient) |
-| | **[decode](Files/triangle_8cpp.md#function-decode)**([t](Files/triangle_8cpp.md#variable-t)-> tri[0], printtri ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(printtri. tri ==[m](Files/triangle_8cpp.md#function-m)->[dummytri](Files/triangle_8cpp.md#variable-dummytri)) |
-| | **[decode](Files/triangle_8cpp.md#function-decode)**([t](Files/triangle_8cpp.md#variable-t)-> tri[1], printtri ) |
-| | **[decode](Files/triangle_8cpp.md#function-decode)**([t](Files/triangle_8cpp.md#variable-t)-> tri[2], printtri ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([printvertex](Files/triangle_8cpp.md#variable-printvertex)  ==([vertex](Files/triangle_8cpp.md#typedef-vertex)) NULL) |
-| called is pointed to *void | **[dummyinit](Files/triangle_8cpp.md#function-dummyinit)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int trianglebytes, int subsegbytes) |
-| void | **[initializevertexpool](Files/triangle_8cpp.md#function-initializevertexpool)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| poolinit & | **[m](Files/triangle_8cpp.md#function-m)**(REAL ) |
-| void | **[initializetrisubpools](Files/triangle_8cpp.md#function-initializetrisubpools)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)->[eextras](Files/triangle_8cpp.md#variable-eextras)+[b](Files/triangle_8cpp.md#variable-b)-> regionattrib, 0 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([b](Files/triangle_8cpp.md#variable-b)->voronoi||[b](Files/triangle_8cpp.md#variable-b)->neighbors) &&([trisize](Files/triangle_8cpp.md#variable-trisize)< int(6 *sizeof([triangle](Files/triangle_8cpp.md#typedef-triangle))+sizeof(int))) ) |
-| poolinit & | **[m](Files/triangle_8cpp.md#function-m)**(2 *m->[invertices](Files/triangle_8cpp.md#variable-invertices) - 2) |
-| void | **[triangledealloc](Files/triangle_8cpp.md#function-triangledealloc)**(struct [mesh](Classes/structmesh.md) * m, [triangle](Files/triangle_8cpp.md#typedef-triangle) * dyingtriangle) |
-| pooldealloc & | **[m](Files/triangle_8cpp.md#function-m)**(VOID * ) |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[triangletraverse](Files/triangle_8cpp.md#function-triangletraverse)**(struct [mesh](Classes/structmesh.md) * m) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([newtriangle](Files/triangle_8cpp.md#variable-newtriangle)  ==([triangle](Files/triangle_8cpp.md#typedef-triangle) *) NULL) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(deadtri([newtriangle](Files/triangle_8cpp.md#variable-newtriangle)) ) |
-| void | **[subsegdealloc](Files/triangle_8cpp.md#function-subsegdealloc)**(struct [mesh](Classes/structmesh.md) * m, [subseg](Files/triangle_8cpp.md#typedef-subseg) * dyingsubseg) |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) * | **[subsegtraverse](Files/triangle_8cpp.md#function-subsegtraverse)**(struct [mesh](Classes/structmesh.md) * m) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([newsubseg](Files/triangle_8cpp.md#variable-newsubseg)  ==([subseg](Files/triangle_8cpp.md#typedef-subseg) *) NULL) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(deadsubseg([newsubseg](Files/triangle_8cpp.md#variable-newsubseg)) ) |
-| void | **[vertexdealloc](Files/triangle_8cpp.md#function-vertexdealloc)**(struct [mesh](Classes/structmesh.md) * m, [vertex](Files/triangle_8cpp.md#typedef-vertex) dyingvertex) |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[vertextraverse](Files/triangle_8cpp.md#function-vertextraverse)**(struct [mesh](Classes/structmesh.md) * m) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([newvertex](Files/triangle_8cpp.md#variable-newvertex)  ==([vertex](Files/triangle_8cpp.md#typedef-vertex)) NULL) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(vertextype([newvertex](Files/triangle_8cpp.md#variable-newvertex))  ==DEADVERTEX) |
-| void | **[badsubsegdealloc](Files/triangle_8cpp.md#function-badsubsegdealloc)**(struct [mesh](Classes/structmesh.md) * m, struct [badsubseg](Classes/structbadsubseg.md) * dyingseg) |
-| struct [badsubseg](Classes/structbadsubseg.md) * | **[badsubsegtraverse](Files/triangle_8cpp.md#function-badsubsegtraverse)**(struct [mesh](Classes/structmesh.md) * m) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([newseg](Files/triangle_8cpp.md#variable-newseg)  ==(struct [badsubseg](Classes/structbadsubseg.md) *) NULL) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([newseg](Files/triangle_8cpp.md#variable-newseg)-> subsegorg ==([vertex](Files/triangle_8cpp.md#typedef-vertex)) NULL) |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[getvertex](Files/triangle_8cpp.md#function-getvertex)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int number) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([current](Files/triangle_8cpp.md#variable-current)+[m](Files/triangle_8cpp.md#function-m)->vertices.itemsfirstblock<= number) |
-| [return](Files/triangle_8cpp.md#function-return)() | **[vertex](Files/triangle_8cpp.md#function-vertex)**([foundvertex](Files/triangle_8cpp.md#variable-foundvertex)+[m](Files/triangle_8cpp.md#function-m)->vertices.itembytes * number - current) |
-| void | **[triangledeinit](Files/triangle_8cpp.md#function-triangledeinit)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[trifree](Files/triangle_8cpp.md#function-trifree)**((VOID *) [m](Files/triangle_8cpp.md#function-m)-> dummytribase) |
-| void | **[maketriangle](Files/triangle_8cpp.md#function-maketriangle)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * newotri) |
-| | **[for](Files/triangle_8cpp.md#function-for)**([i](Files/triangle_8cpp.md#variable-i)  =0;[i](Files/triangle_8cpp.md#variable-i)< [m](Files/triangle_8cpp.md#function-m)->[eextras](Files/triangle_8cpp.md#variable-eextras);[i](Files/triangle_8cpp.md#variable-i)++) |
-| void | **[makesubseg](Files/triangle_8cpp.md#function-makesubseg)**(struct [mesh](Classes/structmesh.md) * m, struct [osub](Classes/structosub.md) * newsubseg) |
-| void | **[exactinit](Files/triangle_8cpp.md#function-exactinit)**() |
-| int | **[fast_expansion_sum_zeroelim](Files/triangle_8cpp.md#function-fast-expansion-sum-zeroelim)**(int elen, REAL * e, int flen, REAL * f, REAL * h) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([fnow](Files/triangle_8cpp.md#variable-fnow) > [enow](Files/triangle_8cpp.md#variable-enow))  ==([fnow](Files/triangle_8cpp.md#variable-fnow) > -[enow](Files/triangle_8cpp.md#variable-enow))) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([eindex](Files/triangle_8cpp.md#variable-eindex)< [elen](Files/triangle_8cpp.md#variable-elen)) &&([findex](Files/triangle_8cpp.md#variable-findex)< [flen](Files/triangle_8cpp.md#variable-flen)) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**() |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([Q](Files/triangle_8cpp.md#variable-q) !=0.0)||([hindex](Files/triangle_8cpp.md#variable-hindex)==0) ) |
-| int | **[scale_expansion_zeroelim](Files/triangle_8cpp.md#function-scale-expansion-zeroelim)**(int elen, REAL * e, REAL b, REAL * h) |
-| | **[Split](Files/triangle_8cpp.md#function-split)**([b](Files/triangle_8cpp.md#variable-b) , [bhi](Files/triangle_8cpp.md#variable-bhi) , [blo](Files/triangle_8cpp.md#variable-blo) ) |
-| | **[Two_Product_Presplit](Files/triangle_8cpp.md#function-two-product-presplit)**([e](Files/triangle_8cpp.md#variable-e) [0], [b](Files/triangle_8cpp.md#variable-b) , [bhi](Files/triangle_8cpp.md#variable-bhi) , [blo](Files/triangle_8cpp.md#variable-blo) , [Q](Files/triangle_8cpp.md#variable-q) , [hh](Files/triangle_8cpp.md#variable-hh) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([hh](Files/triangle_8cpp.md#variable-hh) !  =0) |
-| REAL | **[estimate](Files/triangle_8cpp.md#function-estimate)**(int elen, REAL * e) |
-| REAL | **[counterclockwiseadapt](Files/triangle_8cpp.md#function-counterclockwiseadapt)**([vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, REAL detsum) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acx](Files/triangle_8cpp.md#variable-acx) , [bcy](Files/triangle_8cpp.md#variable-bcy) , [detleft](Files/triangle_8cpp.md#variable-detleft) , [detlefttail](Files/triangle_8cpp.md#variable-detlefttail) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acy](Files/triangle_8cpp.md#variable-acy) , [bcx](Files/triangle_8cpp.md#variable-bcx) , [detright](Files/triangle_8cpp.md#variable-detright) , [detrighttail](Files/triangle_8cpp.md#variable-detrighttail) ) |
-| | **[Two_Two_Diff](Files/triangle_8cpp.md#function-two-two-diff)**([detleft](Files/triangle_8cpp.md#variable-detleft) , [detlefttail](Files/triangle_8cpp.md#variable-detlefttail) , [detright](Files/triangle_8cpp.md#variable-detright) , [detrighttail](Files/triangle_8cpp.md#variable-detrighttail) , [B3](Files/triangle_8cpp.md#variable-b3) , [B](Classes/class_b.md) [2], [B](Classes/class_b.md) [1], [B](Classes/class_b.md) [0]) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([det](Files/triangle_8cpp.md#variable-det) >=[errbound](Files/triangle_8cpp.md#variable-errbound))||(-[det](Files/triangle_8cpp.md#variable-det) >=[errbound](Files/triangle_8cpp.md#variable-errbound)) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pa](Files/triangle_8cpp.md#variable-pa) [0], [pc](Files/triangle_8cpp.md#function-pc) [0], [acx](Files/triangle_8cpp.md#variable-acx) , [acxtail](Files/triangle_8cpp.md#variable-acxtail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pb](Files/triangle_8cpp.md#variable-pb) [0], [pc](Files/triangle_8cpp.md#function-pc) [0], [bcx](Files/triangle_8cpp.md#variable-bcx) , [bcxtail](Files/triangle_8cpp.md#variable-bcxtail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pa](Files/triangle_8cpp.md#variable-pa) [1], [pc](Files/triangle_8cpp.md#function-pc) [1], [acy](Files/triangle_8cpp.md#variable-acy) , [acytail](Files/triangle_8cpp.md#variable-acytail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pb](Files/triangle_8cpp.md#variable-pb) [1], [pc](Files/triangle_8cpp.md#function-pc) [1], [bcy](Files/triangle_8cpp.md#variable-bcy) , [bcytail](Files/triangle_8cpp.md#variable-bcytail) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([acxtail](Files/triangle_8cpp.md#variable-acxtail)==0.0) &&([acytail](Files/triangle_8cpp.md#variable-acytail)==0.0) &&([bcxtail](Files/triangle_8cpp.md#variable-bcxtail)==0.0) &&([bcytail](Files/triangle_8cpp.md#variable-bcytail)==0.0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acxtail](Files/triangle_8cpp.md#variable-acxtail) , [bcy](Files/triangle_8cpp.md#variable-bcy) , [s1](Files/triangle_8cpp.md#variable-s1) , [s0](Files/triangle_8cpp.md#variable-s0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acytail](Files/triangle_8cpp.md#variable-acytail) , [bcx](Files/triangle_8cpp.md#variable-bcx) , [t1](Files/triangle_8cpp.md#variable-t1) , [t0](Files/triangle_8cpp.md#variable-t0) ) |
-| | **[Two_Two_Diff](Files/triangle_8cpp.md#function-two-two-diff)**([s1](Files/triangle_8cpp.md#variable-s1) , [s0](Files/triangle_8cpp.md#variable-s0) , [t1](Files/triangle_8cpp.md#variable-t1) , [t0](Files/triangle_8cpp.md#variable-t0) , [u3](Files/triangle_8cpp.md#variable-u3) , [u](Files/triangle_8cpp.md#variable-u) [2], [u](Files/triangle_8cpp.md#variable-u) [1], [u](Files/triangle_8cpp.md#variable-u) [0]) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acx](Files/triangle_8cpp.md#variable-acx) , [bcytail](Files/triangle_8cpp.md#variable-bcytail) , [s1](Files/triangle_8cpp.md#variable-s1) , [s0](Files/triangle_8cpp.md#variable-s0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acy](Files/triangle_8cpp.md#variable-acy) , [bcxtail](Files/triangle_8cpp.md#variable-bcxtail) , [t1](Files/triangle_8cpp.md#variable-t1) , [t0](Files/triangle_8cpp.md#variable-t0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acxtail](Files/triangle_8cpp.md#variable-acxtail) , [bcytail](Files/triangle_8cpp.md#variable-bcytail) , [s1](Files/triangle_8cpp.md#variable-s1) , [s0](Files/triangle_8cpp.md#variable-s0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([acytail](Files/triangle_8cpp.md#variable-acytail) , [bcxtail](Files/triangle_8cpp.md#variable-bcxtail) , [t1](Files/triangle_8cpp.md#variable-t1) , [t0](Files/triangle_8cpp.md#variable-t0) ) |
-| | **[return](Files/triangle_8cpp.md#function-return)**([D](Classes/class_d.md) [Dlength - 1]) |
-| REAL | **[counterclockwise](Files/triangle_8cpp.md#function-counterclockwise)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([detleft](Files/triangle_8cpp.md#variable-detleft) , 0. 0) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**() |
-| [return](Files/triangle_8cpp.md#function-return) | **[counterclockwiseadapt](Files/triangle_8cpp.md#function-counterclockwiseadapt)**([pa](Files/triangle_8cpp.md#variable-pa) , [pb](Files/triangle_8cpp.md#variable-pb) , [pc](Files/triangle_8cpp.md#function-pc) , [detsum](Files/triangle_8cpp.md#variable-detsum) ) |
-| REAL | **[incircleadapt](Files/triangle_8cpp.md#function-incircleadapt)**([vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, [vertex](Files/triangle_8cpp.md#typedef-vertex) pd, REAL permanent) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([bdx](Files/triangle_8cpp.md#variable-bdx) , [cdy](Files/triangle_8cpp.md#variable-cdy) , [bdxcdy1](Files/triangle_8cpp.md#variable-bdxcdy1) , [bdxcdy0](Files/triangle_8cpp.md#variable-bdxcdy0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([cdx](Files/triangle_8cpp.md#variable-cdx) , [bdy](Files/triangle_8cpp.md#variable-bdy) , [cdxbdy1](Files/triangle_8cpp.md#variable-cdxbdy1) , [cdxbdy0](Files/triangle_8cpp.md#variable-cdxbdy0) ) |
-| | **[Two_Two_Diff](Files/triangle_8cpp.md#function-two-two-diff)**([bdxcdy1](Files/triangle_8cpp.md#variable-bdxcdy1) , [bdxcdy0](Files/triangle_8cpp.md#variable-bdxcdy0) , [cdxbdy1](Files/triangle_8cpp.md#variable-cdxbdy1) , [cdxbdy0](Files/triangle_8cpp.md#variable-cdxbdy0) , [bc3](Files/triangle_8cpp.md#variable-bc3) , [bc](Files/triangle_8cpp.md#variable-bc) [2], [bc](Files/triangle_8cpp.md#variable-bc) [1], [bc](Files/triangle_8cpp.md#variable-bc) [0]) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([cdx](Files/triangle_8cpp.md#variable-cdx) , [ady](Files/triangle_8cpp.md#variable-ady) , [cdxady1](Files/triangle_8cpp.md#variable-cdxady1) , [cdxady0](Files/triangle_8cpp.md#variable-cdxady0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([adx](Files/triangle_8cpp.md#variable-adx) , [cdy](Files/triangle_8cpp.md#variable-cdy) , [adxcdy1](Files/triangle_8cpp.md#variable-adxcdy1) , [adxcdy0](Files/triangle_8cpp.md#variable-adxcdy0) ) |
-| | **[Two_Two_Diff](Files/triangle_8cpp.md#function-two-two-diff)**([cdxady1](Files/triangle_8cpp.md#variable-cdxady1) , [cdxady0](Files/triangle_8cpp.md#variable-cdxady0) , [adxcdy1](Files/triangle_8cpp.md#variable-adxcdy1) , [adxcdy0](Files/triangle_8cpp.md#variable-adxcdy0) , [ca3](Files/triangle_8cpp.md#variable-ca3) , [ca](Files/triangle_8cpp.md#variable-ca) [2], [ca](Files/triangle_8cpp.md#variable-ca) [1], [ca](Files/triangle_8cpp.md#variable-ca) [0]) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([adx](Files/triangle_8cpp.md#variable-adx) , [bdy](Files/triangle_8cpp.md#variable-bdy) , [adxbdy1](Files/triangle_8cpp.md#variable-adxbdy1) , [adxbdy0](Files/triangle_8cpp.md#variable-adxbdy0) ) |
-| | **[Two_Product](Files/triangle_8cpp.md#function-two-product)**([bdx](Files/triangle_8cpp.md#variable-bdx) , [ady](Files/triangle_8cpp.md#variable-ady) , [bdxady1](Files/triangle_8cpp.md#variable-bdxady1) , [bdxady0](Files/triangle_8cpp.md#variable-bdxady0) ) |
-| | **[Two_Two_Diff](Files/triangle_8cpp.md#function-two-two-diff)**([adxbdy1](Files/triangle_8cpp.md#variable-adxbdy1) , [adxbdy0](Files/triangle_8cpp.md#variable-adxbdy0) , [bdxady1](Files/triangle_8cpp.md#variable-bdxady1) , [bdxady0](Files/triangle_8cpp.md#variable-bdxady0) , [ab3](Files/triangle_8cpp.md#variable-ab3) , [ab](Files/triangle_8cpp.md#variable-ab) [2], [ab](Files/triangle_8cpp.md#variable-ab) [1], [ab](Files/triangle_8cpp.md#variable-ab) [0]) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pa](Files/triangle_8cpp.md#variable-pa) [0], [pd](Files/triangle_8cpp.md#variable-pd) [0], [adx](Files/triangle_8cpp.md#variable-adx) , [adxtail](Files/triangle_8cpp.md#variable-adxtail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pa](Files/triangle_8cpp.md#variable-pa) [1], [pd](Files/triangle_8cpp.md#variable-pd) [1], [ady](Files/triangle_8cpp.md#variable-ady) , [adytail](Files/triangle_8cpp.md#variable-adytail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pb](Files/triangle_8cpp.md#variable-pb) [0], [pd](Files/triangle_8cpp.md#variable-pd) [0], [bdx](Files/triangle_8cpp.md#variable-bdx) , [bdxtail](Files/triangle_8cpp.md#variable-bdxtail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pb](Files/triangle_8cpp.md#variable-pb) [1], [pd](Files/triangle_8cpp.md#variable-pd) [1], [bdy](Files/triangle_8cpp.md#variable-bdy) , [bdytail](Files/triangle_8cpp.md#variable-bdytail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pc](Files/triangle_8cpp.md#function-pc) [0], [pd](Files/triangle_8cpp.md#variable-pd) [0], [cdx](Files/triangle_8cpp.md#variable-cdx) , [cdxtail](Files/triangle_8cpp.md#variable-cdxtail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([pc](Files/triangle_8cpp.md#function-pc) [1], [pd](Files/triangle_8cpp.md#variable-pd) [1], [cdy](Files/triangle_8cpp.md#variable-cdy) , [cdytail](Files/triangle_8cpp.md#variable-cdytail) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([adxtail](Files/triangle_8cpp.md#variable-adxtail)==0.0) &&([bdxtail](Files/triangle_8cpp.md#variable-bdxtail)==0.0) &&([cdxtail](Files/triangle_8cpp.md#variable-cdxtail)==0.0) &&([adytail](Files/triangle_8cpp.md#variable-adytail)==0.0) &&([bdytail](Files/triangle_8cpp.md#variable-bdytail)==0.0) &&([cdytail](Files/triangle_8cpp.md#variable-cdytail)==0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([bdxtail](Files/triangle_8cpp.md#variable-bdxtail) !=0.0)||([bdytail](Files/triangle_8cpp.md#variable-bdytail) !=0.0)||([cdxtail](Files/triangle_8cpp.md#variable-cdxtail) !=0.0)||([cdytail](Files/triangle_8cpp.md#variable-cdytail) !=0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([cdxtail](Files/triangle_8cpp.md#variable-cdxtail) !=0.0)||([cdytail](Files/triangle_8cpp.md#variable-cdytail) !=0.0)||([adxtail](Files/triangle_8cpp.md#variable-adxtail) !=0.0)||([adytail](Files/triangle_8cpp.md#variable-adytail) !=0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([adxtail](Files/triangle_8cpp.md#variable-adxtail) !=0.0)||([adytail](Files/triangle_8cpp.md#variable-adytail) !=0.0)||([bdxtail](Files/triangle_8cpp.md#variable-bdxtail) !=0.0)||([bdytail](Files/triangle_8cpp.md#variable-bdytail) !=0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([adxtail](Files/triangle_8cpp.md#variable-adxtail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([adytail](Files/triangle_8cpp.md#variable-adytail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([bdxtail](Files/triangle_8cpp.md#variable-bdxtail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([bdytail](Files/triangle_8cpp.md#variable-bdytail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([cdxtail](Files/triangle_8cpp.md#variable-cdxtail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([cdytail](Files/triangle_8cpp.md#variable-cdytail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([adxtail](Files/triangle_8cpp.md#variable-adxtail) !=0.0)||([adytail](Files/triangle_8cpp.md#variable-adytail) !=0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([bdxtail](Files/triangle_8cpp.md#variable-bdxtail) !=0.0)||([bdytail](Files/triangle_8cpp.md#variable-bdytail) !=0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([cdxtail](Files/triangle_8cpp.md#variable-cdxtail) !=0.0)||([cdytail](Files/triangle_8cpp.md#variable-cdytail) !=0.0) ) |
-| REAL | **[incircle](Files/triangle_8cpp.md#function-incircle)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, [vertex](Files/triangle_8cpp.md#typedef-vertex) pd) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([det](Files/triangle_8cpp.md#variable-det) > [errbound](Files/triangle_8cpp.md#variable-errbound))||(-[det](Files/triangle_8cpp.md#variable-det) > [errbound](Files/triangle_8cpp.md#variable-errbound)) ) |
-| [return](Files/triangle_8cpp.md#function-return) | **[incircleadapt](Files/triangle_8cpp.md#function-incircleadapt)**([pa](Files/triangle_8cpp.md#variable-pa) , [pb](Files/triangle_8cpp.md#variable-pb) , [pc](Files/triangle_8cpp.md#function-pc) , [pd](Files/triangle_8cpp.md#variable-pd) , [permanent](Files/triangle_8cpp.md#variable-permanent) ) |
-| REAL | **[orient3dadapt](Files/triangle_8cpp.md#function-orient3dadapt)**([vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, [vertex](Files/triangle_8cpp.md#typedef-vertex) pd, REAL aheight, REAL bheight, REAL cheight, REAL dheight, REAL permanent) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([aheight](Files/triangle_8cpp.md#variable-aheight) , [dheight](Files/triangle_8cpp.md#variable-dheight) , [adheight](Files/triangle_8cpp.md#variable-adheight) , [adheighttail](Files/triangle_8cpp.md#variable-adheighttail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([bheight](Files/triangle_8cpp.md#variable-bheight) , [dheight](Files/triangle_8cpp.md#variable-dheight) , [bdheight](Files/triangle_8cpp.md#variable-bdheight) , [bdheighttail](Files/triangle_8cpp.md#variable-bdheighttail) ) |
-| | **[Two_Diff_Tail](Files/triangle_8cpp.md#function-two-diff-tail)**([cheight](Files/triangle_8cpp.md#variable-cheight) , [dheight](Files/triangle_8cpp.md#variable-dheight) , [cdheight](Files/triangle_8cpp.md#variable-cdheight) , [cdheighttail](Files/triangle_8cpp.md#variable-cdheighttail) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([adxtail](Files/triangle_8cpp.md#variable-adxtail)==0.0) &&([bdxtail](Files/triangle_8cpp.md#variable-bdxtail)==0.0) &&([cdxtail](Files/triangle_8cpp.md#variable-cdxtail)==0.0) &&([adytail](Files/triangle_8cpp.md#variable-adytail)==0.0) &&([bdytail](Files/triangle_8cpp.md#variable-bdytail)==0.0) &&([cdytail](Files/triangle_8cpp.md#variable-cdytail)==0.0) &&([adheighttail](Files/triangle_8cpp.md#variable-adheighttail)==0.0) &&([bdheighttail](Files/triangle_8cpp.md#variable-bdheighttail)==0.0) &&([cdheighttail](Files/triangle_8cpp.md#variable-cdheighttail)==0.0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([adxtail](Files/triangle_8cpp.md#variable-adxtail)  ==0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([adheighttail](Files/triangle_8cpp.md#variable-adheighttail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([bdheighttail](Files/triangle_8cpp.md#variable-bdheighttail) !  =0.0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([cdheighttail](Files/triangle_8cpp.md#variable-cdheighttail) !  =0.0) |
-| REAL | **[orient3d](Files/triangle_8cpp.md#function-orient3d)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, [vertex](Files/triangle_8cpp.md#typedef-vertex) pd, REAL aheight, REAL bheight, REAL cheight, REAL dheight) |
-| [return](Files/triangle_8cpp.md#function-return) | **[orient3dadapt](Files/triangle_8cpp.md#function-orient3dadapt)**([pa](Files/triangle_8cpp.md#variable-pa) , [pb](Files/triangle_8cpp.md#variable-pb) , [pc](Files/triangle_8cpp.md#function-pc) , [pd](Files/triangle_8cpp.md#variable-pd) , [aheight](Files/triangle_8cpp.md#variable-aheight) , [bheight](Files/triangle_8cpp.md#variable-bheight) , [cheight](Files/triangle_8cpp.md#variable-cheight) , [dheight](Files/triangle_8cpp.md#variable-dheight) , [permanent](Files/triangle_8cpp.md#variable-permanent) ) |
-| REAL | **[nonregular](Files/triangle_8cpp.md#function-nonregular)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, [vertex](Files/triangle_8cpp.md#typedef-vertex) pd) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([dodist](Files/triangle_8cpp.md#variable-dodist)< [aodist](Files/triangle_8cpp.md#variable-aodist)) &&([dodist](Files/triangle_8cpp.md#variable-dodist)< [dadist](Files/triangle_8cpp.md#variable-dadist)) ) |
-| void | **[triangleinit](Files/triangle_8cpp.md#function-triangleinit)**(struct [mesh](Classes/structmesh.md) * m) |
-| unsigned long | **[randomnation](Files/triangle_8cpp.md#function-randomnation)**(unsigned int choices) |
-| [return](Files/triangle_8cpp.md#function-return) | **[randomseed](Files/triangle_8cpp.md#function-randomseed)**(714025l/choices+ 1) |
-| void | **[checkmesh](Files/triangle_8cpp.md#function-checkmesh)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![b](Files/triangle_8cpp.md#variable-b)-> quiet) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([triangleloop.tri](Files/triangle_8cpp.md#variable-tri) !  =([triangle](Files/triangle_8cpp.md#typedef-triangle) *) NULL) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([horrors](Files/triangle_8cpp.md#variable-horrors)  ==0) |
-| void | **[checkdelaunay](Files/triangle_8cpp.md#function-checkdelaunay)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| void | **[enqueuebadtriang](Files/triangle_8cpp.md#function-enqueuebadtriang)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [badtriang](Classes/structbadtriang.md) * badtri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)-> verbose, 2 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([badtri](Files/triangle_8cpp.md#variable-badtri)->[key](Files/triangle_8cpp.md#variable-key) >=1. 0) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(length , 2. 0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([posexponent](Files/triangle_8cpp.md#variable-posexponent) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)-> queuefront[queuenumber] ==(struct [badtriang](Classes/structbadtriang.md) *) NULL) |
-| void | **[enqueuebadtri](Files/triangle_8cpp.md#function-enqueuebadtri)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * enqtri, REAL minedge, [vertex](Files/triangle_8cpp.md#typedef-vertex) enqapex, [vertex](Files/triangle_8cpp.md#typedef-vertex) enqorg, [vertex](Files/triangle_8cpp.md#typedef-vertex) enqdest) |
-| | **[enqueuebadtriang](Files/triangle_8cpp.md#function-enqueuebadtriang)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [newbad](Files/triangle_8cpp.md#variable-newbad) ) |
-| struct [badtriang](Classes/structbadtriang.md) * | **[dequeuebadtriang](Files/triangle_8cpp.md#function-dequeuebadtriang)**(struct [mesh](Classes/structmesh.md) * m) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([result](Files/triangle_8cpp.md#variable-result)  ==[m](Files/triangle_8cpp.md#function-m)->[queuetail](Files/triangle_8cpp.md#variable-queuetail)[[m](Files/triangle_8cpp.md#function-m)->firstnonemptyq]) |
-| int | **[checkseg4encroach](Files/triangle_8cpp.md#function-checkseg4encroach)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [osub](Classes/structosub.md) * testsubseg) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([neighbortri.tri](Files/triangle_8cpp.md#variable-tri) !  =[m](Files/triangle_8cpp.md#function-m)->[dummytri](Files/triangle_8cpp.md#variable-dummytri)) |
-| | **[stpivot](Files/triangle_8cpp.md#function-stpivot)**([testsym](Files/triangle_8cpp.md#variable-testsym) , neighbortri ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([encroached](Files/triangle_8cpp.md#variable-encroached) && !b->nobisect||((b->nobisect==1) &&(sides==2))) |
-| void | **[testtriangle](Files/triangle_8cpp.md#function-testtriangle)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * testtri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([apexlen](Files/triangle_8cpp.md#variable-apexlen)< [orglen](Files/triangle_8cpp.md#variable-orglen)) &&([apexlen](Files/triangle_8cpp.md#variable-apexlen)< [destlen](Files/triangle_8cpp.md#variable-destlen)) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->[vararea](Files/triangle_8cpp.md#variable-vararea)||[b](Files/triangle_8cpp.md#variable-b)->fixedarea||[b](Files/triangle_8cpp.md#variable-b)-> usertest) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([angle](Files/triangle_8cpp.md#variable-angle) , [b](Files/triangle_8cpp.md#variable-b)-> goodangle) |
-| void | **[makevertexmap](Files/triangle_8cpp.md#function-makevertexmap)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| enum [locateresult](Files/triangle_8cpp.md#enum-locateresult) | **[preciselocate](Files/triangle_8cpp.md#function-preciselocate)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) searchpoint, struct [otri](Classes/structotri.md) * searchtri, int stopatsubsegment) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(1 ) |
-| enum [locateresult](Files/triangle_8cpp.md#enum-locateresult) | **[locate](Files/triangle_8cpp.md#function-locate)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) searchpoint, struct [otri](Classes/structotri.md) * searchtri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)->[recenttri.tri](Files/triangle_8cpp.md#variable-tri) !  =([triangle](Files/triangle_8cpp.md#typedef-triangle) *) NULL) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(SAMPLEFACTOR *[m](Files/triangle_8cpp.md#function-m)->[samples](Files/triangle_8cpp.md#variable-samples) *[m](Files/triangle_8cpp.md#function-m)->[samples](Files/triangle_8cpp.md#variable-samples) *[m](Files/triangle_8cpp.md#function-m)->[samples](Files/triangle_8cpp.md#variable-samples)< [m](Files/triangle_8cpp.md#function-m)->triangles. items) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([totalsamplesleft](Files/triangle_8cpp.md#variable-totalsamplesleft) , 0 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([torg](Files/triangle_8cpp.md#variable-torg)[0]==[searchpoint](Files/triangle_8cpp.md#variable-searchpoint)[0]) &&([torg](Files/triangle_8cpp.md#variable-torg)[1]==[searchpoint](Files/triangle_8cpp.md#variable-searchpoint)[1]) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([tdest](Files/triangle_8cpp.md#variable-tdest)[0]==[searchpoint](Files/triangle_8cpp.md#variable-searchpoint)[0]) &&([tdest](Files/triangle_8cpp.md#variable-tdest)[1]==[searchpoint](Files/triangle_8cpp.md#variable-searchpoint)[1]) ) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([ahead](Files/triangle_8cpp.md#variable-ahead)  ==0.0) |
-| [return](Files/triangle_8cpp.md#function-return) | **[preciselocate](Files/triangle_8cpp.md#function-preciselocate)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [searchpoint](Files/triangle_8cpp.md#variable-searchpoint) , [searchtri](Files/triangle_8cpp.md#variable-searchtri) , 0 ) |
-| void | **[insertsubseg](Files/triangle_8cpp.md#function-insertsubseg)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * tri, int subsegmark) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(vertexmark([triorg](Files/triangle_8cpp.md#variable-triorg))  ==0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(vertexmark([tridest](Files/triangle_8cpp.md#variable-tridest))  ==0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(newsubseg. ss ==[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(top. tri ==[m](Files/triangle_8cpp.md#function-m)->[dummytri](Files/triangle_8cpp.md#variable-dummytri)) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)-> checksegments) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**([top](Files/triangle_8cpp.md#variable-top) , [farvertex](Files/triangle_8cpp.md#variable-farvertex) ) |
-| | **[lprev](Files/triangle_8cpp.md#function-lprev)**([top](Files/triangle_8cpp.md#variable-top) , topleft ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**(topleft , toplcasing ) |
-| | **[lnext](Files/triangle_8cpp.md#function-lnext)**([top](Files/triangle_8cpp.md#variable-top) , [topright](Files/triangle_8cpp.md#variable-topright) ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**([topright](Files/triangle_8cpp.md#variable-topright) , [toprcasing](Files/triangle_8cpp.md#variable-toprcasing) ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**(botleft , botlcasing ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**([botright](Files/triangle_8cpp.md#variable-botright) , [botrcasing](Files/triangle_8cpp.md#variable-botrcasing) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(topleft , botlcasing ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(botleft , [botrcasing](Files/triangle_8cpp.md#variable-botrcasing) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([botright](Files/triangle_8cpp.md#variable-botright) , [toprcasing](Files/triangle_8cpp.md#variable-toprcasing) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([topright](Files/triangle_8cpp.md#variable-topright) , toplcasing ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**([top](Files/triangle_8cpp.md#variable-top) , [botvertex](Files/triangle_8cpp.md#variable-botvertex) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**([top](Files/triangle_8cpp.md#variable-top) , [farvertex](Files/triangle_8cpp.md#variable-farvertex) ) |
-| | **[setapex](Files/triangle_8cpp.md#function-setapex)**([top](Files/triangle_8cpp.md#variable-top) , [leftvertex](Files/triangle_8cpp.md#variable-leftvertex) ) |
-| void | **[unflip](Files/triangle_8cpp.md#function-unflip)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * flipedge) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(topleft , [toprcasing](Files/triangle_8cpp.md#variable-toprcasing) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(botleft , toplcasing ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([botright](Files/triangle_8cpp.md#variable-botright) , botlcasing ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([topright](Files/triangle_8cpp.md#variable-topright) , [botrcasing](Files/triangle_8cpp.md#variable-botrcasing) ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**([top](Files/triangle_8cpp.md#variable-top) , [farvertex](Files/triangle_8cpp.md#variable-farvertex) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**([top](Files/triangle_8cpp.md#variable-top) , [botvertex](Files/triangle_8cpp.md#variable-botvertex) ) |
-| | **[setapex](Files/triangle_8cpp.md#function-setapex)**([top](Files/triangle_8cpp.md#variable-top) , [rightvertex](Files/triangle_8cpp.md#variable-rightvertex) ) |
-| enum [insertvertexresult](Files/triangle_8cpp.md#enum-insertvertexresult) | **[insertvertex](Files/triangle_8cpp.md#function-insertvertex)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) newvertex, struct [otri](Classes/structotri.md) * searchtri, struct [osub](Classes/structosub.md) * splitseg, int segmentflaws, int triflaws) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)-> verbose, 1 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([splitseg](Files/triangle_8cpp.md#variable-splitseg)  ==(struct [osub](Classes/structosub.md) *) NULL) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([intersect](Files/triangle_8cpp.md#variable-intersect)  ==[ONVERTEX](Files/triangle_8cpp.md#enumvalue-onvertex)) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([intersect](Files/triangle_8cpp.md#variable-intersect)==[ONEDGE](Files/triangle_8cpp.md#enumvalue-onedge))||([intersect](Files/triangle_8cpp.md#variable-intersect)==[OUTSIDE](Files/triangle_8cpp.md#enumvalue-outside)) ) |
-| | **[lprev](Files/triangle_8cpp.md#function-lprev)**(horiz , [botright](Files/triangle_8cpp.md#variable-botright) ) |
-| | **[maketriangle](Files/triangle_8cpp.md#function-maketriangle)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & newbotleft) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(horiz , [rightvertex](Files/triangle_8cpp.md#variable-rightvertex) ) |
-| | **[destT](Files/triangle_8cpp.md#function-destt)**(horiz , [leftvertex](Files/triangle_8cpp.md#variable-leftvertex) ) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**(horiz , [botvertex](Files/triangle_8cpp.md#variable-botvertex) ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**(newbotleft , [leftvertex](Files/triangle_8cpp.md#variable-leftvertex) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**(newbotleft , [botvertex](Files/triangle_8cpp.md#variable-botvertex) ) |
-| | **[setapex](Files/triangle_8cpp.md#function-setapex)**(newbotleft , [newvertex](Files/triangle_8cpp.md#variable-newvertex) ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**([newbotright](Files/triangle_8cpp.md#variable-newbotright) , [botvertex](Files/triangle_8cpp.md#variable-botvertex) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**([newbotright](Files/triangle_8cpp.md#variable-newbotright) , [rightvertex](Files/triangle_8cpp.md#variable-rightvertex) ) |
-| | **[setapex](Files/triangle_8cpp.md#function-setapex)**([newbotright](Files/triangle_8cpp.md#variable-newbotright) , [newvertex](Files/triangle_8cpp.md#variable-newvertex) ) |
-| | **[setapex](Files/triangle_8cpp.md#function-setapex)**(horiz , [newvertex](Files/triangle_8cpp.md#variable-newvertex) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(newbotleft , botlcasing ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([newbotright](Files/triangle_8cpp.md#variable-newbotright) , [botrcasing](Files/triangle_8cpp.md#variable-botrcasing) ) |
-| | **[lnextself](Files/triangle_8cpp.md#function-lnextself)**(newbotleft ) |
-| | **[lprevself](Files/triangle_8cpp.md#function-lprevself)**([newbotright](Files/triangle_8cpp.md#variable-newbotright) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(newbotleft , [newbotright](Files/triangle_8cpp.md#variable-newbotright) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(botleft , newbotleft ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([botright](Files/triangle_8cpp.md#variable-botright) , [newbotright](Files/triangle_8cpp.md#variable-newbotright) ) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(horiz , [first](Files/triangle_8cpp.md#variable-first) ) |
-| void | **[triangulatepolygon](Files/triangle_8cpp.md#function-triangulatepolygon)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * firstedge, struct [otri](Classes/structotri.md) * lastedge, int edgecount, int doflip, int triflaws) |
-| | **[destT](Files/triangle_8cpp.md#function-destt)**([besttri](Files/triangle_8cpp.md#variable-besttri) , [bestvertex](Files/triangle_8cpp.md#variable-bestvertex) ) |
-| | **[otricopy](Files/triangle_8cpp.md#function-otricopy)**([besttri](Files/triangle_8cpp.md#variable-besttri) , [testtri](Files/triangle_8cpp.md#variable-testtri) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([bestnumber](Files/triangle_8cpp.md#variable-bestnumber) , 1 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([doflip](Files/triangle_8cpp.md#variable-doflip) ) |
-| | **[otricopy](Files/triangle_8cpp.md#function-otricopy)**([besttri](Files/triangle_8cpp.md#variable-besttri) , * lastedge) |
-| void | **[deletevertex](Files/triangle_8cpp.md#function-deletevertex)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * deltri) |
-| | **[vertexdealloc](Files/triangle_8cpp.md#function-vertexdealloc)**([m](Files/triangle_8cpp.md#function-m) , [delvertex](Files/triangle_8cpp.md#variable-delvertex) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(!otriequal *, countingtri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([edgecount](Files/triangle_8cpp.md#variable-edgecount) , 3 ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**(lefttri , leftcasing ) |
-| | **[oprev](Files/triangle_8cpp.md#function-oprev)**([deltriright](Files/triangle_8cpp.md#variable-deltriright) , [righttri](Files/triangle_8cpp.md#variable-righttri) ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**([righttri](Files/triangle_8cpp.md#variable-righttri) , [rightcasing](Files/triangle_8cpp.md#variable-rightcasing) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([deltriright](Files/triangle_8cpp.md#variable-deltriright) , [rightcasing](Files/triangle_8cpp.md#variable-rightcasing) ) |
-| | **[tspivot](Files/triangle_8cpp.md#function-tspivot)**(lefttri , leftsubseg ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([leftsubseg.ss](Files/triangle_8cpp.md#variable-ss) !  =[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[tspivot](Files/triangle_8cpp.md#function-tspivot)**([righttri](Files/triangle_8cpp.md#variable-righttri) , [rightsubseg](Files/triangle_8cpp.md#variable-rightsubseg) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([rightsubseg.ss](Files/triangle_8cpp.md#variable-ss) !  =[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(lefttri , [neworg](Files/triangle_8cpp.md#variable-neworg) ) |
-| | **[triangledealloc](Files/triangle_8cpp.md#function-triangledealloc)**([m](Files/triangle_8cpp.md#function-m) , lefttri. tri) |
-| | **[triangledealloc](Files/triangle_8cpp.md#function-triangledealloc)**([m](Files/triangle_8cpp.md#function-m) , righttri. tri) |
-| void | **[undovertex](Files/triangle_8cpp.md#function-undovertex)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([m](Files/triangle_8cpp.md#function-m)->lastflip !  =(struct [flipstacker](Classes/structflipstacker.md) *) NULL) |
-| void | **[vertexsort](Files/triangle_8cpp.md#function-vertexsort)**([vertex](Files/triangle_8cpp.md#typedef-vertex) * sortarray, int arraysize) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([arraysize](Files/triangle_8cpp.md#variable-arraysize)  ==2) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([left](Files/triangle_8cpp.md#variable-left) , 1 ) |
-| void | **[vertexmedian](Files/triangle_8cpp.md#function-vertexmedian)**([vertex](Files/triangle_8cpp.md#typedef-vertex) * sortarray, int arraysize, int median, int axis) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([left](Files/triangle_8cpp.md#variable-left) , [median](Files/triangle_8cpp.md#variable-median) ) |
-| void | **[alternateaxes](Files/triangle_8cpp.md#function-alternateaxes)**([vertex](Files/triangle_8cpp.md#typedef-vertex) * sortarray, int arraysize, int axis) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([arraysize](Files/triangle_8cpp.md#variable-arraysize)<= 3) |
-| | **[vertexmedian](Files/triangle_8cpp.md#function-vertexmedian)**([sortarray](Files/triangle_8cpp.md#variable-sortarray) , [arraysize](Files/triangle_8cpp.md#variable-arraysize) , [divider](Files/triangle_8cpp.md#variable-divider) , [axis](Files/triangle_8cpp.md#variable-axis) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([arraysize](Files/triangle_8cpp.md#variable-arraysize) - [divider](Files/triangle_8cpp.md#variable-divider) >= 2) |
-| void | **[mergehulls](Files/triangle_8cpp.md#function-mergehulls)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * farleft, struct [otri](Classes/structotri.md) * innerleft, struct [otri](Classes/structotri.md) * innerright, struct [otri](Classes/structotri.md) * farright, int axis) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->[dwyer](Files/triangle_8cpp.md#variable-dwyer) && axis==1) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([counterclockwise](Files/triangle_8cpp.md#function-counterclockwise)([m](Files/triangle_8cpp.md#function-m), [b](Files/triangle_8cpp.md#variable-b), [innerleftdest](Files/triangle_8cpp.md#variable-innerleftdest), [innerleftapex](Files/triangle_8cpp.md#variable-innerleftapex), [innerrightorg](Files/triangle_8cpp.md#variable-innerrightorg)) , 0. 0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([counterclockwise](Files/triangle_8cpp.md#function-counterclockwise)([m](Files/triangle_8cpp.md#function-m), [b](Files/triangle_8cpp.md#variable-b), [innerrightapex](Files/triangle_8cpp.md#variable-innerrightapex), [innerrightorg](Files/triangle_8cpp.md#variable-innerrightorg), [innerleftdest](Files/triangle_8cpp.md#variable-innerleftdest)) , 0. 0) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([changemade](Files/triangle_8cpp.md#variable-changemade) ) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**([baseedge](Files/triangle_8cpp.md#variable-baseedge) , * innerleft) |
-| | **[lnextself](Files/triangle_8cpp.md#function-lnextself)**([baseedge](Files/triangle_8cpp.md#variable-baseedge) ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**([baseedge](Files/triangle_8cpp.md#variable-baseedge) , [innerrightorg](Files/triangle_8cpp.md#variable-innerrightorg) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**([baseedge](Files/triangle_8cpp.md#variable-baseedge) , [innerleftdest](Files/triangle_8cpp.md#variable-innerleftdest) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([innerleftdest](Files/triangle_8cpp.md#variable-innerleftdest)  ==[farleftpt](Files/triangle_8cpp.md#variable-farleftpt)) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([innerrightorg](Files/triangle_8cpp.md#variable-innerrightorg)  ==[farrightpt](Files/triangle_8cpp.md#variable-farrightpt)) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**(leftcand , [upperleft](Files/triangle_8cpp.md#variable-upperleft) ) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**(rightcand , [upperright](Files/triangle_8cpp.md#variable-upperright) ) |
-| void | **[divconqrecurse](Files/triangle_8cpp.md#function-divconqrecurse)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) * sortarray, int vertices, int axis, struct [otri](Classes/structotri.md) * farleft, struct [otri](Classes/structotri.md) * farright) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([vertices](Files/triangle_8cpp.md#variable-vertices)  ==2) |
-| | **[divconqrecurse](Files/triangle_8cpp.md#function-divconqrecurse)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [sortarray](Files/triangle_8cpp.md#variable-sortarray) , [divider](Files/triangle_8cpp.md#variable-divider) , 1 - axis, [farleft](Files/triangle_8cpp.md#variable-farleft) , & innerleft) |
-| | **[divconqrecurse](Files/triangle_8cpp.md#function-divconqrecurse)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & sortarray[divider], [vertices](Files/triangle_8cpp.md#variable-vertices) - divider, 1 - axis, & innerright, [farright](Files/triangle_8cpp.md#variable-farright) ) |
-| | **[mergehulls](Files/triangle_8cpp.md#function-mergehulls)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [farleft](Files/triangle_8cpp.md#variable-farleft) , & innerleft, & innerright, [farright](Files/triangle_8cpp.md#variable-farright) , [axis](Files/triangle_8cpp.md#variable-axis) ) |
-| long | **[removeghosts](Files/triangle_8cpp.md#function-removeghosts)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * startghost) |
-| | **[symself](Files/triangle_8cpp.md#function-symself)**([searchedge](Files/triangle_8cpp.md#variable-searchedge) ) |
-| | **[lnext](Files/triangle_8cpp.md#function-lnext)**([dissolveedge](Files/triangle_8cpp.md#variable-dissolveedge) , [deadtriangle](Files/triangle_8cpp.md#variable-deadtriangle) ) |
-| | **[lprevself](Files/triangle_8cpp.md#function-lprevself)**([dissolveedge](Files/triangle_8cpp.md#variable-dissolveedge) ) |
-| | **[symself](Files/triangle_8cpp.md#function-symself)**([dissolveedge](Files/triangle_8cpp.md#variable-dissolveedge) ) |
-| | **[dissolve](Files/triangle_8cpp.md#function-dissolve)**([dissolveedge](Files/triangle_8cpp.md#variable-dissolveedge) ) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**([deadtriangle](Files/triangle_8cpp.md#variable-deadtriangle) , [dissolveedge](Files/triangle_8cpp.md#variable-dissolveedge) ) |
-| | **[triangledealloc](Files/triangle_8cpp.md#function-triangledealloc)**([m](Files/triangle_8cpp.md#function-m) , deadtriangle. tri) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(! otriequaldissolveedge, *startghost) |
-| long | **[divconqdelaunay](Files/triangle_8cpp.md#function-divconqdelaunay)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[vertexsort](Files/triangle_8cpp.md#function-vertexsort)**([sortarray](Files/triangle_8cpp.md#variable-sortarray) , [m](Files/triangle_8cpp.md#function-m)-> invertices) |
-| | **[for](Files/triangle_8cpp.md#function-for)**([j](Files/triangle_8cpp.md#variable-j)  =1;[j](Files/triangle_8cpp.md#variable-j)< [m](Files/triangle_8cpp.md#function-m)->[invertices](Files/triangle_8cpp.md#variable-invertices);[j](Files/triangle_8cpp.md#variable-j)++) |
-| | **[divconqrecurse](Files/triangle_8cpp.md#function-divconqrecurse)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [sortarray](Files/triangle_8cpp.md#variable-sortarray) , [i](Files/triangle_8cpp.md#variable-i) , 0 , & hullleft, & hullright) |
-| | **[trifree](Files/triangle_8cpp.md#function-trifree)**((VOID *) sortarray) |
-| [return](Files/triangle_8cpp.md#function-return) | **[removeghosts](Files/triangle_8cpp.md#function-removeghosts)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & hullleft) |
-| void | **[boundingbox](Files/triangle_8cpp.md#function-boundingbox)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)->ymax - [m](Files/triangle_8cpp.md#function-m)-> ymin, [width](Files/triangle_8cpp.md#variable-width) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([width](Files/triangle_8cpp.md#variable-width)  ==0.0) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**(inftri , [m](Files/triangle_8cpp.md#function-m)-> infvertex1) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**(inftri , [m](Files/triangle_8cpp.md#function-m)-> infvertex2) |
-| | **[setapex](Files/triangle_8cpp.md#function-setapex)**(inftri , [m](Files/triangle_8cpp.md#function-m)-> infvertex3) |
-| long | **[removebox](Files/triangle_8cpp.md#function-removebox)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[symself](Files/triangle_8cpp.md#function-symself)**([nextedge](Files/triangle_8cpp.md#variable-nextedge) ) |
-| | **[lprev](Files/triangle_8cpp.md#function-lprev)**([nextedge](Files/triangle_8cpp.md#variable-nextedge) , finaledge ) |
-| | **[lnextself](Files/triangle_8cpp.md#function-lnextself)**([nextedge](Files/triangle_8cpp.md#variable-nextedge) ) |
-| | **[lprev](Files/triangle_8cpp.md#function-lprev)**([nextedge](Files/triangle_8cpp.md#variable-nextedge) , [searchedge](Files/triangle_8cpp.md#variable-searchedge) ) |
-| | **[lnext](Files/triangle_8cpp.md#function-lnext)**([nextedge](Files/triangle_8cpp.md#variable-nextedge) , [checkedge](Files/triangle_8cpp.md#variable-checkedge) ) |
-| | **[symself](Files/triangle_8cpp.md#function-symself)**([checkedge](Files/triangle_8cpp.md#variable-checkedge) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(checkedge. tri ==[m](Files/triangle_8cpp.md#function-m)->[dummytri](Files/triangle_8cpp.md#variable-dummytri)) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(! otriequalnextedge, finaledge) |
-| | **[triangledealloc](Files/triangle_8cpp.md#function-triangledealloc)**([m](Files/triangle_8cpp.md#function-m) , finaledge. tri) |
-| long | **[incrementaldelaunay](Files/triangle_8cpp.md#function-incrementaldelaunay)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[boundingbox](Files/triangle_8cpp.md#function-boundingbox)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([vertexloop](Files/triangle_8cpp.md#variable-vertexloop) !  =([vertex](Files/triangle_8cpp.md#typedef-vertex)) NULL) |
-| [return](Files/triangle_8cpp.md#function-return) | **[removebox](Files/triangle_8cpp.md#function-removebox)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) ) |
-| void | **[eventheapinsert](Files/triangle_8cpp.md#function-eventheapinsert)**(struct [event](Classes/structevent.md) ** heap, int heapsize, struct [event](Classes/structevent.md) * newevent) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([notdone](Files/triangle_8cpp.md#variable-notdone) ) |
-| void | **[eventheapify](Files/triangle_8cpp.md#function-eventheapify)**(struct [event](Classes/structevent.md) ** heap, int heapsize, int eventnum) |
-| void | **[eventheapdelete](Files/triangle_8cpp.md#function-eventheapdelete)**(struct [event](Classes/structevent.md) ** heap, int heapsize, int eventnum) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([eventnum](Files/triangle_8cpp.md#variable-eventnum) , 0 ) |
-| | **[eventheapify](Files/triangle_8cpp.md#function-eventheapify)**([heap](Files/triangle_8cpp.md#variable-heap) , [heapsize](Files/triangle_8cpp.md#variable-heapsize) - 1, [eventnum](Files/triangle_8cpp.md#variable-eventnum) ) |
-| void | **[createeventheap](Files/triangle_8cpp.md#function-createeventheap)**(struct [mesh](Classes/structmesh.md) * m, struct [event](Classes/structevent.md) *** eventheap, struct [event](Classes/structevent.md) ** events, struct [event](Classes/structevent.md) ** freeevents) |
-| int | **[rightofhyperbola](Files/triangle_8cpp.md#function-rightofhyperbola)**(struct [mesh](Classes/structmesh.md) * m, struct [otri](Classes/structotri.md) * fronttri, [vertex](Files/triangle_8cpp.md#typedef-vertex) newsite) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[1]< [rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[1])||(([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[1]==[rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[1]) &&([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[0]< [rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[0])) ) |
-| REAL | **[circletop](Files/triangle_8cpp.md#function-circletop)**(struct [mesh](Classes/structmesh.md) * m, [vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, REAL ccwabc) |
-| [return](Files/triangle_8cpp.md#function-return) | **[pc](Files/triangle_8cpp.md#function-pc)**([xac](Files/triangle_8cpp.md#variable-xac) *[bclen2](Files/triangle_8cpp.md#variable-bclen2) - [xbc](Files/triangle_8cpp.md#variable-xbc) *[aclen2](Files/triangle_8cpp.md#variable-aclen2)+ sqrtaclen2 *bclen2 *ablen2) |
-| void | **[check4deadevent](Files/triangle_8cpp.md#function-check4deadevent)**(struct [otri](Classes/structotri.md) * checktri, struct [event](Classes/structevent.md) ** freeevents, struct [event](Classes/structevent.md) ** eventheap, int * heapsize) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([eventvertex](Files/triangle_8cpp.md#variable-eventvertex) !  =([vertex](Files/triangle_8cpp.md#typedef-vertex)) NULL) |
-| struct [splaynode](Classes/structsplaynode.md) * | **[splay](Files/triangle_8cpp.md#function-splay)**(struct [mesh](Classes/structmesh.md) * m, struct [splaynode](Classes/structsplaynode.md) * splaytree, [vertex](Files/triangle_8cpp.md#typedef-vertex) searchpoint, struct [otri](Classes/structotri.md) * searchtri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([splaytree](Files/triangle_8cpp.md#variable-splaytree)  ==(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| | **[destT](Files/triangle_8cpp.md#function-destt)**([splaytree](Files/triangle_8cpp.md#variable-splaytree)-> keyedge, [checkvertex](Files/triangle_8cpp.md#variable-checkvertex) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([checkvertex](Files/triangle_8cpp.md#variable-checkvertex)  ==[splaytree](Files/triangle_8cpp.md#variable-splaytree)->keydest) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([lefttree](Files/triangle_8cpp.md#variable-lefttree)  ==(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([righttree](Files/triangle_8cpp.md#variable-righttree)  ==(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([lefttree](Files/triangle_8cpp.md#variable-lefttree)-> rchild ==(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([righttree](Files/triangle_8cpp.md#variable-righttree)-> lchild ==(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([leftright](Files/triangle_8cpp.md#variable-leftright)->[rchild](Files/triangle_8cpp.md#variable-rchild) !  =(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| struct [splaynode](Classes/structsplaynode.md) * | **[splayinsert](Files/triangle_8cpp.md#function-splayinsert)**(struct [mesh](Classes/structmesh.md) * m, struct [splaynode](Classes/structsplaynode.md) * splayroot, struct [otri](Classes/structotri.md) * newkey, [vertex](Files/triangle_8cpp.md#typedef-vertex) searchpoint) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([splayroot](Files/triangle_8cpp.md#variable-splayroot)  ==(struct [splaynode](Classes/structsplaynode.md) *) NULL) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([rightofhyperbola](Files/triangle_8cpp.md#function-rightofhyperbola)([m](Files/triangle_8cpp.md#function-m), &[splayroot](Files/triangle_8cpp.md#variable-splayroot)->keyedge, [searchpoint](Files/triangle_8cpp.md#variable-searchpoint)) ) |
-| struct [splaynode](Classes/structsplaynode.md) * | **[circletopinsert](Files/triangle_8cpp.md#function-circletopinsert)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [splaynode](Classes/structsplaynode.md) * splayroot, struct [otri](Classes/structotri.md) * newkey, [vertex](Files/triangle_8cpp.md#typedef-vertex) pa, [vertex](Files/triangle_8cpp.md#typedef-vertex) pb, [vertex](Files/triangle_8cpp.md#typedef-vertex) pc, REAL topy) |
-| [return](Files/triangle_8cpp.md#function-return) | **[splayinsert](Files/triangle_8cpp.md#function-splayinsert)**([m](Files/triangle_8cpp.md#function-m) , [splay](Files/triangle_8cpp.md#function-splay)([m](Files/triangle_8cpp.md#function-m), [splayroot](Files/triangle_8cpp.md#variable-splayroot),([vertex](Files/triangle_8cpp.md#typedef-vertex)) [searchpoint](Files/triangle_8cpp.md#variable-searchpoint), &[dummytri](Files/triangle_8cpp.md#variable-dummytri)) , [newkey](Files/triangle_8cpp.md#variable-newkey) , ([vertex](Files/triangle_8cpp.md#typedef-vertex)) searchpoint) |
-| struct [splaynode](Classes/structsplaynode.md) * | **[frontlocate](Files/triangle_8cpp.md#function-frontlocate)**(struct [mesh](Classes/structmesh.md) * m, struct [splaynode](Classes/structsplaynode.md) * splayroot, struct [otri](Classes/structotri.md) * bottommost, [vertex](Files/triangle_8cpp.md#typedef-vertex) searchvertex, struct [otri](Classes/structotri.md) * searchtri, int * farright) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(![farrightflag](Files/triangle_8cpp.md#variable-farrightflag) && rightofhyperbolam, searchtri, searchvertex) |
-| long | **[sweeplinedelaunay](Files/triangle_8cpp.md#function-sweeplinedelaunay)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| poolinit & | **[m](Files/triangle_8cpp.md#function-m)**(struct [splaynode](Classes/structsplaynode.md) ) |
-| | **[createeventheap](Files/triangle_8cpp.md#function-createeventheap)**([m](Files/triangle_8cpp.md#function-m) , & eventheap, & events, & freeevents) |
-| | **[bond](Files/triangle_8cpp.md#function-bond)**(lefttri , [righttri](Files/triangle_8cpp.md#variable-righttri) ) |
-| | **[lnextself](Files/triangle_8cpp.md#function-lnextself)**(lefttri ) |
-| | **[lprevself](Files/triangle_8cpp.md#function-lprevself)**([righttri](Files/triangle_8cpp.md#variable-righttri) ) |
-| | **[eventheapdelete](Files/triangle_8cpp.md#function-eventheapdelete)**([eventheap](Files/triangle_8cpp.md#variable-eventheap) , [heapsize](Files/triangle_8cpp.md#variable-heapsize) , 0 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([firstvertex](Files/triangle_8cpp.md#variable-firstvertex)[0]==[secondvertex](Files/triangle_8cpp.md#variable-secondvertex)[0]) &&([firstvertex](Files/triangle_8cpp.md#variable-firstvertex)[1]==[secondvertex](Files/triangle_8cpp.md#variable-secondvertex)[1]) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(([firstvertex](Files/triangle_8cpp.md#variable-firstvertex)[0]==[secondvertex](Files/triangle_8cpp.md#variable-secondvertex)[0]) &&([firstvertex](Files/triangle_8cpp.md#variable-firstvertex)[1]==[secondvertex](Files/triangle_8cpp.md#variable-secondvertex)[1]) ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**(lefttri , [firstvertex](Files/triangle_8cpp.md#variable-firstvertex) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**(lefttri , [secondvertex](Files/triangle_8cpp.md#variable-secondvertex) ) |
-| | **[setorg](Files/triangle_8cpp.md#function-setorg)**([righttri](Files/triangle_8cpp.md#variable-righttri) , [secondvertex](Files/triangle_8cpp.md#variable-secondvertex) ) |
-| | **[setdest](Files/triangle_8cpp.md#function-setdest)**([righttri](Files/triangle_8cpp.md#variable-righttri) , [firstvertex](Files/triangle_8cpp.md#variable-firstvertex) ) |
-| | **[lprev](Files/triangle_8cpp.md#function-lprev)**(lefttri , [bottommost](Files/triangle_8cpp.md#variable-bottommost) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([heapsize](Files/triangle_8cpp.md#variable-heapsize) , 0 ) |
-| | **[lprevself](Files/triangle_8cpp.md#function-lprevself)**([bottommost](Files/triangle_8cpp.md#variable-bottommost) ) |
-| long | **[delaunay](Files/triangle_8cpp.md#function-delaunay)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[initializetrisubpools](Files/triangle_8cpp.md#function-initializetrisubpools)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)->triangles. items ==0) |
-| int | **[reconstruct](Files/triangle_8cpp.md#function-reconstruct)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int * trianglelist, REAL * triangleattriblist, REAL * trianglearealist, int elements, int corners, int attribs, int * segmentlist, int * segmentmarkerlist, int numberofsegments) |
-| long | **[reconstruct](Files/triangle_8cpp.md#function-reconstruct)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * elefilename, char * areafilename, char * polyfilename, FILE * polyfile) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([elefile](Files/triangle_8cpp.md#variable-elefile)  ==(FILE *) NULL) |
-| | **[for](Files/triangle_8cpp.md#function-for)**([elementnumber](Files/triangle_8cpp.md#variable-elementnumber)  =1;[elementnumber](Files/triangle_8cpp.md#variable-elementnumber)<=[m](Files/triangle_8cpp.md#function-m)->[inelements](Files/triangle_8cpp.md#variable-inelements);[elementnumber](Files/triangle_8cpp.md#variable-elementnumber)++) |
-| | **[fclose](Files/triangle_8cpp.md#function-fclose)**([elefile](Files/triangle_8cpp.md#variable-elefile) ) |
-| enum [finddirectionresult](Files/triangle_8cpp.md#enum-finddirectionresult) | **[finddirection](Files/triangle_8cpp.md#function-finddirection)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * searchtri, [vertex](Files/triangle_8cpp.md#typedef-vertex) searchpoint) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([leftflag](Files/triangle_8cpp.md#variable-leftflag) && rightflag) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([leftflag](Files/triangle_8cpp.md#variable-leftflag) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([rightflag](Files/triangle_8cpp.md#variable-rightflag) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([leftccw](Files/triangle_8cpp.md#variable-leftccw)  ==0.0) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([rightccw](Files/triangle_8cpp.md#variable-rightccw)  ==0.0) |
-| void | **[segmentintersection](Files/triangle_8cpp.md#function-segmentintersection)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * splittri, struct [osub](Classes/structosub.md) * splitsubseg, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint2) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([denom](Files/triangle_8cpp.md#variable-denom)  ==0.0) |
-| | **[setvertexmark](Files/triangle_8cpp.md#function-setvertexmark)**([newvertex](Files/triangle_8cpp.md#variable-newvertex) , markT * splitsubseg) |
-| | **[setvertextype](Files/triangle_8cpp.md#function-setvertextype)**([newvertex](Files/triangle_8cpp.md#variable-newvertex) , INPUTVERTEX ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([success](Files/triangle_8cpp.md#variable-success) !  =[SUCCESSFULVERTEX](Files/triangle_8cpp.md#enumvalue-successfulvertex)) |
-| | **[setvertex2tri](Files/triangle_8cpp.md#function-setvertex2tri)**([newvertex](Files/triangle_8cpp.md#variable-newvertex) , encode * splittri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)-> steinerleft, 0 ) |
-| | **[sdissolve](Files/triangle_8cpp.md#function-sdissolve)**([opposubseg](Files/triangle_8cpp.md#variable-opposubseg) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([splitsubseg](Files/triangle_8cpp.md#variable-splitsubseg)->[ss](Files/triangle_8cpp.md#variable-ss) !  =[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[snextself](Files/triangle_8cpp.md#function-snextself)**([opposubseg](Files/triangle_8cpp.md#variable-opposubseg) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([opposubseg.ss](Files/triangle_8cpp.md#variable-ss) !  =[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[0]==[endpoint1](Files/triangle_8cpp.md#variable-endpoint1)[0]) &&([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[1]==[endpoint1](Files/triangle_8cpp.md#variable-endpoint1)[1]) ) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**(([rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[0] !=[endpoint1](Files/triangle_8cpp.md#variable-endpoint1)[0])||([rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[1] !=[endpoint1](Files/triangle_8cpp.md#variable-endpoint1)[1]) ) |
-| int | **[scoutsegment](Files/triangle_8cpp.md#function-scoutsegment)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * searchtri, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint2, int newmark) |
-| | **[if](Files/triangle_8cpp.md#function-if)**((([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[0]==[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)[0]) &&([leftvertex](Files/triangle_8cpp.md#variable-leftvertex)[1]==[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)[1]))||(([rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[0]==[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)[0]) &&([rightvertex](Files/triangle_8cpp.md#variable-rightvertex)[1]==[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)[1])) ) |
-| [else](Files/triangle_8cpp.md#variable-else) | **[if](Files/triangle_8cpp.md#function-if)**([collinear](Files/triangle_8cpp.md#variable-collinear)  ==[LEFTCOLLINEAR](Files/triangle_8cpp.md#enumvalue-leftcollinear)) |
-| | **[tspivot](Files/triangle_8cpp.md#function-tspivot)**(crosstri , [crosssubseg](Files/triangle_8cpp.md#variable-crosssubseg) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(crosssubseg. ss ==[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[otricopy](Files/triangle_8cpp.md#function-otricopy)**(crosstri , * searchtri) |
-| | **[insertsubseg](Files/triangle_8cpp.md#function-insertsubseg)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [searchtri](Files/triangle_8cpp.md#variable-searchtri) , [newmark](Files/triangle_8cpp.md#variable-newmark) ) |
-| [return](Files/triangle_8cpp.md#function-return) | **[scoutsegment](Files/triangle_8cpp.md#function-scoutsegment)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [searchtri](Files/triangle_8cpp.md#variable-searchtri) , [endpoint2](Files/triangle_8cpp.md#variable-endpoint2) , [newmark](Files/triangle_8cpp.md#variable-newmark) ) |
-| void | **[conformingedge](Files/triangle_8cpp.md#function-conformingedge)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint1, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint2, int newmark) |
-| | **[setvertexmark](Files/triangle_8cpp.md#function-setvertexmark)**([newvertex](Files/triangle_8cpp.md#variable-newvertex) , [newmark](Files/triangle_8cpp.md#variable-newmark) ) |
-| | **[setvertextype](Files/triangle_8cpp.md#function-setvertextype)**([newvertex](Files/triangle_8cpp.md#variable-newvertex) , SEGMENTVERTEX ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([success](Files/triangle_8cpp.md#variable-success)  ==[DUPLICATEVERTEX](Files/triangle_8cpp.md#enumvalue-duplicatevertex)) |
-| | **[finddirection](Files/triangle_8cpp.md#function-finddirection)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & searchtri2, [endpoint2](Files/triangle_8cpp.md#variable-endpoint2) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(! scoutsegmentm, b, &searchtri1, endpoint1, newmark) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(! scoutsegmentm, b, &searchtri2, endpoint2, newmark) |
-| void | **[delaunayfixup](Files/triangle_8cpp.md#function-delaunayfixup)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * fixuptri, int leftside) |
-| | **[sym](Files/triangle_8cpp.md#function-sym)**(neartri , [fartri](Files/triangle_8cpp.md#variable-fartri) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(fartri. tri ==[m](Files/triangle_8cpp.md#function-m)->[dummytri](Files/triangle_8cpp.md#variable-dummytri)) |
-| | **[tspivot](Files/triangle_8cpp.md#function-tspivot)**(neartri , [faredge](Files/triangle_8cpp.md#variable-faredge) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([faredge.ss](Files/triangle_8cpp.md#variable-ss) !  =[m](Files/triangle_8cpp.md#function-m)->dummysub) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**(neartri , [nearvertex](Files/triangle_8cpp.md#variable-nearvertex) ) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(neartri , [leftvertex](Files/triangle_8cpp.md#variable-leftvertex) ) |
-| | **[destT](Files/triangle_8cpp.md#function-destt)**(neartri , [rightvertex](Files/triangle_8cpp.md#variable-rightvertex) ) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**([fartri](Files/triangle_8cpp.md#variable-fartri) , [farvertex](Files/triangle_8cpp.md#variable-farvertex) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([leftside](Files/triangle_8cpp.md#variable-leftside) ) |
-| | **[delaunayfixup](Files/triangle_8cpp.md#function-delaunayfixup)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , [fixuptri](Files/triangle_8cpp.md#variable-fixuptri) , [leftside](Files/triangle_8cpp.md#variable-leftside) ) |
-| | **[delaunayfixup](Files/triangle_8cpp.md#function-delaunayfixup)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & fartri, [leftside](Files/triangle_8cpp.md#variable-leftside) ) |
-| void | **[constrainededge](Files/triangle_8cpp.md#function-constrainededge)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [otri](Classes/structotri.md) * starttri, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint2, int newmark) const |
-| | **[flip](Files/triangle_8cpp.md#function-flip)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & fixuptri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([farvertex](Files/triangle_8cpp.md#variable-farvertex)[0]==[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)[0]) &&([farvertex](Files/triangle_8cpp.md#variable-farvertex)[1]==[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)[1]) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([area](Files/triangle_8cpp.md#variable-area)  ==0.0) |
-| | **[segmentintersection](Files/triangle_8cpp.md#function-segmentintersection)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & fixuptri, & crosssubseg, [endpoint2](Files/triangle_8cpp.md#variable-endpoint2) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(! done) |
-| | **[insertsubseg](Files/triangle_8cpp.md#function-insertsubseg)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , & fixuptri, [newmark](Files/triangle_8cpp.md#variable-newmark) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([collision](Files/triangle_8cpp.md#variable-collision) ) |
-| void | **[insertsegment](Files/triangle_8cpp.md#function-insertsegment)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint1, [vertex](Files/triangle_8cpp.md#typedef-vertex) endpoint2, int newmark) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([encodedtri](Files/triangle_8cpp.md#variable-encodedtri) !  =([triangle](Files/triangle_8cpp.md#typedef-triangle)) NULL) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([checkvertex](Files/triangle_8cpp.md#variable-checkvertex) !  =[endpoint1](Files/triangle_8cpp.md#variable-endpoint1)) |
-| | **[otricopy](Files/triangle_8cpp.md#function-otricopy)**(searchtri1 , [m](Files/triangle_8cpp.md#function-m)-> recenttri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([scoutsegment](Files/triangle_8cpp.md#function-scoutsegment)([m](Files/triangle_8cpp.md#function-m), [b](Files/triangle_8cpp.md#variable-b), &searchtri1, [endpoint2](Files/triangle_8cpp.md#variable-endpoint2), [newmark](Files/triangle_8cpp.md#variable-newmark)) ) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(searchtri1 , [endpoint1](Files/triangle_8cpp.md#variable-endpoint1) ) |
-| | **[otricopy](Files/triangle_8cpp.md#function-otricopy)**(searchtri2 , [m](Files/triangle_8cpp.md#function-m)-> recenttri) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([scoutsegment](Files/triangle_8cpp.md#function-scoutsegment)([m](Files/triangle_8cpp.md#function-m), [b](Files/triangle_8cpp.md#variable-b), &searchtri2, [endpoint1](Files/triangle_8cpp.md#variable-endpoint1), [newmark](Files/triangle_8cpp.md#variable-newmark)) ) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(searchtri2 , [endpoint2](Files/triangle_8cpp.md#variable-endpoint2) ) |
-| void | **[markhull](Files/triangle_8cpp.md#function-markhull)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[symself](Files/triangle_8cpp.md#function-symself)**(hulltri ) |
-| | **[otricopy](Files/triangle_8cpp.md#function-otricopy)**(hulltri , [starttri](Files/triangle_8cpp.md#variable-starttri) ) |
-| | **[lnextself](Files/triangle_8cpp.md#function-lnextself)**(hulltri ) |
-| | **[oprev](Files/triangle_8cpp.md#function-oprev)**(hulltri , [nexttri](Files/triangle_8cpp.md#variable-nexttri) ) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([nexttri.tri](Files/triangle_8cpp.md#variable-tri) !  =[m](Files/triangle_8cpp.md#function-m)->[dummytri](Files/triangle_8cpp.md#variable-dummytri)) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(! otriequalhulltri, starttri) |
-| void | **[formskeleton](Files/triangle_8cpp.md#function-formskeleton)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int * segmentlist, int * segmentmarkerlist, int numberofsegments) |
-| void | **[formskeleton](Files/triangle_8cpp.md#function-formskeleton)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, FILE * polyfile, char * polyfilename) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->convex||![b](Files/triangle_8cpp.md#variable-b)-> poly) |
-| void | **[infecthull](Files/triangle_8cpp.md#function-infecthull)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| void | **[plague](Files/triangle_8cpp.md#function-plague)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([virusloop](Files/triangle_8cpp.md#variable-virusloop) !  =([triangle](Files/triangle_8cpp.md#typedef-triangle) **) NULL) |
-| void | **[regionplague](Files/triangle_8cpp.md#function-regionplague)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, REAL attribute, REAL area) |
-| void | **[carveholes](Files/triangle_8cpp.md#function-carveholes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, REAL * holelist, int holes, REAL * regionlist, int regions) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(! b->quiet||(b->noholes &&b->convex)) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([regions](Files/triangle_8cpp.md#variable-regions) , 0 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**((([holes](Files/triangle_8cpp.md#variable-holes) > 0) &&![b](Files/triangle_8cpp.md#variable-b)->[noholes](Files/triangle_8cpp.md#variable-noholes))||![b](Files/triangle_8cpp.md#variable-b)->convex||([regions](Files/triangle_8cpp.md#variable-regions) > 0) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([holes](Files/triangle_8cpp.md#variable-holes) > 0) &&![b](Files/triangle_8cpp.md#variable-b)-> noholes) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)->viri. items, 0 ) |
-| void | **[tallyencs](Files/triangle_8cpp.md#function-tallyencs)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[while](Files/triangle_8cpp.md#function-while)**([subsegloop.ss](Files/triangle_8cpp.md#variable-ss) !  =([subseg](Files/triangle_8cpp.md#typedef-subseg) *) NULL) |
-| void | **[precisionerror](Files/triangle_8cpp.md#function-precisionerror)**() |
-| void | **[splitencsegs](Files/triangle_8cpp.md#function-splitencsegs)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int triflaws) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(([m](Files/triangle_8cpp.md#function-m)->badsubsegs.items > 0) &&([m](Files/triangle_8cpp.md#function-m)->[steinerleft](Files/triangle_8cpp.md#variable-steinerleft) !=0) ) |
-| void | **[tallyfaces](Files/triangle_8cpp.md#function-tallyfaces)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| void | **[splittriangle](Files/triangle_8cpp.md#function-splittriangle)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, struct [badtriang](Classes/structbadtriang.md) * badtri) |
-| | **[decode](Files/triangle_8cpp.md#function-decode)**([badtri](Files/triangle_8cpp.md#variable-badtri)-> poortri, badotri ) |
-| | **[org](Files/triangle_8cpp.md#function-org)**(badotri , [borg](Files/triangle_8cpp.md#variable-borg) ) |
-| | **[destT](Files/triangle_8cpp.md#function-destt)**(badotri , [bdest](Files/triangle_8cpp.md#variable-bdest) ) |
-| | **[apex](Files/triangle_8cpp.md#function-apex)**(badotri , [bapex](Files/triangle_8cpp.md#variable-bapex) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(! deadtribadotri.tri) &&(borg==badtri->triangorg) &&(bdest==badtri->triangdest) &&(bapex==badtri->triangapex) |
-| void | **[enforcequality](Files/triangle_8cpp.md#function-enforcequality)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| poolinit & | **[m](Files/triangle_8cpp.md#function-m)**(struct [badsubseg](Classes/structbadsubseg.md) ) |
-| | **[tallyencs](Files/triangle_8cpp.md#function-tallyencs)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->verbose && m->badsubsegs.items > 0) |
-| | **[splitencsegs](Files/triangle_8cpp.md#function-splitencsegs)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) , 0 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([b](Files/triangle_8cpp.md#variable-b)->[minangle](Files/triangle_8cpp.md#variable-minangle) > 0.0)||[b](Files/triangle_8cpp.md#variable-b)->[vararea](Files/triangle_8cpp.md#variable-vararea)||[b](Files/triangle_8cpp.md#variable-b)->fixedarea||[b](Files/triangle_8cpp.md#variable-b)-> usertest) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![b](Files/triangle_8cpp.md#variable-b)->[quiet](Files/triangle_8cpp.md#variable-quiet) &&[b](Files/triangle_8cpp.md#variable-b)->[conformdel](Files/triangle_8cpp.md#variable-conformdel) && m->badsubsegs.items > 0) &&(m->steinerleft==0) |
-| void | **[highorder](Files/triangle_8cpp.md#function-highorder)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| char * | **[readline](Files/triangle_8cpp.md#function-readline)**(char * string, FILE * infile, char * infilename) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(*!='\0 '[result](Files/triangle_8cpp.md#variable-result) &&*!='# '[result](Files/triangle_8cpp.md#variable-result) &&*!='. '[result](Files/triangle_8cpp.md#variable-result) &&*!='+ '[result](Files/triangle_8cpp.md#variable-result) &&*!='- '[result](Files/triangle_8cpp.md#variable-result) && (*result< '0')||(*result > '9')) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(*=='# '[result](Files/triangle_8cpp.md#variable-result)||*=='\0 ' result) |
-| char * | **[findfield](Files/triangle_8cpp.md#function-findfield)**(char * string) |
-| | **[while](Files/triangle_8cpp.md#function-while)**(*!='\0 '[result](Files/triangle_8cpp.md#variable-result) &&*!='# '[result](Files/triangle_8cpp.md#variable-result) &&*!=' '[result](Files/triangle_8cpp.md#variable-result) &&*!='\ ' t) |
-| void | **[readnodes](Files/triangle_8cpp.md#function-readnodes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * nodefilename, char * polyfilename, FILE ** polyfile) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([m](Files/triangle_8cpp.md#function-m)->[mesh_dim](Files/triangle_8cpp.md#variable-mesh-dim) !  =2) |
-| | **[initializevertexpool](Files/triangle_8cpp.md#function-initializevertexpool)**([m](Files/triangle_8cpp.md#function-m) , [b](Files/triangle_8cpp.md#variable-b) ) |
-| void | **[transfernodes](Files/triangle_8cpp.md#function-transfernodes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, REAL * pointlist, REAL * pointattriblist, int * pointmarkerlist, int numberofpoints, int numberofpointattribs) |
-| void | **[readholes](Files/triangle_8cpp.md#function-readholes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, FILE * polyfile, char * polyfilename, REAL ** hlist, int * holes, REAL ** rlist, int * regions) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([b](Files/triangle_8cpp.md#variable-b)->[regionattrib](Files/triangle_8cpp.md#variable-regionattrib)||[b](Files/triangle_8cpp.md#variable-b)->[vararea](Files/triangle_8cpp.md#variable-vararea)) &&![b](Files/triangle_8cpp.md#variable-b)-> refine) |
-| | **[fclose](Files/triangle_8cpp.md#function-fclose)**([polyfile](Files/triangle_8cpp.md#variable-polyfile) ) |
-| void | **[finishfile](Files/triangle_8cpp.md#function-finishfile)**(FILE * outfile, int argc, char ** argv) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "# Generated by" ) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "\n" ) |
-| | **[fclose](Files/triangle_8cpp.md#function-fclose)**([outfile](Files/triangle_8cpp.md#variable-outfile) ) |
-| void | **[writenodes](Files/triangle_8cpp.md#function-writenodes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, REAL ** pointlist, REAL ** pointattriblist, int ** pointmarkerlist) |
-| void | **[writenodes](Files/triangle_8cpp.md#function-writenodes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * nodefilename, int argc, char ** argv) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[pointlist](Files/triangle_8cpp.md#function-pointlist)**(REAL * ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([m](Files/triangle_8cpp.md#function-m)->[nextras](Files/triangle_8cpp.md#variable-nextras) > 0) &&(*== *REAL NULL) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(![b](Files/triangle_8cpp.md#variable-b)->[nobound](Files/triangle_8cpp.md#variable-nobound) &&(*== *int NULL) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([outfile](Files/triangle_8cpp.md#variable-outfile)  ==(FILE *) NULL) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d %d %d\n" , [outvertices](Files/triangle_8cpp.md#variable-outvertices) , [m](Files/triangle_8cpp.md#function-m)-> mesh_dim, [m](Files/triangle_8cpp.md#function-m)-> nextras, 1 - [b](Files/triangle_8cpp.md#variable-b)-> nobound) |
-| | **[finishfile](Files/triangle_8cpp.md#function-finishfile)**([outfile](Files/triangle_8cpp.md#variable-outfile) , [argc](Files/triangle_8cpp.md#variable-argc) , [argv](Files/triangle_8cpp.md#variable-argv) ) |
-| void | **[numbernodes](Files/triangle_8cpp.md#function-numbernodes)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| void | **[writeelements](Files/triangle_8cpp.md#function-writeelements)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int ** trianglelist, REAL ** triangleattriblist) |
-| void | **[writeelements](Files/triangle_8cpp.md#function-writeelements)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * elefilename, int argc, char ** argv) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[trianglelist](Files/triangle_8cpp.md#function-trianglelist)**(int * ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(([m](Files/triangle_8cpp.md#function-m)->[eextras](Files/triangle_8cpp.md#variable-eextras) > 0) &&(*== *REAL NULL) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d %d\n" , [m](Files/triangle_8cpp.md#function-m)->triangles. items, ([b](Files/triangle_8cpp.md#variable-b)->[order](Files/triangle_8cpp.md#variable-order)+1) *([b](Files/triangle_8cpp.md#variable-b)->[order](Files/triangle_8cpp.md#variable-order)+2)/ 2, [m](Files/triangle_8cpp.md#function-m)-> eextras) |
-| void | **[writepoly](Files/triangle_8cpp.md#function-writepoly)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int ** segmentlist, int ** segmentmarkerlist) |
-| void | **[writepoly](Files/triangle_8cpp.md#function-writepoly)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * polyfilename, REAL * holelist, int holes, REAL * regionlist, int regions, int argc, char ** argv) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[segmentlist](Files/triangle_8cpp.md#function-segmentlist)**(int * ) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%d %d %d %d\n" , 0 , [m](Files/triangle_8cpp.md#function-m)-> mesh_dim, [m](Files/triangle_8cpp.md#function-m)-> nextras, 1 - [b](Files/triangle_8cpp.md#variable-b)-> nobound) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d\n" , [m](Files/triangle_8cpp.md#function-m)->subsegs. items, 1 - [b](Files/triangle_8cpp.md#variable-b)-> nobound) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%d\n" , [holes](Files/triangle_8cpp.md#variable-holes) ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([holes](Files/triangle_8cpp.md#variable-holes) , 0 ) |
-| void | **[writeedges](Files/triangle_8cpp.md#function-writeedges)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int ** edgelist, int ** edgemarkerlist) |
-| void | **[writeedges](Files/triangle_8cpp.md#function-writeedges)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * edgefilename, int argc, char ** argv) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[edgelist](Files/triangle_8cpp.md#function-edgelist)**(int * ) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d\n" , [m](Files/triangle_8cpp.md#function-m)-> edges, 1 - [b](Files/triangle_8cpp.md#variable-b)-> nobound) |
-| void | **[writevoronoi](Files/triangle_8cpp.md#function-writevoronoi)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, REAL ** vpointlist, REAL ** vpointattriblist, int ** vpointmarkerlist, int ** vedgelist, int ** vedgemarkerlist, REAL ** vnormlist) |
-| void | **[writevoronoi](Files/triangle_8cpp.md#function-writevoronoi)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * vnodefilename, char * vedgefilename, int argc, char ** argv) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[vpointlist](Files/triangle_8cpp.md#function-vpointlist)**(REAL * ) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[vpointattriblist](Files/triangle_8cpp.md#function-vpointattriblist)**(REAL * ) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d %d %d\n" , [m](Files/triangle_8cpp.md#function-m)->triangles. items, 2 , [m](Files/triangle_8cpp.md#function-m)-> nextras, 0 ) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[vedgelist](Files/triangle_8cpp.md#function-vedgelist)**(int * ) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[vnormlist](Files/triangle_8cpp.md#function-vnormlist)**(REAL * ) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d\n" , [m](Files/triangle_8cpp.md#function-m)-> edges, 0 ) |
-| void | **[writeneighbors](Files/triangle_8cpp.md#function-writeneighbors)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, int ** neighborlist) |
-| void | **[writeneighbors](Files/triangle_8cpp.md#function-writeneighbors)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * neighborfilename, int argc, char ** argv) |
-| [if](Files/triangle_8cpp.md#function-if) * | **[neighborlist](Files/triangle_8cpp.md#function-neighborlist)**(int * ) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "%ld %d\n" , [m](Files/triangle_8cpp.md#function-m)->triangles. items, 3 ) |
-| void | **[writeoff](Files/triangle_8cpp.md#function-writeoff)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b, char * offfilename, int argc, char ** argv) |
-| | **[fprintf](Files/triangle_8cpp.md#function-fprintf)**([outfile](Files/triangle_8cpp.md#variable-outfile) , "OFF\n%ld %ld %ld\n" , [outvertices](Files/triangle_8cpp.md#variable-outvertices) , [m](Files/triangle_8cpp.md#function-m)->triangles. items, [m](Files/triangle_8cpp.md#function-m)-> edges) |
-| void | **[quality_statistics](Files/triangle_8cpp.md#function-quality-statistics)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**("Mesh quality statistics:\n\n" ) |
-| [smallestarea](Files/triangle_8cpp.md#variable-smallestarea) *[biggestarea](Files/triangle_8cpp.md#variable-biggestarea) * | **[if](Files/triangle_8cpp.md#function-if)**([smallestangle](Files/triangle_8cpp.md#variable-smallestangle) >=1. 0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([biggestangle](Files/triangle_8cpp.md#variable-biggestangle) >=1. 0) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Shortest edge: %16.5g | Longest edge: %16.5g\n" , [shortest](Files/triangle_8cpp.md#variable-shortest) , [longest](Files/triangle_8cpp.md#variable-longest) ) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Shortest altitude: %12.5g | Largest aspect ratio: %8.5g\n\n" , [minaltitude](Files/triangle_8cpp.md#variable-minaltitude) , [worstaspect](Files/triangle_8cpp.md#variable-worstaspect) ) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Triangle aspect ratio histogram:\n" ) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" 1.1547 - %-6.6g : %8d | %6.6g - %-6.6g : %8d\n" , [ratiotable](Files/triangle_8cpp.md#variable-ratiotable) [0], [aspecttable](Files/triangle_8cpp.md#variable-aspecttable) [0], [ratiotable](Files/triangle_8cpp.md#variable-ratiotable) [7], [ratiotable](Files/triangle_8cpp.md#variable-ratiotable) [8], [aspecttable](Files/triangle_8cpp.md#variable-aspecttable) [8]) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" %6.6g - %-6.6g : %8d | %6.6g - : %8d\n" , [ratiotable](Files/triangle_8cpp.md#variable-ratiotable) [6], [ratiotable](Files/triangle_8cpp.md#variable-ratiotable) [7], [aspecttable](Files/triangle_8cpp.md#variable-aspecttable) [7], [ratiotable](Files/triangle_8cpp.md#variable-ratiotable) [14], [aspecttable](Files/triangle_8cpp.md#variable-aspecttable) [15]) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" (Aspect ratio is [longest](Files/triangle_8cpp.md#variable-longest) edge divided by [shortest](Files/triangle_8cpp.md#variable-shortest) altitude)\n\n" ) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Smallest angle: %15.5g | Largest angle: %15.5g\n\n" , [smallestangle](Files/triangle_8cpp.md#variable-smallestangle) , [biggestangle](Files/triangle_8cpp.md#variable-biggestangle) ) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Angle histogram:\n" ) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**("\n" ) |
-| void | **[statistics](Files/triangle_8cpp.md#function-statistics)**(struct [mesh](Classes/structmesh.md) * m, struct [behavior](Classes/structbehavior.md) * b) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Input vertices: %d\n" , [m](Files/triangle_8cpp.md#function-m)-> invertices) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**("\n Mesh vertices: %ld\n" , [m](Files/triangle_8cpp.md#function-m)->vertices.items - [m](Files/triangle_8cpp.md#function-m)-> undeads) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Mesh triangles: %ld\n" , [m](Files/triangle_8cpp.md#function-m)->triangles. items) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Mesh edges: %ld\n" , [m](Files/triangle_8cpp.md#function-m)-> edges) |
-| | **[printf](Files/triangle_8cpp.md#function-printf)**(" Mesh exterior boundary edges: %ld\n" , [m](Files/triangle_8cpp.md#function-m)-> hullsize) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b](Files/triangle_8cpp.md#variable-b)->[poly](Files/triangle_8cpp.md#variable-poly)||[b](Files/triangle_8cpp.md#variable-b)-> refine) |
-| void | **[triangulate](Files/triangle_8cpp.md#function-triangulate)**(const char * triswitches, struct [triangulateio](Classes/structtriangulateio.md) * in, struct [triangulateio](Classes/structtriangulateio.md) * out, struct [triangulateio](Classes/structtriangulateio.md) * vorout) |
-| int | **[main](Files/triangle_8cpp.md#function-main)**(int argc, char ** argv) |
-| | **[parsecommandline](Files/triangle_8cpp.md#function-parsecommandline)**(1 , & triswitches, & b) |
-| | **[parsecommandline](Files/triangle_8cpp.md#function-parsecommandline)**([argc](Files/triangle_8cpp.md#variable-argc) , [argv](Files/triangle_8cpp.md#variable-argv) , & b) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(!b. quiet) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(b. refine) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b.poly](Files/triangle_8cpp.md#variable-poly) && m.triangles.items > 0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(b.quality && m.triangles.items > 0) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(b. order, 1 ) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([vorout](Files/triangle_8cpp.md#variable-vorout) !  =(struct [triangulateio](Classes/structtriangulateio.md) *) NULL) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(b.nonodewritten|| b.noiterationnum &&m.readnodefile) |
-| | **[if](Files/triangle_8cpp.md#function-if)**([b.poly](Files/triangle_8cpp.md#variable-poly)||b. convex) |
-| | **[if](Files/triangle_8cpp.md#function-if)**(m. regions, 0 ) |
+| char * | **[readline](triangle_8cpp#function-readline)**() |
+| char * | **[findfield](triangle_8cpp#function-findfield)**() |
+| int | **[triunsuitable](triangle_8cpp#function-triunsuitable)**() |
+| int | **[triunsuitable](triangle_8cpp#function-triunsuitable)**([vertex](triangle_8cpp#typedef-vertex) triorg, [vertex](triangle_8cpp#typedef-vertex) tridest, [vertex](triangle_8cpp#typedef-vertex) triapex, REAL ) |
+| | **[if](triangle_8cpp#function-if)**([maxlen](triangle_8cpp#variable-maxlen) , 0.05 *([triorg](triangle_8cpp#variable-triorg)[0] *[triorg](triangle_8cpp#variable-triorg)[0]+[triorg](triangle_8cpp#variable-triorg)[1] *[triorg](triangle_8cpp#variable-triorg)[1])+0. 02) |
+| void | **[triexit](triangle_8cpp#function-triexit)**(int status) |
+| VOID * | **[trimalloc](triangle_8cpp#function-trimalloc)**(int size) |
+| | **[if](triangle_8cpp#function-if)**([memptr](triangle_8cpp#variable-memptr)  ==(VOID *) NULL) |
+| | **[return](triangle_8cpp#function-return)**([memptr](triangle_8cpp#variable-memptr) ) |
+| void | **[trifree](triangle_8cpp#function-trifree)**(void * memptr) |
+| void | **[syntax](triangle_8cpp#function-syntax)**() |
+| void | **[info](triangle_8cpp#function-info)**() |
+| void | **[internalerror](triangle_8cpp#function-internalerror)**() |
+| void | **[parsecommandline](triangle_8cpp#function-parsecommandline)**(int argc, const char ** argv, struct [behavior](structbehavior) * b) |
+| | **[for](triangle_8cpp#function-for)**() |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)-> innodefilename[0] =='\0') |
+| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".node" ) |
+| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".poly" ) |
+| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 4] , ".ele" ) |
+| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".area" ) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)-> goodangle ==1.0) |
+| [b](triangle_8cpp#variable-b)[goodangle](triangle_8cpp#variable-goodangle) * | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->refine &&[b](triangle_8cpp#variable-b)-> noiterationnum) |
+| | **[if](triangle_8cpp#function-if)**(![b](triangle_8cpp#variable-b)->refine &&![b](triangle_8cpp#variable-b)-> poly) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->refine||![b](triangle_8cpp#variable-b)-> poly) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->weighted && b->poly||b->quality) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->jettison &&[b](triangle_8cpp#variable-b)->nonodewritten &&![b](triangle_8cpp#variable-b)-> quiet) |
+| | **[strcpy](triangle_8cpp#function-strcpy)**([b](triangle_8cpp#variable-b)-> inpolyfilename, [b](triangle_8cpp#variable-b)-> innodefilename) |
+| | **[strcpy](triangle_8cpp#function-strcpy)**([workstring](triangle_8cpp#variable-workstring) , [b](triangle_8cpp#variable-b)-> innodefilename) |
+| | **[while](triangle_8cpp#function-while)**([workstring](triangle_8cpp#variable-workstring) ! [j] ='\0') |
+| | **[if](triangle_8cpp#function-if)**([increment](triangle_8cpp#variable-increment) , 0 ) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([increment](triangle_8cpp#variable-increment)  ==0) |
+| | **[sprintf](triangle_8cpp#function-sprintf)**([b](triangle_8cpp#variable-b)-> outnodefilename, [workstring](triangle_8cpp#variable-workstring) , [meshnumber](triangle_8cpp#variable-meshnumber)+ 1) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> outnodefilename, ".node" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> outpolyfilename, ".poly" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> outelefilename, ".ele" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> edgefilename, ".edge" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> vnodefilename, ".v.node" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> vedgefilename, ".v.edge" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> neighborfilename, ".neigh" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> offfilename, ".off" ) |
+| | **[strcat](triangle_8cpp#function-strcat)**([b](triangle_8cpp#variable-b)-> areafilename, ".area" ) |
+| void | **[printtriangle](triangle_8cpp#function-printtriangle)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * t) |
+| | **[printf](triangle_8cpp#function-printf)**("triangle [x](triangle_8cpp#variable-x)%lx with orientation %d:\n" , (unsigned long) [t](triangle_8cpp#variable-t)-> tri, [t](triangle_8cpp#variable-t)-> orient) |
+| | **[decode](triangle_8cpp#function-decode)**([t](triangle_8cpp#variable-t)-> tri[0], printtri ) |
+| | **[if](triangle_8cpp#function-if)**(printtri. tri ==[m](triangle_8cpp#function-m)->[dummytri](triangle_8cpp#variable-dummytri)) |
+| | **[decode](triangle_8cpp#function-decode)**([t](triangle_8cpp#variable-t)-> tri[1], printtri ) |
+| | **[decode](triangle_8cpp#function-decode)**([t](triangle_8cpp#variable-t)-> tri[2], printtri ) |
+| | **[if](triangle_8cpp#function-if)**([printvertex](triangle_8cpp#variable-printvertex)  ==([vertex](triangle_8cpp#typedef-vertex)) NULL) |
+| called is pointed to *void | **[dummyinit](triangle_8cpp#function-dummyinit)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int trianglebytes, int subsegbytes) |
+| void | **[initializevertexpool](triangle_8cpp#function-initializevertexpool)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| poolinit & | **[m](triangle_8cpp#function-m)**(REAL ) |
+| void | **[initializetrisubpools](triangle_8cpp#function-initializetrisubpools)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)->[eextras](triangle_8cpp#variable-eextras)+[b](triangle_8cpp#variable-b)-> regionattrib, 0 ) |
+| | **[if](triangle_8cpp#function-if)**(([b](triangle_8cpp#variable-b)->voronoi||[b](triangle_8cpp#variable-b)->neighbors) &&([trisize](triangle_8cpp#variable-trisize)< int(6 *sizeof([triangle](triangle_8cpp#typedef-triangle))+sizeof(int))) ) |
+| poolinit & | **[m](triangle_8cpp#function-m)**(2 *m->[invertices](triangle_8cpp#variable-invertices) - 2) |
+| void | **[triangledealloc](triangle_8cpp#function-triangledealloc)**(struct [mesh](structmesh) * m, [triangle](triangle_8cpp#typedef-triangle) * dyingtriangle) |
+| pooldealloc & | **[m](triangle_8cpp#function-m)**(VOID * ) |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[triangletraverse](triangle_8cpp#function-triangletraverse)**(struct [mesh](structmesh) * m) |
+| | **[if](triangle_8cpp#function-if)**([newtriangle](triangle_8cpp#variable-newtriangle)  ==([triangle](triangle_8cpp#typedef-triangle) *) NULL) |
+| | **[while](triangle_8cpp#function-while)**(deadtri([newtriangle](triangle_8cpp#variable-newtriangle)) ) |
+| void | **[subsegdealloc](triangle_8cpp#function-subsegdealloc)**(struct [mesh](structmesh) * m, [subseg](triangle_8cpp#typedef-subseg) * dyingsubseg) |
+| [subseg](triangle_8cpp#typedef-subseg) * | **[subsegtraverse](triangle_8cpp#function-subsegtraverse)**(struct [mesh](structmesh) * m) |
+| | **[if](triangle_8cpp#function-if)**([newsubseg](triangle_8cpp#variable-newsubseg)  ==([subseg](triangle_8cpp#typedef-subseg) *) NULL) |
+| | **[while](triangle_8cpp#function-while)**(deadsubseg([newsubseg](triangle_8cpp#variable-newsubseg)) ) |
+| void | **[vertexdealloc](triangle_8cpp#function-vertexdealloc)**(struct [mesh](structmesh) * m, [vertex](triangle_8cpp#typedef-vertex) dyingvertex) |
+| [vertex](triangle_8cpp#typedef-vertex) | **[vertextraverse](triangle_8cpp#function-vertextraverse)**(struct [mesh](structmesh) * m) |
+| | **[if](triangle_8cpp#function-if)**([newvertex](triangle_8cpp#variable-newvertex)  ==([vertex](triangle_8cpp#typedef-vertex)) NULL) |
+| | **[while](triangle_8cpp#function-while)**(vertextype([newvertex](triangle_8cpp#variable-newvertex))  ==DEADVERTEX) |
+| void | **[badsubsegdealloc](triangle_8cpp#function-badsubsegdealloc)**(struct [mesh](structmesh) * m, struct [badsubseg](structbadsubseg) * dyingseg) |
+| struct [badsubseg](structbadsubseg) * | **[badsubsegtraverse](triangle_8cpp#function-badsubsegtraverse)**(struct [mesh](structmesh) * m) |
+| | **[if](triangle_8cpp#function-if)**([newseg](triangle_8cpp#variable-newseg)  ==(struct [badsubseg](structbadsubseg) *) NULL) |
+| | **[while](triangle_8cpp#function-while)**([newseg](triangle_8cpp#variable-newseg)-> subsegorg ==([vertex](triangle_8cpp#typedef-vertex)) NULL) |
+| [vertex](triangle_8cpp#typedef-vertex) | **[getvertex](triangle_8cpp#function-getvertex)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int number) |
+| | **[if](triangle_8cpp#function-if)**([current](triangle_8cpp#variable-current)+[m](triangle_8cpp#function-m)->vertices.itemsfirstblock<= number) |
+| [return](triangle_8cpp#function-return)() | **[vertex](triangle_8cpp#function-vertex)**([foundvertex](triangle_8cpp#variable-foundvertex)+[m](triangle_8cpp#function-m)->vertices.itembytes * number - current) |
+| void | **[triangledeinit](triangle_8cpp#function-triangledeinit)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[trifree](triangle_8cpp#function-trifree)**((VOID *) [m](triangle_8cpp#function-m)-> dummytribase) |
+| void | **[maketriangle](triangle_8cpp#function-maketriangle)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * newotri) |
+| | **[for](triangle_8cpp#function-for)**([i](triangle_8cpp#variable-i)  =0;[i](triangle_8cpp#variable-i)< [m](triangle_8cpp#function-m)->[eextras](triangle_8cpp#variable-eextras);[i](triangle_8cpp#variable-i)++) |
+| void | **[makesubseg](triangle_8cpp#function-makesubseg)**(struct [mesh](structmesh) * m, struct [osub](structosub) * newsubseg) |
+| void | **[exactinit](triangle_8cpp#function-exactinit)**() |
+| int | **[fast_expansion_sum_zeroelim](triangle_8cpp#function-fast-expansion-sum-zeroelim)**(int elen, REAL * e, int flen, REAL * f, REAL * h) |
+| | **[if](triangle_8cpp#function-if)**(([fnow](triangle_8cpp#variable-fnow) > [enow](triangle_8cpp#variable-enow))  ==([fnow](triangle_8cpp#variable-fnow) > -[enow](triangle_8cpp#variable-enow))) |
+| | **[if](triangle_8cpp#function-if)**(([eindex](triangle_8cpp#variable-eindex)< [elen](triangle_8cpp#variable-elen)) &&([findex](triangle_8cpp#variable-findex)< [flen](triangle_8cpp#variable-flen)) ) |
+| | **[while](triangle_8cpp#function-while)**() |
+| | **[if](triangle_8cpp#function-if)**(([Q](triangle_8cpp#variable-q) !=0.0)||([hindex](triangle_8cpp#variable-hindex)==0) ) |
+| int | **[scale_expansion_zeroelim](triangle_8cpp#function-scale-expansion-zeroelim)**(int elen, REAL * e, REAL b, REAL * h) |
+| | **[Split](triangle_8cpp#function-split)**([b](triangle_8cpp#variable-b) , [bhi](triangle_8cpp#variable-bhi) , [blo](triangle_8cpp#variable-blo) ) |
+| | **[Two_Product_Presplit](triangle_8cpp#function-two-product-presplit)**([e](triangle_8cpp#variable-e) [0], [b](triangle_8cpp#variable-b) , [bhi](triangle_8cpp#variable-bhi) , [blo](triangle_8cpp#variable-blo) , [Q](triangle_8cpp#variable-q) , [hh](triangle_8cpp#variable-hh) ) |
+| | **[if](triangle_8cpp#function-if)**([hh](triangle_8cpp#variable-hh) !  =0) |
+| REAL | **[estimate](triangle_8cpp#function-estimate)**(int elen, REAL * e) |
+| REAL | **[counterclockwiseadapt](triangle_8cpp#function-counterclockwiseadapt)**([vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, REAL detsum) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acx](triangle_8cpp#variable-acx) , [bcy](triangle_8cpp#variable-bcy) , [detleft](triangle_8cpp#variable-detleft) , [detlefttail](triangle_8cpp#variable-detlefttail) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acy](triangle_8cpp#variable-acy) , [bcx](triangle_8cpp#variable-bcx) , [detright](triangle_8cpp#variable-detright) , [detrighttail](triangle_8cpp#variable-detrighttail) ) |
+| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([detleft](triangle_8cpp#variable-detleft) , [detlefttail](triangle_8cpp#variable-detlefttail) , [detright](triangle_8cpp#variable-detright) , [detrighttail](triangle_8cpp#variable-detrighttail) , [B3](triangle_8cpp#variable-b3) , [B](class_b) [2], [B](class_b) [1], [B](class_b) [0]) |
+| | **[if](triangle_8cpp#function-if)**(([det](triangle_8cpp#variable-det) >=[errbound](triangle_8cpp#variable-errbound))||(-[det](triangle_8cpp#variable-det) >=[errbound](triangle_8cpp#variable-errbound)) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pa](triangle_8cpp#variable-pa) [0], [pc](triangle_8cpp#function-pc) [0], [acx](triangle_8cpp#variable-acx) , [acxtail](triangle_8cpp#variable-acxtail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pb](triangle_8cpp#variable-pb) [0], [pc](triangle_8cpp#function-pc) [0], [bcx](triangle_8cpp#variable-bcx) , [bcxtail](triangle_8cpp#variable-bcxtail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pa](triangle_8cpp#variable-pa) [1], [pc](triangle_8cpp#function-pc) [1], [acy](triangle_8cpp#variable-acy) , [acytail](triangle_8cpp#variable-acytail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pb](triangle_8cpp#variable-pb) [1], [pc](triangle_8cpp#function-pc) [1], [bcy](triangle_8cpp#variable-bcy) , [bcytail](triangle_8cpp#variable-bcytail) ) |
+| | **[if](triangle_8cpp#function-if)**(([acxtail](triangle_8cpp#variable-acxtail)==0.0) &&([acytail](triangle_8cpp#variable-acytail)==0.0) &&([bcxtail](triangle_8cpp#variable-bcxtail)==0.0) &&([bcytail](triangle_8cpp#variable-bcytail)==0.0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acxtail](triangle_8cpp#variable-acxtail) , [bcy](triangle_8cpp#variable-bcy) , [s1](triangle_8cpp#variable-s1) , [s0](triangle_8cpp#variable-s0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acytail](triangle_8cpp#variable-acytail) , [bcx](triangle_8cpp#variable-bcx) , [t1](triangle_8cpp#variable-t1) , [t0](triangle_8cpp#variable-t0) ) |
+| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([s1](triangle_8cpp#variable-s1) , [s0](triangle_8cpp#variable-s0) , [t1](triangle_8cpp#variable-t1) , [t0](triangle_8cpp#variable-t0) , [u3](triangle_8cpp#variable-u3) , [u](triangle_8cpp#variable-u) [2], [u](triangle_8cpp#variable-u) [1], [u](triangle_8cpp#variable-u) [0]) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acx](triangle_8cpp#variable-acx) , [bcytail](triangle_8cpp#variable-bcytail) , [s1](triangle_8cpp#variable-s1) , [s0](triangle_8cpp#variable-s0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acy](triangle_8cpp#variable-acy) , [bcxtail](triangle_8cpp#variable-bcxtail) , [t1](triangle_8cpp#variable-t1) , [t0](triangle_8cpp#variable-t0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acxtail](triangle_8cpp#variable-acxtail) , [bcytail](triangle_8cpp#variable-bcytail) , [s1](triangle_8cpp#variable-s1) , [s0](triangle_8cpp#variable-s0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([acytail](triangle_8cpp#variable-acytail) , [bcxtail](triangle_8cpp#variable-bcxtail) , [t1](triangle_8cpp#variable-t1) , [t0](triangle_8cpp#variable-t0) ) |
+| | **[return](triangle_8cpp#function-return)**([D](class_d) [Dlength - 1]) |
+| REAL | **[counterclockwise](triangle_8cpp#function-counterclockwise)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc) |
+| | **[if](triangle_8cpp#function-if)**([detleft](triangle_8cpp#variable-detleft) , 0. 0) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**() |
+| [return](triangle_8cpp#function-return) | **[counterclockwiseadapt](triangle_8cpp#function-counterclockwiseadapt)**([pa](triangle_8cpp#variable-pa) , [pb](triangle_8cpp#variable-pb) , [pc](triangle_8cpp#function-pc) , [detsum](triangle_8cpp#variable-detsum) ) |
+| REAL | **[incircleadapt](triangle_8cpp#function-incircleadapt)**([vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, [vertex](triangle_8cpp#typedef-vertex) pd, REAL permanent) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([bdx](triangle_8cpp#variable-bdx) , [cdy](triangle_8cpp#variable-cdy) , [bdxcdy1](triangle_8cpp#variable-bdxcdy1) , [bdxcdy0](triangle_8cpp#variable-bdxcdy0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([cdx](triangle_8cpp#variable-cdx) , [bdy](triangle_8cpp#variable-bdy) , [cdxbdy1](triangle_8cpp#variable-cdxbdy1) , [cdxbdy0](triangle_8cpp#variable-cdxbdy0) ) |
+| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([bdxcdy1](triangle_8cpp#variable-bdxcdy1) , [bdxcdy0](triangle_8cpp#variable-bdxcdy0) , [cdxbdy1](triangle_8cpp#variable-cdxbdy1) , [cdxbdy0](triangle_8cpp#variable-cdxbdy0) , [bc3](triangle_8cpp#variable-bc3) , [bc](triangle_8cpp#variable-bc) [2], [bc](triangle_8cpp#variable-bc) [1], [bc](triangle_8cpp#variable-bc) [0]) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([cdx](triangle_8cpp#variable-cdx) , [ady](triangle_8cpp#variable-ady) , [cdxady1](triangle_8cpp#variable-cdxady1) , [cdxady0](triangle_8cpp#variable-cdxady0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([adx](triangle_8cpp#variable-adx) , [cdy](triangle_8cpp#variable-cdy) , [adxcdy1](triangle_8cpp#variable-adxcdy1) , [adxcdy0](triangle_8cpp#variable-adxcdy0) ) |
+| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([cdxady1](triangle_8cpp#variable-cdxady1) , [cdxady0](triangle_8cpp#variable-cdxady0) , [adxcdy1](triangle_8cpp#variable-adxcdy1) , [adxcdy0](triangle_8cpp#variable-adxcdy0) , [ca3](triangle_8cpp#variable-ca3) , [ca](triangle_8cpp#variable-ca) [2], [ca](triangle_8cpp#variable-ca) [1], [ca](triangle_8cpp#variable-ca) [0]) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([adx](triangle_8cpp#variable-adx) , [bdy](triangle_8cpp#variable-bdy) , [adxbdy1](triangle_8cpp#variable-adxbdy1) , [adxbdy0](triangle_8cpp#variable-adxbdy0) ) |
+| | **[Two_Product](triangle_8cpp#function-two-product)**([bdx](triangle_8cpp#variable-bdx) , [ady](triangle_8cpp#variable-ady) , [bdxady1](triangle_8cpp#variable-bdxady1) , [bdxady0](triangle_8cpp#variable-bdxady0) ) |
+| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([adxbdy1](triangle_8cpp#variable-adxbdy1) , [adxbdy0](triangle_8cpp#variable-adxbdy0) , [bdxady1](triangle_8cpp#variable-bdxady1) , [bdxady0](triangle_8cpp#variable-bdxady0) , [ab3](triangle_8cpp#variable-ab3) , [ab](triangle_8cpp#variable-ab) [2], [ab](triangle_8cpp#variable-ab) [1], [ab](triangle_8cpp#variable-ab) [0]) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pa](triangle_8cpp#variable-pa) [0], [pd](triangle_8cpp#variable-pd) [0], [adx](triangle_8cpp#variable-adx) , [adxtail](triangle_8cpp#variable-adxtail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pa](triangle_8cpp#variable-pa) [1], [pd](triangle_8cpp#variable-pd) [1], [ady](triangle_8cpp#variable-ady) , [adytail](triangle_8cpp#variable-adytail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pb](triangle_8cpp#variable-pb) [0], [pd](triangle_8cpp#variable-pd) [0], [bdx](triangle_8cpp#variable-bdx) , [bdxtail](triangle_8cpp#variable-bdxtail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pb](triangle_8cpp#variable-pb) [1], [pd](triangle_8cpp#variable-pd) [1], [bdy](triangle_8cpp#variable-bdy) , [bdytail](triangle_8cpp#variable-bdytail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pc](triangle_8cpp#function-pc) [0], [pd](triangle_8cpp#variable-pd) [0], [cdx](triangle_8cpp#variable-cdx) , [cdxtail](triangle_8cpp#variable-cdxtail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pc](triangle_8cpp#function-pc) [1], [pd](triangle_8cpp#variable-pd) [1], [cdy](triangle_8cpp#variable-cdy) , [cdytail](triangle_8cpp#variable-cdytail) ) |
+| | **[if](triangle_8cpp#function-if)**(([adxtail](triangle_8cpp#variable-adxtail)==0.0) &&([bdxtail](triangle_8cpp#variable-bdxtail)==0.0) &&([cdxtail](triangle_8cpp#variable-cdxtail)==0.0) &&([adytail](triangle_8cpp#variable-adytail)==0.0) &&([bdytail](triangle_8cpp#variable-bdytail)==0.0) &&([cdytail](triangle_8cpp#variable-cdytail)==0.0) ) |
+| | **[if](triangle_8cpp#function-if)**(([bdxtail](triangle_8cpp#variable-bdxtail) !=0.0)||([bdytail](triangle_8cpp#variable-bdytail) !=0.0)||([cdxtail](triangle_8cpp#variable-cdxtail) !=0.0)||([cdytail](triangle_8cpp#variable-cdytail) !=0.0) ) |
+| | **[if](triangle_8cpp#function-if)**(([cdxtail](triangle_8cpp#variable-cdxtail) !=0.0)||([cdytail](triangle_8cpp#variable-cdytail) !=0.0)||([adxtail](triangle_8cpp#variable-adxtail) !=0.0)||([adytail](triangle_8cpp#variable-adytail) !=0.0) ) |
+| | **[if](triangle_8cpp#function-if)**(([adxtail](triangle_8cpp#variable-adxtail) !=0.0)||([adytail](triangle_8cpp#variable-adytail) !=0.0)||([bdxtail](triangle_8cpp#variable-bdxtail) !=0.0)||([bdytail](triangle_8cpp#variable-bdytail) !=0.0) ) |
+| | **[if](triangle_8cpp#function-if)**([adxtail](triangle_8cpp#variable-adxtail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([adytail](triangle_8cpp#variable-adytail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([bdxtail](triangle_8cpp#variable-bdxtail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([bdytail](triangle_8cpp#variable-bdytail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([cdxtail](triangle_8cpp#variable-cdxtail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([cdytail](triangle_8cpp#variable-cdytail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**(([adxtail](triangle_8cpp#variable-adxtail) !=0.0)||([adytail](triangle_8cpp#variable-adytail) !=0.0) ) |
+| | **[if](triangle_8cpp#function-if)**(([bdxtail](triangle_8cpp#variable-bdxtail) !=0.0)||([bdytail](triangle_8cpp#variable-bdytail) !=0.0) ) |
+| | **[if](triangle_8cpp#function-if)**(([cdxtail](triangle_8cpp#variable-cdxtail) !=0.0)||([cdytail](triangle_8cpp#variable-cdytail) !=0.0) ) |
+| REAL | **[incircle](triangle_8cpp#function-incircle)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, [vertex](triangle_8cpp#typedef-vertex) pd) |
+| | **[if](triangle_8cpp#function-if)**(([det](triangle_8cpp#variable-det) > [errbound](triangle_8cpp#variable-errbound))||(-[det](triangle_8cpp#variable-det) > [errbound](triangle_8cpp#variable-errbound)) ) |
+| [return](triangle_8cpp#function-return) | **[incircleadapt](triangle_8cpp#function-incircleadapt)**([pa](triangle_8cpp#variable-pa) , [pb](triangle_8cpp#variable-pb) , [pc](triangle_8cpp#function-pc) , [pd](triangle_8cpp#variable-pd) , [permanent](triangle_8cpp#variable-permanent) ) |
+| REAL | **[orient3dadapt](triangle_8cpp#function-orient3dadapt)**([vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, [vertex](triangle_8cpp#typedef-vertex) pd, REAL aheight, REAL bheight, REAL cheight, REAL dheight, REAL permanent) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([aheight](triangle_8cpp#variable-aheight) , [dheight](triangle_8cpp#variable-dheight) , [adheight](triangle_8cpp#variable-adheight) , [adheighttail](triangle_8cpp#variable-adheighttail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([bheight](triangle_8cpp#variable-bheight) , [dheight](triangle_8cpp#variable-dheight) , [bdheight](triangle_8cpp#variable-bdheight) , [bdheighttail](triangle_8cpp#variable-bdheighttail) ) |
+| | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([cheight](triangle_8cpp#variable-cheight) , [dheight](triangle_8cpp#variable-dheight) , [cdheight](triangle_8cpp#variable-cdheight) , [cdheighttail](triangle_8cpp#variable-cdheighttail) ) |
+| | **[if](triangle_8cpp#function-if)**(([adxtail](triangle_8cpp#variable-adxtail)==0.0) &&([bdxtail](triangle_8cpp#variable-bdxtail)==0.0) &&([cdxtail](triangle_8cpp#variable-cdxtail)==0.0) &&([adytail](triangle_8cpp#variable-adytail)==0.0) &&([bdytail](triangle_8cpp#variable-bdytail)==0.0) &&([cdytail](triangle_8cpp#variable-cdytail)==0.0) &&([adheighttail](triangle_8cpp#variable-adheighttail)==0.0) &&([bdheighttail](triangle_8cpp#variable-bdheighttail)==0.0) &&([cdheighttail](triangle_8cpp#variable-cdheighttail)==0.0) ) |
+| | **[if](triangle_8cpp#function-if)**([adxtail](triangle_8cpp#variable-adxtail)  ==0.0) |
+| | **[if](triangle_8cpp#function-if)**([adheighttail](triangle_8cpp#variable-adheighttail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([bdheighttail](triangle_8cpp#variable-bdheighttail) !  =0.0) |
+| | **[if](triangle_8cpp#function-if)**([cdheighttail](triangle_8cpp#variable-cdheighttail) !  =0.0) |
+| REAL | **[orient3d](triangle_8cpp#function-orient3d)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, [vertex](triangle_8cpp#typedef-vertex) pd, REAL aheight, REAL bheight, REAL cheight, REAL dheight) |
+| [return](triangle_8cpp#function-return) | **[orient3dadapt](triangle_8cpp#function-orient3dadapt)**([pa](triangle_8cpp#variable-pa) , [pb](triangle_8cpp#variable-pb) , [pc](triangle_8cpp#function-pc) , [pd](triangle_8cpp#variable-pd) , [aheight](triangle_8cpp#variable-aheight) , [bheight](triangle_8cpp#variable-bheight) , [cheight](triangle_8cpp#variable-cheight) , [dheight](triangle_8cpp#variable-dheight) , [permanent](triangle_8cpp#variable-permanent) ) |
+| REAL | **[nonregular](triangle_8cpp#function-nonregular)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, [vertex](triangle_8cpp#typedef-vertex) pd) |
+| | **[if](triangle_8cpp#function-if)**(([dodist](triangle_8cpp#variable-dodist)< [aodist](triangle_8cpp#variable-aodist)) &&([dodist](triangle_8cpp#variable-dodist)< [dadist](triangle_8cpp#variable-dadist)) ) |
+| void | **[triangleinit](triangle_8cpp#function-triangleinit)**(struct [mesh](structmesh) * m) |
+| unsigned long | **[randomnation](triangle_8cpp#function-randomnation)**(unsigned int choices) |
+| [return](triangle_8cpp#function-return) | **[randomseed](triangle_8cpp#function-randomseed)**(714025l/choices+ 1) |
+| void | **[checkmesh](triangle_8cpp#function-checkmesh)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[if](triangle_8cpp#function-if)**(![b](triangle_8cpp#variable-b)-> quiet) |
+| | **[while](triangle_8cpp#function-while)**([triangleloop.tri](triangle_8cpp#variable-tri) !  =([triangle](triangle_8cpp#typedef-triangle) *) NULL) |
+| | **[if](triangle_8cpp#function-if)**([horrors](triangle_8cpp#variable-horrors)  ==0) |
+| void | **[checkdelaunay](triangle_8cpp#function-checkdelaunay)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| void | **[enqueuebadtriang](triangle_8cpp#function-enqueuebadtriang)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [badtriang](structbadtriang) * badtri) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)-> verbose, 2 ) |
+| | **[if](triangle_8cpp#function-if)**([badtri](triangle_8cpp#variable-badtri)->[key](triangle_8cpp#variable-key) >=1. 0) |
+| | **[while](triangle_8cpp#function-while)**(length , 2. 0) |
+| | **[if](triangle_8cpp#function-if)**([posexponent](triangle_8cpp#variable-posexponent) ) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)-> queuefront[queuenumber] ==(struct [badtriang](structbadtriang) *) NULL) |
+| void | **[enqueuebadtri](triangle_8cpp#function-enqueuebadtri)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * enqtri, REAL minedge, [vertex](triangle_8cpp#typedef-vertex) enqapex, [vertex](triangle_8cpp#typedef-vertex) enqorg, [vertex](triangle_8cpp#typedef-vertex) enqdest) |
+| | **[enqueuebadtriang](triangle_8cpp#function-enqueuebadtriang)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [newbad](triangle_8cpp#variable-newbad) ) |
+| struct [badtriang](structbadtriang) * | **[dequeuebadtriang](triangle_8cpp#function-dequeuebadtriang)**(struct [mesh](structmesh) * m) |
+| | **[if](triangle_8cpp#function-if)**([result](triangle_8cpp#variable-result)  ==[m](triangle_8cpp#function-m)->[queuetail](triangle_8cpp#variable-queuetail)[[m](triangle_8cpp#function-m)->firstnonemptyq]) |
+| int | **[checkseg4encroach](triangle_8cpp#function-checkseg4encroach)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [osub](structosub) * testsubseg) |
+| | **[if](triangle_8cpp#function-if)**([neighbortri.tri](triangle_8cpp#variable-tri) !  =[m](triangle_8cpp#function-m)->[dummytri](triangle_8cpp#variable-dummytri)) |
+| | **[stpivot](triangle_8cpp#function-stpivot)**([testsym](triangle_8cpp#variable-testsym) , neighbortri ) |
+| | **[if](triangle_8cpp#function-if)**([encroached](triangle_8cpp#variable-encroached) && !b->nobisect||((b->nobisect==1) &&(sides==2))) |
+| void | **[testtriangle](triangle_8cpp#function-testtriangle)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * testtri) |
+| | **[if](triangle_8cpp#function-if)**(([apexlen](triangle_8cpp#variable-apexlen)< [orglen](triangle_8cpp#variable-orglen)) &&([apexlen](triangle_8cpp#variable-apexlen)< [destlen](triangle_8cpp#variable-destlen)) ) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->[vararea](triangle_8cpp#variable-vararea)||[b](triangle_8cpp#variable-b)->fixedarea||[b](triangle_8cpp#variable-b)-> usertest) |
+| | **[if](triangle_8cpp#function-if)**([angle](triangle_8cpp#variable-angle) , [b](triangle_8cpp#variable-b)-> goodangle) |
+| void | **[makevertexmap](triangle_8cpp#function-makevertexmap)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| enum [locateresult](triangle_8cpp#enum-locateresult) | **[preciselocate](triangle_8cpp#function-preciselocate)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) searchpoint, struct [otri](structotri) * searchtri, int stopatsubsegment) |
+| | **[while](triangle_8cpp#function-while)**(1 ) |
+| enum [locateresult](triangle_8cpp#enum-locateresult) | **[locate](triangle_8cpp#function-locate)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) searchpoint, struct [otri](structotri) * searchtri) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)->[recenttri.tri](triangle_8cpp#variable-tri) !  =([triangle](triangle_8cpp#typedef-triangle) *) NULL) |
+| | **[while](triangle_8cpp#function-while)**(SAMPLEFACTOR *[m](triangle_8cpp#function-m)->[samples](triangle_8cpp#variable-samples) *[m](triangle_8cpp#function-m)->[samples](triangle_8cpp#variable-samples) *[m](triangle_8cpp#function-m)->[samples](triangle_8cpp#variable-samples)< [m](triangle_8cpp#function-m)->triangles. items) |
+| | **[while](triangle_8cpp#function-while)**([totalsamplesleft](triangle_8cpp#variable-totalsamplesleft) , 0 ) |
+| | **[if](triangle_8cpp#function-if)**(([torg](triangle_8cpp#variable-torg)[0]==[searchpoint](triangle_8cpp#variable-searchpoint)[0]) &&([torg](triangle_8cpp#variable-torg)[1]==[searchpoint](triangle_8cpp#variable-searchpoint)[1]) ) |
+| | **[if](triangle_8cpp#function-if)**(([tdest](triangle_8cpp#variable-tdest)[0]==[searchpoint](triangle_8cpp#variable-searchpoint)[0]) &&([tdest](triangle_8cpp#variable-tdest)[1]==[searchpoint](triangle_8cpp#variable-searchpoint)[1]) ) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([ahead](triangle_8cpp#variable-ahead)  ==0.0) |
+| [return](triangle_8cpp#function-return) | **[preciselocate](triangle_8cpp#function-preciselocate)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [searchpoint](triangle_8cpp#variable-searchpoint) , [searchtri](triangle_8cpp#variable-searchtri) , 0 ) |
+| void | **[insertsubseg](triangle_8cpp#function-insertsubseg)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * tri, int subsegmark) |
+| | **[if](triangle_8cpp#function-if)**(vertexmark([triorg](triangle_8cpp#variable-triorg))  ==0) |
+| | **[if](triangle_8cpp#function-if)**(vertexmark([tridest](triangle_8cpp#variable-tridest))  ==0) |
+| | **[if](triangle_8cpp#function-if)**(newsubseg. ss ==[m](triangle_8cpp#function-m)->dummysub) |
+| | **[if](triangle_8cpp#function-if)**(top. tri ==[m](triangle_8cpp#function-m)->[dummytri](triangle_8cpp#variable-dummytri)) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)-> checksegments) |
+| | **[apex](triangle_8cpp#function-apex)**([top](triangle_8cpp#variable-top) , [farvertex](triangle_8cpp#variable-farvertex) ) |
+| | **[lprev](triangle_8cpp#function-lprev)**([top](triangle_8cpp#variable-top) , topleft ) |
+| | **[sym](triangle_8cpp#function-sym)**(topleft , toplcasing ) |
+| | **[lnext](triangle_8cpp#function-lnext)**([top](triangle_8cpp#variable-top) , [topright](triangle_8cpp#variable-topright) ) |
+| | **[sym](triangle_8cpp#function-sym)**([topright](triangle_8cpp#variable-topright) , [toprcasing](triangle_8cpp#variable-toprcasing) ) |
+| | **[sym](triangle_8cpp#function-sym)**(botleft , botlcasing ) |
+| | **[sym](triangle_8cpp#function-sym)**([botright](triangle_8cpp#variable-botright) , [botrcasing](triangle_8cpp#variable-botrcasing) ) |
+| | **[bond](triangle_8cpp#function-bond)**(topleft , botlcasing ) |
+| | **[bond](triangle_8cpp#function-bond)**(botleft , [botrcasing](triangle_8cpp#variable-botrcasing) ) |
+| | **[bond](triangle_8cpp#function-bond)**([botright](triangle_8cpp#variable-botright) , [toprcasing](triangle_8cpp#variable-toprcasing) ) |
+| | **[bond](triangle_8cpp#function-bond)**([topright](triangle_8cpp#variable-topright) , toplcasing ) |
+| | **[setorg](triangle_8cpp#function-setorg)**([top](triangle_8cpp#variable-top) , [botvertex](triangle_8cpp#variable-botvertex) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**([top](triangle_8cpp#variable-top) , [farvertex](triangle_8cpp#variable-farvertex) ) |
+| | **[setapex](triangle_8cpp#function-setapex)**([top](triangle_8cpp#variable-top) , [leftvertex](triangle_8cpp#variable-leftvertex) ) |
+| void | **[unflip](triangle_8cpp#function-unflip)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * flipedge) |
+| | **[bond](triangle_8cpp#function-bond)**(topleft , [toprcasing](triangle_8cpp#variable-toprcasing) ) |
+| | **[bond](triangle_8cpp#function-bond)**(botleft , toplcasing ) |
+| | **[bond](triangle_8cpp#function-bond)**([botright](triangle_8cpp#variable-botright) , botlcasing ) |
+| | **[bond](triangle_8cpp#function-bond)**([topright](triangle_8cpp#variable-topright) , [botrcasing](triangle_8cpp#variable-botrcasing) ) |
+| | **[setorg](triangle_8cpp#function-setorg)**([top](triangle_8cpp#variable-top) , [farvertex](triangle_8cpp#variable-farvertex) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**([top](triangle_8cpp#variable-top) , [botvertex](triangle_8cpp#variable-botvertex) ) |
+| | **[setapex](triangle_8cpp#function-setapex)**([top](triangle_8cpp#variable-top) , [rightvertex](triangle_8cpp#variable-rightvertex) ) |
+| enum [insertvertexresult](triangle_8cpp#enum-insertvertexresult) | **[insertvertex](triangle_8cpp#function-insertvertex)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) newvertex, struct [otri](structotri) * searchtri, struct [osub](structosub) * splitseg, int segmentflaws, int triflaws) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)-> verbose, 1 ) |
+| | **[if](triangle_8cpp#function-if)**([splitseg](triangle_8cpp#variable-splitseg)  ==(struct [osub](structosub) *) NULL) |
+| | **[if](triangle_8cpp#function-if)**([intersect](triangle_8cpp#variable-intersect)  ==[ONVERTEX](triangle_8cpp#enumvalue-onvertex)) |
+| | **[if](triangle_8cpp#function-if)**(([intersect](triangle_8cpp#variable-intersect)==[ONEDGE](triangle_8cpp#enumvalue-onedge))||([intersect](triangle_8cpp#variable-intersect)==[OUTSIDE](triangle_8cpp#enumvalue-outside)) ) |
+| | **[lprev](triangle_8cpp#function-lprev)**(horiz , [botright](triangle_8cpp#variable-botright) ) |
+| | **[maketriangle](triangle_8cpp#function-maketriangle)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & newbotleft) |
+| | **[org](triangle_8cpp#function-org)**(horiz , [rightvertex](triangle_8cpp#variable-rightvertex) ) |
+| | **[destT](triangle_8cpp#function-destt)**(horiz , [leftvertex](triangle_8cpp#variable-leftvertex) ) |
+| | **[apex](triangle_8cpp#function-apex)**(horiz , [botvertex](triangle_8cpp#variable-botvertex) ) |
+| | **[setorg](triangle_8cpp#function-setorg)**(newbotleft , [leftvertex](triangle_8cpp#variable-leftvertex) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**(newbotleft , [botvertex](triangle_8cpp#variable-botvertex) ) |
+| | **[setapex](triangle_8cpp#function-setapex)**(newbotleft , [newvertex](triangle_8cpp#variable-newvertex) ) |
+| | **[setorg](triangle_8cpp#function-setorg)**([newbotright](triangle_8cpp#variable-newbotright) , [botvertex](triangle_8cpp#variable-botvertex) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**([newbotright](triangle_8cpp#variable-newbotright) , [rightvertex](triangle_8cpp#variable-rightvertex) ) |
+| | **[setapex](triangle_8cpp#function-setapex)**([newbotright](triangle_8cpp#variable-newbotright) , [newvertex](triangle_8cpp#variable-newvertex) ) |
+| | **[setapex](triangle_8cpp#function-setapex)**(horiz , [newvertex](triangle_8cpp#variable-newvertex) ) |
+| | **[bond](triangle_8cpp#function-bond)**(newbotleft , botlcasing ) |
+| | **[bond](triangle_8cpp#function-bond)**([newbotright](triangle_8cpp#variable-newbotright) , [botrcasing](triangle_8cpp#variable-botrcasing) ) |
+| | **[lnextself](triangle_8cpp#function-lnextself)**(newbotleft ) |
+| | **[lprevself](triangle_8cpp#function-lprevself)**([newbotright](triangle_8cpp#variable-newbotright) ) |
+| | **[bond](triangle_8cpp#function-bond)**(newbotleft , [newbotright](triangle_8cpp#variable-newbotright) ) |
+| | **[bond](triangle_8cpp#function-bond)**(botleft , newbotleft ) |
+| | **[bond](triangle_8cpp#function-bond)**([botright](triangle_8cpp#variable-botright) , [newbotright](triangle_8cpp#variable-newbotright) ) |
+| | **[org](triangle_8cpp#function-org)**(horiz , [first](triangle_8cpp#variable-first) ) |
+| void | **[triangulatepolygon](triangle_8cpp#function-triangulatepolygon)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * firstedge, struct [otri](structotri) * lastedge, int edgecount, int doflip, int triflaws) |
+| | **[destT](triangle_8cpp#function-destt)**([besttri](triangle_8cpp#variable-besttri) , [bestvertex](triangle_8cpp#variable-bestvertex) ) |
+| | **[otricopy](triangle_8cpp#function-otricopy)**([besttri](triangle_8cpp#variable-besttri) , [testtri](triangle_8cpp#variable-testtri) ) |
+| | **[if](triangle_8cpp#function-if)**([bestnumber](triangle_8cpp#variable-bestnumber) , 1 ) |
+| | **[if](triangle_8cpp#function-if)**([doflip](triangle_8cpp#variable-doflip) ) |
+| | **[otricopy](triangle_8cpp#function-otricopy)**([besttri](triangle_8cpp#variable-besttri) , * lastedge) |
+| void | **[deletevertex](triangle_8cpp#function-deletevertex)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * deltri) |
+| | **[vertexdealloc](triangle_8cpp#function-vertexdealloc)**([m](triangle_8cpp#function-m) , [delvertex](triangle_8cpp#variable-delvertex) ) |
+| | **[while](triangle_8cpp#function-while)**(!otriequal *, countingtri) |
+| | **[if](triangle_8cpp#function-if)**([edgecount](triangle_8cpp#variable-edgecount) , 3 ) |
+| | **[sym](triangle_8cpp#function-sym)**(lefttri , leftcasing ) |
+| | **[oprev](triangle_8cpp#function-oprev)**([deltriright](triangle_8cpp#variable-deltriright) , [righttri](triangle_8cpp#variable-righttri) ) |
+| | **[sym](triangle_8cpp#function-sym)**([righttri](triangle_8cpp#variable-righttri) , [rightcasing](triangle_8cpp#variable-rightcasing) ) |
+| | **[bond](triangle_8cpp#function-bond)**([deltriright](triangle_8cpp#variable-deltriright) , [rightcasing](triangle_8cpp#variable-rightcasing) ) |
+| | **[tspivot](triangle_8cpp#function-tspivot)**(lefttri , leftsubseg ) |
+| | **[if](triangle_8cpp#function-if)**([leftsubseg.ss](triangle_8cpp#variable-ss) !  =[m](triangle_8cpp#function-m)->dummysub) |
+| | **[tspivot](triangle_8cpp#function-tspivot)**([righttri](triangle_8cpp#variable-righttri) , [rightsubseg](triangle_8cpp#variable-rightsubseg) ) |
+| | **[if](triangle_8cpp#function-if)**([rightsubseg.ss](triangle_8cpp#variable-ss) !  =[m](triangle_8cpp#function-m)->dummysub) |
+| | **[org](triangle_8cpp#function-org)**(lefttri , [neworg](triangle_8cpp#variable-neworg) ) |
+| | **[triangledealloc](triangle_8cpp#function-triangledealloc)**([m](triangle_8cpp#function-m) , lefttri. tri) |
+| | **[triangledealloc](triangle_8cpp#function-triangledealloc)**([m](triangle_8cpp#function-m) , righttri. tri) |
+| void | **[undovertex](triangle_8cpp#function-undovertex)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[while](triangle_8cpp#function-while)**([m](triangle_8cpp#function-m)->lastflip !  =(struct [flipstacker](structflipstacker) *) NULL) |
+| void | **[vertexsort](triangle_8cpp#function-vertexsort)**([vertex](triangle_8cpp#typedef-vertex) * sortarray, int arraysize) |
+| | **[if](triangle_8cpp#function-if)**([arraysize](triangle_8cpp#variable-arraysize)  ==2) |
+| | **[if](triangle_8cpp#function-if)**([left](triangle_8cpp#variable-left) , 1 ) |
+| void | **[vertexmedian](triangle_8cpp#function-vertexmedian)**([vertex](triangle_8cpp#typedef-vertex) * sortarray, int arraysize, int median, int axis) |
+| | **[if](triangle_8cpp#function-if)**([left](triangle_8cpp#variable-left) , [median](triangle_8cpp#variable-median) ) |
+| void | **[alternateaxes](triangle_8cpp#function-alternateaxes)**([vertex](triangle_8cpp#typedef-vertex) * sortarray, int arraysize, int axis) |
+| | **[if](triangle_8cpp#function-if)**([arraysize](triangle_8cpp#variable-arraysize)<= 3) |
+| | **[vertexmedian](triangle_8cpp#function-vertexmedian)**([sortarray](triangle_8cpp#variable-sortarray) , [arraysize](triangle_8cpp#variable-arraysize) , [divider](triangle_8cpp#variable-divider) , [axis](triangle_8cpp#variable-axis) ) |
+| | **[if](triangle_8cpp#function-if)**([arraysize](triangle_8cpp#variable-arraysize) - [divider](triangle_8cpp#variable-divider) >= 2) |
+| void | **[mergehulls](triangle_8cpp#function-mergehulls)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * farleft, struct [otri](structotri) * innerleft, struct [otri](structotri) * innerright, struct [otri](structotri) * farright, int axis) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->[dwyer](triangle_8cpp#variable-dwyer) && axis==1) |
+| | **[if](triangle_8cpp#function-if)**([counterclockwise](triangle_8cpp#function-counterclockwise)([m](triangle_8cpp#function-m), [b](triangle_8cpp#variable-b), [innerleftdest](triangle_8cpp#variable-innerleftdest), [innerleftapex](triangle_8cpp#variable-innerleftapex), [innerrightorg](triangle_8cpp#variable-innerrightorg)) , 0. 0) |
+| | **[if](triangle_8cpp#function-if)**([counterclockwise](triangle_8cpp#function-counterclockwise)([m](triangle_8cpp#function-m), [b](triangle_8cpp#variable-b), [innerrightapex](triangle_8cpp#variable-innerrightapex), [innerrightorg](triangle_8cpp#variable-innerrightorg), [innerleftdest](triangle_8cpp#variable-innerleftdest)) , 0. 0) |
+| | **[while](triangle_8cpp#function-while)**([changemade](triangle_8cpp#variable-changemade) ) |
+| | **[bond](triangle_8cpp#function-bond)**([baseedge](triangle_8cpp#variable-baseedge) , * innerleft) |
+| | **[lnextself](triangle_8cpp#function-lnextself)**([baseedge](triangle_8cpp#variable-baseedge) ) |
+| | **[setorg](triangle_8cpp#function-setorg)**([baseedge](triangle_8cpp#variable-baseedge) , [innerrightorg](triangle_8cpp#variable-innerrightorg) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**([baseedge](triangle_8cpp#variable-baseedge) , [innerleftdest](triangle_8cpp#variable-innerleftdest) ) |
+| | **[if](triangle_8cpp#function-if)**([innerleftdest](triangle_8cpp#variable-innerleftdest)  ==[farleftpt](triangle_8cpp#variable-farleftpt)) |
+| | **[if](triangle_8cpp#function-if)**([innerrightorg](triangle_8cpp#variable-innerrightorg)  ==[farrightpt](triangle_8cpp#variable-farrightpt)) |
+| | **[apex](triangle_8cpp#function-apex)**(leftcand , [upperleft](triangle_8cpp#variable-upperleft) ) |
+| | **[apex](triangle_8cpp#function-apex)**(rightcand , [upperright](triangle_8cpp#variable-upperright) ) |
+| void | **[divconqrecurse](triangle_8cpp#function-divconqrecurse)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) * sortarray, int vertices, int axis, struct [otri](structotri) * farleft, struct [otri](structotri) * farright) |
+| | **[if](triangle_8cpp#function-if)**([vertices](triangle_8cpp#variable-vertices)  ==2) |
+| | **[divconqrecurse](triangle_8cpp#function-divconqrecurse)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [sortarray](triangle_8cpp#variable-sortarray) , [divider](triangle_8cpp#variable-divider) , 1 - axis, [farleft](triangle_8cpp#variable-farleft) , & innerleft) |
+| | **[divconqrecurse](triangle_8cpp#function-divconqrecurse)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & sortarray[divider], [vertices](triangle_8cpp#variable-vertices) - divider, 1 - axis, & innerright, [farright](triangle_8cpp#variable-farright) ) |
+| | **[mergehulls](triangle_8cpp#function-mergehulls)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [farleft](triangle_8cpp#variable-farleft) , & innerleft, & innerright, [farright](triangle_8cpp#variable-farright) , [axis](triangle_8cpp#variable-axis) ) |
+| long | **[removeghosts](triangle_8cpp#function-removeghosts)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * startghost) |
+| | **[symself](triangle_8cpp#function-symself)**([searchedge](triangle_8cpp#variable-searchedge) ) |
+| | **[lnext](triangle_8cpp#function-lnext)**([dissolveedge](triangle_8cpp#variable-dissolveedge) , [deadtriangle](triangle_8cpp#variable-deadtriangle) ) |
+| | **[lprevself](triangle_8cpp#function-lprevself)**([dissolveedge](triangle_8cpp#variable-dissolveedge) ) |
+| | **[symself](triangle_8cpp#function-symself)**([dissolveedge](triangle_8cpp#variable-dissolveedge) ) |
+| | **[dissolve](triangle_8cpp#function-dissolve)**([dissolveedge](triangle_8cpp#variable-dissolveedge) ) |
+| | **[sym](triangle_8cpp#function-sym)**([deadtriangle](triangle_8cpp#variable-deadtriangle) , [dissolveedge](triangle_8cpp#variable-dissolveedge) ) |
+| | **[triangledealloc](triangle_8cpp#function-triangledealloc)**([m](triangle_8cpp#function-m) , deadtriangle. tri) |
+| | **[while](triangle_8cpp#function-while)**(! otriequaldissolveedge, *startghost) |
+| long | **[divconqdelaunay](triangle_8cpp#function-divconqdelaunay)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[vertexsort](triangle_8cpp#function-vertexsort)**([sortarray](triangle_8cpp#variable-sortarray) , [m](triangle_8cpp#function-m)-> invertices) |
+| | **[for](triangle_8cpp#function-for)**([j](triangle_8cpp#variable-j)  =1;[j](triangle_8cpp#variable-j)< [m](triangle_8cpp#function-m)->[invertices](triangle_8cpp#variable-invertices);[j](triangle_8cpp#variable-j)++) |
+| | **[divconqrecurse](triangle_8cpp#function-divconqrecurse)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [sortarray](triangle_8cpp#variable-sortarray) , [i](triangle_8cpp#variable-i) , 0 , & hullleft, & hullright) |
+| | **[trifree](triangle_8cpp#function-trifree)**((VOID *) sortarray) |
+| [return](triangle_8cpp#function-return) | **[removeghosts](triangle_8cpp#function-removeghosts)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & hullleft) |
+| void | **[boundingbox](triangle_8cpp#function-boundingbox)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)->ymax - [m](triangle_8cpp#function-m)-> ymin, [width](triangle_8cpp#variable-width) ) |
+| | **[if](triangle_8cpp#function-if)**([width](triangle_8cpp#variable-width)  ==0.0) |
+| | **[setorg](triangle_8cpp#function-setorg)**(inftri , [m](triangle_8cpp#function-m)-> infvertex1) |
+| | **[setdest](triangle_8cpp#function-setdest)**(inftri , [m](triangle_8cpp#function-m)-> infvertex2) |
+| | **[setapex](triangle_8cpp#function-setapex)**(inftri , [m](triangle_8cpp#function-m)-> infvertex3) |
+| long | **[removebox](triangle_8cpp#function-removebox)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[symself](triangle_8cpp#function-symself)**([nextedge](triangle_8cpp#variable-nextedge) ) |
+| | **[lprev](triangle_8cpp#function-lprev)**([nextedge](triangle_8cpp#variable-nextedge) , finaledge ) |
+| | **[lnextself](triangle_8cpp#function-lnextself)**([nextedge](triangle_8cpp#variable-nextedge) ) |
+| | **[lprev](triangle_8cpp#function-lprev)**([nextedge](triangle_8cpp#variable-nextedge) , [searchedge](triangle_8cpp#variable-searchedge) ) |
+| | **[lnext](triangle_8cpp#function-lnext)**([nextedge](triangle_8cpp#variable-nextedge) , [checkedge](triangle_8cpp#variable-checkedge) ) |
+| | **[symself](triangle_8cpp#function-symself)**([checkedge](triangle_8cpp#variable-checkedge) ) |
+| | **[if](triangle_8cpp#function-if)**(checkedge. tri ==[m](triangle_8cpp#function-m)->[dummytri](triangle_8cpp#variable-dummytri)) |
+| | **[while](triangle_8cpp#function-while)**(! otriequalnextedge, finaledge) |
+| | **[triangledealloc](triangle_8cpp#function-triangledealloc)**([m](triangle_8cpp#function-m) , finaledge. tri) |
+| long | **[incrementaldelaunay](triangle_8cpp#function-incrementaldelaunay)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[boundingbox](triangle_8cpp#function-boundingbox)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) ) |
+| | **[while](triangle_8cpp#function-while)**([vertexloop](triangle_8cpp#variable-vertexloop) !  =([vertex](triangle_8cpp#typedef-vertex)) NULL) |
+| [return](triangle_8cpp#function-return) | **[removebox](triangle_8cpp#function-removebox)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) ) |
+| void | **[eventheapinsert](triangle_8cpp#function-eventheapinsert)**(struct [event](structevent) ** heap, int heapsize, struct [event](structevent) * newevent) |
+| | **[while](triangle_8cpp#function-while)**([notdone](triangle_8cpp#variable-notdone) ) |
+| void | **[eventheapify](triangle_8cpp#function-eventheapify)**(struct [event](structevent) ** heap, int heapsize, int eventnum) |
+| void | **[eventheapdelete](triangle_8cpp#function-eventheapdelete)**(struct [event](structevent) ** heap, int heapsize, int eventnum) |
+| | **[if](triangle_8cpp#function-if)**([eventnum](triangle_8cpp#variable-eventnum) , 0 ) |
+| | **[eventheapify](triangle_8cpp#function-eventheapify)**([heap](triangle_8cpp#variable-heap) , [heapsize](triangle_8cpp#variable-heapsize) - 1, [eventnum](triangle_8cpp#variable-eventnum) ) |
+| void | **[createeventheap](triangle_8cpp#function-createeventheap)**(struct [mesh](structmesh) * m, struct [event](structevent) *** eventheap, struct [event](structevent) ** events, struct [event](structevent) ** freeevents) |
+| int | **[rightofhyperbola](triangle_8cpp#function-rightofhyperbola)**(struct [mesh](structmesh) * m, struct [otri](structotri) * fronttri, [vertex](triangle_8cpp#typedef-vertex) newsite) |
+| | **[if](triangle_8cpp#function-if)**(([leftvertex](triangle_8cpp#variable-leftvertex)[1]< [rightvertex](triangle_8cpp#variable-rightvertex)[1])||(([leftvertex](triangle_8cpp#variable-leftvertex)[1]==[rightvertex](triangle_8cpp#variable-rightvertex)[1]) &&([leftvertex](triangle_8cpp#variable-leftvertex)[0]< [rightvertex](triangle_8cpp#variable-rightvertex)[0])) ) |
+| REAL | **[circletop](triangle_8cpp#function-circletop)**(struct [mesh](structmesh) * m, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, REAL ccwabc) |
+| [return](triangle_8cpp#function-return) | **[pc](triangle_8cpp#function-pc)**([xac](triangle_8cpp#variable-xac) *[bclen2](triangle_8cpp#variable-bclen2) - [xbc](triangle_8cpp#variable-xbc) *[aclen2](triangle_8cpp#variable-aclen2)+ sqrtaclen2 *bclen2 *ablen2) |
+| void | **[check4deadevent](triangle_8cpp#function-check4deadevent)**(struct [otri](structotri) * checktri, struct [event](structevent) ** freeevents, struct [event](structevent) ** eventheap, int * heapsize) |
+| | **[if](triangle_8cpp#function-if)**([eventvertex](triangle_8cpp#variable-eventvertex) !  =([vertex](triangle_8cpp#typedef-vertex)) NULL) |
+| struct [splaynode](structsplaynode) * | **[splay](triangle_8cpp#function-splay)**(struct [mesh](structmesh) * m, struct [splaynode](structsplaynode) * splaytree, [vertex](triangle_8cpp#typedef-vertex) searchpoint, struct [otri](structotri) * searchtri) |
+| | **[if](triangle_8cpp#function-if)**([splaytree](triangle_8cpp#variable-splaytree)  ==(struct [splaynode](structsplaynode) *) NULL) |
+| | **[destT](triangle_8cpp#function-destt)**([splaytree](triangle_8cpp#variable-splaytree)-> keyedge, [checkvertex](triangle_8cpp#variable-checkvertex) ) |
+| | **[if](triangle_8cpp#function-if)**([checkvertex](triangle_8cpp#variable-checkvertex)  ==[splaytree](triangle_8cpp#variable-splaytree)->keydest) |
+| | **[if](triangle_8cpp#function-if)**([lefttree](triangle_8cpp#variable-lefttree)  ==(struct [splaynode](structsplaynode) *) NULL) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([righttree](triangle_8cpp#variable-righttree)  ==(struct [splaynode](structsplaynode) *) NULL) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([lefttree](triangle_8cpp#variable-lefttree)-> rchild ==(struct [splaynode](structsplaynode) *) NULL) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([righttree](triangle_8cpp#variable-righttree)-> lchild ==(struct [splaynode](structsplaynode) *) NULL) |
+| | **[while](triangle_8cpp#function-while)**([leftright](triangle_8cpp#variable-leftright)->[rchild](triangle_8cpp#variable-rchild) !  =(struct [splaynode](structsplaynode) *) NULL) |
+| struct [splaynode](structsplaynode) * | **[splayinsert](triangle_8cpp#function-splayinsert)**(struct [mesh](structmesh) * m, struct [splaynode](structsplaynode) * splayroot, struct [otri](structotri) * newkey, [vertex](triangle_8cpp#typedef-vertex) searchpoint) |
+| | **[if](triangle_8cpp#function-if)**([splayroot](triangle_8cpp#variable-splayroot)  ==(struct [splaynode](structsplaynode) *) NULL) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([rightofhyperbola](triangle_8cpp#function-rightofhyperbola)([m](triangle_8cpp#function-m), &[splayroot](triangle_8cpp#variable-splayroot)->keyedge, [searchpoint](triangle_8cpp#variable-searchpoint)) ) |
+| struct [splaynode](structsplaynode) * | **[circletopinsert](triangle_8cpp#function-circletopinsert)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [splaynode](structsplaynode) * splayroot, struct [otri](structotri) * newkey, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, REAL topy) |
+| [return](triangle_8cpp#function-return) | **[splayinsert](triangle_8cpp#function-splayinsert)**([m](triangle_8cpp#function-m) , [splay](triangle_8cpp#function-splay)([m](triangle_8cpp#function-m), [splayroot](triangle_8cpp#variable-splayroot),([vertex](triangle_8cpp#typedef-vertex)) [searchpoint](triangle_8cpp#variable-searchpoint), &[dummytri](triangle_8cpp#variable-dummytri)) , [newkey](triangle_8cpp#variable-newkey) , ([vertex](triangle_8cpp#typedef-vertex)) searchpoint) |
+| struct [splaynode](structsplaynode) * | **[frontlocate](triangle_8cpp#function-frontlocate)**(struct [mesh](structmesh) * m, struct [splaynode](structsplaynode) * splayroot, struct [otri](structotri) * bottommost, [vertex](triangle_8cpp#typedef-vertex) searchvertex, struct [otri](structotri) * searchtri, int * farright) |
+| | **[while](triangle_8cpp#function-while)**(![farrightflag](triangle_8cpp#variable-farrightflag) && rightofhyperbolam, searchtri, searchvertex) |
+| long | **[sweeplinedelaunay](triangle_8cpp#function-sweeplinedelaunay)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| poolinit & | **[m](triangle_8cpp#function-m)**(struct [splaynode](structsplaynode) ) |
+| | **[createeventheap](triangle_8cpp#function-createeventheap)**([m](triangle_8cpp#function-m) , & eventheap, & events, & freeevents) |
+| | **[bond](triangle_8cpp#function-bond)**(lefttri , [righttri](triangle_8cpp#variable-righttri) ) |
+| | **[lnextself](triangle_8cpp#function-lnextself)**(lefttri ) |
+| | **[lprevself](triangle_8cpp#function-lprevself)**([righttri](triangle_8cpp#variable-righttri) ) |
+| | **[eventheapdelete](triangle_8cpp#function-eventheapdelete)**([eventheap](triangle_8cpp#variable-eventheap) , [heapsize](triangle_8cpp#variable-heapsize) , 0 ) |
+| | **[if](triangle_8cpp#function-if)**(([firstvertex](triangle_8cpp#variable-firstvertex)[0]==[secondvertex](triangle_8cpp#variable-secondvertex)[0]) &&([firstvertex](triangle_8cpp#variable-firstvertex)[1]==[secondvertex](triangle_8cpp#variable-secondvertex)[1]) ) |
+| | **[while](triangle_8cpp#function-while)**(([firstvertex](triangle_8cpp#variable-firstvertex)[0]==[secondvertex](triangle_8cpp#variable-secondvertex)[0]) &&([firstvertex](triangle_8cpp#variable-firstvertex)[1]==[secondvertex](triangle_8cpp#variable-secondvertex)[1]) ) |
+| | **[setorg](triangle_8cpp#function-setorg)**(lefttri , [firstvertex](triangle_8cpp#variable-firstvertex) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**(lefttri , [secondvertex](triangle_8cpp#variable-secondvertex) ) |
+| | **[setorg](triangle_8cpp#function-setorg)**([righttri](triangle_8cpp#variable-righttri) , [secondvertex](triangle_8cpp#variable-secondvertex) ) |
+| | **[setdest](triangle_8cpp#function-setdest)**([righttri](triangle_8cpp#variable-righttri) , [firstvertex](triangle_8cpp#variable-firstvertex) ) |
+| | **[lprev](triangle_8cpp#function-lprev)**(lefttri , [bottommost](triangle_8cpp#variable-bottommost) ) |
+| | **[while](triangle_8cpp#function-while)**([heapsize](triangle_8cpp#variable-heapsize) , 0 ) |
+| | **[lprevself](triangle_8cpp#function-lprevself)**([bottommost](triangle_8cpp#variable-bottommost) ) |
+| long | **[delaunay](triangle_8cpp#function-delaunay)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[initializetrisubpools](triangle_8cpp#function-initializetrisubpools)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) ) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)->triangles. items ==0) |
+| int | **[reconstruct](triangle_8cpp#function-reconstruct)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int * trianglelist, REAL * triangleattriblist, REAL * trianglearealist, int elements, int corners, int attribs, int * segmentlist, int * segmentmarkerlist, int numberofsegments) |
+| long | **[reconstruct](triangle_8cpp#function-reconstruct)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * elefilename, char * areafilename, char * polyfilename, FILE * polyfile) |
+| | **[if](triangle_8cpp#function-if)**([elefile](triangle_8cpp#variable-elefile)  ==(FILE *) NULL) |
+| | **[for](triangle_8cpp#function-for)**([elementnumber](triangle_8cpp#variable-elementnumber)  =1;[elementnumber](triangle_8cpp#variable-elementnumber)<=[m](triangle_8cpp#function-m)->[inelements](triangle_8cpp#variable-inelements);[elementnumber](triangle_8cpp#variable-elementnumber)++) |
+| | **[fclose](triangle_8cpp#function-fclose)**([elefile](triangle_8cpp#variable-elefile) ) |
+| enum [finddirectionresult](triangle_8cpp#enum-finddirectionresult) | **[finddirection](triangle_8cpp#function-finddirection)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * searchtri, [vertex](triangle_8cpp#typedef-vertex) searchpoint) |
+| | **[if](triangle_8cpp#function-if)**([leftflag](triangle_8cpp#variable-leftflag) && rightflag) |
+| | **[while](triangle_8cpp#function-while)**([leftflag](triangle_8cpp#variable-leftflag) ) |
+| | **[while](triangle_8cpp#function-while)**([rightflag](triangle_8cpp#variable-rightflag) ) |
+| | **[if](triangle_8cpp#function-if)**([leftccw](triangle_8cpp#variable-leftccw)  ==0.0) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([rightccw](triangle_8cpp#variable-rightccw)  ==0.0) |
+| void | **[segmentintersection](triangle_8cpp#function-segmentintersection)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * splittri, struct [osub](structosub) * splitsubseg, [vertex](triangle_8cpp#typedef-vertex) endpoint2) |
+| | **[if](triangle_8cpp#function-if)**([denom](triangle_8cpp#variable-denom)  ==0.0) |
+| | **[setvertexmark](triangle_8cpp#function-setvertexmark)**([newvertex](triangle_8cpp#variable-newvertex) , markT * splitsubseg) |
+| | **[setvertextype](triangle_8cpp#function-setvertextype)**([newvertex](triangle_8cpp#variable-newvertex) , INPUTVERTEX ) |
+| | **[if](triangle_8cpp#function-if)**([success](triangle_8cpp#variable-success) !  =[SUCCESSFULVERTEX](triangle_8cpp#enumvalue-successfulvertex)) |
+| | **[setvertex2tri](triangle_8cpp#function-setvertex2tri)**([newvertex](triangle_8cpp#variable-newvertex) , encode * splittri) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)-> steinerleft, 0 ) |
+| | **[sdissolve](triangle_8cpp#function-sdissolve)**([opposubseg](triangle_8cpp#variable-opposubseg) ) |
+| | **[while](triangle_8cpp#function-while)**([splitsubseg](triangle_8cpp#variable-splitsubseg)->[ss](triangle_8cpp#variable-ss) !  =[m](triangle_8cpp#function-m)->dummysub) |
+| | **[snextself](triangle_8cpp#function-snextself)**([opposubseg](triangle_8cpp#variable-opposubseg) ) |
+| | **[while](triangle_8cpp#function-while)**([opposubseg.ss](triangle_8cpp#variable-ss) !  =[m](triangle_8cpp#function-m)->dummysub) |
+| | **[if](triangle_8cpp#function-if)**(([leftvertex](triangle_8cpp#variable-leftvertex)[0]==[endpoint1](triangle_8cpp#variable-endpoint1)[0]) &&([leftvertex](triangle_8cpp#variable-leftvertex)[1]==[endpoint1](triangle_8cpp#variable-endpoint1)[1]) ) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**(([rightvertex](triangle_8cpp#variable-rightvertex)[0] !=[endpoint1](triangle_8cpp#variable-endpoint1)[0])||([rightvertex](triangle_8cpp#variable-rightvertex)[1] !=[endpoint1](triangle_8cpp#variable-endpoint1)[1]) ) |
+| int | **[scoutsegment](triangle_8cpp#function-scoutsegment)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * searchtri, [vertex](triangle_8cpp#typedef-vertex) endpoint2, int newmark) |
+| | **[if](triangle_8cpp#function-if)**((([leftvertex](triangle_8cpp#variable-leftvertex)[0]==[endpoint2](triangle_8cpp#variable-endpoint2)[0]) &&([leftvertex](triangle_8cpp#variable-leftvertex)[1]==[endpoint2](triangle_8cpp#variable-endpoint2)[1]))||(([rightvertex](triangle_8cpp#variable-rightvertex)[0]==[endpoint2](triangle_8cpp#variable-endpoint2)[0]) &&([rightvertex](triangle_8cpp#variable-rightvertex)[1]==[endpoint2](triangle_8cpp#variable-endpoint2)[1])) ) |
+| [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**([collinear](triangle_8cpp#variable-collinear)  ==[LEFTCOLLINEAR](triangle_8cpp#enumvalue-leftcollinear)) |
+| | **[tspivot](triangle_8cpp#function-tspivot)**(crosstri , [crosssubseg](triangle_8cpp#variable-crosssubseg) ) |
+| | **[if](triangle_8cpp#function-if)**(crosssubseg. ss ==[m](triangle_8cpp#function-m)->dummysub) |
+| | **[otricopy](triangle_8cpp#function-otricopy)**(crosstri , * searchtri) |
+| | **[insertsubseg](triangle_8cpp#function-insertsubseg)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [searchtri](triangle_8cpp#variable-searchtri) , [newmark](triangle_8cpp#variable-newmark) ) |
+| [return](triangle_8cpp#function-return) | **[scoutsegment](triangle_8cpp#function-scoutsegment)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [searchtri](triangle_8cpp#variable-searchtri) , [endpoint2](triangle_8cpp#variable-endpoint2) , [newmark](triangle_8cpp#variable-newmark) ) |
+| void | **[conformingedge](triangle_8cpp#function-conformingedge)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) endpoint1, [vertex](triangle_8cpp#typedef-vertex) endpoint2, int newmark) |
+| | **[setvertexmark](triangle_8cpp#function-setvertexmark)**([newvertex](triangle_8cpp#variable-newvertex) , [newmark](triangle_8cpp#variable-newmark) ) |
+| | **[setvertextype](triangle_8cpp#function-setvertextype)**([newvertex](triangle_8cpp#variable-newvertex) , SEGMENTVERTEX ) |
+| | **[if](triangle_8cpp#function-if)**([success](triangle_8cpp#variable-success)  ==[DUPLICATEVERTEX](triangle_8cpp#enumvalue-duplicatevertex)) |
+| | **[finddirection](triangle_8cpp#function-finddirection)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & searchtri2, [endpoint2](triangle_8cpp#variable-endpoint2) ) |
+| | **[if](triangle_8cpp#function-if)**(! scoutsegmentm, b, &searchtri1, endpoint1, newmark) |
+| | **[if](triangle_8cpp#function-if)**(! scoutsegmentm, b, &searchtri2, endpoint2, newmark) |
+| void | **[delaunayfixup](triangle_8cpp#function-delaunayfixup)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * fixuptri, int leftside) |
+| | **[sym](triangle_8cpp#function-sym)**(neartri , [fartri](triangle_8cpp#variable-fartri) ) |
+| | **[if](triangle_8cpp#function-if)**(fartri. tri ==[m](triangle_8cpp#function-m)->[dummytri](triangle_8cpp#variable-dummytri)) |
+| | **[tspivot](triangle_8cpp#function-tspivot)**(neartri , [faredge](triangle_8cpp#variable-faredge) ) |
+| | **[if](triangle_8cpp#function-if)**([faredge.ss](triangle_8cpp#variable-ss) !  =[m](triangle_8cpp#function-m)->dummysub) |
+| | **[apex](triangle_8cpp#function-apex)**(neartri , [nearvertex](triangle_8cpp#variable-nearvertex) ) |
+| | **[org](triangle_8cpp#function-org)**(neartri , [leftvertex](triangle_8cpp#variable-leftvertex) ) |
+| | **[destT](triangle_8cpp#function-destt)**(neartri , [rightvertex](triangle_8cpp#variable-rightvertex) ) |
+| | **[apex](triangle_8cpp#function-apex)**([fartri](triangle_8cpp#variable-fartri) , [farvertex](triangle_8cpp#variable-farvertex) ) |
+| | **[if](triangle_8cpp#function-if)**([leftside](triangle_8cpp#variable-leftside) ) |
+| | **[delaunayfixup](triangle_8cpp#function-delaunayfixup)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , [fixuptri](triangle_8cpp#variable-fixuptri) , [leftside](triangle_8cpp#variable-leftside) ) |
+| | **[delaunayfixup](triangle_8cpp#function-delaunayfixup)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & fartri, [leftside](triangle_8cpp#variable-leftside) ) |
+| void | **[constrainededge](triangle_8cpp#function-constrainededge)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [otri](structotri) * starttri, [vertex](triangle_8cpp#typedef-vertex) endpoint2, int newmark) const |
+| | **[flip](triangle_8cpp#function-flip)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & fixuptri) |
+| | **[if](triangle_8cpp#function-if)**(([farvertex](triangle_8cpp#variable-farvertex)[0]==[endpoint2](triangle_8cpp#variable-endpoint2)[0]) &&([farvertex](triangle_8cpp#variable-farvertex)[1]==[endpoint2](triangle_8cpp#variable-endpoint2)[1]) ) |
+| | **[if](triangle_8cpp#function-if)**([area](triangle_8cpp#variable-area)  ==0.0) |
+| | **[segmentintersection](triangle_8cpp#function-segmentintersection)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & fixuptri, & crosssubseg, [endpoint2](triangle_8cpp#variable-endpoint2) ) |
+| | **[while](triangle_8cpp#function-while)**(! done) |
+| | **[insertsubseg](triangle_8cpp#function-insertsubseg)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , & fixuptri, [newmark](triangle_8cpp#variable-newmark) ) |
+| | **[if](triangle_8cpp#function-if)**([collision](triangle_8cpp#variable-collision) ) |
+| void | **[insertsegment](triangle_8cpp#function-insertsegment)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) endpoint1, [vertex](triangle_8cpp#typedef-vertex) endpoint2, int newmark) |
+| | **[if](triangle_8cpp#function-if)**([encodedtri](triangle_8cpp#variable-encodedtri) !  =([triangle](triangle_8cpp#typedef-triangle)) NULL) |
+| | **[if](triangle_8cpp#function-if)**([checkvertex](triangle_8cpp#variable-checkvertex) !  =[endpoint1](triangle_8cpp#variable-endpoint1)) |
+| | **[otricopy](triangle_8cpp#function-otricopy)**(searchtri1 , [m](triangle_8cpp#function-m)-> recenttri) |
+| | **[if](triangle_8cpp#function-if)**([scoutsegment](triangle_8cpp#function-scoutsegment)([m](triangle_8cpp#function-m), [b](triangle_8cpp#variable-b), &searchtri1, [endpoint2](triangle_8cpp#variable-endpoint2), [newmark](triangle_8cpp#variable-newmark)) ) |
+| | **[org](triangle_8cpp#function-org)**(searchtri1 , [endpoint1](triangle_8cpp#variable-endpoint1) ) |
+| | **[otricopy](triangle_8cpp#function-otricopy)**(searchtri2 , [m](triangle_8cpp#function-m)-> recenttri) |
+| | **[if](triangle_8cpp#function-if)**([scoutsegment](triangle_8cpp#function-scoutsegment)([m](triangle_8cpp#function-m), [b](triangle_8cpp#variable-b), &searchtri2, [endpoint1](triangle_8cpp#variable-endpoint1), [newmark](triangle_8cpp#variable-newmark)) ) |
+| | **[org](triangle_8cpp#function-org)**(searchtri2 , [endpoint2](triangle_8cpp#variable-endpoint2) ) |
+| void | **[markhull](triangle_8cpp#function-markhull)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[symself](triangle_8cpp#function-symself)**(hulltri ) |
+| | **[otricopy](triangle_8cpp#function-otricopy)**(hulltri , [starttri](triangle_8cpp#variable-starttri) ) |
+| | **[lnextself](triangle_8cpp#function-lnextself)**(hulltri ) |
+| | **[oprev](triangle_8cpp#function-oprev)**(hulltri , [nexttri](triangle_8cpp#variable-nexttri) ) |
+| | **[while](triangle_8cpp#function-while)**([nexttri.tri](triangle_8cpp#variable-tri) !  =[m](triangle_8cpp#function-m)->[dummytri](triangle_8cpp#variable-dummytri)) |
+| | **[while](triangle_8cpp#function-while)**(! otriequalhulltri, starttri) |
+| void | **[formskeleton](triangle_8cpp#function-formskeleton)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int * segmentlist, int * segmentmarkerlist, int numberofsegments) |
+| void | **[formskeleton](triangle_8cpp#function-formskeleton)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, FILE * polyfile, char * polyfilename) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->convex||![b](triangle_8cpp#variable-b)-> poly) |
+| void | **[infecthull](triangle_8cpp#function-infecthull)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| void | **[plague](triangle_8cpp#function-plague)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[while](triangle_8cpp#function-while)**([virusloop](triangle_8cpp#variable-virusloop) !  =([triangle](triangle_8cpp#typedef-triangle) **) NULL) |
+| void | **[regionplague](triangle_8cpp#function-regionplague)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, REAL attribute, REAL area) |
+| void | **[carveholes](triangle_8cpp#function-carveholes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, REAL * holelist, int holes, REAL * regionlist, int regions) |
+| | **[if](triangle_8cpp#function-if)**(! b->quiet||(b->noholes &&b->convex)) |
+| | **[if](triangle_8cpp#function-if)**([regions](triangle_8cpp#variable-regions) , 0 ) |
+| | **[if](triangle_8cpp#function-if)**((([holes](triangle_8cpp#variable-holes) > 0) &&![b](triangle_8cpp#variable-b)->[noholes](triangle_8cpp#variable-noholes))||![b](triangle_8cpp#variable-b)->convex||([regions](triangle_8cpp#variable-regions) > 0) ) |
+| | **[if](triangle_8cpp#function-if)**(([holes](triangle_8cpp#variable-holes) > 0) &&![b](triangle_8cpp#variable-b)-> noholes) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)->viri. items, 0 ) |
+| void | **[tallyencs](triangle_8cpp#function-tallyencs)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[while](triangle_8cpp#function-while)**([subsegloop.ss](triangle_8cpp#variable-ss) !  =([subseg](triangle_8cpp#typedef-subseg) *) NULL) |
+| void | **[precisionerror](triangle_8cpp#function-precisionerror)**() |
+| void | **[splitencsegs](triangle_8cpp#function-splitencsegs)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int triflaws) |
+| | **[while](triangle_8cpp#function-while)**(([m](triangle_8cpp#function-m)->badsubsegs.items > 0) &&([m](triangle_8cpp#function-m)->[steinerleft](triangle_8cpp#variable-steinerleft) !=0) ) |
+| void | **[tallyfaces](triangle_8cpp#function-tallyfaces)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| void | **[splittriangle](triangle_8cpp#function-splittriangle)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, struct [badtriang](structbadtriang) * badtri) |
+| | **[decode](triangle_8cpp#function-decode)**([badtri](triangle_8cpp#variable-badtri)-> poortri, badotri ) |
+| | **[org](triangle_8cpp#function-org)**(badotri , [borg](triangle_8cpp#variable-borg) ) |
+| | **[destT](triangle_8cpp#function-destt)**(badotri , [bdest](triangle_8cpp#variable-bdest) ) |
+| | **[apex](triangle_8cpp#function-apex)**(badotri , [bapex](triangle_8cpp#variable-bapex) ) |
+| | **[if](triangle_8cpp#function-if)**(! deadtribadotri.tri) &&(borg==badtri->triangorg) &&(bdest==badtri->triangdest) &&(bapex==badtri->triangapex) |
+| void | **[enforcequality](triangle_8cpp#function-enforcequality)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| poolinit & | **[m](triangle_8cpp#function-m)**(struct [badsubseg](structbadsubseg) ) |
+| | **[tallyencs](triangle_8cpp#function-tallyencs)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) ) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->verbose && m->badsubsegs.items > 0) |
+| | **[splitencsegs](triangle_8cpp#function-splitencsegs)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) , 0 ) |
+| | **[if](triangle_8cpp#function-if)**(([b](triangle_8cpp#variable-b)->[minangle](triangle_8cpp#variable-minangle) > 0.0)||[b](triangle_8cpp#variable-b)->[vararea](triangle_8cpp#variable-vararea)||[b](triangle_8cpp#variable-b)->fixedarea||[b](triangle_8cpp#variable-b)-> usertest) |
+| | **[if](triangle_8cpp#function-if)**(![b](triangle_8cpp#variable-b)->[quiet](triangle_8cpp#variable-quiet) &&[b](triangle_8cpp#variable-b)->[conformdel](triangle_8cpp#variable-conformdel) && m->badsubsegs.items > 0) &&(m->steinerleft==0) |
+| void | **[highorder](triangle_8cpp#function-highorder)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| char * | **[readline](triangle_8cpp#function-readline)**(char * string, FILE * infile, char * infilename) |
+| | **[while](triangle_8cpp#function-while)**(*!='\0 '[result](triangle_8cpp#variable-result) &&*!='# '[result](triangle_8cpp#variable-result) &&*!='. '[result](triangle_8cpp#variable-result) &&*!='+ '[result](triangle_8cpp#variable-result) &&*!='- '[result](triangle_8cpp#variable-result) && (*result< '0')||(*result > '9')) |
+| | **[while](triangle_8cpp#function-while)**(*=='# '[result](triangle_8cpp#variable-result)||*=='\0 ' result) |
+| char * | **[findfield](triangle_8cpp#function-findfield)**(char * string) |
+| | **[while](triangle_8cpp#function-while)**(*!='\0 '[result](triangle_8cpp#variable-result) &&*!='# '[result](triangle_8cpp#variable-result) &&*!=' '[result](triangle_8cpp#variable-result) &&*!='\ ' t) |
+| void | **[readnodes](triangle_8cpp#function-readnodes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * nodefilename, char * polyfilename, FILE ** polyfile) |
+| | **[if](triangle_8cpp#function-if)**([m](triangle_8cpp#function-m)->[mesh_dim](triangle_8cpp#variable-mesh-dim) !  =2) |
+| | **[initializevertexpool](triangle_8cpp#function-initializevertexpool)**([m](triangle_8cpp#function-m) , [b](triangle_8cpp#variable-b) ) |
+| void | **[transfernodes](triangle_8cpp#function-transfernodes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, REAL * pointlist, REAL * pointattriblist, int * pointmarkerlist, int numberofpoints, int numberofpointattribs) |
+| void | **[readholes](triangle_8cpp#function-readholes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, FILE * polyfile, char * polyfilename, REAL ** hlist, int * holes, REAL ** rlist, int * regions) |
+| | **[if](triangle_8cpp#function-if)**(([b](triangle_8cpp#variable-b)->[regionattrib](triangle_8cpp#variable-regionattrib)||[b](triangle_8cpp#variable-b)->[vararea](triangle_8cpp#variable-vararea)) &&![b](triangle_8cpp#variable-b)-> refine) |
+| | **[fclose](triangle_8cpp#function-fclose)**([polyfile](triangle_8cpp#variable-polyfile) ) |
+| void | **[finishfile](triangle_8cpp#function-finishfile)**(FILE * outfile, int argc, char ** argv) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "# Generated by" ) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "\n" ) |
+| | **[fclose](triangle_8cpp#function-fclose)**([outfile](triangle_8cpp#variable-outfile) ) |
+| void | **[writenodes](triangle_8cpp#function-writenodes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, REAL ** pointlist, REAL ** pointattriblist, int ** pointmarkerlist) |
+| void | **[writenodes](triangle_8cpp#function-writenodes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * nodefilename, int argc, char ** argv) |
+| [if](triangle_8cpp#function-if) * | **[pointlist](triangle_8cpp#function-pointlist)**(REAL * ) |
+| | **[if](triangle_8cpp#function-if)**(([m](triangle_8cpp#function-m)->[nextras](triangle_8cpp#variable-nextras) > 0) &&(*== *REAL NULL) |
+| | **[if](triangle_8cpp#function-if)**(![b](triangle_8cpp#variable-b)->[nobound](triangle_8cpp#variable-nobound) &&(*== *int NULL) |
+| | **[if](triangle_8cpp#function-if)**([outfile](triangle_8cpp#variable-outfile)  ==(FILE *) NULL) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d %d %d\n" , [outvertices](triangle_8cpp#variable-outvertices) , [m](triangle_8cpp#function-m)-> mesh_dim, [m](triangle_8cpp#function-m)-> nextras, 1 - [b](triangle_8cpp#variable-b)-> nobound) |
+| | **[finishfile](triangle_8cpp#function-finishfile)**([outfile](triangle_8cpp#variable-outfile) , [argc](triangle_8cpp#variable-argc) , [argv](triangle_8cpp#variable-argv) ) |
+| void | **[numbernodes](triangle_8cpp#function-numbernodes)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| void | **[writeelements](triangle_8cpp#function-writeelements)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int ** trianglelist, REAL ** triangleattriblist) |
+| void | **[writeelements](triangle_8cpp#function-writeelements)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * elefilename, int argc, char ** argv) |
+| [if](triangle_8cpp#function-if) * | **[trianglelist](triangle_8cpp#function-trianglelist)**(int * ) |
+| | **[if](triangle_8cpp#function-if)**(([m](triangle_8cpp#function-m)->[eextras](triangle_8cpp#variable-eextras) > 0) &&(*== *REAL NULL) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d %d\n" , [m](triangle_8cpp#function-m)->triangles. items, ([b](triangle_8cpp#variable-b)->[order](triangle_8cpp#variable-order)+1) *([b](triangle_8cpp#variable-b)->[order](triangle_8cpp#variable-order)+2)/ 2, [m](triangle_8cpp#function-m)-> eextras) |
+| void | **[writepoly](triangle_8cpp#function-writepoly)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int ** segmentlist, int ** segmentmarkerlist) |
+| void | **[writepoly](triangle_8cpp#function-writepoly)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * polyfilename, REAL * holelist, int holes, REAL * regionlist, int regions, int argc, char ** argv) |
+| [if](triangle_8cpp#function-if) * | **[segmentlist](triangle_8cpp#function-segmentlist)**(int * ) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%d %d %d %d\n" , 0 , [m](triangle_8cpp#function-m)-> mesh_dim, [m](triangle_8cpp#function-m)-> nextras, 1 - [b](triangle_8cpp#variable-b)-> nobound) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d\n" , [m](triangle_8cpp#function-m)->subsegs. items, 1 - [b](triangle_8cpp#variable-b)-> nobound) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%d\n" , [holes](triangle_8cpp#variable-holes) ) |
+| | **[if](triangle_8cpp#function-if)**([holes](triangle_8cpp#variable-holes) , 0 ) |
+| void | **[writeedges](triangle_8cpp#function-writeedges)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int ** edgelist, int ** edgemarkerlist) |
+| void | **[writeedges](triangle_8cpp#function-writeedges)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * edgefilename, int argc, char ** argv) |
+| [if](triangle_8cpp#function-if) * | **[edgelist](triangle_8cpp#function-edgelist)**(int * ) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d\n" , [m](triangle_8cpp#function-m)-> edges, 1 - [b](triangle_8cpp#variable-b)-> nobound) |
+| void | **[writevoronoi](triangle_8cpp#function-writevoronoi)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, REAL ** vpointlist, REAL ** vpointattriblist, int ** vpointmarkerlist, int ** vedgelist, int ** vedgemarkerlist, REAL ** vnormlist) |
+| void | **[writevoronoi](triangle_8cpp#function-writevoronoi)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * vnodefilename, char * vedgefilename, int argc, char ** argv) |
+| [if](triangle_8cpp#function-if) * | **[vpointlist](triangle_8cpp#function-vpointlist)**(REAL * ) |
+| [if](triangle_8cpp#function-if) * | **[vpointattriblist](triangle_8cpp#function-vpointattriblist)**(REAL * ) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d %d %d\n" , [m](triangle_8cpp#function-m)->triangles. items, 2 , [m](triangle_8cpp#function-m)-> nextras, 0 ) |
+| [if](triangle_8cpp#function-if) * | **[vedgelist](triangle_8cpp#function-vedgelist)**(int * ) |
+| [if](triangle_8cpp#function-if) * | **[vnormlist](triangle_8cpp#function-vnormlist)**(REAL * ) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d\n" , [m](triangle_8cpp#function-m)-> edges, 0 ) |
+| void | **[writeneighbors](triangle_8cpp#function-writeneighbors)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, int ** neighborlist) |
+| void | **[writeneighbors](triangle_8cpp#function-writeneighbors)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * neighborfilename, int argc, char ** argv) |
+| [if](triangle_8cpp#function-if) * | **[neighborlist](triangle_8cpp#function-neighborlist)**(int * ) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "%ld %d\n" , [m](triangle_8cpp#function-m)->triangles. items, 3 ) |
+| void | **[writeoff](triangle_8cpp#function-writeoff)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, char * offfilename, int argc, char ** argv) |
+| | **[fprintf](triangle_8cpp#function-fprintf)**([outfile](triangle_8cpp#variable-outfile) , "OFF\n%ld %ld %ld\n" , [outvertices](triangle_8cpp#variable-outvertices) , [m](triangle_8cpp#function-m)->triangles. items, [m](triangle_8cpp#function-m)-> edges) |
+| void | **[quality_statistics](triangle_8cpp#function-quality-statistics)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[printf](triangle_8cpp#function-printf)**("Mesh quality statistics:\n\n" ) |
+| [smallestarea](triangle_8cpp#variable-smallestarea) *[biggestarea](triangle_8cpp#variable-biggestarea) * | **[if](triangle_8cpp#function-if)**([smallestangle](triangle_8cpp#variable-smallestangle) >=1. 0) |
+| | **[if](triangle_8cpp#function-if)**([biggestangle](triangle_8cpp#variable-biggestangle) >=1. 0) |
+| | **[printf](triangle_8cpp#function-printf)**(" Shortest edge: %16.5g | Longest edge: %16.5g\n" , [shortest](triangle_8cpp#variable-shortest) , [longest](triangle_8cpp#variable-longest) ) |
+| | **[printf](triangle_8cpp#function-printf)**(" Shortest altitude: %12.5g | Largest aspect ratio: %8.5g\n\n" , [minaltitude](triangle_8cpp#variable-minaltitude) , [worstaspect](triangle_8cpp#variable-worstaspect) ) |
+| | **[printf](triangle_8cpp#function-printf)**(" Triangle aspect ratio histogram:\n" ) |
+| | **[printf](triangle_8cpp#function-printf)**(" 1.1547 - %-6.6g : %8d | %6.6g - %-6.6g : %8d\n" , [ratiotable](triangle_8cpp#variable-ratiotable) [0], [aspecttable](triangle_8cpp#variable-aspecttable) [0], [ratiotable](triangle_8cpp#variable-ratiotable) [7], [ratiotable](triangle_8cpp#variable-ratiotable) [8], [aspecttable](triangle_8cpp#variable-aspecttable) [8]) |
+| | **[printf](triangle_8cpp#function-printf)**(" %6.6g - %-6.6g : %8d | %6.6g - : %8d\n" , [ratiotable](triangle_8cpp#variable-ratiotable) [6], [ratiotable](triangle_8cpp#variable-ratiotable) [7], [aspecttable](triangle_8cpp#variable-aspecttable) [7], [ratiotable](triangle_8cpp#variable-ratiotable) [14], [aspecttable](triangle_8cpp#variable-aspecttable) [15]) |
+| | **[printf](triangle_8cpp#function-printf)**(" (Aspect ratio is [longest](triangle_8cpp#variable-longest) edge divided by [shortest](triangle_8cpp#variable-shortest) altitude)\n\n" ) |
+| | **[printf](triangle_8cpp#function-printf)**(" Smallest angle: %15.5g | Largest angle: %15.5g\n\n" , [smallestangle](triangle_8cpp#variable-smallestangle) , [biggestangle](triangle_8cpp#variable-biggestangle) ) |
+| | **[printf](triangle_8cpp#function-printf)**(" Angle histogram:\n" ) |
+| | **[printf](triangle_8cpp#function-printf)**("\n" ) |
+| void | **[statistics](triangle_8cpp#function-statistics)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b) |
+| | **[printf](triangle_8cpp#function-printf)**(" Input vertices: %d\n" , [m](triangle_8cpp#function-m)-> invertices) |
+| | **[printf](triangle_8cpp#function-printf)**("\n Mesh vertices: %ld\n" , [m](triangle_8cpp#function-m)->vertices.items - [m](triangle_8cpp#function-m)-> undeads) |
+| | **[printf](triangle_8cpp#function-printf)**(" Mesh triangles: %ld\n" , [m](triangle_8cpp#function-m)->triangles. items) |
+| | **[printf](triangle_8cpp#function-printf)**(" Mesh edges: %ld\n" , [m](triangle_8cpp#function-m)-> edges) |
+| | **[printf](triangle_8cpp#function-printf)**(" Mesh exterior boundary edges: %ld\n" , [m](triangle_8cpp#function-m)-> hullsize) |
+| | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->[poly](triangle_8cpp#variable-poly)||[b](triangle_8cpp#variable-b)-> refine) |
+| void | **[triangulate](triangle_8cpp#function-triangulate)**(const char * triswitches, struct [triangulateio](structtriangulateio) * in, struct [triangulateio](structtriangulateio) * out, struct [triangulateio](structtriangulateio) * vorout) |
+| int | **[main](triangle_8cpp#function-main)**(int argc, char ** argv) |
+| | **[parsecommandline](triangle_8cpp#function-parsecommandline)**(1 , & triswitches, & b) |
+| | **[parsecommandline](triangle_8cpp#function-parsecommandline)**([argc](triangle_8cpp#variable-argc) , [argv](triangle_8cpp#variable-argv) , & b) |
+| | **[if](triangle_8cpp#function-if)**(!b. quiet) |
+| | **[if](triangle_8cpp#function-if)**(b. refine) |
+| | **[if](triangle_8cpp#function-if)**([b.poly](triangle_8cpp#variable-poly) && m.triangles.items > 0) |
+| | **[if](triangle_8cpp#function-if)**(b.quality && m.triangles.items > 0) |
+| | **[if](triangle_8cpp#function-if)**(b. order, 1 ) |
+| | **[if](triangle_8cpp#function-if)**([vorout](triangle_8cpp#variable-vorout) !  =(struct [triangulateio](structtriangulateio) *) NULL) |
+| | **[if](triangle_8cpp#function-if)**(b.nonodewritten|| b.noiterationnum &&m.readnodefile) |
+| | **[if](triangle_8cpp#function-if)**([b.poly](triangle_8cpp#variable-poly)||b. convex) |
+| | **[if](triangle_8cpp#function-if)**(m. regions, 0 ) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| REAL | **[splitter](Files/triangle_8cpp.md#variable-splitter)**  |
-| REAL | **[epsilon](Files/triangle_8cpp.md#variable-epsilon)**  |
-| REAL | **[resulterrbound](Files/triangle_8cpp.md#variable-resulterrbound)**  |
-| REAL | **[ccwerrboundA](Files/triangle_8cpp.md#variable-ccwerrbounda)**  |
-| REAL | **[ccwerrboundB](Files/triangle_8cpp.md#variable-ccwerrboundb)**  |
-| REAL | **[ccwerrboundC](Files/triangle_8cpp.md#variable-ccwerrboundc)**  |
-| REAL | **[iccerrboundA](Files/triangle_8cpp.md#variable-iccerrbounda)**  |
-| REAL | **[iccerrboundB](Files/triangle_8cpp.md#variable-iccerrboundb)**  |
-| REAL | **[iccerrboundC](Files/triangle_8cpp.md#variable-iccerrboundc)**  |
-| REAL | **[o3derrboundA](Files/triangle_8cpp.md#variable-o3derrbounda)**  |
-| REAL | **[o3derrboundB](Files/triangle_8cpp.md#variable-o3derrboundb)**  |
-| REAL | **[o3derrboundC](Files/triangle_8cpp.md#variable-o3derrboundc)**  |
-| unsigned long | **[randomseed](Files/triangle_8cpp.md#variable-randomseed)**  |
-| int[3] | **[plus1mod3](Files/triangle_8cpp.md#variable-plus1mod3)**  |
-| int[3] | **[minus1mod3](Files/triangle_8cpp.md#variable-minus1mod3)**  |
-| int | **[tridest](Files/triangle_8cpp.md#variable-tridest)**  |
-| int | **[triapex](Files/triangle_8cpp.md#variable-triapex)**  |
-| int [area](Files/triangle_8cpp.md#variable-area)[vertex](Files/triangle_8cpp.md#typedef-vertex) | **[triorg](Files/triangle_8cpp.md#variable-triorg)**  |
-| REAL | **[area](Files/triangle_8cpp.md#variable-area)**  |
-| REAL | **[dyoa](Files/triangle_8cpp.md#variable-dyoa)**  |
-| REAL | **[dyda](Files/triangle_8cpp.md#variable-dyda)**  |
-| REAL | **[dyod](Files/triangle_8cpp.md#variable-dyod)**  |
-| REAL | **[oalen](Files/triangle_8cpp.md#variable-oalen)**  |
-| REAL | **[dalen](Files/triangle_8cpp.md#variable-dalen)**  |
-| REAL | **[odlen](Files/triangle_8cpp.md#variable-odlen)**  |
-| REAL | **[maxlen](Files/triangle_8cpp.md#variable-maxlen)**  |
-| | **[dxoa](Files/triangle_8cpp.md#variable-dxoa)**  |
-| | **[dxda](Files/triangle_8cpp.md#variable-dxda)**  |
-| | **[dxod](Files/triangle_8cpp.md#variable-dxod)**  |
-| | **[else](Files/triangle_8cpp.md#variable-else)**  |
-| | **[memptr](Files/triangle_8cpp.md#variable-memptr)**  |
-| void | **[argv](Files/triangle_8cpp.md#variable-argv)**  |
-| void [b](Files/triangle_8cpp.md#variable-b) int | **[argc](Files/triangle_8cpp.md#variable-argc)**  |
-| struct [behavior](Classes/structbehavior.md) * | **[b](Files/triangle_8cpp.md#variable-b)**  |
-| int | **[meshnumber](Files/triangle_8cpp.md#variable-meshnumber)**  |
-| int | **[i](Files/triangle_8cpp.md#variable-i)**  |
-| int | **[j](Files/triangle_8cpp.md#variable-j)**  |
-| int | **[k](Files/triangle_8cpp.md#variable-k)**  |
-| char[FILENAMESIZE] | **[workstring](Files/triangle_8cpp.md#variable-workstring)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[poly](Files/triangle_8cpp.md#variable-poly)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[vararea](Files/triangle_8cpp.md#variable-vararea)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[regionattrib](Files/triangle_8cpp.md#variable-regionattrib)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[firstnumber](Files/triangle_8cpp.md#variable-firstnumber)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[edgesout](Files/triangle_8cpp.md#variable-edgesout)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[nobound](Files/triangle_8cpp.md#variable-nobound)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[noiterationnum](Files/triangle_8cpp.md#variable-noiterationnum)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[noholes](Files/triangle_8cpp.md#variable-noholes)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[incremental](Files/triangle_8cpp.md#variable-incremental)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[dwyer](Files/triangle_8cpp.md#variable-dwyer)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[splitseg](Files/triangle_8cpp.md#variable-splitseg)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[docheck](Files/triangle_8cpp.md#variable-docheck)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[nobisect](Files/triangle_8cpp.md#variable-nobisect)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[conformdel](Files/triangle_8cpp.md#variable-conformdel)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[steiner](Files/triangle_8cpp.md#variable-steiner)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[order](Files/triangle_8cpp.md#variable-order)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[minangle](Files/triangle_8cpp.md#variable-minangle)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[maxarea](Files/triangle_8cpp.md#variable-maxarea)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[quiet](Files/triangle_8cpp.md#variable-quiet)**  |
-| [b](Files/triangle_8cpp.md#variable-b)[0] | **[innodefilename](Files/triangle_8cpp.md#variable-innodefilename)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[usesegments](Files/triangle_8cpp.md#variable-usesegments)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[goodangle](Files/triangle_8cpp.md#variable-goodangle)**  |
-| | **[increment](Files/triangle_8cpp.md#variable-increment)**  |
-| void [t](Files/triangle_8cpp.md#variable-t) struct [mesh](Classes/structmesh.md) * | **[m](Files/triangle_8cpp.md#variable-m)**  |
-| struct [otri](Classes/structotri.md) * | **[t](Files/triangle_8cpp.md#variable-t)**  |
-| struct [osub](Classes/structosub.md) | **[printsh](Files/triangle_8cpp.md#variable-printsh)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[printvertex](Files/triangle_8cpp.md#variable-printvertex)**  |
-| called | **[dummytri](Files/triangle_8cpp.md#variable-dummytri)**  |
-| called is pointed to *void | **[trianglebytes](Files/triangle_8cpp.md#variable-trianglebytes)**  |
-| int | **[subsegbytes](Files/triangle_8cpp.md#variable-subsegbytes)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[dummytribase](Files/triangle_8cpp.md#variable-dummytribase)**  |
-| | **[alignptr](Files/triangle_8cpp.md#variable-alignptr)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[vertexmarkindex](Files/triangle_8cpp.md#variable-vertexmarkindex)**  |
-| | **[vertexsize](Files/triangle_8cpp.md#variable-vertexsize)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[highorderindex](Files/triangle_8cpp.md#variable-highorderindex)**  |
-| | **[trisize](Files/triangle_8cpp.md#variable-trisize)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[elemattribindex](Files/triangle_8cpp.md#variable-elemattribindex)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[areaboundindex](Files/triangle_8cpp.md#variable-areaboundindex)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[dyingtriangle](Files/triangle_8cpp.md#variable-dyingtriangle)**  |
-| | **[do](Files/triangle_8cpp.md#variable-do)**  |
-| [return](Files/triangle_8cpp.md#function-return) | **[newtriangle](Files/triangle_8cpp.md#variable-newtriangle)**  |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) * | **[dyingsubseg](Files/triangle_8cpp.md#variable-dyingsubseg)**  |
-| [return](Files/triangle_8cpp.md#function-return) | **[newsubseg](Files/triangle_8cpp.md#variable-newsubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[dyingvertex](Files/triangle_8cpp.md#variable-dyingvertex)**  |
-| [return](Files/triangle_8cpp.md#function-return) | **[newvertex](Files/triangle_8cpp.md#variable-newvertex)**  |
-| struct [badsubseg](Classes/structbadsubseg.md) * | **[dyingseg](Files/triangle_8cpp.md#variable-dyingseg)**  |
-| [return](Files/triangle_8cpp.md#function-return) | **[newseg](Files/triangle_8cpp.md#variable-newseg)**  |
-| int | **[number](Files/triangle_8cpp.md#variable-number)**  |
-| char * | **[foundvertex](Files/triangle_8cpp.md#variable-foundvertex)**  |
-| int | **[current](Files/triangle_8cpp.md#variable-current)**  |
-| | **[getblock](Files/triangle_8cpp.md#variable-getblock)**  |
-| struct [otri](Classes/structotri.md) * | **[newotri](Files/triangle_8cpp.md#variable-newotri)**  |
-| [newotri](Files/triangle_8cpp.md#variable-newotri) | **[tri](Files/triangle_8cpp.md#variable-tri)**  |
-| [newotri](Files/triangle_8cpp.md#variable-newotri) | **[orient](Files/triangle_8cpp.md#variable-orient)**  |
-| [newsubseg](Files/triangle_8cpp.md#variable-newsubseg)[0] | **[ss](Files/triangle_8cpp.md#variable-ss)**  |
-| [newsubseg](Files/triangle_8cpp.md#variable-newsubseg) | **[ssorient](Files/triangle_8cpp.md#variable-ssorient)**  |
-| int | **[e](Files/triangle_8cpp.md#variable-e)**  |
-| int | **[flen](Files/triangle_8cpp.md#variable-flen)**  |
-| int | **[f](Files/triangle_8cpp.md#variable-f)**  |
-| int [h](Files/triangle_8cpp.md#variable-h) int | **[elen](Files/triangle_8cpp.md#variable-elen)**  |
-| REAL * | **[h](Files/triangle_8cpp.md#variable-h)**  |
-| INEXACT REAL | **[Qnew](Files/triangle_8cpp.md#variable-qnew)**  |
-| INEXACT REAL | **[hh](Files/triangle_8cpp.md#variable-hh)**  |
-| INEXACT REAL | **[bvirt](Files/triangle_8cpp.md#variable-bvirt)**  |
-| REAL | **[avirt](Files/triangle_8cpp.md#variable-avirt)**  |
-| REAL | **[bround](Files/triangle_8cpp.md#variable-bround)**  |
-| REAL | **[around](Files/triangle_8cpp.md#variable-around)**  |
-| int | **[eindex](Files/triangle_8cpp.md#variable-eindex)**  |
-| int | **[findex](Files/triangle_8cpp.md#variable-findex)**  |
-| int | **[hindex](Files/triangle_8cpp.md#variable-hindex)**  |
-| REAL | **[enow](Files/triangle_8cpp.md#variable-enow)**  |
-| REAL | **[fnow](Files/triangle_8cpp.md#variable-fnow)**  |
-| INEXACT REAL | **[product1](Files/triangle_8cpp.md#variable-product1)**  |
-| REAL | **[product0](Files/triangle_8cpp.md#variable-product0)**  |
-| INEXACT REAL | **[c](Files/triangle_8cpp.md#variable-c)**  |
-| INEXACT REAL | **[abig](Files/triangle_8cpp.md#variable-abig)**  |
-| REAL | **[ahi](Files/triangle_8cpp.md#variable-ahi)**  |
-| REAL | **[alo](Files/triangle_8cpp.md#variable-alo)**  |
-| REAL | **[bhi](Files/triangle_8cpp.md#variable-bhi)**  |
-| REAL | **[blo](Files/triangle_8cpp.md#variable-blo)**  |
-| REAL | **[err1](Files/triangle_8cpp.md#variable-err1)**  |
-| REAL | **[err2](Files/triangle_8cpp.md#variable-err2)**  |
-| REAL | **[err3](Files/triangle_8cpp.md#variable-err3)**  |
-| | **[Q](Files/triangle_8cpp.md#variable-q)**  |
-| REAL | **[pb](Files/triangle_8cpp.md#variable-pb)**  |
-| REAL | **[pc](Files/triangle_8cpp.md#variable-pc)**  |
-| REAL [detsum](Files/triangle_8cpp.md#variable-detsum)[vertex](Files/triangle_8cpp.md#typedef-vertex) | **[pa](Files/triangle_8cpp.md#variable-pa)**  |
-| REAL | **[detsum](Files/triangle_8cpp.md#variable-detsum)**  |
-| REAL | **[acxtail](Files/triangle_8cpp.md#variable-acxtail)**  |
-| REAL | **[acytail](Files/triangle_8cpp.md#variable-acytail)**  |
-| REAL | **[bcxtail](Files/triangle_8cpp.md#variable-bcxtail)**  |
-| REAL | **[bcytail](Files/triangle_8cpp.md#variable-bcytail)**  |
-| INEXACT REAL | **[detleft](Files/triangle_8cpp.md#variable-detleft)**  |
-| INEXACT REAL | **[detright](Files/triangle_8cpp.md#variable-detright)**  |
-| REAL | **[detlefttail](Files/triangle_8cpp.md#variable-detlefttail)**  |
-| REAL | **[detrighttail](Files/triangle_8cpp.md#variable-detrighttail)**  |
-| REAL | **[det](Files/triangle_8cpp.md#variable-det)**  |
-| REAL | **[errbound](Files/triangle_8cpp.md#variable-errbound)**  |
-| REAL[4] | **[B](Files/triangle_8cpp.md#variable-b)**  |
-| REAL[8] | **[C1](Files/triangle_8cpp.md#variable-c1)**  |
-| REAL[12] | **[C2](Files/triangle_8cpp.md#variable-c2)**  |
-| REAL[16] | **[D](Files/triangle_8cpp.md#variable-d)**  |
-| INEXACT REAL | **[B3](Files/triangle_8cpp.md#variable-b3)**  |
-| int | **[C1length](Files/triangle_8cpp.md#variable-c1length)**  |
-| int | **[C2length](Files/triangle_8cpp.md#variable-c2length)**  |
-| int | **[Dlength](Files/triangle_8cpp.md#variable-dlength)**  |
-| REAL[4] | **[u](Files/triangle_8cpp.md#variable-u)**  |
-| INEXACT REAL | **[u3](Files/triangle_8cpp.md#variable-u3)**  |
-| INEXACT REAL | **[s1](Files/triangle_8cpp.md#variable-s1)**  |
-| INEXACT REAL | **[t1](Files/triangle_8cpp.md#variable-t1)**  |
-| REAL | **[s0](Files/triangle_8cpp.md#variable-s0)**  |
-| REAL | **[t0](Files/triangle_8cpp.md#variable-t0)**  |
-| INEXACT REAL | **[_i](Files/triangle_8cpp.md#variable--i)**  |
-| INEXACT REAL | **[_j](Files/triangle_8cpp.md#variable--j)**  |
-| REAL | **[_0](Files/triangle_8cpp.md#variable--0)**  |
-| | **[acx](Files/triangle_8cpp.md#variable-acx)**  |
-| | **[bcx](Files/triangle_8cpp.md#variable-bcx)**  |
-| | **[acy](Files/triangle_8cpp.md#variable-acy)**  |
-| | **[bcy](Files/triangle_8cpp.md#variable-bcy)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[counterclockcount](Files/triangle_8cpp.md#variable-counterclockcount)**  |
-| REAL | **[pd](Files/triangle_8cpp.md#variable-pd)**  |
-| REAL | **[permanent](Files/triangle_8cpp.md#variable-permanent)**  |
-| INEXACT REAL | **[bdxcdy1](Files/triangle_8cpp.md#variable-bdxcdy1)**  |
-| INEXACT REAL | **[cdxbdy1](Files/triangle_8cpp.md#variable-cdxbdy1)**  |
-| INEXACT REAL | **[cdxady1](Files/triangle_8cpp.md#variable-cdxady1)**  |
-| INEXACT REAL | **[adxcdy1](Files/triangle_8cpp.md#variable-adxcdy1)**  |
-| INEXACT REAL | **[adxbdy1](Files/triangle_8cpp.md#variable-adxbdy1)**  |
-| INEXACT REAL | **[bdxady1](Files/triangle_8cpp.md#variable-bdxady1)**  |
-| REAL | **[bdxcdy0](Files/triangle_8cpp.md#variable-bdxcdy0)**  |
-| REAL | **[cdxbdy0](Files/triangle_8cpp.md#variable-cdxbdy0)**  |
-| REAL | **[cdxady0](Files/triangle_8cpp.md#variable-cdxady0)**  |
-| REAL | **[adxcdy0](Files/triangle_8cpp.md#variable-adxcdy0)**  |
-| REAL | **[adxbdy0](Files/triangle_8cpp.md#variable-adxbdy0)**  |
-| REAL | **[bdxady0](Files/triangle_8cpp.md#variable-bdxady0)**  |
-| REAL[4] | **[bc](Files/triangle_8cpp.md#variable-bc)**  |
-| REAL[4] | **[ca](Files/triangle_8cpp.md#variable-ca)**  |
-| REAL[4] | **[ab](Files/triangle_8cpp.md#variable-ab)**  |
-| INEXACT REAL | **[bc3](Files/triangle_8cpp.md#variable-bc3)**  |
-| INEXACT REAL | **[ca3](Files/triangle_8cpp.md#variable-ca3)**  |
-| INEXACT REAL | **[ab3](Files/triangle_8cpp.md#variable-ab3)**  |
-| REAL[8] | **[axbc](Files/triangle_8cpp.md#variable-axbc)**  |
-| REAL[16] | **[axxbc](Files/triangle_8cpp.md#variable-axxbc)**  |
-| REAL[8] | **[aybc](Files/triangle_8cpp.md#variable-aybc)**  |
-| REAL[16] | **[ayybc](Files/triangle_8cpp.md#variable-ayybc)**  |
-| REAL[32] | **[adet](Files/triangle_8cpp.md#variable-adet)**  |
-| int | **[axbclen](Files/triangle_8cpp.md#variable-axbclen)**  |
-| int | **[axxbclen](Files/triangle_8cpp.md#variable-axxbclen)**  |
-| int | **[aybclen](Files/triangle_8cpp.md#variable-aybclen)**  |
-| int | **[ayybclen](Files/triangle_8cpp.md#variable-ayybclen)**  |
-| int | **[alen](Files/triangle_8cpp.md#variable-alen)**  |
-| REAL[8] | **[bxca](Files/triangle_8cpp.md#variable-bxca)**  |
-| REAL[16] | **[bxxca](Files/triangle_8cpp.md#variable-bxxca)**  |
-| REAL[8] | **[byca](Files/triangle_8cpp.md#variable-byca)**  |
-| REAL[16] | **[byyca](Files/triangle_8cpp.md#variable-byyca)**  |
-| REAL[32] | **[bdet](Files/triangle_8cpp.md#variable-bdet)**  |
-| int | **[bxcalen](Files/triangle_8cpp.md#variable-bxcalen)**  |
-| int | **[bxxcalen](Files/triangle_8cpp.md#variable-bxxcalen)**  |
-| int | **[bycalen](Files/triangle_8cpp.md#variable-bycalen)**  |
-| int | **[byycalen](Files/triangle_8cpp.md#variable-byycalen)**  |
-| int | **[blen](Files/triangle_8cpp.md#variable-blen)**  |
-| REAL[8] | **[cxab](Files/triangle_8cpp.md#variable-cxab)**  |
-| REAL[16] | **[cxxab](Files/triangle_8cpp.md#variable-cxxab)**  |
-| REAL[8] | **[cyab](Files/triangle_8cpp.md#variable-cyab)**  |
-| REAL[16] | **[cyyab](Files/triangle_8cpp.md#variable-cyyab)**  |
-| REAL[32] | **[cdet](Files/triangle_8cpp.md#variable-cdet)**  |
-| int | **[cxablen](Files/triangle_8cpp.md#variable-cxablen)**  |
-| int | **[cxxablen](Files/triangle_8cpp.md#variable-cxxablen)**  |
-| int | **[cyablen](Files/triangle_8cpp.md#variable-cyablen)**  |
-| int | **[cyyablen](Files/triangle_8cpp.md#variable-cyyablen)**  |
-| int | **[clen](Files/triangle_8cpp.md#variable-clen)**  |
-| REAL[64] | **[abdet](Files/triangle_8cpp.md#variable-abdet)**  |
-| int | **[ablen](Files/triangle_8cpp.md#variable-ablen)**  |
-| REAL[1152] | **[fin1](Files/triangle_8cpp.md#variable-fin1)**  |
-| REAL[1152] | **[fin2](Files/triangle_8cpp.md#variable-fin2)**  |
-| REAL * | **[finnow](Files/triangle_8cpp.md#variable-finnow)**  |
-| REAL * | **[finother](Files/triangle_8cpp.md#variable-finother)**  |
-| REAL * | **[finswap](Files/triangle_8cpp.md#variable-finswap)**  |
-| int | **[finlength](Files/triangle_8cpp.md#variable-finlength)**  |
-| REAL | **[adxtail](Files/triangle_8cpp.md#variable-adxtail)**  |
-| REAL | **[bdxtail](Files/triangle_8cpp.md#variable-bdxtail)**  |
-| REAL | **[cdxtail](Files/triangle_8cpp.md#variable-cdxtail)**  |
-| REAL | **[adytail](Files/triangle_8cpp.md#variable-adytail)**  |
-| REAL | **[bdytail](Files/triangle_8cpp.md#variable-bdytail)**  |
-| REAL | **[cdytail](Files/triangle_8cpp.md#variable-cdytail)**  |
-| INEXACT REAL | **[adxadx1](Files/triangle_8cpp.md#variable-adxadx1)**  |
-| INEXACT REAL | **[adyady1](Files/triangle_8cpp.md#variable-adyady1)**  |
-| INEXACT REAL | **[bdxbdx1](Files/triangle_8cpp.md#variable-bdxbdx1)**  |
-| INEXACT REAL | **[bdybdy1](Files/triangle_8cpp.md#variable-bdybdy1)**  |
-| INEXACT REAL | **[cdxcdx1](Files/triangle_8cpp.md#variable-cdxcdx1)**  |
-| INEXACT REAL | **[cdycdy1](Files/triangle_8cpp.md#variable-cdycdy1)**  |
-| REAL | **[adxadx0](Files/triangle_8cpp.md#variable-adxadx0)**  |
-| REAL | **[adyady0](Files/triangle_8cpp.md#variable-adyady0)**  |
-| REAL | **[bdxbdx0](Files/triangle_8cpp.md#variable-bdxbdx0)**  |
-| REAL | **[bdybdy0](Files/triangle_8cpp.md#variable-bdybdy0)**  |
-| REAL | **[cdxcdx0](Files/triangle_8cpp.md#variable-cdxcdx0)**  |
-| REAL | **[cdycdy0](Files/triangle_8cpp.md#variable-cdycdy0)**  |
-| REAL[4] | **[aa](Files/triangle_8cpp.md#variable-aa)**  |
-| REAL[4] | **[bb](Files/triangle_8cpp.md#variable-bb)**  |
-| REAL[4] | **[cc](Files/triangle_8cpp.md#variable-cc)**  |
-| INEXACT REAL | **[aa3](Files/triangle_8cpp.md#variable-aa3)**  |
-| INEXACT REAL | **[bb3](Files/triangle_8cpp.md#variable-bb3)**  |
-| INEXACT REAL | **[cc3](Files/triangle_8cpp.md#variable-cc3)**  |
-| INEXACT REAL | **[ti1](Files/triangle_8cpp.md#variable-ti1)**  |
-| INEXACT REAL | **[tj1](Files/triangle_8cpp.md#variable-tj1)**  |
-| REAL | **[ti0](Files/triangle_8cpp.md#variable-ti0)**  |
-| REAL | **[tj0](Files/triangle_8cpp.md#variable-tj0)**  |
-| REAL[4] | **[v](Files/triangle_8cpp.md#variable-v)**  |
-| INEXACT REAL | **[v3](Files/triangle_8cpp.md#variable-v3)**  |
-| REAL[8] | **[temp8](Files/triangle_8cpp.md#variable-temp8)**  |
-| REAL[16] | **[temp16a](Files/triangle_8cpp.md#variable-temp16a)**  |
-| REAL[16] | **[temp16b](Files/triangle_8cpp.md#variable-temp16b)**  |
-| REAL[16] | **[temp16c](Files/triangle_8cpp.md#variable-temp16c)**  |
-| REAL[32] | **[temp32a](Files/triangle_8cpp.md#variable-temp32a)**  |
-| REAL[32] | **[temp32b](Files/triangle_8cpp.md#variable-temp32b)**  |
-| REAL[48] | **[temp48](Files/triangle_8cpp.md#variable-temp48)**  |
-| REAL[64] | **[temp64](Files/triangle_8cpp.md#variable-temp64)**  |
-| int | **[temp8len](Files/triangle_8cpp.md#variable-temp8len)**  |
-| int | **[temp16alen](Files/triangle_8cpp.md#variable-temp16alen)**  |
-| int | **[temp16blen](Files/triangle_8cpp.md#variable-temp16blen)**  |
-| int | **[temp16clen](Files/triangle_8cpp.md#variable-temp16clen)**  |
-| int | **[temp32alen](Files/triangle_8cpp.md#variable-temp32alen)**  |
-| int | **[temp32blen](Files/triangle_8cpp.md#variable-temp32blen)**  |
-| int | **[temp48len](Files/triangle_8cpp.md#variable-temp48len)**  |
-| int | **[temp64len](Files/triangle_8cpp.md#variable-temp64len)**  |
-| REAL[8] | **[axtbb](Files/triangle_8cpp.md#variable-axtbb)**  |
-| REAL[8] | **[axtcc](Files/triangle_8cpp.md#variable-axtcc)**  |
-| REAL[8] | **[aytbb](Files/triangle_8cpp.md#variable-aytbb)**  |
-| REAL[8] | **[aytcc](Files/triangle_8cpp.md#variable-aytcc)**  |
-| int | **[axtbblen](Files/triangle_8cpp.md#variable-axtbblen)**  |
-| int | **[axtcclen](Files/triangle_8cpp.md#variable-axtcclen)**  |
-| int | **[aytbblen](Files/triangle_8cpp.md#variable-aytbblen)**  |
-| int | **[aytcclen](Files/triangle_8cpp.md#variable-aytcclen)**  |
-| REAL[8] | **[bxtaa](Files/triangle_8cpp.md#variable-bxtaa)**  |
-| REAL[8] | **[bxtcc](Files/triangle_8cpp.md#variable-bxtcc)**  |
-| REAL[8] | **[bytaa](Files/triangle_8cpp.md#variable-bytaa)**  |
-| REAL[8] | **[bytcc](Files/triangle_8cpp.md#variable-bytcc)**  |
-| int | **[bxtaalen](Files/triangle_8cpp.md#variable-bxtaalen)**  |
-| int | **[bxtcclen](Files/triangle_8cpp.md#variable-bxtcclen)**  |
-| int | **[bytaalen](Files/triangle_8cpp.md#variable-bytaalen)**  |
-| int | **[bytcclen](Files/triangle_8cpp.md#variable-bytcclen)**  |
-| REAL[8] | **[cxtaa](Files/triangle_8cpp.md#variable-cxtaa)**  |
-| REAL[8] | **[cxtbb](Files/triangle_8cpp.md#variable-cxtbb)**  |
-| REAL[8] | **[cytaa](Files/triangle_8cpp.md#variable-cytaa)**  |
-| REAL[8] | **[cytbb](Files/triangle_8cpp.md#variable-cytbb)**  |
-| int | **[cxtaalen](Files/triangle_8cpp.md#variable-cxtaalen)**  |
-| int | **[cxtbblen](Files/triangle_8cpp.md#variable-cxtbblen)**  |
-| int | **[cytaalen](Files/triangle_8cpp.md#variable-cytaalen)**  |
-| int | **[cytbblen](Files/triangle_8cpp.md#variable-cytbblen)**  |
-| REAL[8] | **[axtbc](Files/triangle_8cpp.md#variable-axtbc)**  |
-| REAL[8] | **[aytbc](Files/triangle_8cpp.md#variable-aytbc)**  |
-| REAL[8] | **[bxtca](Files/triangle_8cpp.md#variable-bxtca)**  |
-| REAL[8] | **[bytca](Files/triangle_8cpp.md#variable-bytca)**  |
-| REAL[8] | **[cxtab](Files/triangle_8cpp.md#variable-cxtab)**  |
-| REAL[8] | **[cytab](Files/triangle_8cpp.md#variable-cytab)**  |
-| int | **[axtbclen](Files/triangle_8cpp.md#variable-axtbclen)**  |
-| int | **[aytbclen](Files/triangle_8cpp.md#variable-aytbclen)**  |
-| int | **[bxtcalen](Files/triangle_8cpp.md#variable-bxtcalen)**  |
-| int | **[bytcalen](Files/triangle_8cpp.md#variable-bytcalen)**  |
-| int | **[cxtablen](Files/triangle_8cpp.md#variable-cxtablen)**  |
-| int | **[cytablen](Files/triangle_8cpp.md#variable-cytablen)**  |
-| REAL[16] | **[axtbct](Files/triangle_8cpp.md#variable-axtbct)**  |
-| REAL[16] | **[aytbct](Files/triangle_8cpp.md#variable-aytbct)**  |
-| REAL[16] | **[bxtcat](Files/triangle_8cpp.md#variable-bxtcat)**  |
-| REAL[16] | **[bytcat](Files/triangle_8cpp.md#variable-bytcat)**  |
-| REAL[16] | **[cxtabt](Files/triangle_8cpp.md#variable-cxtabt)**  |
-| REAL[16] | **[cytabt](Files/triangle_8cpp.md#variable-cytabt)**  |
-| int | **[axtbctlen](Files/triangle_8cpp.md#variable-axtbctlen)**  |
-| int | **[aytbctlen](Files/triangle_8cpp.md#variable-aytbctlen)**  |
-| int | **[bxtcatlen](Files/triangle_8cpp.md#variable-bxtcatlen)**  |
-| int | **[bytcatlen](Files/triangle_8cpp.md#variable-bytcatlen)**  |
-| int | **[cxtabtlen](Files/triangle_8cpp.md#variable-cxtabtlen)**  |
-| int | **[cytabtlen](Files/triangle_8cpp.md#variable-cytabtlen)**  |
-| REAL[8] | **[axtbctt](Files/triangle_8cpp.md#variable-axtbctt)**  |
-| REAL[8] | **[aytbctt](Files/triangle_8cpp.md#variable-aytbctt)**  |
-| REAL[8] | **[bxtcatt](Files/triangle_8cpp.md#variable-bxtcatt)**  |
-| REAL[8] | **[bytcatt](Files/triangle_8cpp.md#variable-bytcatt)**  |
-| REAL[8] | **[cxtabtt](Files/triangle_8cpp.md#variable-cxtabtt)**  |
-| REAL[8] | **[cytabtt](Files/triangle_8cpp.md#variable-cytabtt)**  |
-| int | **[axtbcttlen](Files/triangle_8cpp.md#variable-axtbcttlen)**  |
-| int | **[aytbcttlen](Files/triangle_8cpp.md#variable-aytbcttlen)**  |
-| int | **[bxtcattlen](Files/triangle_8cpp.md#variable-bxtcattlen)**  |
-| int | **[bytcattlen](Files/triangle_8cpp.md#variable-bytcattlen)**  |
-| int | **[cxtabttlen](Files/triangle_8cpp.md#variable-cxtabttlen)**  |
-| int | **[cytabttlen](Files/triangle_8cpp.md#variable-cytabttlen)**  |
-| REAL[8] | **[abt](Files/triangle_8cpp.md#variable-abt)**  |
-| REAL[8] | **[bct](Files/triangle_8cpp.md#variable-bct)**  |
-| REAL[8] | **[cat](Files/triangle_8cpp.md#variable-cat)**  |
-| int | **[abtlen](Files/triangle_8cpp.md#variable-abtlen)**  |
-| int | **[bctlen](Files/triangle_8cpp.md#variable-bctlen)**  |
-| int | **[catlen](Files/triangle_8cpp.md#variable-catlen)**  |
-| REAL[4] | **[abtt](Files/triangle_8cpp.md#variable-abtt)**  |
-| REAL[4] | **[bctt](Files/triangle_8cpp.md#variable-bctt)**  |
-| REAL[4] | **[catt](Files/triangle_8cpp.md#variable-catt)**  |
-| int | **[abttlen](Files/triangle_8cpp.md#variable-abttlen)**  |
-| int | **[bcttlen](Files/triangle_8cpp.md#variable-bcttlen)**  |
-| int | **[cattlen](Files/triangle_8cpp.md#variable-cattlen)**  |
-| INEXACT REAL | **[abtt3](Files/triangle_8cpp.md#variable-abtt3)**  |
-| INEXACT REAL | **[bctt3](Files/triangle_8cpp.md#variable-bctt3)**  |
-| INEXACT REAL | **[catt3](Files/triangle_8cpp.md#variable-catt3)**  |
-| REAL | **[negate](Files/triangle_8cpp.md#variable-negate)**  |
-| | **[adx](Files/triangle_8cpp.md#variable-adx)**  |
-| | **[bdx](Files/triangle_8cpp.md#variable-bdx)**  |
-| | **[cdx](Files/triangle_8cpp.md#variable-cdx)**  |
-| | **[ady](Files/triangle_8cpp.md#variable-ady)**  |
-| | **[bdy](Files/triangle_8cpp.md#variable-bdy)**  |
-| | **[cdy](Files/triangle_8cpp.md#variable-cdy)**  |
-| REAL | **[bdxcdy](Files/triangle_8cpp.md#variable-bdxcdy)**  |
-| REAL | **[cdxbdy](Files/triangle_8cpp.md#variable-cdxbdy)**  |
-| REAL | **[cdxady](Files/triangle_8cpp.md#variable-cdxady)**  |
-| REAL | **[adxcdy](Files/triangle_8cpp.md#variable-adxcdy)**  |
-| REAL | **[adxbdy](Files/triangle_8cpp.md#variable-adxbdy)**  |
-| REAL | **[bdxady](Files/triangle_8cpp.md#variable-bdxady)**  |
-| REAL | **[alift](Files/triangle_8cpp.md#variable-alift)**  |
-| REAL | **[blift](Files/triangle_8cpp.md#variable-blift)**  |
-| REAL | **[clift](Files/triangle_8cpp.md#variable-clift)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[incirclecount](Files/triangle_8cpp.md#variable-incirclecount)**  |
-| REAL | **[aheight](Files/triangle_8cpp.md#variable-aheight)**  |
-| REAL | **[bheight](Files/triangle_8cpp.md#variable-bheight)**  |
-| REAL | **[cheight](Files/triangle_8cpp.md#variable-cheight)**  |
-| REAL | **[dheight](Files/triangle_8cpp.md#variable-dheight)**  |
-| REAL | **[adheighttail](Files/triangle_8cpp.md#variable-adheighttail)**  |
-| REAL | **[bdheighttail](Files/triangle_8cpp.md#variable-bdheighttail)**  |
-| REAL | **[cdheighttail](Files/triangle_8cpp.md#variable-cdheighttail)**  |
-| INEXACT REAL | **[at_blarge](Files/triangle_8cpp.md#variable-at-blarge)**  |
-| INEXACT REAL | **[at_clarge](Files/triangle_8cpp.md#variable-at-clarge)**  |
-| INEXACT REAL | **[bt_clarge](Files/triangle_8cpp.md#variable-bt-clarge)**  |
-| INEXACT REAL | **[bt_alarge](Files/triangle_8cpp.md#variable-bt-alarge)**  |
-| INEXACT REAL | **[ct_alarge](Files/triangle_8cpp.md#variable-ct-alarge)**  |
-| INEXACT REAL | **[ct_blarge](Files/triangle_8cpp.md#variable-ct-blarge)**  |
-| REAL[4] | **[at_b](Files/triangle_8cpp.md#variable-at-b)**  |
-| REAL[4] | **[at_c](Files/triangle_8cpp.md#variable-at-c)**  |
-| REAL[4] | **[bt_c](Files/triangle_8cpp.md#variable-bt-c)**  |
-| REAL[4] | **[bt_a](Files/triangle_8cpp.md#variable-bt-a)**  |
-| REAL[4] | **[ct_a](Files/triangle_8cpp.md#variable-ct-a)**  |
-| REAL[4] | **[ct_b](Files/triangle_8cpp.md#variable-ct-b)**  |
-| int | **[at_blen](Files/triangle_8cpp.md#variable-at-blen)**  |
-| int | **[at_clen](Files/triangle_8cpp.md#variable-at-clen)**  |
-| int | **[bt_clen](Files/triangle_8cpp.md#variable-bt-clen)**  |
-| int | **[bt_alen](Files/triangle_8cpp.md#variable-bt-alen)**  |
-| int | **[ct_alen](Files/triangle_8cpp.md#variable-ct-alen)**  |
-| int | **[ct_blen](Files/triangle_8cpp.md#variable-ct-blen)**  |
-| INEXACT REAL | **[bdxt_cdy1](Files/triangle_8cpp.md#variable-bdxt-cdy1)**  |
-| INEXACT REAL | **[cdxt_bdy1](Files/triangle_8cpp.md#variable-cdxt-bdy1)**  |
-| INEXACT REAL | **[cdxt_ady1](Files/triangle_8cpp.md#variable-cdxt-ady1)**  |
-| INEXACT REAL | **[adxt_cdy1](Files/triangle_8cpp.md#variable-adxt-cdy1)**  |
-| INEXACT REAL | **[adxt_bdy1](Files/triangle_8cpp.md#variable-adxt-bdy1)**  |
-| INEXACT REAL | **[bdxt_ady1](Files/triangle_8cpp.md#variable-bdxt-ady1)**  |
-| REAL | **[bdxt_cdy0](Files/triangle_8cpp.md#variable-bdxt-cdy0)**  |
-| REAL | **[cdxt_bdy0](Files/triangle_8cpp.md#variable-cdxt-bdy0)**  |
-| REAL | **[cdxt_ady0](Files/triangle_8cpp.md#variable-cdxt-ady0)**  |
-| REAL | **[adxt_cdy0](Files/triangle_8cpp.md#variable-adxt-cdy0)**  |
-| REAL | **[adxt_bdy0](Files/triangle_8cpp.md#variable-adxt-bdy0)**  |
-| REAL | **[bdxt_ady0](Files/triangle_8cpp.md#variable-bdxt-ady0)**  |
-| INEXACT REAL | **[bdyt_cdx1](Files/triangle_8cpp.md#variable-bdyt-cdx1)**  |
-| INEXACT REAL | **[cdyt_bdx1](Files/triangle_8cpp.md#variable-cdyt-bdx1)**  |
-| INEXACT REAL | **[cdyt_adx1](Files/triangle_8cpp.md#variable-cdyt-adx1)**  |
-| INEXACT REAL | **[adyt_cdx1](Files/triangle_8cpp.md#variable-adyt-cdx1)**  |
-| INEXACT REAL | **[adyt_bdx1](Files/triangle_8cpp.md#variable-adyt-bdx1)**  |
-| INEXACT REAL | **[bdyt_adx1](Files/triangle_8cpp.md#variable-bdyt-adx1)**  |
-| REAL | **[bdyt_cdx0](Files/triangle_8cpp.md#variable-bdyt-cdx0)**  |
-| REAL | **[cdyt_bdx0](Files/triangle_8cpp.md#variable-cdyt-bdx0)**  |
-| REAL | **[cdyt_adx0](Files/triangle_8cpp.md#variable-cdyt-adx0)**  |
-| REAL | **[adyt_cdx0](Files/triangle_8cpp.md#variable-adyt-cdx0)**  |
-| REAL | **[adyt_bdx0](Files/triangle_8cpp.md#variable-adyt-bdx0)**  |
-| REAL | **[bdyt_adx0](Files/triangle_8cpp.md#variable-bdyt-adx0)**  |
-| INEXACT REAL | **[bdxt_cdyt1](Files/triangle_8cpp.md#variable-bdxt-cdyt1)**  |
-| INEXACT REAL | **[cdxt_bdyt1](Files/triangle_8cpp.md#variable-cdxt-bdyt1)**  |
-| INEXACT REAL | **[cdxt_adyt1](Files/triangle_8cpp.md#variable-cdxt-adyt1)**  |
-| INEXACT REAL | **[adxt_cdyt1](Files/triangle_8cpp.md#variable-adxt-cdyt1)**  |
-| INEXACT REAL | **[adxt_bdyt1](Files/triangle_8cpp.md#variable-adxt-bdyt1)**  |
-| INEXACT REAL | **[bdxt_adyt1](Files/triangle_8cpp.md#variable-bdxt-adyt1)**  |
-| REAL | **[bdxt_cdyt0](Files/triangle_8cpp.md#variable-bdxt-cdyt0)**  |
-| REAL | **[cdxt_bdyt0](Files/triangle_8cpp.md#variable-cdxt-bdyt0)**  |
-| REAL | **[cdxt_adyt0](Files/triangle_8cpp.md#variable-cdxt-adyt0)**  |
-| REAL | **[adxt_cdyt0](Files/triangle_8cpp.md#variable-adxt-cdyt0)**  |
-| REAL | **[adxt_bdyt0](Files/triangle_8cpp.md#variable-adxt-bdyt0)**  |
-| REAL | **[bdxt_adyt0](Files/triangle_8cpp.md#variable-bdxt-adyt0)**  |
-| REAL[16] | **[w](Files/triangle_8cpp.md#variable-w)**  |
-| int | **[vlength](Files/triangle_8cpp.md#variable-vlength)**  |
-| int | **[wlength](Files/triangle_8cpp.md#variable-wlength)**  |
-| INEXACT REAL | **[_k](Files/triangle_8cpp.md#variable--k)**  |
-| | **[adheight](Files/triangle_8cpp.md#variable-adheight)**  |
-| | **[bdheight](Files/triangle_8cpp.md#variable-bdheight)**  |
-| | **[cdheight](Files/triangle_8cpp.md#variable-cdheight)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[orient3dcount](Files/triangle_8cpp.md#variable-orient3dcount)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[torg](Files/triangle_8cpp.md#variable-torg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[tdest](Files/triangle_8cpp.md#variable-tdest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[tapex](Files/triangle_8cpp.md#variable-tapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[circumcenter](Files/triangle_8cpp.md#variable-circumcenter)**  |
-| REAL * | **[xi](Files/triangle_8cpp.md#variable-xi)**  |
-| REAL * | **[eta](Files/triangle_8cpp.md#variable-eta)**  |
-| int | **[offcenter](Files/triangle_8cpp.md#variable-offcenter)**  |
-| REAL | **[dodist](Files/triangle_8cpp.md#variable-dodist)**  |
-| REAL | **[aodist](Files/triangle_8cpp.md#variable-aodist)**  |
-| REAL | **[dadist](Files/triangle_8cpp.md#variable-dadist)**  |
-| REAL | **[denominator](Files/triangle_8cpp.md#variable-denominator)**  |
-| REAL | **[dx](Files/triangle_8cpp.md#variable-dx)**  |
-| REAL | **[dy](Files/triangle_8cpp.md#variable-dy)**  |
-| REAL | **[dxoff](Files/triangle_8cpp.md#variable-dxoff)**  |
-| REAL | **[dyoff](Files/triangle_8cpp.md#variable-dyoff)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[circumcentercount](Files/triangle_8cpp.md#variable-circumcentercount)**  |
-| | **[xdo](Files/triangle_8cpp.md#variable-xdo)**  |
-| | **[ydo](Files/triangle_8cpp.md#variable-ydo)**  |
-| | **[xao](Files/triangle_8cpp.md#variable-xao)**  |
-| | **[yao](Files/triangle_8cpp.md#variable-yao)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[undeads](Files/triangle_8cpp.md#variable-undeads)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[samples](Files/triangle_8cpp.md#variable-samples)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[checksegments](Files/triangle_8cpp.md#variable-checksegments)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[checkquality](Files/triangle_8cpp.md#variable-checkquality)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[hyperbolacount](Files/triangle_8cpp.md#variable-hyperbolacount)**  |
-| struct [otri](Classes/structotri.md)[oppotri](Files/triangle_8cpp.md#variable-oppotri) | **[oppooppotri](Files/triangle_8cpp.md#variable-oppooppotri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[oppoorg](Files/triangle_8cpp.md#variable-oppoorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[oppodest](Files/triangle_8cpp.md#variable-oppodest)**  |
-| int | **[horrors](Files/triangle_8cpp.md#variable-horrors)**  |
-| int | **[saveexact](Files/triangle_8cpp.md#variable-saveexact)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) | **[ptr](Files/triangle_8cpp.md#variable-ptr)**  |
-| [b](Files/triangle_8cpp.md#variable-b) | **[noexact](Files/triangle_8cpp.md#variable-noexact)**  |
-| struct [otri](Classes/structotri.md) | **[oppotri](Files/triangle_8cpp.md#variable-oppotri)**  |
-| struct [osub](Classes/structosub.md) | **[opposubseg](Files/triangle_8cpp.md#variable-opposubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[oppoapex](Files/triangle_8cpp.md#variable-oppoapex)**  |
-| int | **[shouldbedelaunay](Files/triangle_8cpp.md#variable-shouldbedelaunay)**  |
-| [subseg](Files/triangle_8cpp.md#typedef-subseg) | **[sptr](Files/triangle_8cpp.md#variable-sptr)**  |
-| struct [badtriang](Classes/structbadtriang.md) * | **[badtri](Files/triangle_8cpp.md#variable-badtri)**  |
-| int | **[exponent](Files/triangle_8cpp.md#variable-exponent)**  |
-| int | **[expincrement](Files/triangle_8cpp.md#variable-expincrement)**  |
-| int | **[queuenumber](Files/triangle_8cpp.md#variable-queuenumber)**  |
-| int | **[posexponent](Files/triangle_8cpp.md#variable-posexponent)**  |
-| [m](Files/triangle_8cpp.md#function-m)[queuenumber] | **[queuetail](Files/triangle_8cpp.md#variable-queuetail)**  |
-| [badtri](Files/triangle_8cpp.md#variable-badtri) | **[nexttriang](Files/triangle_8cpp.md#variable-nexttriang)**  |
-| void | **[enqtri](Files/triangle_8cpp.md#variable-enqtri)**  |
-| void | **[minedge](Files/triangle_8cpp.md#variable-minedge)**  |
-| void | **[enqapex](Files/triangle_8cpp.md#variable-enqapex)**  |
-| void | **[enqorg](Files/triangle_8cpp.md#variable-enqorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[enqdest](Files/triangle_8cpp.md#variable-enqdest)**  |
-| | **[newbad](Files/triangle_8cpp.md#variable-newbad)**  |
-| [newbad](Files/triangle_8cpp.md#variable-newbad) | **[poortri](Files/triangle_8cpp.md#variable-poortri)**  |
-| [newbad](Files/triangle_8cpp.md#variable-newbad) | **[key](Files/triangle_8cpp.md#variable-key)**  |
-| [newbad](Files/triangle_8cpp.md#variable-newbad) | **[triangapex](Files/triangle_8cpp.md#variable-triangapex)**  |
-| [newbad](Files/triangle_8cpp.md#variable-newbad) | **[triangorg](Files/triangle_8cpp.md#variable-triangorg)**  |
-| [newbad](Files/triangle_8cpp.md#variable-newbad) | **[triangdest](Files/triangle_8cpp.md#variable-triangdest)**  |
-| | **[result](Files/triangle_8cpp.md#variable-result)**  |
-| [m](Files/triangle_8cpp.md#function-m)[m->firstnonemptyq] | **[queuefront](Files/triangle_8cpp.md#variable-queuefront)**  |
-| struct [osub](Classes/structosub.md) * | **[testsubseg](Files/triangle_8cpp.md#variable-testsubseg)**  |
-| struct [osub](Classes/structosub.md) | **[testsym](Files/triangle_8cpp.md#variable-testsym)**  |
-| struct [badsubseg](Classes/structbadsubseg.md) * | **[encroachedseg](Files/triangle_8cpp.md#variable-encroachedseg)**  |
-| REAL | **[dotproduct](Files/triangle_8cpp.md#variable-dotproduct)**  |
-| int | **[encroached](Files/triangle_8cpp.md#variable-encroached)**  |
-| int | **[sides](Files/triangle_8cpp.md#variable-sides)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[eorg](Files/triangle_8cpp.md#variable-eorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[edest](Files/triangle_8cpp.md#variable-edest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[eapex](Files/triangle_8cpp.md#variable-eapex)**  |
-| struct [otri](Classes/structotri.md) * | **[testtri](Files/triangle_8cpp.md#variable-testtri)**  |
-| struct [osub](Classes/structosub.md) | **[testsub](Files/triangle_8cpp.md#variable-testsub)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[base1](Files/triangle_8cpp.md#variable-base1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[base2](Files/triangle_8cpp.md#variable-base2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[org1](Files/triangle_8cpp.md#variable-org1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[dest1](Files/triangle_8cpp.md#variable-dest1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[org2](Files/triangle_8cpp.md#variable-org2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[dest2](Files/triangle_8cpp.md#variable-dest2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[joinvertex](Files/triangle_8cpp.md#variable-joinvertex)**  |
-| REAL | **[dxao](Files/triangle_8cpp.md#variable-dxao)**  |
-| REAL | **[dyao](Files/triangle_8cpp.md#variable-dyao)**  |
-| REAL | **[dxod2](Files/triangle_8cpp.md#variable-dxod2)**  |
-| REAL | **[dyod2](Files/triangle_8cpp.md#variable-dyod2)**  |
-| REAL | **[dxda2](Files/triangle_8cpp.md#variable-dxda2)**  |
-| REAL | **[dyda2](Files/triangle_8cpp.md#variable-dyda2)**  |
-| REAL | **[dxao2](Files/triangle_8cpp.md#variable-dxao2)**  |
-| REAL | **[dyao2](Files/triangle_8cpp.md#variable-dyao2)**  |
-| REAL | **[apexlen](Files/triangle_8cpp.md#variable-apexlen)**  |
-| REAL | **[orglen](Files/triangle_8cpp.md#variable-orglen)**  |
-| REAL | **[destlen](Files/triangle_8cpp.md#variable-destlen)**  |
-| REAL | **[angle](Files/triangle_8cpp.md#variable-angle)**  |
-| REAL | **[dist1](Files/triangle_8cpp.md#variable-dist1)**  |
-| REAL | **[dist2](Files/triangle_8cpp.md#variable-dist2)**  |
-| enum [locateresult](Files/triangle_8cpp.md#enum-locateresult) | **[searchpoint](Files/triangle_8cpp.md#variable-searchpoint)**  |
-| enum [locateresult](Files/triangle_8cpp.md#enum-locateresult) | **[searchtri](Files/triangle_8cpp.md#variable-searchtri)**  |
-| int | **[stopatsubsegment](Files/triangle_8cpp.md#variable-stopatsubsegment)**  |
-| struct [osub](Classes/structosub.md) | **[checkedge](Files/triangle_8cpp.md#variable-checkedge)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[forg](Files/triangle_8cpp.md#variable-forg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[fdest](Files/triangle_8cpp.md#variable-fdest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[fapex](Files/triangle_8cpp.md#variable-fapex)**  |
-| REAL | **[orgorient](Files/triangle_8cpp.md#variable-orgorient)**  |
-| REAL | **[destorient](Files/triangle_8cpp.md#variable-destorient)**  |
-| int | **[moveleft](Files/triangle_8cpp.md#variable-moveleft)**  |
-| char * | **[firsttri](Files/triangle_8cpp.md#variable-firsttri)**  |
-| struct [otri](Classes/structotri.md) | **[sampletri](Files/triangle_8cpp.md#variable-sampletri)**  |
-| REAL | **[searchdist](Files/triangle_8cpp.md#variable-searchdist)**  |
-| REAL | **[dist](Files/triangle_8cpp.md#variable-dist)**  |
-| REAL | **[ahead](Files/triangle_8cpp.md#variable-ahead)**  |
-| long | **[samplesperblock](Files/triangle_8cpp.md#variable-samplesperblock)**  |
-| long | **[totalsamplesleft](Files/triangle_8cpp.md#variable-totalsamplesleft)**  |
-| long | **[samplesleft](Files/triangle_8cpp.md#variable-samplesleft)**  |
-| long | **[population](Files/triangle_8cpp.md#variable-population)**  |
-| long | **[totalpopulation](Files/triangle_8cpp.md#variable-totalpopulation)**  |
-| | **[sampleblock](Files/triangle_8cpp.md#variable-sampleblock)**  |
-| int | **[subsegmark](Files/triangle_8cpp.md#variable-subsegmark)**  |
-| struct [otri](Classes/structotri.md) * | **[flipedge](Files/triangle_8cpp.md#variable-flipedge)**  |
-| struct [otri](Classes/structotri.md) topleft | **[topright](Files/triangle_8cpp.md#variable-topright)**  |
-| struct [otri](Classes/structotri.md) | **[top](Files/triangle_8cpp.md#variable-top)**  |
-| struct [otri](Classes/structotri.md) botlcasing | **[botrcasing](Files/triangle_8cpp.md#variable-botrcasing)**  |
-| struct [otri](Classes/structotri.md) toplcasing | **[toprcasing](Files/triangle_8cpp.md#variable-toprcasing)**  |
-| struct [osub](Classes/structosub.md) botlsubseg | **[botrsubseg](Files/triangle_8cpp.md#variable-botrsubseg)**  |
-| struct [osub](Classes/structosub.md) toplsubseg | **[toprsubseg](Files/triangle_8cpp.md#variable-toprsubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[leftvertex](Files/triangle_8cpp.md#variable-leftvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[rightvertex](Files/triangle_8cpp.md#variable-rightvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[botvertex](Files/triangle_8cpp.md#variable-botvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[farvertex](Files/triangle_8cpp.md#variable-farvertex)**  |
-| enum [insertvertexresult](Files/triangle_8cpp.md#enum-insertvertexresult) | **[segmentflaws](Files/triangle_8cpp.md#variable-segmentflaws)**  |
-| int | **[triflaws](Files/triangle_8cpp.md#variable-triflaws)**  |
-| struct [otri](Classes/structotri.md) botleft | **[botright](Files/triangle_8cpp.md#variable-botright)**  |
-| struct [otri](Classes/structotri.md) newbotleft | **[newbotright](Files/triangle_8cpp.md#variable-newbotright)**  |
-| struct [otri](Classes/structotri.md) | **[newtopright](Files/triangle_8cpp.md#variable-newtopright)**  |
-| struct [osub](Classes/structosub.md) | **[brokensubseg](Files/triangle_8cpp.md#variable-brokensubseg)**  |
-| struct [osub](Classes/structosub.md) | **[checksubseg](Files/triangle_8cpp.md#variable-checksubseg)**  |
-| struct [osub](Classes/structosub.md) | **[rightsubseg](Files/triangle_8cpp.md#variable-rightsubseg)**  |
-| struct [flipstacker](Classes/structflipstacker.md) * | **[newflip](Files/triangle_8cpp.md#variable-newflip)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[first](Files/triangle_8cpp.md#variable-first)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[topvertex](Files/triangle_8cpp.md#variable-topvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[segmentorg](Files/triangle_8cpp.md#variable-segmentorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[segmentdest](Files/triangle_8cpp.md#variable-segmentdest)**  |
-| REAL | **[attrib](Files/triangle_8cpp.md#variable-attrib)**  |
-| enum [insertvertexresult](Files/triangle_8cpp.md#enum-insertvertexresult) | **[success](Files/triangle_8cpp.md#variable-success)**  |
-| enum [locateresult](Files/triangle_8cpp.md#enum-locateresult) | **[intersect](Files/triangle_8cpp.md#variable-intersect)**  |
-| int | **[doflip](Files/triangle_8cpp.md#variable-doflip)**  |
-| int | **[mirrorflag](Files/triangle_8cpp.md#variable-mirrorflag)**  |
-| int | **[enq](Files/triangle_8cpp.md#variable-enq)**  |
-| void | **[firstedge](Files/triangle_8cpp.md#variable-firstedge)**  |
-| void | **[lastedge](Files/triangle_8cpp.md#variable-lastedge)**  |
-| void | **[edgecount](Files/triangle_8cpp.md#variable-edgecount)**  |
-| struct [otri](Classes/structotri.md) | **[besttri](Files/triangle_8cpp.md#variable-besttri)**  |
-| struct [otri](Classes/structotri.md) | **[tempedge](Files/triangle_8cpp.md#variable-tempedge)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[leftbasevertex](Files/triangle_8cpp.md#variable-leftbasevertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[rightbasevertex](Files/triangle_8cpp.md#variable-rightbasevertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[testvertex](Files/triangle_8cpp.md#variable-testvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[bestvertex](Files/triangle_8cpp.md#variable-bestvertex)**  |
-| int | **[bestnumber](Files/triangle_8cpp.md#variable-bestnumber)**  |
-| struct [otri](Classes/structotri.md) * | **[deltri](Files/triangle_8cpp.md#variable-deltri)**  |
-| struct [otri](Classes/structotri.md) | **[deltriright](Files/triangle_8cpp.md#variable-deltriright)**  |
-| struct [otri](Classes/structotri.md) lefttri | **[righttri](Files/triangle_8cpp.md#variable-righttri)**  |
-| struct [otri](Classes/structotri.md) leftcasing | **[rightcasing](Files/triangle_8cpp.md#variable-rightcasing)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[delvertex](Files/triangle_8cpp.md#variable-delvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[neworg](Files/triangle_8cpp.md#variable-neworg)**  |
-| struct [otri](Classes/structotri.md) | **[gluetri](Files/triangle_8cpp.md#variable-gluetri)**  |
-| void [arraysize](Files/triangle_8cpp.md#variable-arraysize)[vertex](Files/triangle_8cpp.md#typedef-vertex) * | **[sortarray](Files/triangle_8cpp.md#variable-sortarray)**  |
-| int | **[arraysize](Files/triangle_8cpp.md#variable-arraysize)**  |
-| int | **[pivot](Files/triangle_8cpp.md#variable-pivot)**  |
-| REAL | **[pivotx](Files/triangle_8cpp.md#variable-pivotx)**  |
-| REAL | **[pivoty](Files/triangle_8cpp.md#variable-pivoty)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[temp](Files/triangle_8cpp.md#variable-temp)**  |
-| | **[left](Files/triangle_8cpp.md#variable-left)**  |
-| | **[right](Files/triangle_8cpp.md#variable-right)**  |
-| void | **[median](Files/triangle_8cpp.md#variable-median)**  |
-| int | **[axis](Files/triangle_8cpp.md#variable-axis)**  |
-| REAL | **[pivot1](Files/triangle_8cpp.md#variable-pivot1)**  |
-| REAL | **[pivot2](Files/triangle_8cpp.md#variable-pivot2)**  |
-| | **[divider](Files/triangle_8cpp.md#variable-divider)**  |
-| void | **[farleft](Files/triangle_8cpp.md#variable-farleft)**  |
-| void | **[innerleft](Files/triangle_8cpp.md#variable-innerleft)**  |
-| void | **[innerright](Files/triangle_8cpp.md#variable-innerright)**  |
-| void | **[farright](Files/triangle_8cpp.md#variable-farright)**  |
-| struct [otri](Classes/structotri.md) | **[baseedge](Files/triangle_8cpp.md#variable-baseedge)**  |
-| struct [otri](Classes/structotri.md) | **[nextedge](Files/triangle_8cpp.md#variable-nextedge)**  |
-| struct [otri](Classes/structotri.md) sidecasing topcasing | **[outercasing](Files/triangle_8cpp.md#variable-outercasing)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[innerleftdest](Files/triangle_8cpp.md#variable-innerleftdest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[innerrightorg](Files/triangle_8cpp.md#variable-innerrightorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[innerleftapex](Files/triangle_8cpp.md#variable-innerleftapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[innerrightapex](Files/triangle_8cpp.md#variable-innerrightapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[farleftpt](Files/triangle_8cpp.md#variable-farleftpt)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[farrightpt](Files/triangle_8cpp.md#variable-farrightpt)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[farleftapex](Files/triangle_8cpp.md#variable-farleftapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[farrightapex](Files/triangle_8cpp.md#variable-farrightapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[lowerleft](Files/triangle_8cpp.md#variable-lowerleft)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[lowerright](Files/triangle_8cpp.md#variable-lowerright)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[upperleft](Files/triangle_8cpp.md#variable-upperleft)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[upperright](Files/triangle_8cpp.md#variable-upperright)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[nextapex](Files/triangle_8cpp.md#variable-nextapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[checkvertex](Files/triangle_8cpp.md#variable-checkvertex)**  |
-| int | **[changemade](Files/triangle_8cpp.md#variable-changemade)**  |
-| int | **[badedge](Files/triangle_8cpp.md#variable-badedge)**  |
-| int | **[leftfinished](Files/triangle_8cpp.md#variable-leftfinished)**  |
-| int | **[rightfinished](Files/triangle_8cpp.md#variable-rightfinished)**  |
-| void | **[vertices](Files/triangle_8cpp.md#variable-vertices)**  |
-| struct [otri](Classes/structotri.md) * | **[startghost](Files/triangle_8cpp.md#variable-startghost)**  |
-| struct [otri](Classes/structotri.md) | **[dissolveedge](Files/triangle_8cpp.md#variable-dissolveedge)**  |
-| struct [otri](Classes/structotri.md) | **[deadtriangle](Files/triangle_8cpp.md#variable-deadtriangle)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[markorg](Files/triangle_8cpp.md#variable-markorg)**  |
-| long | **[hullsize](Files/triangle_8cpp.md#variable-hullsize)**  |
-| struct [otri](Classes/structotri.md) hullleft | **[hullright](Files/triangle_8cpp.md#variable-hullright)**  |
-| REAL | **[width](Files/triangle_8cpp.md#variable-width)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[infvertex1](Files/triangle_8cpp.md#variable-infvertex1)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[infvertex2](Files/triangle_8cpp.md#variable-infvertex2)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[infvertex3](Files/triangle_8cpp.md#variable-infvertex3)**  |
-| struct [otri](Classes/structotri.md) | **[searchedge](Files/triangle_8cpp.md#variable-searchedge)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[vertexloop](Files/triangle_8cpp.md#variable-vertexloop)**  |
-| void | **[heapsize](Files/triangle_8cpp.md#variable-heapsize)**  |
-| void [newevent](Files/triangle_8cpp.md#variable-newevent) struct [event](Classes/structevent.md) ** | **[heap](Files/triangle_8cpp.md#variable-heap)**  |
-| struct [event](Classes/structevent.md) * | **[newevent](Files/triangle_8cpp.md#variable-newevent)**  |
-| int | **[eventnum](Files/triangle_8cpp.md#variable-eventnum)**  |
-| int | **[parent](Files/triangle_8cpp.md#variable-parent)**  |
-| int | **[notdone](Files/triangle_8cpp.md#variable-notdone)**  |
-| | **[eventx](Files/triangle_8cpp.md#variable-eventx)**  |
-| | **[eventy](Files/triangle_8cpp.md#variable-eventy)**  |
-| [newevent](Files/triangle_8cpp.md#variable-newevent) | **[heapposition](Files/triangle_8cpp.md#variable-heapposition)**  |
-| int | **[leftchild](Files/triangle_8cpp.md#variable-leftchild)**  |
-| int | **[rightchild](Files/triangle_8cpp.md#variable-rightchild)**  |
-| int | **[smallest](Files/triangle_8cpp.md#variable-smallest)**  |
-| | **[thisevent](Files/triangle_8cpp.md#variable-thisevent)**  |
-| | **[moveevent](Files/triangle_8cpp.md#variable-moveevent)**  |
-| void | **[eventheap](Files/triangle_8cpp.md#variable-eventheap)**  |
-| void | **[events](Files/triangle_8cpp.md#variable-events)**  |
-| struct [event](Classes/structevent.md) ** | **[freeevents](Files/triangle_8cpp.md#variable-freeevents)**  |
-| int | **[maxevents](Files/triangle_8cpp.md#variable-maxevents)**  |
-| int | **[fronttri](Files/triangle_8cpp.md#variable-fronttri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[newsite](Files/triangle_8cpp.md#variable-newsite)**  |
-| REAL | **[dxa](Files/triangle_8cpp.md#variable-dxa)**  |
-| REAL | **[dya](Files/triangle_8cpp.md#variable-dya)**  |
-| REAL | **[dxb](Files/triangle_8cpp.md#variable-dxb)**  |
-| REAL | **[dyb](Files/triangle_8cpp.md#variable-dyb)**  |
-| REAL | **[ccwabc](Files/triangle_8cpp.md#variable-ccwabc)**  |
-| REAL | **[aclen2](Files/triangle_8cpp.md#variable-aclen2)**  |
-| REAL | **[bclen2](Files/triangle_8cpp.md#variable-bclen2)**  |
-| REAL | **[ablen2](Files/triangle_8cpp.md#variable-ablen2)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[circletopcount](Files/triangle_8cpp.md#variable-circletopcount)**  |
-| | **[xac](Files/triangle_8cpp.md#variable-xac)**  |
-| | **[yac](Files/triangle_8cpp.md#variable-yac)**  |
-| | **[xbc](Files/triangle_8cpp.md#variable-xbc)**  |
-| | **[ybc](Files/triangle_8cpp.md#variable-ybc)**  |
-| | **[xab](Files/triangle_8cpp.md#variable-xab)**  |
-| | **[yab](Files/triangle_8cpp.md#variable-yab)**  |
-| void [heapsize](Files/triangle_8cpp.md#variable-heapsize) struct [otri](Classes/structotri.md) * | **[checktri](Files/triangle_8cpp.md#variable-checktri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[eventvertex](Files/triangle_8cpp.md#variable-eventvertex)**  |
-| struct [splaynode](Classes/structsplaynode.md) | **[splaytree](Files/triangle_8cpp.md#variable-splaytree)**  |
-| struct [splaynode](Classes/structsplaynode.md) * | **[lefttree](Files/triangle_8cpp.md#variable-lefttree)**  |
-| struct [splaynode](Classes/structsplaynode.md) * | **[righttree](Files/triangle_8cpp.md#variable-righttree)**  |
-| struct [splaynode](Classes/structsplaynode.md) * | **[leftright](Files/triangle_8cpp.md#variable-leftright)**  |
-| int | **[rightofroot](Files/triangle_8cpp.md#variable-rightofroot)**  |
-| int | **[rightofchild](Files/triangle_8cpp.md#variable-rightofchild)**  |
-| [leftright](Files/triangle_8cpp.md#variable-leftright) | **[rchild](Files/triangle_8cpp.md#variable-rchild)**  |
-| struct [splaynode](Classes/structsplaynode.md) | **[splayroot](Files/triangle_8cpp.md#variable-splayroot)**  |
-| struct [splaynode](Classes/structsplaynode.md) | **[newkey](Files/triangle_8cpp.md#variable-newkey)**  |
-| | **[newsplaynode](Files/triangle_8cpp.md#variable-newsplaynode)**  |
-| [splayroot](Files/triangle_8cpp.md#variable-splayroot) | **[lchild](Files/triangle_8cpp.md#variable-lchild)**  |
-| REAL | **[topy](Files/triangle_8cpp.md#variable-topy)**  |
-| struct [splaynode](Classes/structsplaynode.md) | **[bottommost](Files/triangle_8cpp.md#variable-bottommost)**  |
-| struct [splaynode](Classes/structsplaynode.md) | **[searchvertex](Files/triangle_8cpp.md#variable-searchvertex)**  |
-| | **[farrightflag](Files/triangle_8cpp.md#variable-farrightflag)**  |
-| struct [event](Classes/structevent.md) * | **[nextevent](Files/triangle_8cpp.md#variable-nextevent)**  |
-| struct [otri](Classes/structotri.md) | **[fliptri](Files/triangle_8cpp.md#variable-fliptri)**  |
-| struct [otri](Classes/structotri.md) lefttri [righttri](Files/triangle_8cpp.md#variable-righttri) farlefttri | **[farrighttri](Files/triangle_8cpp.md#variable-farrighttri)**  |
-| struct [otri](Classes/structotri.md) | **[inserttri](Files/triangle_8cpp.md#variable-inserttri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[firstvertex](Files/triangle_8cpp.md#variable-firstvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[secondvertex](Files/triangle_8cpp.md#variable-secondvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[nextvertex](Files/triangle_8cpp.md#variable-nextvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[lastvertex](Files/triangle_8cpp.md#variable-lastvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[connectvertex](Files/triangle_8cpp.md#variable-connectvertex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[midvertex](Files/triangle_8cpp.md#variable-midvertex)**  |
-| REAL | **[lefttest](Files/triangle_8cpp.md#variable-lefttest)**  |
-| REAL | **[righttest](Files/triangle_8cpp.md#variable-righttest)**  |
-| int | **[check4events](Files/triangle_8cpp.md#variable-check4events)**  |
-| [eventheap](Files/triangle_8cpp.md#variable-eventheap)[0] | **[eventptr](Files/triangle_8cpp.md#variable-eventptr)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[eextras](Files/triangle_8cpp.md#variable-eextras)**  |
-| | **[hulledges](Files/triangle_8cpp.md#variable-hulledges)**  |
-| int | **[trianglelist](Files/triangle_8cpp.md#variable-trianglelist)**  |
-| int | **[triangleattriblist](Files/triangle_8cpp.md#variable-triangleattriblist)**  |
-| int | **[trianglearealist](Files/triangle_8cpp.md#variable-trianglearealist)**  |
-| int | **[elements](Files/triangle_8cpp.md#variable-elements)**  |
-| int | **[corners](Files/triangle_8cpp.md#variable-corners)**  |
-| int | **[attribs](Files/triangle_8cpp.md#variable-attribs)**  |
-| int | **[segmentlist](Files/triangle_8cpp.md#variable-segmentlist)**  |
-| int | **[segmentmarkerlist](Files/triangle_8cpp.md#variable-segmentmarkerlist)**  |
-| int | **[numberofsegments](Files/triangle_8cpp.md#variable-numberofsegments)**  |
-| long | **[elefilename](Files/triangle_8cpp.md#variable-elefilename)**  |
-| long | **[areafilename](Files/triangle_8cpp.md#variable-areafilename)**  |
-| long | **[polyfilename](Files/triangle_8cpp.md#variable-polyfilename)**  |
-| FILE * | **[polyfile](Files/triangle_8cpp.md#variable-polyfile)**  |
-| int | **[attribindex](Files/triangle_8cpp.md#variable-attribindex)**  |
-| FILE * | **[elefile](Files/triangle_8cpp.md#variable-elefile)**  |
-| FILE * | **[areafile](Files/triangle_8cpp.md#variable-areafile)**  |
-| char[INPUTLINESIZE] | **[inputline](Files/triangle_8cpp.md#variable-inputline)**  |
-| char * | **[stringptr](Files/triangle_8cpp.md#variable-stringptr)**  |
-| int | **[areaelements](Files/triangle_8cpp.md#variable-areaelements)**  |
-| struct [otri](Classes/structotri.md) | **[triangleloop](Files/triangle_8cpp.md#variable-triangleloop)**  |
-| struct [otri](Classes/structotri.md) | **[triangleleft](Files/triangle_8cpp.md#variable-triangleleft)**  |
-| struct [otri](Classes/structotri.md) | **[checkleft](Files/triangle_8cpp.md#variable-checkleft)**  |
-| struct [otri](Classes/structotri.md) | **[checkneighbor](Files/triangle_8cpp.md#variable-checkneighbor)**  |
-| struct [osub](Classes/structosub.md) | **[subsegloop](Files/triangle_8cpp.md#variable-subsegloop)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[vertexarray](Files/triangle_8cpp.md#variable-vertexarray)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) * | **[prevlink](Files/triangle_8cpp.md#variable-prevlink)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) | **[nexttri](Files/triangle_8cpp.md#variable-nexttri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[checkdest](Files/triangle_8cpp.md#variable-checkdest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[checkapex](Files/triangle_8cpp.md#variable-checkapex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[shorg](Files/triangle_8cpp.md#variable-shorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[killvertex](Files/triangle_8cpp.md#variable-killvertex)**  |
-| int[3] | **[corner](Files/triangle_8cpp.md#variable-corner)**  |
-| int[2] | **[end](Files/triangle_8cpp.md#variable-end)**  |
-| int | **[killvertexindex](Files/triangle_8cpp.md#variable-killvertexindex)**  |
-| int | **[incorners](Files/triangle_8cpp.md#variable-incorners)**  |
-| int | **[segmentmarkers](Files/triangle_8cpp.md#variable-segmentmarkers)**  |
-| int | **[boundmarker](Files/triangle_8cpp.md#variable-boundmarker)**  |
-| int | **[aroundvertex](Files/triangle_8cpp.md#variable-aroundvertex)**  |
-| int | **[notfound](Files/triangle_8cpp.md#variable-notfound)**  |
-| long | **[elementnumber](Files/triangle_8cpp.md#variable-elementnumber)**  |
-| long | **[segmentnumber](Files/triangle_8cpp.md#variable-segmentnumber)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[inelements](Files/triangle_8cpp.md#variable-inelements)**  |
-| | **[vertexindex](Files/triangle_8cpp.md#variable-vertexindex)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[startvertex](Files/triangle_8cpp.md#variable-startvertex)**  |
-| REAL | **[leftccw](Files/triangle_8cpp.md#variable-leftccw)**  |
-| REAL | **[rightccw](Files/triangle_8cpp.md#variable-rightccw)**  |
-| int | **[leftflag](Files/triangle_8cpp.md#variable-leftflag)**  |
-| int | **[rightflag](Files/triangle_8cpp.md#variable-rightflag)**  |
-| void | **[splittri](Files/triangle_8cpp.md#variable-splittri)**  |
-| void | **[splitsubseg](Files/triangle_8cpp.md#variable-splitsubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[endpoint2](Files/triangle_8cpp.md#variable-endpoint2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[endpoint1](Files/triangle_8cpp.md#variable-endpoint1)**  |
-| enum [finddirectionresult](Files/triangle_8cpp.md#enum-finddirectionresult) | **[collinear](Files/triangle_8cpp.md#variable-collinear)**  |
-| REAL | **[ex](Files/triangle_8cpp.md#variable-ex)**  |
-| REAL | **[ey](Files/triangle_8cpp.md#variable-ey)**  |
-| REAL | **[tx](Files/triangle_8cpp.md#variable-tx)**  |
-| REAL | **[ty](Files/triangle_8cpp.md#variable-ty)**  |
-| REAL | **[etx](Files/triangle_8cpp.md#variable-etx)**  |
-| REAL | **[ety](Files/triangle_8cpp.md#variable-ety)**  |
-| REAL | **[split](Files/triangle_8cpp.md#variable-split)**  |
-| REAL | **[denom](Files/triangle_8cpp.md#variable-denom)**  |
-| int | **[newmark](Files/triangle_8cpp.md#variable-newmark)**  |
-| struct [osub](Classes/structosub.md) | **[crosssubseg](Files/triangle_8cpp.md#variable-crosssubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[midvertex1](Files/triangle_8cpp.md#variable-midvertex1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[midvertex2](Files/triangle_8cpp.md#variable-midvertex2)**  |
-| void | **[fixuptri](Files/triangle_8cpp.md#variable-fixuptri)**  |
-| int | **[leftside](Files/triangle_8cpp.md#variable-leftside)**  |
-| struct [otri](Classes/structotri.md) | **[fartri](Files/triangle_8cpp.md#variable-fartri)**  |
-| struct [osub](Classes/structosub.md) | **[faredge](Files/triangle_8cpp.md#variable-faredge)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[nearvertex](Files/triangle_8cpp.md#variable-nearvertex)**  |
-| void | **[starttri](Files/triangle_8cpp.md#variable-starttri)**  |
-| int | **[collision](Files/triangle_8cpp.md#variable-collision)**  |
-| int | **[done](Files/triangle_8cpp.md#variable-done)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) | **[encodedtri](Files/triangle_8cpp.md#variable-encodedtri)**  |
-| int | **[index](Files/triangle_8cpp.md#variable-index)**  |
-| int | **[end1](Files/triangle_8cpp.md#variable-end1)**  |
-| int | **[end2](Files/triangle_8cpp.md#variable-end2)**  |
-| struct [osub](Classes/structosub.md) | **[hullsubseg](Files/triangle_8cpp.md#variable-hullsubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[horg](Files/triangle_8cpp.md#variable-horg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[hdest](Files/triangle_8cpp.md#variable-hdest)**  |
-| struct [otri](Classes/structotri.md) | **[neighbor](Files/triangle_8cpp.md#variable-neighbor)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) ** | **[virusloop](Files/triangle_8cpp.md#variable-virusloop)**  |
-| struct [osub](Classes/structosub.md) | **[neighborsubseg](Files/triangle_8cpp.md#variable-neighborsubseg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[norg](Files/triangle_8cpp.md#variable-norg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[ndest](Files/triangle_8cpp.md#variable-ndest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[deadorg](Files/triangle_8cpp.md#variable-deadorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[deaddest](Files/triangle_8cpp.md#variable-deaddest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[deadapex](Files/triangle_8cpp.md#variable-deadapex)**  |
-| int | **[killorg](Files/triangle_8cpp.md#variable-killorg)**  |
-| void | **[attribute](Files/triangle_8cpp.md#variable-attribute)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) ** | **[regiontri](Files/triangle_8cpp.md#variable-regiontri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[regionorg](Files/triangle_8cpp.md#variable-regionorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[regiondest](Files/triangle_8cpp.md#variable-regiondest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[regionapex](Files/triangle_8cpp.md#variable-regionapex)**  |
-| void | **[holelist](Files/triangle_8cpp.md#variable-holelist)**  |
-| void | **[holes](Files/triangle_8cpp.md#variable-holes)**  |
-| void | **[regionlist](Files/triangle_8cpp.md#variable-regionlist)**  |
-| int | **[regions](Files/triangle_8cpp.md#variable-regions)**  |
-| struct [otri](Classes/structotri.md) * | **[regiontris](Files/triangle_8cpp.md#variable-regiontris)**  |
-| [triangle](Files/triangle_8cpp.md#typedef-triangle) ** | **[holetri](Files/triangle_8cpp.md#variable-holetri)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[searchorg](Files/triangle_8cpp.md#variable-searchorg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[searchdest](Files/triangle_8cpp.md#variable-searchdest)**  |
-| int | **[dummy](Files/triangle_8cpp.md#variable-dummy)**  |
-| struct [osub](Classes/structosub.md) | **[testsh](Files/triangle_8cpp.md#variable-testsh)**  |
-| struct [osub](Classes/structosub.md) | **[currentenc](Files/triangle_8cpp.md#variable-currentenc)**  |
-| struct [badsubseg](Classes/structbadsubseg.md) * | **[encloop](Files/triangle_8cpp.md#variable-encloop)**  |
-| REAL | **[segmentlength](Files/triangle_8cpp.md#variable-segmentlength)**  |
-| REAL | **[nearestpoweroftwo](Files/triangle_8cpp.md#variable-nearestpoweroftwo)**  |
-| REAL | **[multiplier](Files/triangle_8cpp.md#variable-multiplier)**  |
-| REAL | **[divisor](Files/triangle_8cpp.md#variable-divisor)**  |
-| int | **[acuteorg](Files/triangle_8cpp.md#variable-acuteorg)**  |
-| int | **[acuteorg2](Files/triangle_8cpp.md#variable-acuteorg2)**  |
-| int | **[acutedest](Files/triangle_8cpp.md#variable-acutedest)**  |
-| int | **[acutedest2](Files/triangle_8cpp.md#variable-acutedest2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[borg](Files/triangle_8cpp.md#variable-borg)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[bdest](Files/triangle_8cpp.md#variable-bdest)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[bapex](Files/triangle_8cpp.md#variable-bapex)**  |
-| int | **[errorflag](Files/triangle_8cpp.md#variable-errorflag)**  |
-| struct [osub](Classes/structosub.md) | **[checkmark](Files/triangle_8cpp.md#variable-checkmark)**  |
-| [m](Files/triangle_8cpp.md#function-m)[vertices](Files/triangle_8cpp.md#variable-vertices) | **[deaditemstack](Files/triangle_8cpp.md#variable-deaditemstack)**  |
-| char | **[infile](Files/triangle_8cpp.md#variable-infile)**  |
-| char [infilename](Files/triangle_8cpp.md#variable-infilename) char * | **[string](Files/triangle_8cpp.md#variable-string)**  |
-| char * | **[infilename](Files/triangle_8cpp.md#variable-infilename)**  |
-| void | **[nodefilename](Files/triangle_8cpp.md#variable-nodefilename)**  |
-| REAL | **[x](Files/triangle_8cpp.md#variable-x)**  |
-| REAL | **[y](Files/triangle_8cpp.md#variable-y)**  |
-| int | **[firstnode](Files/triangle_8cpp.md#variable-firstnode)**  |
-| int | **[nodemarkers](Files/triangle_8cpp.md#variable-nodemarkers)**  |
-| int | **[currentmarker](Files/triangle_8cpp.md#variable-currentmarker)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[xminextreme](Files/triangle_8cpp.md#variable-xminextreme)**  |
-| void | **[pointlist](Files/triangle_8cpp.md#variable-pointlist)**  |
-| void | **[pointattriblist](Files/triangle_8cpp.md#variable-pointattriblist)**  |
-| void | **[pointmarkerlist](Files/triangle_8cpp.md#variable-pointmarkerlist)**  |
-| void | **[numberofpoints](Files/triangle_8cpp.md#variable-numberofpoints)**  |
-| int | **[numberofpointattribs](Files/triangle_8cpp.md#variable-numberofpointattribs)**  |
-| int | **[coordindex](Files/triangle_8cpp.md#variable-coordindex)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[invertices](Files/triangle_8cpp.md#variable-invertices)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[mesh_dim](Files/triangle_8cpp.md#variable-mesh-dim)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[nextras](Files/triangle_8cpp.md#variable-nextras)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[readnodefile](Files/triangle_8cpp.md#variable-readnodefile)**  |
-| void | **[hlist](Files/triangle_8cpp.md#variable-hlist)**  |
-| void | **[rlist](Files/triangle_8cpp.md#variable-rlist)**  |
-| void [argv](Files/triangle_8cpp.md#variable-argv) FILE * | **[outfile](Files/triangle_8cpp.md#variable-outfile)**  |
-| REAL * | **[palist](Files/triangle_8cpp.md#variable-palist)**  |
-| int * | **[pmlist](Files/triangle_8cpp.md#variable-pmlist)**  |
-| long | **[outvertices](Files/triangle_8cpp.md#variable-outvertices)**  |
-| int | **[vertexnumber](Files/triangle_8cpp.md#variable-vertexnumber)**  |
-| | **[plist](Files/triangle_8cpp.md#variable-plist)**  |
-| REAL * | **[talist](Files/triangle_8cpp.md#variable-talist)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[p1](Files/triangle_8cpp.md#variable-p1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[p2](Files/triangle_8cpp.md#variable-p2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[p3](Files/triangle_8cpp.md#variable-p3)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[mid1](Files/triangle_8cpp.md#variable-mid1)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[mid2](Files/triangle_8cpp.md#variable-mid2)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex) | **[mid3](Files/triangle_8cpp.md#variable-mid3)**  |
-| | **[tlist](Files/triangle_8cpp.md#variable-tlist)**  |
-| int * | **[smlist](Files/triangle_8cpp.md#variable-smlist)**  |
-| long | **[holenumber](Files/triangle_8cpp.md#variable-holenumber)**  |
-| long | **[regionnumber](Files/triangle_8cpp.md#variable-regionnumber)**  |
-| long | **[subsegnumber](Files/triangle_8cpp.md#variable-subsegnumber)**  |
-| | **[slist](Files/triangle_8cpp.md#variable-slist)**  |
-| void | **[edgelist](Files/triangle_8cpp.md#variable-edgelist)**  |
-| int ** | **[edgemarkerlist](Files/triangle_8cpp.md#variable-edgemarkerlist)**  |
-| void | **[edgefilename](Files/triangle_8cpp.md#variable-edgefilename)**  |
-| int * | **[emlist](Files/triangle_8cpp.md#variable-emlist)**  |
-| struct [otri](Classes/structotri.md)[triangleloop](Files/triangle_8cpp.md#variable-triangleloop) | **[trisym](Files/triangle_8cpp.md#variable-trisym)**  |
-| long | **[edgenumber](Files/triangle_8cpp.md#variable-edgenumber)**  |
-| | **[elist](Files/triangle_8cpp.md#variable-elist)**  |
-| void | **[vpointlist](Files/triangle_8cpp.md#variable-vpointlist)**  |
-| void | **[vpointattriblist](Files/triangle_8cpp.md#variable-vpointattriblist)**  |
-| void | **[vpointmarkerlist](Files/triangle_8cpp.md#variable-vpointmarkerlist)**  |
-| void | **[vedgelist](Files/triangle_8cpp.md#variable-vedgelist)**  |
-| void | **[vedgemarkerlist](Files/triangle_8cpp.md#variable-vedgemarkerlist)**  |
-| REAL ** | **[vnormlist](Files/triangle_8cpp.md#variable-vnormlist)**  |
-| void | **[vnodefilename](Files/triangle_8cpp.md#variable-vnodefilename)**  |
-| void | **[vedgefilename](Files/triangle_8cpp.md#variable-vedgefilename)**  |
-| REAL * | **[normlist](Files/triangle_8cpp.md#variable-normlist)**  |
-| long | **[vnodenumber](Files/triangle_8cpp.md#variable-vnodenumber)**  |
-| long | **[vedgenumber](Files/triangle_8cpp.md#variable-vedgenumber)**  |
-| int ** | **[neighborlist](Files/triangle_8cpp.md#variable-neighborlist)**  |
-| void | **[neighborfilename](Files/triangle_8cpp.md#variable-neighborfilename)**  |
-| int | **[neighbor1](Files/triangle_8cpp.md#variable-neighbor1)**  |
-| int | **[neighbor2](Files/triangle_8cpp.md#variable-neighbor2)**  |
-| int | **[neighbor3](Files/triangle_8cpp.md#variable-neighbor3)**  |
-| | **[nlist](Files/triangle_8cpp.md#variable-nlist)**  |
-| void | **[offfilename](Files/triangle_8cpp.md#variable-offfilename)**  |
-| [vertex](Files/triangle_8cpp.md#typedef-vertex)[3] | **[p](Files/triangle_8cpp.md#variable-p)**  |
-| REAL[8] | **[cossquaretable](Files/triangle_8cpp.md#variable-cossquaretable)**  |
-| REAL[16] | **[ratiotable](Files/triangle_8cpp.md#variable-ratiotable)**  |
-| REAL[3] | **[edgelength](Files/triangle_8cpp.md#variable-edgelength)**  |
-| REAL | **[cossquare](Files/triangle_8cpp.md#variable-cossquare)**  |
-| REAL | **[triarea](Files/triangle_8cpp.md#variable-triarea)**  |
-| REAL | **[shortest](Files/triangle_8cpp.md#variable-shortest)**  |
-| REAL | **[longest](Files/triangle_8cpp.md#variable-longest)**  |
-| REAL | **[trilongest2](Files/triangle_8cpp.md#variable-trilongest2)**  |
-| REAL | **[smallestarea](Files/triangle_8cpp.md#variable-smallestarea)**  |
-| REAL | **[biggestarea](Files/triangle_8cpp.md#variable-biggestarea)**  |
-| REAL | **[triminaltitude2](Files/triangle_8cpp.md#variable-triminaltitude2)**  |
-| REAL | **[minaltitude](Files/triangle_8cpp.md#variable-minaltitude)**  |
-| REAL | **[triaspect2](Files/triangle_8cpp.md#variable-triaspect2)**  |
-| REAL | **[worstaspect](Files/triangle_8cpp.md#variable-worstaspect)**  |
-| REAL | **[smallestangle](Files/triangle_8cpp.md#variable-smallestangle)**  |
-| REAL | **[biggestangle](Files/triangle_8cpp.md#variable-biggestangle)**  |
-| REAL | **[radconst](Files/triangle_8cpp.md#variable-radconst)**  |
-| REAL | **[degconst](Files/triangle_8cpp.md#variable-degconst)**  |
-| int[18] | **[angletable](Files/triangle_8cpp.md#variable-angletable)**  |
-| int[16] | **[aspecttable](Files/triangle_8cpp.md#variable-aspecttable)**  |
-| int | **[aspectindex](Files/triangle_8cpp.md#variable-aspectindex)**  |
-| int | **[tendegree](Files/triangle_8cpp.md#variable-tendegree)**  |
-| int | **[acutebiggest](Files/triangle_8cpp.md#variable-acutebiggest)**  |
-| int | **[ii](Files/triangle_8cpp.md#variable-ii)**  |
-| void | **[in](Files/triangle_8cpp.md#variable-in)**  |
-| void | **[out](Files/triangle_8cpp.md#variable-out)**  |
-| void [vorout](Files/triangle_8cpp.md#variable-vorout) char * | **[triswitches](Files/triangle_8cpp.md#variable-triswitches)**  |
-| struct [triangulateio](Classes/structtriangulateio.md) * | **[vorout](Files/triangle_8cpp.md#variable-vorout)**  |
-| REAL * | **[holearray](Files/triangle_8cpp.md#variable-holearray)**  |
-| REAL * | **[regionarray](Files/triangle_8cpp.md#variable-regionarray)**  |
-| struct timeval [tv0](Files/triangle_8cpp.md#variable-tv0) tv1 tv2 tv3 tv4 tv5 | **[tv6](Files/triangle_8cpp.md#variable-tv6)**  |
-| struct timezone | **[tz](Files/triangle_8cpp.md#variable-tz)**  |
-| gettimeofday & | **[tv0](Files/triangle_8cpp.md#variable-tv0)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[steinerleft](Files/triangle_8cpp.md#variable-steinerleft)**  |
-| [m](Files/triangle_8cpp.md#function-m) | **[edges](Files/triangle_8cpp.md#variable-edges)**  |
-| [out](Files/triangle_8cpp.md#variable-out) | **[numberofpointattributes](Files/triangle_8cpp.md#variable-numberofpointattributes)**  |
-| [out](Files/triangle_8cpp.md#variable-out) | **[numberoftriangles](Files/triangle_8cpp.md#variable-numberoftriangles)**  |
-| [out](Files/triangle_8cpp.md#variable-out) | **[numberofcorners](Files/triangle_8cpp.md#variable-numberofcorners)**  |
-| [out](Files/triangle_8cpp.md#variable-out) | **[numberoftriangleattributes](Files/triangle_8cpp.md#variable-numberoftriangleattributes)**  |
-| [out](Files/triangle_8cpp.md#variable-out) | **[numberofedges](Files/triangle_8cpp.md#variable-numberofedges)**  |
-| | **[return](Files/triangle_8cpp.md#variable-return)**  |
+| REAL | **[splitter](triangle_8cpp#variable-splitter)**  |
+| REAL | **[epsilon](triangle_8cpp#variable-epsilon)**  |
+| REAL | **[resulterrbound](triangle_8cpp#variable-resulterrbound)**  |
+| REAL | **[ccwerrboundA](triangle_8cpp#variable-ccwerrbounda)**  |
+| REAL | **[ccwerrboundB](triangle_8cpp#variable-ccwerrboundb)**  |
+| REAL | **[ccwerrboundC](triangle_8cpp#variable-ccwerrboundc)**  |
+| REAL | **[iccerrboundA](triangle_8cpp#variable-iccerrbounda)**  |
+| REAL | **[iccerrboundB](triangle_8cpp#variable-iccerrboundb)**  |
+| REAL | **[iccerrboundC](triangle_8cpp#variable-iccerrboundc)**  |
+| REAL | **[o3derrboundA](triangle_8cpp#variable-o3derrbounda)**  |
+| REAL | **[o3derrboundB](triangle_8cpp#variable-o3derrboundb)**  |
+| REAL | **[o3derrboundC](triangle_8cpp#variable-o3derrboundc)**  |
+| unsigned long | **[randomseed](triangle_8cpp#variable-randomseed)**  |
+| int[3] | **[plus1mod3](triangle_8cpp#variable-plus1mod3)**  |
+| int[3] | **[minus1mod3](triangle_8cpp#variable-minus1mod3)**  |
+| int | **[tridest](triangle_8cpp#variable-tridest)**  |
+| int | **[triapex](triangle_8cpp#variable-triapex)**  |
+| int [area](triangle_8cpp#variable-area)[vertex](triangle_8cpp#typedef-vertex) | **[triorg](triangle_8cpp#variable-triorg)**  |
+| REAL | **[area](triangle_8cpp#variable-area)**  |
+| REAL | **[dyoa](triangle_8cpp#variable-dyoa)**  |
+| REAL | **[dyda](triangle_8cpp#variable-dyda)**  |
+| REAL | **[dyod](triangle_8cpp#variable-dyod)**  |
+| REAL | **[oalen](triangle_8cpp#variable-oalen)**  |
+| REAL | **[dalen](triangle_8cpp#variable-dalen)**  |
+| REAL | **[odlen](triangle_8cpp#variable-odlen)**  |
+| REAL | **[maxlen](triangle_8cpp#variable-maxlen)**  |
+| | **[dxoa](triangle_8cpp#variable-dxoa)**  |
+| | **[dxda](triangle_8cpp#variable-dxda)**  |
+| | **[dxod](triangle_8cpp#variable-dxod)**  |
+| | **[else](triangle_8cpp#variable-else)**  |
+| | **[memptr](triangle_8cpp#variable-memptr)**  |
+| void | **[argv](triangle_8cpp#variable-argv)**  |
+| void [b](triangle_8cpp#variable-b) int | **[argc](triangle_8cpp#variable-argc)**  |
+| struct [behavior](structbehavior) * | **[b](triangle_8cpp#variable-b)**  |
+| int | **[meshnumber](triangle_8cpp#variable-meshnumber)**  |
+| int | **[i](triangle_8cpp#variable-i)**  |
+| int | **[j](triangle_8cpp#variable-j)**  |
+| int | **[k](triangle_8cpp#variable-k)**  |
+| char[FILENAMESIZE] | **[workstring](triangle_8cpp#variable-workstring)**  |
+| [b](triangle_8cpp#variable-b) | **[poly](triangle_8cpp#variable-poly)**  |
+| [b](triangle_8cpp#variable-b) | **[vararea](triangle_8cpp#variable-vararea)**  |
+| [b](triangle_8cpp#variable-b) | **[regionattrib](triangle_8cpp#variable-regionattrib)**  |
+| [b](triangle_8cpp#variable-b) | **[firstnumber](triangle_8cpp#variable-firstnumber)**  |
+| [b](triangle_8cpp#variable-b) | **[edgesout](triangle_8cpp#variable-edgesout)**  |
+| [b](triangle_8cpp#variable-b) | **[nobound](triangle_8cpp#variable-nobound)**  |
+| [b](triangle_8cpp#variable-b) | **[noiterationnum](triangle_8cpp#variable-noiterationnum)**  |
+| [b](triangle_8cpp#variable-b) | **[noholes](triangle_8cpp#variable-noholes)**  |
+| [b](triangle_8cpp#variable-b) | **[incremental](triangle_8cpp#variable-incremental)**  |
+| [b](triangle_8cpp#variable-b) | **[dwyer](triangle_8cpp#variable-dwyer)**  |
+| [b](triangle_8cpp#variable-b) | **[splitseg](triangle_8cpp#variable-splitseg)**  |
+| [b](triangle_8cpp#variable-b) | **[docheck](triangle_8cpp#variable-docheck)**  |
+| [b](triangle_8cpp#variable-b) | **[nobisect](triangle_8cpp#variable-nobisect)**  |
+| [b](triangle_8cpp#variable-b) | **[conformdel](triangle_8cpp#variable-conformdel)**  |
+| [b](triangle_8cpp#variable-b) | **[steiner](triangle_8cpp#variable-steiner)**  |
+| [b](triangle_8cpp#variable-b) | **[order](triangle_8cpp#variable-order)**  |
+| [b](triangle_8cpp#variable-b) | **[minangle](triangle_8cpp#variable-minangle)**  |
+| [b](triangle_8cpp#variable-b) | **[maxarea](triangle_8cpp#variable-maxarea)**  |
+| [b](triangle_8cpp#variable-b) | **[quiet](triangle_8cpp#variable-quiet)**  |
+| [b](triangle_8cpp#variable-b)[0] | **[innodefilename](triangle_8cpp#variable-innodefilename)**  |
+| [b](triangle_8cpp#variable-b) | **[usesegments](triangle_8cpp#variable-usesegments)**  |
+| [b](triangle_8cpp#variable-b) | **[goodangle](triangle_8cpp#variable-goodangle)**  |
+| | **[increment](triangle_8cpp#variable-increment)**  |
+| void [t](triangle_8cpp#variable-t) struct [mesh](structmesh) * | **[m](triangle_8cpp#variable-m)**  |
+| struct [otri](structotri) * | **[t](triangle_8cpp#variable-t)**  |
+| struct [osub](structosub) | **[printsh](triangle_8cpp#variable-printsh)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[printvertex](triangle_8cpp#variable-printvertex)**  |
+| called | **[dummytri](triangle_8cpp#variable-dummytri)**  |
+| called is pointed to *void | **[trianglebytes](triangle_8cpp#variable-trianglebytes)**  |
+| int | **[subsegbytes](triangle_8cpp#variable-subsegbytes)**  |
+| [m](triangle_8cpp#function-m) | **[dummytribase](triangle_8cpp#variable-dummytribase)**  |
+| | **[alignptr](triangle_8cpp#variable-alignptr)**  |
+| [m](triangle_8cpp#function-m) | **[vertexmarkindex](triangle_8cpp#variable-vertexmarkindex)**  |
+| | **[vertexsize](triangle_8cpp#variable-vertexsize)**  |
+| [m](triangle_8cpp#function-m) | **[highorderindex](triangle_8cpp#variable-highorderindex)**  |
+| | **[trisize](triangle_8cpp#variable-trisize)**  |
+| [m](triangle_8cpp#function-m) | **[elemattribindex](triangle_8cpp#variable-elemattribindex)**  |
+| [m](triangle_8cpp#function-m) | **[areaboundindex](triangle_8cpp#variable-areaboundindex)**  |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[dyingtriangle](triangle_8cpp#variable-dyingtriangle)**  |
+| | **[do](triangle_8cpp#variable-do)**  |
+| [return](triangle_8cpp#function-return) | **[newtriangle](triangle_8cpp#variable-newtriangle)**  |
+| [subseg](triangle_8cpp#typedef-subseg) * | **[dyingsubseg](triangle_8cpp#variable-dyingsubseg)**  |
+| [return](triangle_8cpp#function-return) | **[newsubseg](triangle_8cpp#variable-newsubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[dyingvertex](triangle_8cpp#variable-dyingvertex)**  |
+| [return](triangle_8cpp#function-return) | **[newvertex](triangle_8cpp#variable-newvertex)**  |
+| struct [badsubseg](structbadsubseg) * | **[dyingseg](triangle_8cpp#variable-dyingseg)**  |
+| [return](triangle_8cpp#function-return) | **[newseg](triangle_8cpp#variable-newseg)**  |
+| int | **[number](triangle_8cpp#variable-number)**  |
+| char * | **[foundvertex](triangle_8cpp#variable-foundvertex)**  |
+| int | **[current](triangle_8cpp#variable-current)**  |
+| | **[getblock](triangle_8cpp#variable-getblock)**  |
+| struct [otri](structotri) * | **[newotri](triangle_8cpp#variable-newotri)**  |
+| [newotri](triangle_8cpp#variable-newotri) | **[tri](triangle_8cpp#variable-tri)**  |
+| [newotri](triangle_8cpp#variable-newotri) | **[orient](triangle_8cpp#variable-orient)**  |
+| [newsubseg](triangle_8cpp#variable-newsubseg)[0] | **[ss](triangle_8cpp#variable-ss)**  |
+| [newsubseg](triangle_8cpp#variable-newsubseg) | **[ssorient](triangle_8cpp#variable-ssorient)**  |
+| int | **[e](triangle_8cpp#variable-e)**  |
+| int | **[flen](triangle_8cpp#variable-flen)**  |
+| int | **[f](triangle_8cpp#variable-f)**  |
+| int [h](triangle_8cpp#variable-h) int | **[elen](triangle_8cpp#variable-elen)**  |
+| REAL * | **[h](triangle_8cpp#variable-h)**  |
+| INEXACT REAL | **[Qnew](triangle_8cpp#variable-qnew)**  |
+| INEXACT REAL | **[hh](triangle_8cpp#variable-hh)**  |
+| INEXACT REAL | **[bvirt](triangle_8cpp#variable-bvirt)**  |
+| REAL | **[avirt](triangle_8cpp#variable-avirt)**  |
+| REAL | **[bround](triangle_8cpp#variable-bround)**  |
+| REAL | **[around](triangle_8cpp#variable-around)**  |
+| int | **[eindex](triangle_8cpp#variable-eindex)**  |
+| int | **[findex](triangle_8cpp#variable-findex)**  |
+| int | **[hindex](triangle_8cpp#variable-hindex)**  |
+| REAL | **[enow](triangle_8cpp#variable-enow)**  |
+| REAL | **[fnow](triangle_8cpp#variable-fnow)**  |
+| INEXACT REAL | **[product1](triangle_8cpp#variable-product1)**  |
+| REAL | **[product0](triangle_8cpp#variable-product0)**  |
+| INEXACT REAL | **[c](triangle_8cpp#variable-c)**  |
+| INEXACT REAL | **[abig](triangle_8cpp#variable-abig)**  |
+| REAL | **[ahi](triangle_8cpp#variable-ahi)**  |
+| REAL | **[alo](triangle_8cpp#variable-alo)**  |
+| REAL | **[bhi](triangle_8cpp#variable-bhi)**  |
+| REAL | **[blo](triangle_8cpp#variable-blo)**  |
+| REAL | **[err1](triangle_8cpp#variable-err1)**  |
+| REAL | **[err2](triangle_8cpp#variable-err2)**  |
+| REAL | **[err3](triangle_8cpp#variable-err3)**  |
+| | **[Q](triangle_8cpp#variable-q)**  |
+| REAL | **[pb](triangle_8cpp#variable-pb)**  |
+| REAL | **[pc](triangle_8cpp#variable-pc)**  |
+| REAL [detsum](triangle_8cpp#variable-detsum)[vertex](triangle_8cpp#typedef-vertex) | **[pa](triangle_8cpp#variable-pa)**  |
+| REAL | **[detsum](triangle_8cpp#variable-detsum)**  |
+| REAL | **[acxtail](triangle_8cpp#variable-acxtail)**  |
+| REAL | **[acytail](triangle_8cpp#variable-acytail)**  |
+| REAL | **[bcxtail](triangle_8cpp#variable-bcxtail)**  |
+| REAL | **[bcytail](triangle_8cpp#variable-bcytail)**  |
+| INEXACT REAL | **[detleft](triangle_8cpp#variable-detleft)**  |
+| INEXACT REAL | **[detright](triangle_8cpp#variable-detright)**  |
+| REAL | **[detlefttail](triangle_8cpp#variable-detlefttail)**  |
+| REAL | **[detrighttail](triangle_8cpp#variable-detrighttail)**  |
+| REAL | **[det](triangle_8cpp#variable-det)**  |
+| REAL | **[errbound](triangle_8cpp#variable-errbound)**  |
+| REAL[4] | **[B](triangle_8cpp#variable-b)**  |
+| REAL[8] | **[C1](triangle_8cpp#variable-c1)**  |
+| REAL[12] | **[C2](triangle_8cpp#variable-c2)**  |
+| REAL[16] | **[D](triangle_8cpp#variable-d)**  |
+| INEXACT REAL | **[B3](triangle_8cpp#variable-b3)**  |
+| int | **[C1length](triangle_8cpp#variable-c1length)**  |
+| int | **[C2length](triangle_8cpp#variable-c2length)**  |
+| int | **[Dlength](triangle_8cpp#variable-dlength)**  |
+| REAL[4] | **[u](triangle_8cpp#variable-u)**  |
+| INEXACT REAL | **[u3](triangle_8cpp#variable-u3)**  |
+| INEXACT REAL | **[s1](triangle_8cpp#variable-s1)**  |
+| INEXACT REAL | **[t1](triangle_8cpp#variable-t1)**  |
+| REAL | **[s0](triangle_8cpp#variable-s0)**  |
+| REAL | **[t0](triangle_8cpp#variable-t0)**  |
+| INEXACT REAL | **[_i](triangle_8cpp#variable--i)**  |
+| INEXACT REAL | **[_j](triangle_8cpp#variable--j)**  |
+| REAL | **[_0](triangle_8cpp#variable--0)**  |
+| | **[acx](triangle_8cpp#variable-acx)**  |
+| | **[bcx](triangle_8cpp#variable-bcx)**  |
+| | **[acy](triangle_8cpp#variable-acy)**  |
+| | **[bcy](triangle_8cpp#variable-bcy)**  |
+| [m](triangle_8cpp#function-m) | **[counterclockcount](triangle_8cpp#variable-counterclockcount)**  |
+| REAL | **[pd](triangle_8cpp#variable-pd)**  |
+| REAL | **[permanent](triangle_8cpp#variable-permanent)**  |
+| INEXACT REAL | **[bdxcdy1](triangle_8cpp#variable-bdxcdy1)**  |
+| INEXACT REAL | **[cdxbdy1](triangle_8cpp#variable-cdxbdy1)**  |
+| INEXACT REAL | **[cdxady1](triangle_8cpp#variable-cdxady1)**  |
+| INEXACT REAL | **[adxcdy1](triangle_8cpp#variable-adxcdy1)**  |
+| INEXACT REAL | **[adxbdy1](triangle_8cpp#variable-adxbdy1)**  |
+| INEXACT REAL | **[bdxady1](triangle_8cpp#variable-bdxady1)**  |
+| REAL | **[bdxcdy0](triangle_8cpp#variable-bdxcdy0)**  |
+| REAL | **[cdxbdy0](triangle_8cpp#variable-cdxbdy0)**  |
+| REAL | **[cdxady0](triangle_8cpp#variable-cdxady0)**  |
+| REAL | **[adxcdy0](triangle_8cpp#variable-adxcdy0)**  |
+| REAL | **[adxbdy0](triangle_8cpp#variable-adxbdy0)**  |
+| REAL | **[bdxady0](triangle_8cpp#variable-bdxady0)**  |
+| REAL[4] | **[bc](triangle_8cpp#variable-bc)**  |
+| REAL[4] | **[ca](triangle_8cpp#variable-ca)**  |
+| REAL[4] | **[ab](triangle_8cpp#variable-ab)**  |
+| INEXACT REAL | **[bc3](triangle_8cpp#variable-bc3)**  |
+| INEXACT REAL | **[ca3](triangle_8cpp#variable-ca3)**  |
+| INEXACT REAL | **[ab3](triangle_8cpp#variable-ab3)**  |
+| REAL[8] | **[axbc](triangle_8cpp#variable-axbc)**  |
+| REAL[16] | **[axxbc](triangle_8cpp#variable-axxbc)**  |
+| REAL[8] | **[aybc](triangle_8cpp#variable-aybc)**  |
+| REAL[16] | **[ayybc](triangle_8cpp#variable-ayybc)**  |
+| REAL[32] | **[adet](triangle_8cpp#variable-adet)**  |
+| int | **[axbclen](triangle_8cpp#variable-axbclen)**  |
+| int | **[axxbclen](triangle_8cpp#variable-axxbclen)**  |
+| int | **[aybclen](triangle_8cpp#variable-aybclen)**  |
+| int | **[ayybclen](triangle_8cpp#variable-ayybclen)**  |
+| int | **[alen](triangle_8cpp#variable-alen)**  |
+| REAL[8] | **[bxca](triangle_8cpp#variable-bxca)**  |
+| REAL[16] | **[bxxca](triangle_8cpp#variable-bxxca)**  |
+| REAL[8] | **[byca](triangle_8cpp#variable-byca)**  |
+| REAL[16] | **[byyca](triangle_8cpp#variable-byyca)**  |
+| REAL[32] | **[bdet](triangle_8cpp#variable-bdet)**  |
+| int | **[bxcalen](triangle_8cpp#variable-bxcalen)**  |
+| int | **[bxxcalen](triangle_8cpp#variable-bxxcalen)**  |
+| int | **[bycalen](triangle_8cpp#variable-bycalen)**  |
+| int | **[byycalen](triangle_8cpp#variable-byycalen)**  |
+| int | **[blen](triangle_8cpp#variable-blen)**  |
+| REAL[8] | **[cxab](triangle_8cpp#variable-cxab)**  |
+| REAL[16] | **[cxxab](triangle_8cpp#variable-cxxab)**  |
+| REAL[8] | **[cyab](triangle_8cpp#variable-cyab)**  |
+| REAL[16] | **[cyyab](triangle_8cpp#variable-cyyab)**  |
+| REAL[32] | **[cdet](triangle_8cpp#variable-cdet)**  |
+| int | **[cxablen](triangle_8cpp#variable-cxablen)**  |
+| int | **[cxxablen](triangle_8cpp#variable-cxxablen)**  |
+| int | **[cyablen](triangle_8cpp#variable-cyablen)**  |
+| int | **[cyyablen](triangle_8cpp#variable-cyyablen)**  |
+| int | **[clen](triangle_8cpp#variable-clen)**  |
+| REAL[64] | **[abdet](triangle_8cpp#variable-abdet)**  |
+| int | **[ablen](triangle_8cpp#variable-ablen)**  |
+| REAL[1152] | **[fin1](triangle_8cpp#variable-fin1)**  |
+| REAL[1152] | **[fin2](triangle_8cpp#variable-fin2)**  |
+| REAL * | **[finnow](triangle_8cpp#variable-finnow)**  |
+| REAL * | **[finother](triangle_8cpp#variable-finother)**  |
+| REAL * | **[finswap](triangle_8cpp#variable-finswap)**  |
+| int | **[finlength](triangle_8cpp#variable-finlength)**  |
+| REAL | **[adxtail](triangle_8cpp#variable-adxtail)**  |
+| REAL | **[bdxtail](triangle_8cpp#variable-bdxtail)**  |
+| REAL | **[cdxtail](triangle_8cpp#variable-cdxtail)**  |
+| REAL | **[adytail](triangle_8cpp#variable-adytail)**  |
+| REAL | **[bdytail](triangle_8cpp#variable-bdytail)**  |
+| REAL | **[cdytail](triangle_8cpp#variable-cdytail)**  |
+| INEXACT REAL | **[adxadx1](triangle_8cpp#variable-adxadx1)**  |
+| INEXACT REAL | **[adyady1](triangle_8cpp#variable-adyady1)**  |
+| INEXACT REAL | **[bdxbdx1](triangle_8cpp#variable-bdxbdx1)**  |
+| INEXACT REAL | **[bdybdy1](triangle_8cpp#variable-bdybdy1)**  |
+| INEXACT REAL | **[cdxcdx1](triangle_8cpp#variable-cdxcdx1)**  |
+| INEXACT REAL | **[cdycdy1](triangle_8cpp#variable-cdycdy1)**  |
+| REAL | **[adxadx0](triangle_8cpp#variable-adxadx0)**  |
+| REAL | **[adyady0](triangle_8cpp#variable-adyady0)**  |
+| REAL | **[bdxbdx0](triangle_8cpp#variable-bdxbdx0)**  |
+| REAL | **[bdybdy0](triangle_8cpp#variable-bdybdy0)**  |
+| REAL | **[cdxcdx0](triangle_8cpp#variable-cdxcdx0)**  |
+| REAL | **[cdycdy0](triangle_8cpp#variable-cdycdy0)**  |
+| REAL[4] | **[aa](triangle_8cpp#variable-aa)**  |
+| REAL[4] | **[bb](triangle_8cpp#variable-bb)**  |
+| REAL[4] | **[cc](triangle_8cpp#variable-cc)**  |
+| INEXACT REAL | **[aa3](triangle_8cpp#variable-aa3)**  |
+| INEXACT REAL | **[bb3](triangle_8cpp#variable-bb3)**  |
+| INEXACT REAL | **[cc3](triangle_8cpp#variable-cc3)**  |
+| INEXACT REAL | **[ti1](triangle_8cpp#variable-ti1)**  |
+| INEXACT REAL | **[tj1](triangle_8cpp#variable-tj1)**  |
+| REAL | **[ti0](triangle_8cpp#variable-ti0)**  |
+| REAL | **[tj0](triangle_8cpp#variable-tj0)**  |
+| REAL[4] | **[v](triangle_8cpp#variable-v)**  |
+| INEXACT REAL | **[v3](triangle_8cpp#variable-v3)**  |
+| REAL[8] | **[temp8](triangle_8cpp#variable-temp8)**  |
+| REAL[16] | **[temp16a](triangle_8cpp#variable-temp16a)**  |
+| REAL[16] | **[temp16b](triangle_8cpp#variable-temp16b)**  |
+| REAL[16] | **[temp16c](triangle_8cpp#variable-temp16c)**  |
+| REAL[32] | **[temp32a](triangle_8cpp#variable-temp32a)**  |
+| REAL[32] | **[temp32b](triangle_8cpp#variable-temp32b)**  |
+| REAL[48] | **[temp48](triangle_8cpp#variable-temp48)**  |
+| REAL[64] | **[temp64](triangle_8cpp#variable-temp64)**  |
+| int | **[temp8len](triangle_8cpp#variable-temp8len)**  |
+| int | **[temp16alen](triangle_8cpp#variable-temp16alen)**  |
+| int | **[temp16blen](triangle_8cpp#variable-temp16blen)**  |
+| int | **[temp16clen](triangle_8cpp#variable-temp16clen)**  |
+| int | **[temp32alen](triangle_8cpp#variable-temp32alen)**  |
+| int | **[temp32blen](triangle_8cpp#variable-temp32blen)**  |
+| int | **[temp48len](triangle_8cpp#variable-temp48len)**  |
+| int | **[temp64len](triangle_8cpp#variable-temp64len)**  |
+| REAL[8] | **[axtbb](triangle_8cpp#variable-axtbb)**  |
+| REAL[8] | **[axtcc](triangle_8cpp#variable-axtcc)**  |
+| REAL[8] | **[aytbb](triangle_8cpp#variable-aytbb)**  |
+| REAL[8] | **[aytcc](triangle_8cpp#variable-aytcc)**  |
+| int | **[axtbblen](triangle_8cpp#variable-axtbblen)**  |
+| int | **[axtcclen](triangle_8cpp#variable-axtcclen)**  |
+| int | **[aytbblen](triangle_8cpp#variable-aytbblen)**  |
+| int | **[aytcclen](triangle_8cpp#variable-aytcclen)**  |
+| REAL[8] | **[bxtaa](triangle_8cpp#variable-bxtaa)**  |
+| REAL[8] | **[bxtcc](triangle_8cpp#variable-bxtcc)**  |
+| REAL[8] | **[bytaa](triangle_8cpp#variable-bytaa)**  |
+| REAL[8] | **[bytcc](triangle_8cpp#variable-bytcc)**  |
+| int | **[bxtaalen](triangle_8cpp#variable-bxtaalen)**  |
+| int | **[bxtcclen](triangle_8cpp#variable-bxtcclen)**  |
+| int | **[bytaalen](triangle_8cpp#variable-bytaalen)**  |
+| int | **[bytcclen](triangle_8cpp#variable-bytcclen)**  |
+| REAL[8] | **[cxtaa](triangle_8cpp#variable-cxtaa)**  |
+| REAL[8] | **[cxtbb](triangle_8cpp#variable-cxtbb)**  |
+| REAL[8] | **[cytaa](triangle_8cpp#variable-cytaa)**  |
+| REAL[8] | **[cytbb](triangle_8cpp#variable-cytbb)**  |
+| int | **[cxtaalen](triangle_8cpp#variable-cxtaalen)**  |
+| int | **[cxtbblen](triangle_8cpp#variable-cxtbblen)**  |
+| int | **[cytaalen](triangle_8cpp#variable-cytaalen)**  |
+| int | **[cytbblen](triangle_8cpp#variable-cytbblen)**  |
+| REAL[8] | **[axtbc](triangle_8cpp#variable-axtbc)**  |
+| REAL[8] | **[aytbc](triangle_8cpp#variable-aytbc)**  |
+| REAL[8] | **[bxtca](triangle_8cpp#variable-bxtca)**  |
+| REAL[8] | **[bytca](triangle_8cpp#variable-bytca)**  |
+| REAL[8] | **[cxtab](triangle_8cpp#variable-cxtab)**  |
+| REAL[8] | **[cytab](triangle_8cpp#variable-cytab)**  |
+| int | **[axtbclen](triangle_8cpp#variable-axtbclen)**  |
+| int | **[aytbclen](triangle_8cpp#variable-aytbclen)**  |
+| int | **[bxtcalen](triangle_8cpp#variable-bxtcalen)**  |
+| int | **[bytcalen](triangle_8cpp#variable-bytcalen)**  |
+| int | **[cxtablen](triangle_8cpp#variable-cxtablen)**  |
+| int | **[cytablen](triangle_8cpp#variable-cytablen)**  |
+| REAL[16] | **[axtbct](triangle_8cpp#variable-axtbct)**  |
+| REAL[16] | **[aytbct](triangle_8cpp#variable-aytbct)**  |
+| REAL[16] | **[bxtcat](triangle_8cpp#variable-bxtcat)**  |
+| REAL[16] | **[bytcat](triangle_8cpp#variable-bytcat)**  |
+| REAL[16] | **[cxtabt](triangle_8cpp#variable-cxtabt)**  |
+| REAL[16] | **[cytabt](triangle_8cpp#variable-cytabt)**  |
+| int | **[axtbctlen](triangle_8cpp#variable-axtbctlen)**  |
+| int | **[aytbctlen](triangle_8cpp#variable-aytbctlen)**  |
+| int | **[bxtcatlen](triangle_8cpp#variable-bxtcatlen)**  |
+| int | **[bytcatlen](triangle_8cpp#variable-bytcatlen)**  |
+| int | **[cxtabtlen](triangle_8cpp#variable-cxtabtlen)**  |
+| int | **[cytabtlen](triangle_8cpp#variable-cytabtlen)**  |
+| REAL[8] | **[axtbctt](triangle_8cpp#variable-axtbctt)**  |
+| REAL[8] | **[aytbctt](triangle_8cpp#variable-aytbctt)**  |
+| REAL[8] | **[bxtcatt](triangle_8cpp#variable-bxtcatt)**  |
+| REAL[8] | **[bytcatt](triangle_8cpp#variable-bytcatt)**  |
+| REAL[8] | **[cxtabtt](triangle_8cpp#variable-cxtabtt)**  |
+| REAL[8] | **[cytabtt](triangle_8cpp#variable-cytabtt)**  |
+| int | **[axtbcttlen](triangle_8cpp#variable-axtbcttlen)**  |
+| int | **[aytbcttlen](triangle_8cpp#variable-aytbcttlen)**  |
+| int | **[bxtcattlen](triangle_8cpp#variable-bxtcattlen)**  |
+| int | **[bytcattlen](triangle_8cpp#variable-bytcattlen)**  |
+| int | **[cxtabttlen](triangle_8cpp#variable-cxtabttlen)**  |
+| int | **[cytabttlen](triangle_8cpp#variable-cytabttlen)**  |
+| REAL[8] | **[abt](triangle_8cpp#variable-abt)**  |
+| REAL[8] | **[bct](triangle_8cpp#variable-bct)**  |
+| REAL[8] | **[cat](triangle_8cpp#variable-cat)**  |
+| int | **[abtlen](triangle_8cpp#variable-abtlen)**  |
+| int | **[bctlen](triangle_8cpp#variable-bctlen)**  |
+| int | **[catlen](triangle_8cpp#variable-catlen)**  |
+| REAL[4] | **[abtt](triangle_8cpp#variable-abtt)**  |
+| REAL[4] | **[bctt](triangle_8cpp#variable-bctt)**  |
+| REAL[4] | **[catt](triangle_8cpp#variable-catt)**  |
+| int | **[abttlen](triangle_8cpp#variable-abttlen)**  |
+| int | **[bcttlen](triangle_8cpp#variable-bcttlen)**  |
+| int | **[cattlen](triangle_8cpp#variable-cattlen)**  |
+| INEXACT REAL | **[abtt3](triangle_8cpp#variable-abtt3)**  |
+| INEXACT REAL | **[bctt3](triangle_8cpp#variable-bctt3)**  |
+| INEXACT REAL | **[catt3](triangle_8cpp#variable-catt3)**  |
+| REAL | **[negate](triangle_8cpp#variable-negate)**  |
+| | **[adx](triangle_8cpp#variable-adx)**  |
+| | **[bdx](triangle_8cpp#variable-bdx)**  |
+| | **[cdx](triangle_8cpp#variable-cdx)**  |
+| | **[ady](triangle_8cpp#variable-ady)**  |
+| | **[bdy](triangle_8cpp#variable-bdy)**  |
+| | **[cdy](triangle_8cpp#variable-cdy)**  |
+| REAL | **[bdxcdy](triangle_8cpp#variable-bdxcdy)**  |
+| REAL | **[cdxbdy](triangle_8cpp#variable-cdxbdy)**  |
+| REAL | **[cdxady](triangle_8cpp#variable-cdxady)**  |
+| REAL | **[adxcdy](triangle_8cpp#variable-adxcdy)**  |
+| REAL | **[adxbdy](triangle_8cpp#variable-adxbdy)**  |
+| REAL | **[bdxady](triangle_8cpp#variable-bdxady)**  |
+| REAL | **[alift](triangle_8cpp#variable-alift)**  |
+| REAL | **[blift](triangle_8cpp#variable-blift)**  |
+| REAL | **[clift](triangle_8cpp#variable-clift)**  |
+| [m](triangle_8cpp#function-m) | **[incirclecount](triangle_8cpp#variable-incirclecount)**  |
+| REAL | **[aheight](triangle_8cpp#variable-aheight)**  |
+| REAL | **[bheight](triangle_8cpp#variable-bheight)**  |
+| REAL | **[cheight](triangle_8cpp#variable-cheight)**  |
+| REAL | **[dheight](triangle_8cpp#variable-dheight)**  |
+| REAL | **[adheighttail](triangle_8cpp#variable-adheighttail)**  |
+| REAL | **[bdheighttail](triangle_8cpp#variable-bdheighttail)**  |
+| REAL | **[cdheighttail](triangle_8cpp#variable-cdheighttail)**  |
+| INEXACT REAL | **[at_blarge](triangle_8cpp#variable-at-blarge)**  |
+| INEXACT REAL | **[at_clarge](triangle_8cpp#variable-at-clarge)**  |
+| INEXACT REAL | **[bt_clarge](triangle_8cpp#variable-bt-clarge)**  |
+| INEXACT REAL | **[bt_alarge](triangle_8cpp#variable-bt-alarge)**  |
+| INEXACT REAL | **[ct_alarge](triangle_8cpp#variable-ct-alarge)**  |
+| INEXACT REAL | **[ct_blarge](triangle_8cpp#variable-ct-blarge)**  |
+| REAL[4] | **[at_b](triangle_8cpp#variable-at-b)**  |
+| REAL[4] | **[at_c](triangle_8cpp#variable-at-c)**  |
+| REAL[4] | **[bt_c](triangle_8cpp#variable-bt-c)**  |
+| REAL[4] | **[bt_a](triangle_8cpp#variable-bt-a)**  |
+| REAL[4] | **[ct_a](triangle_8cpp#variable-ct-a)**  |
+| REAL[4] | **[ct_b](triangle_8cpp#variable-ct-b)**  |
+| int | **[at_blen](triangle_8cpp#variable-at-blen)**  |
+| int | **[at_clen](triangle_8cpp#variable-at-clen)**  |
+| int | **[bt_clen](triangle_8cpp#variable-bt-clen)**  |
+| int | **[bt_alen](triangle_8cpp#variable-bt-alen)**  |
+| int | **[ct_alen](triangle_8cpp#variable-ct-alen)**  |
+| int | **[ct_blen](triangle_8cpp#variable-ct-blen)**  |
+| INEXACT REAL | **[bdxt_cdy1](triangle_8cpp#variable-bdxt-cdy1)**  |
+| INEXACT REAL | **[cdxt_bdy1](triangle_8cpp#variable-cdxt-bdy1)**  |
+| INEXACT REAL | **[cdxt_ady1](triangle_8cpp#variable-cdxt-ady1)**  |
+| INEXACT REAL | **[adxt_cdy1](triangle_8cpp#variable-adxt-cdy1)**  |
+| INEXACT REAL | **[adxt_bdy1](triangle_8cpp#variable-adxt-bdy1)**  |
+| INEXACT REAL | **[bdxt_ady1](triangle_8cpp#variable-bdxt-ady1)**  |
+| REAL | **[bdxt_cdy0](triangle_8cpp#variable-bdxt-cdy0)**  |
+| REAL | **[cdxt_bdy0](triangle_8cpp#variable-cdxt-bdy0)**  |
+| REAL | **[cdxt_ady0](triangle_8cpp#variable-cdxt-ady0)**  |
+| REAL | **[adxt_cdy0](triangle_8cpp#variable-adxt-cdy0)**  |
+| REAL | **[adxt_bdy0](triangle_8cpp#variable-adxt-bdy0)**  |
+| REAL | **[bdxt_ady0](triangle_8cpp#variable-bdxt-ady0)**  |
+| INEXACT REAL | **[bdyt_cdx1](triangle_8cpp#variable-bdyt-cdx1)**  |
+| INEXACT REAL | **[cdyt_bdx1](triangle_8cpp#variable-cdyt-bdx1)**  |
+| INEXACT REAL | **[cdyt_adx1](triangle_8cpp#variable-cdyt-adx1)**  |
+| INEXACT REAL | **[adyt_cdx1](triangle_8cpp#variable-adyt-cdx1)**  |
+| INEXACT REAL | **[adyt_bdx1](triangle_8cpp#variable-adyt-bdx1)**  |
+| INEXACT REAL | **[bdyt_adx1](triangle_8cpp#variable-bdyt-adx1)**  |
+| REAL | **[bdyt_cdx0](triangle_8cpp#variable-bdyt-cdx0)**  |
+| REAL | **[cdyt_bdx0](triangle_8cpp#variable-cdyt-bdx0)**  |
+| REAL | **[cdyt_adx0](triangle_8cpp#variable-cdyt-adx0)**  |
+| REAL | **[adyt_cdx0](triangle_8cpp#variable-adyt-cdx0)**  |
+| REAL | **[adyt_bdx0](triangle_8cpp#variable-adyt-bdx0)**  |
+| REAL | **[bdyt_adx0](triangle_8cpp#variable-bdyt-adx0)**  |
+| INEXACT REAL | **[bdxt_cdyt1](triangle_8cpp#variable-bdxt-cdyt1)**  |
+| INEXACT REAL | **[cdxt_bdyt1](triangle_8cpp#variable-cdxt-bdyt1)**  |
+| INEXACT REAL | **[cdxt_adyt1](triangle_8cpp#variable-cdxt-adyt1)**  |
+| INEXACT REAL | **[adxt_cdyt1](triangle_8cpp#variable-adxt-cdyt1)**  |
+| INEXACT REAL | **[adxt_bdyt1](triangle_8cpp#variable-adxt-bdyt1)**  |
+| INEXACT REAL | **[bdxt_adyt1](triangle_8cpp#variable-bdxt-adyt1)**  |
+| REAL | **[bdxt_cdyt0](triangle_8cpp#variable-bdxt-cdyt0)**  |
+| REAL | **[cdxt_bdyt0](triangle_8cpp#variable-cdxt-bdyt0)**  |
+| REAL | **[cdxt_adyt0](triangle_8cpp#variable-cdxt-adyt0)**  |
+| REAL | **[adxt_cdyt0](triangle_8cpp#variable-adxt-cdyt0)**  |
+| REAL | **[adxt_bdyt0](triangle_8cpp#variable-adxt-bdyt0)**  |
+| REAL | **[bdxt_adyt0](triangle_8cpp#variable-bdxt-adyt0)**  |
+| REAL[16] | **[w](triangle_8cpp#variable-w)**  |
+| int | **[vlength](triangle_8cpp#variable-vlength)**  |
+| int | **[wlength](triangle_8cpp#variable-wlength)**  |
+| INEXACT REAL | **[_k](triangle_8cpp#variable--k)**  |
+| | **[adheight](triangle_8cpp#variable-adheight)**  |
+| | **[bdheight](triangle_8cpp#variable-bdheight)**  |
+| | **[cdheight](triangle_8cpp#variable-cdheight)**  |
+| [m](triangle_8cpp#function-m) | **[orient3dcount](triangle_8cpp#variable-orient3dcount)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[torg](triangle_8cpp#variable-torg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[tdest](triangle_8cpp#variable-tdest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[tapex](triangle_8cpp#variable-tapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[circumcenter](triangle_8cpp#variable-circumcenter)**  |
+| REAL * | **[xi](triangle_8cpp#variable-xi)**  |
+| REAL * | **[eta](triangle_8cpp#variable-eta)**  |
+| int | **[offcenter](triangle_8cpp#variable-offcenter)**  |
+| REAL | **[dodist](triangle_8cpp#variable-dodist)**  |
+| REAL | **[aodist](triangle_8cpp#variable-aodist)**  |
+| REAL | **[dadist](triangle_8cpp#variable-dadist)**  |
+| REAL | **[denominator](triangle_8cpp#variable-denominator)**  |
+| REAL | **[dx](triangle_8cpp#variable-dx)**  |
+| REAL | **[dy](triangle_8cpp#variable-dy)**  |
+| REAL | **[dxoff](triangle_8cpp#variable-dxoff)**  |
+| REAL | **[dyoff](triangle_8cpp#variable-dyoff)**  |
+| [m](triangle_8cpp#function-m) | **[circumcentercount](triangle_8cpp#variable-circumcentercount)**  |
+| | **[xdo](triangle_8cpp#variable-xdo)**  |
+| | **[ydo](triangle_8cpp#variable-ydo)**  |
+| | **[xao](triangle_8cpp#variable-xao)**  |
+| | **[yao](triangle_8cpp#variable-yao)**  |
+| [m](triangle_8cpp#function-m) | **[undeads](triangle_8cpp#variable-undeads)**  |
+| [m](triangle_8cpp#function-m) | **[samples](triangle_8cpp#variable-samples)**  |
+| [m](triangle_8cpp#function-m) | **[checksegments](triangle_8cpp#variable-checksegments)**  |
+| [m](triangle_8cpp#function-m) | **[checkquality](triangle_8cpp#variable-checkquality)**  |
+| [m](triangle_8cpp#function-m) | **[hyperbolacount](triangle_8cpp#variable-hyperbolacount)**  |
+| struct [otri](structotri)[oppotri](triangle_8cpp#variable-oppotri) | **[oppooppotri](triangle_8cpp#variable-oppooppotri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[oppoorg](triangle_8cpp#variable-oppoorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[oppodest](triangle_8cpp#variable-oppodest)**  |
+| int | **[horrors](triangle_8cpp#variable-horrors)**  |
+| int | **[saveexact](triangle_8cpp#variable-saveexact)**  |
+| [triangle](triangle_8cpp#typedef-triangle) | **[ptr](triangle_8cpp#variable-ptr)**  |
+| [b](triangle_8cpp#variable-b) | **[noexact](triangle_8cpp#variable-noexact)**  |
+| struct [otri](structotri) | **[oppotri](triangle_8cpp#variable-oppotri)**  |
+| struct [osub](structosub) | **[opposubseg](triangle_8cpp#variable-opposubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[oppoapex](triangle_8cpp#variable-oppoapex)**  |
+| int | **[shouldbedelaunay](triangle_8cpp#variable-shouldbedelaunay)**  |
+| [subseg](triangle_8cpp#typedef-subseg) | **[sptr](triangle_8cpp#variable-sptr)**  |
+| struct [badtriang](structbadtriang) * | **[badtri](triangle_8cpp#variable-badtri)**  |
+| int | **[exponent](triangle_8cpp#variable-exponent)**  |
+| int | **[expincrement](triangle_8cpp#variable-expincrement)**  |
+| int | **[queuenumber](triangle_8cpp#variable-queuenumber)**  |
+| int | **[posexponent](triangle_8cpp#variable-posexponent)**  |
+| [m](triangle_8cpp#function-m)[queuenumber] | **[queuetail](triangle_8cpp#variable-queuetail)**  |
+| [badtri](triangle_8cpp#variable-badtri) | **[nexttriang](triangle_8cpp#variable-nexttriang)**  |
+| void | **[enqtri](triangle_8cpp#variable-enqtri)**  |
+| void | **[minedge](triangle_8cpp#variable-minedge)**  |
+| void | **[enqapex](triangle_8cpp#variable-enqapex)**  |
+| void | **[enqorg](triangle_8cpp#variable-enqorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[enqdest](triangle_8cpp#variable-enqdest)**  |
+| | **[newbad](triangle_8cpp#variable-newbad)**  |
+| [newbad](triangle_8cpp#variable-newbad) | **[poortri](triangle_8cpp#variable-poortri)**  |
+| [newbad](triangle_8cpp#variable-newbad) | **[key](triangle_8cpp#variable-key)**  |
+| [newbad](triangle_8cpp#variable-newbad) | **[triangapex](triangle_8cpp#variable-triangapex)**  |
+| [newbad](triangle_8cpp#variable-newbad) | **[triangorg](triangle_8cpp#variable-triangorg)**  |
+| [newbad](triangle_8cpp#variable-newbad) | **[triangdest](triangle_8cpp#variable-triangdest)**  |
+| | **[result](triangle_8cpp#variable-result)**  |
+| [m](triangle_8cpp#function-m)[m->firstnonemptyq] | **[queuefront](triangle_8cpp#variable-queuefront)**  |
+| struct [osub](structosub) * | **[testsubseg](triangle_8cpp#variable-testsubseg)**  |
+| struct [osub](structosub) | **[testsym](triangle_8cpp#variable-testsym)**  |
+| struct [badsubseg](structbadsubseg) * | **[encroachedseg](triangle_8cpp#variable-encroachedseg)**  |
+| REAL | **[dotproduct](triangle_8cpp#variable-dotproduct)**  |
+| int | **[encroached](triangle_8cpp#variable-encroached)**  |
+| int | **[sides](triangle_8cpp#variable-sides)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[eorg](triangle_8cpp#variable-eorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[edest](triangle_8cpp#variable-edest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[eapex](triangle_8cpp#variable-eapex)**  |
+| struct [otri](structotri) * | **[testtri](triangle_8cpp#variable-testtri)**  |
+| struct [osub](structosub) | **[testsub](triangle_8cpp#variable-testsub)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[base1](triangle_8cpp#variable-base1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[base2](triangle_8cpp#variable-base2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[org1](triangle_8cpp#variable-org1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[dest1](triangle_8cpp#variable-dest1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[org2](triangle_8cpp#variable-org2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[dest2](triangle_8cpp#variable-dest2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[joinvertex](triangle_8cpp#variable-joinvertex)**  |
+| REAL | **[dxao](triangle_8cpp#variable-dxao)**  |
+| REAL | **[dyao](triangle_8cpp#variable-dyao)**  |
+| REAL | **[dxod2](triangle_8cpp#variable-dxod2)**  |
+| REAL | **[dyod2](triangle_8cpp#variable-dyod2)**  |
+| REAL | **[dxda2](triangle_8cpp#variable-dxda2)**  |
+| REAL | **[dyda2](triangle_8cpp#variable-dyda2)**  |
+| REAL | **[dxao2](triangle_8cpp#variable-dxao2)**  |
+| REAL | **[dyao2](triangle_8cpp#variable-dyao2)**  |
+| REAL | **[apexlen](triangle_8cpp#variable-apexlen)**  |
+| REAL | **[orglen](triangle_8cpp#variable-orglen)**  |
+| REAL | **[destlen](triangle_8cpp#variable-destlen)**  |
+| REAL | **[angle](triangle_8cpp#variable-angle)**  |
+| REAL | **[dist1](triangle_8cpp#variable-dist1)**  |
+| REAL | **[dist2](triangle_8cpp#variable-dist2)**  |
+| enum [locateresult](triangle_8cpp#enum-locateresult) | **[searchpoint](triangle_8cpp#variable-searchpoint)**  |
+| enum [locateresult](triangle_8cpp#enum-locateresult) | **[searchtri](triangle_8cpp#variable-searchtri)**  |
+| int | **[stopatsubsegment](triangle_8cpp#variable-stopatsubsegment)**  |
+| struct [osub](structosub) | **[checkedge](triangle_8cpp#variable-checkedge)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[forg](triangle_8cpp#variable-forg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[fdest](triangle_8cpp#variable-fdest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[fapex](triangle_8cpp#variable-fapex)**  |
+| REAL | **[orgorient](triangle_8cpp#variable-orgorient)**  |
+| REAL | **[destorient](triangle_8cpp#variable-destorient)**  |
+| int | **[moveleft](triangle_8cpp#variable-moveleft)**  |
+| char * | **[firsttri](triangle_8cpp#variable-firsttri)**  |
+| struct [otri](structotri) | **[sampletri](triangle_8cpp#variable-sampletri)**  |
+| REAL | **[searchdist](triangle_8cpp#variable-searchdist)**  |
+| REAL | **[dist](triangle_8cpp#variable-dist)**  |
+| REAL | **[ahead](triangle_8cpp#variable-ahead)**  |
+| long | **[samplesperblock](triangle_8cpp#variable-samplesperblock)**  |
+| long | **[totalsamplesleft](triangle_8cpp#variable-totalsamplesleft)**  |
+| long | **[samplesleft](triangle_8cpp#variable-samplesleft)**  |
+| long | **[population](triangle_8cpp#variable-population)**  |
+| long | **[totalpopulation](triangle_8cpp#variable-totalpopulation)**  |
+| | **[sampleblock](triangle_8cpp#variable-sampleblock)**  |
+| int | **[subsegmark](triangle_8cpp#variable-subsegmark)**  |
+| struct [otri](structotri) * | **[flipedge](triangle_8cpp#variable-flipedge)**  |
+| struct [otri](structotri) topleft | **[topright](triangle_8cpp#variable-topright)**  |
+| struct [otri](structotri) | **[top](triangle_8cpp#variable-top)**  |
+| struct [otri](structotri) botlcasing | **[botrcasing](triangle_8cpp#variable-botrcasing)**  |
+| struct [otri](structotri) toplcasing | **[toprcasing](triangle_8cpp#variable-toprcasing)**  |
+| struct [osub](structosub) botlsubseg | **[botrsubseg](triangle_8cpp#variable-botrsubseg)**  |
+| struct [osub](structosub) toplsubseg | **[toprsubseg](triangle_8cpp#variable-toprsubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[leftvertex](triangle_8cpp#variable-leftvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[rightvertex](triangle_8cpp#variable-rightvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[botvertex](triangle_8cpp#variable-botvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[farvertex](triangle_8cpp#variable-farvertex)**  |
+| enum [insertvertexresult](triangle_8cpp#enum-insertvertexresult) | **[segmentflaws](triangle_8cpp#variable-segmentflaws)**  |
+| int | **[triflaws](triangle_8cpp#variable-triflaws)**  |
+| struct [otri](structotri) botleft | **[botright](triangle_8cpp#variable-botright)**  |
+| struct [otri](structotri) newbotleft | **[newbotright](triangle_8cpp#variable-newbotright)**  |
+| struct [otri](structotri) | **[newtopright](triangle_8cpp#variable-newtopright)**  |
+| struct [osub](structosub) | **[brokensubseg](triangle_8cpp#variable-brokensubseg)**  |
+| struct [osub](structosub) | **[checksubseg](triangle_8cpp#variable-checksubseg)**  |
+| struct [osub](structosub) | **[rightsubseg](triangle_8cpp#variable-rightsubseg)**  |
+| struct [flipstacker](structflipstacker) * | **[newflip](triangle_8cpp#variable-newflip)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[first](triangle_8cpp#variable-first)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[topvertex](triangle_8cpp#variable-topvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[segmentorg](triangle_8cpp#variable-segmentorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[segmentdest](triangle_8cpp#variable-segmentdest)**  |
+| REAL | **[attrib](triangle_8cpp#variable-attrib)**  |
+| enum [insertvertexresult](triangle_8cpp#enum-insertvertexresult) | **[success](triangle_8cpp#variable-success)**  |
+| enum [locateresult](triangle_8cpp#enum-locateresult) | **[intersect](triangle_8cpp#variable-intersect)**  |
+| int | **[doflip](triangle_8cpp#variable-doflip)**  |
+| int | **[mirrorflag](triangle_8cpp#variable-mirrorflag)**  |
+| int | **[enq](triangle_8cpp#variable-enq)**  |
+| void | **[firstedge](triangle_8cpp#variable-firstedge)**  |
+| void | **[lastedge](triangle_8cpp#variable-lastedge)**  |
+| void | **[edgecount](triangle_8cpp#variable-edgecount)**  |
+| struct [otri](structotri) | **[besttri](triangle_8cpp#variable-besttri)**  |
+| struct [otri](structotri) | **[tempedge](triangle_8cpp#variable-tempedge)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[leftbasevertex](triangle_8cpp#variable-leftbasevertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[rightbasevertex](triangle_8cpp#variable-rightbasevertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[testvertex](triangle_8cpp#variable-testvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[bestvertex](triangle_8cpp#variable-bestvertex)**  |
+| int | **[bestnumber](triangle_8cpp#variable-bestnumber)**  |
+| struct [otri](structotri) * | **[deltri](triangle_8cpp#variable-deltri)**  |
+| struct [otri](structotri) | **[deltriright](triangle_8cpp#variable-deltriright)**  |
+| struct [otri](structotri) lefttri | **[righttri](triangle_8cpp#variable-righttri)**  |
+| struct [otri](structotri) leftcasing | **[rightcasing](triangle_8cpp#variable-rightcasing)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[delvertex](triangle_8cpp#variable-delvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[neworg](triangle_8cpp#variable-neworg)**  |
+| struct [otri](structotri) | **[gluetri](triangle_8cpp#variable-gluetri)**  |
+| void [arraysize](triangle_8cpp#variable-arraysize)[vertex](triangle_8cpp#typedef-vertex) * | **[sortarray](triangle_8cpp#variable-sortarray)**  |
+| int | **[arraysize](triangle_8cpp#variable-arraysize)**  |
+| int | **[pivot](triangle_8cpp#variable-pivot)**  |
+| REAL | **[pivotx](triangle_8cpp#variable-pivotx)**  |
+| REAL | **[pivoty](triangle_8cpp#variable-pivoty)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[temp](triangle_8cpp#variable-temp)**  |
+| | **[left](triangle_8cpp#variable-left)**  |
+| | **[right](triangle_8cpp#variable-right)**  |
+| void | **[median](triangle_8cpp#variable-median)**  |
+| int | **[axis](triangle_8cpp#variable-axis)**  |
+| REAL | **[pivot1](triangle_8cpp#variable-pivot1)**  |
+| REAL | **[pivot2](triangle_8cpp#variable-pivot2)**  |
+| | **[divider](triangle_8cpp#variable-divider)**  |
+| void | **[farleft](triangle_8cpp#variable-farleft)**  |
+| void | **[innerleft](triangle_8cpp#variable-innerleft)**  |
+| void | **[innerright](triangle_8cpp#variable-innerright)**  |
+| void | **[farright](triangle_8cpp#variable-farright)**  |
+| struct [otri](structotri) | **[baseedge](triangle_8cpp#variable-baseedge)**  |
+| struct [otri](structotri) | **[nextedge](triangle_8cpp#variable-nextedge)**  |
+| struct [otri](structotri) sidecasing topcasing | **[outercasing](triangle_8cpp#variable-outercasing)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[innerleftdest](triangle_8cpp#variable-innerleftdest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[innerrightorg](triangle_8cpp#variable-innerrightorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[innerleftapex](triangle_8cpp#variable-innerleftapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[innerrightapex](triangle_8cpp#variable-innerrightapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[farleftpt](triangle_8cpp#variable-farleftpt)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[farrightpt](triangle_8cpp#variable-farrightpt)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[farleftapex](triangle_8cpp#variable-farleftapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[farrightapex](triangle_8cpp#variable-farrightapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[lowerleft](triangle_8cpp#variable-lowerleft)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[lowerright](triangle_8cpp#variable-lowerright)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[upperleft](triangle_8cpp#variable-upperleft)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[upperright](triangle_8cpp#variable-upperright)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[nextapex](triangle_8cpp#variable-nextapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[checkvertex](triangle_8cpp#variable-checkvertex)**  |
+| int | **[changemade](triangle_8cpp#variable-changemade)**  |
+| int | **[badedge](triangle_8cpp#variable-badedge)**  |
+| int | **[leftfinished](triangle_8cpp#variable-leftfinished)**  |
+| int | **[rightfinished](triangle_8cpp#variable-rightfinished)**  |
+| void | **[vertices](triangle_8cpp#variable-vertices)**  |
+| struct [otri](structotri) * | **[startghost](triangle_8cpp#variable-startghost)**  |
+| struct [otri](structotri) | **[dissolveedge](triangle_8cpp#variable-dissolveedge)**  |
+| struct [otri](structotri) | **[deadtriangle](triangle_8cpp#variable-deadtriangle)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[markorg](triangle_8cpp#variable-markorg)**  |
+| long | **[hullsize](triangle_8cpp#variable-hullsize)**  |
+| struct [otri](structotri) hullleft | **[hullright](triangle_8cpp#variable-hullright)**  |
+| REAL | **[width](triangle_8cpp#variable-width)**  |
+| [m](triangle_8cpp#function-m) | **[infvertex1](triangle_8cpp#variable-infvertex1)**  |
+| [m](triangle_8cpp#function-m) | **[infvertex2](triangle_8cpp#variable-infvertex2)**  |
+| [m](triangle_8cpp#function-m) | **[infvertex3](triangle_8cpp#variable-infvertex3)**  |
+| struct [otri](structotri) | **[searchedge](triangle_8cpp#variable-searchedge)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[vertexloop](triangle_8cpp#variable-vertexloop)**  |
+| void | **[heapsize](triangle_8cpp#variable-heapsize)**  |
+| void [newevent](triangle_8cpp#variable-newevent) struct [event](structevent) ** | **[heap](triangle_8cpp#variable-heap)**  |
+| struct [event](structevent) * | **[newevent](triangle_8cpp#variable-newevent)**  |
+| int | **[eventnum](triangle_8cpp#variable-eventnum)**  |
+| int | **[parent](triangle_8cpp#variable-parent)**  |
+| int | **[notdone](triangle_8cpp#variable-notdone)**  |
+| | **[eventx](triangle_8cpp#variable-eventx)**  |
+| | **[eventy](triangle_8cpp#variable-eventy)**  |
+| [newevent](triangle_8cpp#variable-newevent) | **[heapposition](triangle_8cpp#variable-heapposition)**  |
+| int | **[leftchild](triangle_8cpp#variable-leftchild)**  |
+| int | **[rightchild](triangle_8cpp#variable-rightchild)**  |
+| int | **[smallest](triangle_8cpp#variable-smallest)**  |
+| | **[thisevent](triangle_8cpp#variable-thisevent)**  |
+| | **[moveevent](triangle_8cpp#variable-moveevent)**  |
+| void | **[eventheap](triangle_8cpp#variable-eventheap)**  |
+| void | **[events](triangle_8cpp#variable-events)**  |
+| struct [event](structevent) ** | **[freeevents](triangle_8cpp#variable-freeevents)**  |
+| int | **[maxevents](triangle_8cpp#variable-maxevents)**  |
+| int | **[fronttri](triangle_8cpp#variable-fronttri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[newsite](triangle_8cpp#variable-newsite)**  |
+| REAL | **[dxa](triangle_8cpp#variable-dxa)**  |
+| REAL | **[dya](triangle_8cpp#variable-dya)**  |
+| REAL | **[dxb](triangle_8cpp#variable-dxb)**  |
+| REAL | **[dyb](triangle_8cpp#variable-dyb)**  |
+| REAL | **[ccwabc](triangle_8cpp#variable-ccwabc)**  |
+| REAL | **[aclen2](triangle_8cpp#variable-aclen2)**  |
+| REAL | **[bclen2](triangle_8cpp#variable-bclen2)**  |
+| REAL | **[ablen2](triangle_8cpp#variable-ablen2)**  |
+| [m](triangle_8cpp#function-m) | **[circletopcount](triangle_8cpp#variable-circletopcount)**  |
+| | **[xac](triangle_8cpp#variable-xac)**  |
+| | **[yac](triangle_8cpp#variable-yac)**  |
+| | **[xbc](triangle_8cpp#variable-xbc)**  |
+| | **[ybc](triangle_8cpp#variable-ybc)**  |
+| | **[xab](triangle_8cpp#variable-xab)**  |
+| | **[yab](triangle_8cpp#variable-yab)**  |
+| void [heapsize](triangle_8cpp#variable-heapsize) struct [otri](structotri) * | **[checktri](triangle_8cpp#variable-checktri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[eventvertex](triangle_8cpp#variable-eventvertex)**  |
+| struct [splaynode](structsplaynode) | **[splaytree](triangle_8cpp#variable-splaytree)**  |
+| struct [splaynode](structsplaynode) * | **[lefttree](triangle_8cpp#variable-lefttree)**  |
+| struct [splaynode](structsplaynode) * | **[righttree](triangle_8cpp#variable-righttree)**  |
+| struct [splaynode](structsplaynode) * | **[leftright](triangle_8cpp#variable-leftright)**  |
+| int | **[rightofroot](triangle_8cpp#variable-rightofroot)**  |
+| int | **[rightofchild](triangle_8cpp#variable-rightofchild)**  |
+| [leftright](triangle_8cpp#variable-leftright) | **[rchild](triangle_8cpp#variable-rchild)**  |
+| struct [splaynode](structsplaynode) | **[splayroot](triangle_8cpp#variable-splayroot)**  |
+| struct [splaynode](structsplaynode) | **[newkey](triangle_8cpp#variable-newkey)**  |
+| | **[newsplaynode](triangle_8cpp#variable-newsplaynode)**  |
+| [splayroot](triangle_8cpp#variable-splayroot) | **[lchild](triangle_8cpp#variable-lchild)**  |
+| REAL | **[topy](triangle_8cpp#variable-topy)**  |
+| struct [splaynode](structsplaynode) | **[bottommost](triangle_8cpp#variable-bottommost)**  |
+| struct [splaynode](structsplaynode) | **[searchvertex](triangle_8cpp#variable-searchvertex)**  |
+| | **[farrightflag](triangle_8cpp#variable-farrightflag)**  |
+| struct [event](structevent) * | **[nextevent](triangle_8cpp#variable-nextevent)**  |
+| struct [otri](structotri) | **[fliptri](triangle_8cpp#variable-fliptri)**  |
+| struct [otri](structotri) lefttri [righttri](triangle_8cpp#variable-righttri) farlefttri | **[farrighttri](triangle_8cpp#variable-farrighttri)**  |
+| struct [otri](structotri) | **[inserttri](triangle_8cpp#variable-inserttri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[firstvertex](triangle_8cpp#variable-firstvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[secondvertex](triangle_8cpp#variable-secondvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[nextvertex](triangle_8cpp#variable-nextvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[lastvertex](triangle_8cpp#variable-lastvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[connectvertex](triangle_8cpp#variable-connectvertex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[midvertex](triangle_8cpp#variable-midvertex)**  |
+| REAL | **[lefttest](triangle_8cpp#variable-lefttest)**  |
+| REAL | **[righttest](triangle_8cpp#variable-righttest)**  |
+| int | **[check4events](triangle_8cpp#variable-check4events)**  |
+| [eventheap](triangle_8cpp#variable-eventheap)[0] | **[eventptr](triangle_8cpp#variable-eventptr)**  |
+| [m](triangle_8cpp#function-m) | **[eextras](triangle_8cpp#variable-eextras)**  |
+| | **[hulledges](triangle_8cpp#variable-hulledges)**  |
+| int | **[trianglelist](triangle_8cpp#variable-trianglelist)**  |
+| int | **[triangleattriblist](triangle_8cpp#variable-triangleattriblist)**  |
+| int | **[trianglearealist](triangle_8cpp#variable-trianglearealist)**  |
+| int | **[elements](triangle_8cpp#variable-elements)**  |
+| int | **[corners](triangle_8cpp#variable-corners)**  |
+| int | **[attribs](triangle_8cpp#variable-attribs)**  |
+| int | **[segmentlist](triangle_8cpp#variable-segmentlist)**  |
+| int | **[segmentmarkerlist](triangle_8cpp#variable-segmentmarkerlist)**  |
+| int | **[numberofsegments](triangle_8cpp#variable-numberofsegments)**  |
+| long | **[elefilename](triangle_8cpp#variable-elefilename)**  |
+| long | **[areafilename](triangle_8cpp#variable-areafilename)**  |
+| long | **[polyfilename](triangle_8cpp#variable-polyfilename)**  |
+| FILE * | **[polyfile](triangle_8cpp#variable-polyfile)**  |
+| int | **[attribindex](triangle_8cpp#variable-attribindex)**  |
+| FILE * | **[elefile](triangle_8cpp#variable-elefile)**  |
+| FILE * | **[areafile](triangle_8cpp#variable-areafile)**  |
+| char[INPUTLINESIZE] | **[inputline](triangle_8cpp#variable-inputline)**  |
+| char * | **[stringptr](triangle_8cpp#variable-stringptr)**  |
+| int | **[areaelements](triangle_8cpp#variable-areaelements)**  |
+| struct [otri](structotri) | **[triangleloop](triangle_8cpp#variable-triangleloop)**  |
+| struct [otri](structotri) | **[triangleleft](triangle_8cpp#variable-triangleleft)**  |
+| struct [otri](structotri) | **[checkleft](triangle_8cpp#variable-checkleft)**  |
+| struct [otri](structotri) | **[checkneighbor](triangle_8cpp#variable-checkneighbor)**  |
+| struct [osub](structosub) | **[subsegloop](triangle_8cpp#variable-subsegloop)**  |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[vertexarray](triangle_8cpp#variable-vertexarray)**  |
+| [triangle](triangle_8cpp#typedef-triangle) * | **[prevlink](triangle_8cpp#variable-prevlink)**  |
+| [triangle](triangle_8cpp#typedef-triangle) | **[nexttri](triangle_8cpp#variable-nexttri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[checkdest](triangle_8cpp#variable-checkdest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[checkapex](triangle_8cpp#variable-checkapex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[shorg](triangle_8cpp#variable-shorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[killvertex](triangle_8cpp#variable-killvertex)**  |
+| int[3] | **[corner](triangle_8cpp#variable-corner)**  |
+| int[2] | **[end](triangle_8cpp#variable-end)**  |
+| int | **[killvertexindex](triangle_8cpp#variable-killvertexindex)**  |
+| int | **[incorners](triangle_8cpp#variable-incorners)**  |
+| int | **[segmentmarkers](triangle_8cpp#variable-segmentmarkers)**  |
+| int | **[boundmarker](triangle_8cpp#variable-boundmarker)**  |
+| int | **[aroundvertex](triangle_8cpp#variable-aroundvertex)**  |
+| int | **[notfound](triangle_8cpp#variable-notfound)**  |
+| long | **[elementnumber](triangle_8cpp#variable-elementnumber)**  |
+| long | **[segmentnumber](triangle_8cpp#variable-segmentnumber)**  |
+| [m](triangle_8cpp#function-m) | **[inelements](triangle_8cpp#variable-inelements)**  |
+| | **[vertexindex](triangle_8cpp#variable-vertexindex)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[startvertex](triangle_8cpp#variable-startvertex)**  |
+| REAL | **[leftccw](triangle_8cpp#variable-leftccw)**  |
+| REAL | **[rightccw](triangle_8cpp#variable-rightccw)**  |
+| int | **[leftflag](triangle_8cpp#variable-leftflag)**  |
+| int | **[rightflag](triangle_8cpp#variable-rightflag)**  |
+| void | **[splittri](triangle_8cpp#variable-splittri)**  |
+| void | **[splitsubseg](triangle_8cpp#variable-splitsubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[endpoint2](triangle_8cpp#variable-endpoint2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[endpoint1](triangle_8cpp#variable-endpoint1)**  |
+| enum [finddirectionresult](triangle_8cpp#enum-finddirectionresult) | **[collinear](triangle_8cpp#variable-collinear)**  |
+| REAL | **[ex](triangle_8cpp#variable-ex)**  |
+| REAL | **[ey](triangle_8cpp#variable-ey)**  |
+| REAL | **[tx](triangle_8cpp#variable-tx)**  |
+| REAL | **[ty](triangle_8cpp#variable-ty)**  |
+| REAL | **[etx](triangle_8cpp#variable-etx)**  |
+| REAL | **[ety](triangle_8cpp#variable-ety)**  |
+| REAL | **[split](triangle_8cpp#variable-split)**  |
+| REAL | **[denom](triangle_8cpp#variable-denom)**  |
+| int | **[newmark](triangle_8cpp#variable-newmark)**  |
+| struct [osub](structosub) | **[crosssubseg](triangle_8cpp#variable-crosssubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[midvertex1](triangle_8cpp#variable-midvertex1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[midvertex2](triangle_8cpp#variable-midvertex2)**  |
+| void | **[fixuptri](triangle_8cpp#variable-fixuptri)**  |
+| int | **[leftside](triangle_8cpp#variable-leftside)**  |
+| struct [otri](structotri) | **[fartri](triangle_8cpp#variable-fartri)**  |
+| struct [osub](structosub) | **[faredge](triangle_8cpp#variable-faredge)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[nearvertex](triangle_8cpp#variable-nearvertex)**  |
+| void | **[starttri](triangle_8cpp#variable-starttri)**  |
+| int | **[collision](triangle_8cpp#variable-collision)**  |
+| int | **[done](triangle_8cpp#variable-done)**  |
+| [triangle](triangle_8cpp#typedef-triangle) | **[encodedtri](triangle_8cpp#variable-encodedtri)**  |
+| int | **[index](triangle_8cpp#variable-index)**  |
+| int | **[end1](triangle_8cpp#variable-end1)**  |
+| int | **[end2](triangle_8cpp#variable-end2)**  |
+| struct [osub](structosub) | **[hullsubseg](triangle_8cpp#variable-hullsubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[horg](triangle_8cpp#variable-horg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[hdest](triangle_8cpp#variable-hdest)**  |
+| struct [otri](structotri) | **[neighbor](triangle_8cpp#variable-neighbor)**  |
+| [triangle](triangle_8cpp#typedef-triangle) ** | **[virusloop](triangle_8cpp#variable-virusloop)**  |
+| struct [osub](structosub) | **[neighborsubseg](triangle_8cpp#variable-neighborsubseg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[norg](triangle_8cpp#variable-norg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[ndest](triangle_8cpp#variable-ndest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[deadorg](triangle_8cpp#variable-deadorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[deaddest](triangle_8cpp#variable-deaddest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[deadapex](triangle_8cpp#variable-deadapex)**  |
+| int | **[killorg](triangle_8cpp#variable-killorg)**  |
+| void | **[attribute](triangle_8cpp#variable-attribute)**  |
+| [triangle](triangle_8cpp#typedef-triangle) ** | **[regiontri](triangle_8cpp#variable-regiontri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[regionorg](triangle_8cpp#variable-regionorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[regiondest](triangle_8cpp#variable-regiondest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[regionapex](triangle_8cpp#variable-regionapex)**  |
+| void | **[holelist](triangle_8cpp#variable-holelist)**  |
+| void | **[holes](triangle_8cpp#variable-holes)**  |
+| void | **[regionlist](triangle_8cpp#variable-regionlist)**  |
+| int | **[regions](triangle_8cpp#variable-regions)**  |
+| struct [otri](structotri) * | **[regiontris](triangle_8cpp#variable-regiontris)**  |
+| [triangle](triangle_8cpp#typedef-triangle) ** | **[holetri](triangle_8cpp#variable-holetri)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[searchorg](triangle_8cpp#variable-searchorg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[searchdest](triangle_8cpp#variable-searchdest)**  |
+| int | **[dummy](triangle_8cpp#variable-dummy)**  |
+| struct [osub](structosub) | **[testsh](triangle_8cpp#variable-testsh)**  |
+| struct [osub](structosub) | **[currentenc](triangle_8cpp#variable-currentenc)**  |
+| struct [badsubseg](structbadsubseg) * | **[encloop](triangle_8cpp#variable-encloop)**  |
+| REAL | **[segmentlength](triangle_8cpp#variable-segmentlength)**  |
+| REAL | **[nearestpoweroftwo](triangle_8cpp#variable-nearestpoweroftwo)**  |
+| REAL | **[multiplier](triangle_8cpp#variable-multiplier)**  |
+| REAL | **[divisor](triangle_8cpp#variable-divisor)**  |
+| int | **[acuteorg](triangle_8cpp#variable-acuteorg)**  |
+| int | **[acuteorg2](triangle_8cpp#variable-acuteorg2)**  |
+| int | **[acutedest](triangle_8cpp#variable-acutedest)**  |
+| int | **[acutedest2](triangle_8cpp#variable-acutedest2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[borg](triangle_8cpp#variable-borg)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[bdest](triangle_8cpp#variable-bdest)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[bapex](triangle_8cpp#variable-bapex)**  |
+| int | **[errorflag](triangle_8cpp#variable-errorflag)**  |
+| struct [osub](structosub) | **[checkmark](triangle_8cpp#variable-checkmark)**  |
+| [m](triangle_8cpp#function-m)[vertices](triangle_8cpp#variable-vertices) | **[deaditemstack](triangle_8cpp#variable-deaditemstack)**  |
+| char | **[infile](triangle_8cpp#variable-infile)**  |
+| char [infilename](triangle_8cpp#variable-infilename) char * | **[string](triangle_8cpp#variable-string)**  |
+| char * | **[infilename](triangle_8cpp#variable-infilename)**  |
+| void | **[nodefilename](triangle_8cpp#variable-nodefilename)**  |
+| REAL | **[x](triangle_8cpp#variable-x)**  |
+| REAL | **[y](triangle_8cpp#variable-y)**  |
+| int | **[firstnode](triangle_8cpp#variable-firstnode)**  |
+| int | **[nodemarkers](triangle_8cpp#variable-nodemarkers)**  |
+| int | **[currentmarker](triangle_8cpp#variable-currentmarker)**  |
+| [m](triangle_8cpp#function-m) | **[xminextreme](triangle_8cpp#variable-xminextreme)**  |
+| void | **[pointlist](triangle_8cpp#variable-pointlist)**  |
+| void | **[pointattriblist](triangle_8cpp#variable-pointattriblist)**  |
+| void | **[pointmarkerlist](triangle_8cpp#variable-pointmarkerlist)**  |
+| void | **[numberofpoints](triangle_8cpp#variable-numberofpoints)**  |
+| int | **[numberofpointattribs](triangle_8cpp#variable-numberofpointattribs)**  |
+| int | **[coordindex](triangle_8cpp#variable-coordindex)**  |
+| [m](triangle_8cpp#function-m) | **[invertices](triangle_8cpp#variable-invertices)**  |
+| [m](triangle_8cpp#function-m) | **[mesh_dim](triangle_8cpp#variable-mesh-dim)**  |
+| [m](triangle_8cpp#function-m) | **[nextras](triangle_8cpp#variable-nextras)**  |
+| [m](triangle_8cpp#function-m) | **[readnodefile](triangle_8cpp#variable-readnodefile)**  |
+| void | **[hlist](triangle_8cpp#variable-hlist)**  |
+| void | **[rlist](triangle_8cpp#variable-rlist)**  |
+| void [argv](triangle_8cpp#variable-argv) FILE * | **[outfile](triangle_8cpp#variable-outfile)**  |
+| REAL * | **[palist](triangle_8cpp#variable-palist)**  |
+| int * | **[pmlist](triangle_8cpp#variable-pmlist)**  |
+| long | **[outvertices](triangle_8cpp#variable-outvertices)**  |
+| int | **[vertexnumber](triangle_8cpp#variable-vertexnumber)**  |
+| | **[plist](triangle_8cpp#variable-plist)**  |
+| REAL * | **[talist](triangle_8cpp#variable-talist)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[p1](triangle_8cpp#variable-p1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[p2](triangle_8cpp#variable-p2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[p3](triangle_8cpp#variable-p3)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[mid1](triangle_8cpp#variable-mid1)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[mid2](triangle_8cpp#variable-mid2)**  |
+| [vertex](triangle_8cpp#typedef-vertex) | **[mid3](triangle_8cpp#variable-mid3)**  |
+| | **[tlist](triangle_8cpp#variable-tlist)**  |
+| int * | **[smlist](triangle_8cpp#variable-smlist)**  |
+| long | **[holenumber](triangle_8cpp#variable-holenumber)**  |
+| long | **[regionnumber](triangle_8cpp#variable-regionnumber)**  |
+| long | **[subsegnumber](triangle_8cpp#variable-subsegnumber)**  |
+| | **[slist](triangle_8cpp#variable-slist)**  |
+| void | **[edgelist](triangle_8cpp#variable-edgelist)**  |
+| int ** | **[edgemarkerlist](triangle_8cpp#variable-edgemarkerlist)**  |
+| void | **[edgefilename](triangle_8cpp#variable-edgefilename)**  |
+| int * | **[emlist](triangle_8cpp#variable-emlist)**  |
+| struct [otri](structotri)[triangleloop](triangle_8cpp#variable-triangleloop) | **[trisym](triangle_8cpp#variable-trisym)**  |
+| long | **[edgenumber](triangle_8cpp#variable-edgenumber)**  |
+| | **[elist](triangle_8cpp#variable-elist)**  |
+| void | **[vpointlist](triangle_8cpp#variable-vpointlist)**  |
+| void | **[vpointattriblist](triangle_8cpp#variable-vpointattriblist)**  |
+| void | **[vpointmarkerlist](triangle_8cpp#variable-vpointmarkerlist)**  |
+| void | **[vedgelist](triangle_8cpp#variable-vedgelist)**  |
+| void | **[vedgemarkerlist](triangle_8cpp#variable-vedgemarkerlist)**  |
+| REAL ** | **[vnormlist](triangle_8cpp#variable-vnormlist)**  |
+| void | **[vnodefilename](triangle_8cpp#variable-vnodefilename)**  |
+| void | **[vedgefilename](triangle_8cpp#variable-vedgefilename)**  |
+| REAL * | **[normlist](triangle_8cpp#variable-normlist)**  |
+| long | **[vnodenumber](triangle_8cpp#variable-vnodenumber)**  |
+| long | **[vedgenumber](triangle_8cpp#variable-vedgenumber)**  |
+| int ** | **[neighborlist](triangle_8cpp#variable-neighborlist)**  |
+| void | **[neighborfilename](triangle_8cpp#variable-neighborfilename)**  |
+| int | **[neighbor1](triangle_8cpp#variable-neighbor1)**  |
+| int | **[neighbor2](triangle_8cpp#variable-neighbor2)**  |
+| int | **[neighbor3](triangle_8cpp#variable-neighbor3)**  |
+| | **[nlist](triangle_8cpp#variable-nlist)**  |
+| void | **[offfilename](triangle_8cpp#variable-offfilename)**  |
+| [vertex](triangle_8cpp#typedef-vertex)[3] | **[p](triangle_8cpp#variable-p)**  |
+| REAL[8] | **[cossquaretable](triangle_8cpp#variable-cossquaretable)**  |
+| REAL[16] | **[ratiotable](triangle_8cpp#variable-ratiotable)**  |
+| REAL[3] | **[edgelength](triangle_8cpp#variable-edgelength)**  |
+| REAL | **[cossquare](triangle_8cpp#variable-cossquare)**  |
+| REAL | **[triarea](triangle_8cpp#variable-triarea)**  |
+| REAL | **[shortest](triangle_8cpp#variable-shortest)**  |
+| REAL | **[longest](triangle_8cpp#variable-longest)**  |
+| REAL | **[trilongest2](triangle_8cpp#variable-trilongest2)**  |
+| REAL | **[smallestarea](triangle_8cpp#variable-smallestarea)**  |
+| REAL | **[biggestarea](triangle_8cpp#variable-biggestarea)**  |
+| REAL | **[triminaltitude2](triangle_8cpp#variable-triminaltitude2)**  |
+| REAL | **[minaltitude](triangle_8cpp#variable-minaltitude)**  |
+| REAL | **[triaspect2](triangle_8cpp#variable-triaspect2)**  |
+| REAL | **[worstaspect](triangle_8cpp#variable-worstaspect)**  |
+| REAL | **[smallestangle](triangle_8cpp#variable-smallestangle)**  |
+| REAL | **[biggestangle](triangle_8cpp#variable-biggestangle)**  |
+| REAL | **[radconst](triangle_8cpp#variable-radconst)**  |
+| REAL | **[degconst](triangle_8cpp#variable-degconst)**  |
+| int[18] | **[angletable](triangle_8cpp#variable-angletable)**  |
+| int[16] | **[aspecttable](triangle_8cpp#variable-aspecttable)**  |
+| int | **[aspectindex](triangle_8cpp#variable-aspectindex)**  |
+| int | **[tendegree](triangle_8cpp#variable-tendegree)**  |
+| int | **[acutebiggest](triangle_8cpp#variable-acutebiggest)**  |
+| int | **[ii](triangle_8cpp#variable-ii)**  |
+| void | **[in](triangle_8cpp#variable-in)**  |
+| void | **[out](triangle_8cpp#variable-out)**  |
+| void [vorout](triangle_8cpp#variable-vorout) char * | **[triswitches](triangle_8cpp#variable-triswitches)**  |
+| struct [triangulateio](structtriangulateio) * | **[vorout](triangle_8cpp#variable-vorout)**  |
+| REAL * | **[holearray](triangle_8cpp#variable-holearray)**  |
+| REAL * | **[regionarray](triangle_8cpp#variable-regionarray)**  |
+| struct timeval [tv0](triangle_8cpp#variable-tv0) tv1 tv2 tv3 tv4 tv5 | **[tv6](triangle_8cpp#variable-tv6)**  |
+| struct timezone | **[tz](triangle_8cpp#variable-tz)**  |
+| gettimeofday & | **[tv0](triangle_8cpp#variable-tv0)**  |
+| [m](triangle_8cpp#function-m) | **[steinerleft](triangle_8cpp#variable-steinerleft)**  |
+| [m](triangle_8cpp#function-m) | **[edges](triangle_8cpp#variable-edges)**  |
+| [out](triangle_8cpp#variable-out) | **[numberofpointattributes](triangle_8cpp#variable-numberofpointattributes)**  |
+| [out](triangle_8cpp#variable-out) | **[numberoftriangles](triangle_8cpp#variable-numberoftriangles)**  |
+| [out](triangle_8cpp#variable-out) | **[numberofcorners](triangle_8cpp#variable-numberofcorners)**  |
+| [out](triangle_8cpp#variable-out) | **[numberoftriangleattributes](triangle_8cpp#variable-numberoftriangleattributes)**  |
+| [out](triangle_8cpp#variable-out) | **[numberofedges](triangle_8cpp#variable-numberofedges)**  |
+| | **[return](triangle_8cpp#variable-return)**  |
 
 ## Types Documentation
 
@@ -30043,4 +30043,4 @@ char **argv;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -11,7 +11,7 @@ title: Lattices_NEW/Lattices_NEW/LatticeModule.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -87,4 +87,4 @@ template <int dim>
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

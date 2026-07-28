@@ -16,7 +16,7 @@ title: model::NullFlow
 
 |                | Name           |
 | -------------- | -------------- |
-| bool | **[isZero](Classes/structmodel_1_1_null_flow.md#function-iszero)**(const FlowType & ) |
+| bool | **[isZero](structmodel_1_1_null_flow#function-iszero)**(const FlowType & ) |
 
 ## Detailed Description
 
@@ -38,4 +38,4 @@ static inline bool isZero(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

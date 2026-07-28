@@ -11,13 +11,13 @@ title: python/MLglideSolver.py
 
 | Name           |
 | -------------- |
-| **[MLglideSolver](Namespaces/namespace_m_lglide_solver.md)**  |
+| **[MLglideSolver](namespace_m_lglide_solver)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[MLglideSolver::GCN](Classes/class_m_lglide_solver_1_1_g_c_n.md)**  |
+| class | **[MLglideSolver::GCN](class_m_lglide_solver_1_1_g_c_n)**  |
 
 
 
@@ -75,4 +75,4 @@ def mult(A,B):
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

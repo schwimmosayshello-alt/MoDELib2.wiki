@@ -16,13 +16,13 @@ title: model::StarsAndBars< N, 0, 0 >
 
 |                | Name           |
 | -------------- | -------------- |
-| Eigen::Matrix< int, [r](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4.md#variable-r), [N](Files/test_straight_exp_8m.md#variable-n) > | **[sAb](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4.md#function-sab)**() |
+| Eigen::Matrix< int, [r](structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4#variable-r), [N](test_straight_exp_8m#variable-n) > | **[sAb](structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4#function-sab)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[r](Classes/structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4.md#variable-r)**  |
+| constexpr int | **[r](structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4#variable-r)**  |
 
 ## Detailed Description
 
@@ -51,4 +51,4 @@ static constexpr int r =CombinationWithRepetition<N,0>::value;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

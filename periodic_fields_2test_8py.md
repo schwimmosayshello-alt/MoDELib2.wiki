@@ -11,7 +11,7 @@ title: periodicFields/periodicFields/test.py
 
 | Name           |
 | -------------- |
-| **[test](Namespaces/namespacetest.md)**  |
+| **[test](namespacetest)**  |
 
 
 
@@ -44,42 +44,42 @@ if compute:
     DDfile='DD.txt'
     DDfileTemplate='../../Library/DislocationDynamics/'+DDfile
     print("\033[1;32mCreating  DDfile\033[0m")
-    shutil.copy2(DDfileTemplate,'inputFiles/'+DDfile)
-    setInputVariable('inputFiles/'+DDfile,'useFEM','0')
-    setInputVariable('inputFiles/'+DDfile,'useDislocations','1')
-    setInputVariable('inputFiles/'+DDfile,'useInclusions','0')
-    setInputVariable('inputFiles/'+DDfile,'useElasticDeformation','0')
-    setInputVariable('inputFiles/'+DDfile,'useClusterDynamics','0')
-    setInputVariable('inputFiles/'+DDfile,'timeSteppingMethod','adaptive') # adaptive or fixed
-    setInputVariable('inputFiles/'+DDfile,'dtMax','1e25')
-    setInputVariable('inputFiles/'+DDfile,'dxMax','1') # max nodal displacement for when timeSteppingMethod=adaptive
-    setInputVariable('inputFiles/'+DDfile,'alphaLineTension','0.1') # dimensionless scale factor in for line tension forces
-    setInputVariable('inputFiles/'+DDfile,'Lmin','5')  # min segment length (in Burgers vector units)
-    setInputVariable('inputFiles/'+DDfile,'Lmax','20')  # max segment length (in Burgers vector units)
-    setInputVariable('inputFiles/'+DDfile,'maxJunctionIterations','1')  # max segment length (in Burgers vector units)
-    setInputVariable('inputFiles/'+DDfile,'remeshFrequency','0')  # max segment length (in Burgers vector units)
-    setInputVariable('inputFiles/'+DDfile,'outputFrequency','1')  # output frequency
-    setInputVariable('inputFiles/'+DDfile,'quadPerLength','0.05')  # output quadrature data
-    setInputVariable('inputFiles/'+DDfile,'outputQuadraturePoints','1')  # output quadrature data
-    setInputVariable('inputFiles/'+DDfile,'computeElasticEnergyPerLength','1')  # output quadrature data
-    setInputVariable('inputFiles/'+DDfile,'glideSolverType','Galerkin')  # type of glide solver, or none
-    setInputVariable('inputFiles/'+DDfile,'climbSolverType','none')  # type of clim solver, or none
-    setInputVariable('inputFiles/'+DDfile,'Nsteps','1')  # number of simulation steps
+    shutil.copy2(DDfileTemplate,'input'+DDfile)
+    setInputVariable('input'+DDfile,'useFEM','0')
+    setInputVariable('input'+DDfile,'useDislocations','1')
+    setInputVariable('input'+DDfile,'useInclusions','0')
+    setInputVariable('input'+DDfile,'useElasticDeformation','0')
+    setInputVariable('input'+DDfile,'useClusterDynamics','0')
+    setInputVariable('input'+DDfile,'timeSteppingMethod','adaptive') # adaptive or fixed
+    setInputVariable('input'+DDfile,'dtMax','1e25')
+    setInputVariable('input'+DDfile,'dxMax','1') # max nodal displacement for when timeSteppingMethod=adaptive
+    setInputVariable('input'+DDfile,'alphaLineTension','0.1') # dimensionless scale factor in for line tension forces
+    setInputVariable('input'+DDfile,'Lmin','5')  # min segment length (in Burgers vector units)
+    setInputVariable('input'+DDfile,'Lmax','20')  # max segment length (in Burgers vector units)
+    setInputVariable('input'+DDfile,'maxJunctionIterations','1')  # max segment length (in Burgers vector units)
+    setInputVariable('input'+DDfile,'remeshFrequency','0')  # max segment length (in Burgers vector units)
+    setInputVariable('input'+DDfile,'outputFrequency','1')  # output frequency
+    setInputVariable('input'+DDfile,'quadPerLength','0.05')  # output quadrature data
+    setInputVariable('input'+DDfile,'outputQuadraturePoints','1')  # output quadrature data
+    setInputVariable('input'+DDfile,'computeElasticEnergyPerLength','1')  # output quadrature data
+    setInputVariable('input'+DDfile,'glideSolverType','Galerkin')  # type of glide solver, or none
+    setInputVariable('input'+DDfile,'climbSolverType','none')  # type of clim solver, or none
+    setInputVariable('input'+DDfile,'Nsteps','1')  # number of simulation steps
 
     # Make a local copy of material file, and modify that copy if necessary
     materialFile='Cu.txt';
     materialFileTemplate='../../Library/Materials/'+materialFile;
     print("\033[1;32mCreating  materialFile\033[0m")
-    shutil.copy2(materialFileTemplate,'inputFiles/'+materialFile)
-    setInputVariable('inputFiles/'+materialFile,'enabledSlipSystems','Shockley')
-    setInputVariable('inputFiles/'+materialFile,'glidePlaneNoise','none')
-    b_SI=getValueInFile('inputFiles/'+materialFile,'b_SI')
+    shutil.copy2(materialFileTemplate,'input'+materialFile)
+    setInputVariable('input'+materialFile,'enabledSlipSystems','Shockley')
+    setInputVariable('input'+materialFile,'glidePlaneNoise','none')
+    b_SI=getValueInFile('input'+materialFile,'b_SI')
 
     # Create polycrystal.txt using local material file
     meshFile='unitCube24.msh';
     meshFileTemplate='../../Library/Meshes/'+meshFile;
     print("\033[1;32mCreating  polycrystalFile\033[0m")
-    shutil.copy2(meshFileTemplate,'inputFiles/'+meshFile)
+    shutil.copy2(meshFileTemplate,'input'+meshFile)
     pf=PolyCrystalFile(materialFile);
     pf.absoluteTemperature=300;
     pf.meshFile=meshFile
@@ -100,8 +100,8 @@ if compute:
             os.remove(fLabes)
         periodicImageSize=np.array(periodicImageCases[k,:3]).astype(int)
         EwaldLengthFactor=periodicImageCases[k,3]
-        setInputVariable('inputFiles/'+DDfile,'EwaldLengthFactor',str(EwaldLengthFactor))
-        setInputVector('inputFiles/'+DDfile,'periodicImageSize',periodicImageSize,'number of periodic images along each period vector')
+        setInputVariable('input'+DDfile,'EwaldLengthFactor',str(EwaldLengthFactor))
+        setInputVector('input'+DDfile,'periodicImageSize',periodicImageSize,'number of periodic images along each period vector')
         print("BEFORE DDBASE")
         ddBase=pyMoDELib.DislocationDynamicsBase(simulationDir)
         mesh=ddBase.mesh
@@ -192,4 +192,4 @@ for k in range(0,len(fields)):
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

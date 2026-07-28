@@ -11,15 +11,15 @@ title: Quadrature/UniformOpen.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::UniformOpen](Classes/structmodel_1_1_uniform_open.md)** <br>Class template defining the [GaussLegendre](Classes/structmodel_1_1_gauss_legendre.md) rules for determination of quadrature abscissas and weights.  |
-| struct | **[model::UniformOpen< 1, qOrder >](Classes/structmodel_1_1_uniform_open_3_011_00_01q_order_01_4.md)** <br>UniformOpen<1,N> places quadrature points at the barycenter of equal subdivisions of size 1/N of the unit interval, that is q_i = 0.5/N + i/N (1=0...N-1)  |
-| struct | **[model::UniformOpen< 2, qOrder >](Classes/structmodel_1_1_uniform_open_3_012_00_01q_order_01_4.md)** <br>UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar subdivisions of the unit triangle.  |
+| struct | **[model::UniformOpen](structmodel_1_1_uniform_open)** <br>Class template defining the [GaussLegendre](structmodel_1_1_gauss_legendre) rules for determination of quadrature abscissas and weights.  |
+| struct | **[model::UniformOpen< 1, qOrder >](structmodel_1_1_uniform_open_3_011_00_01q_order_01_4)** <br>UniformOpen<1,N> places quadrature points at the barycenter of equal subdivisions of size 1/N of the unit interval, that is q_i = 0.5/N + i/N (1=0...N-1)  |
+| struct | **[model::UniformOpen< 2, qOrder >](structmodel_1_1_uniform_open_3_012_00_01q_order_01_4)** <br>UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar subdivisions of the unit triangle.  |
 
 
 
@@ -139,4 +139,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

@@ -11,15 +11,15 @@ title: Utilities/NumericPrecision.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::NumericPrecision](Classes/structmodel_1_1_numeric_precision.md)**  |
-| struct | **[model::NumericPrecision< double >](Classes/structmodel_1_1_numeric_precision_3_01double_01_4.md)**  |
-| struct | **[model::NumericPrecision< float >](Classes/structmodel_1_1_numeric_precision_3_01float_01_4.md)**  |
+| struct | **[model::NumericPrecision](structmodel_1_1_numeric_precision)**  |
+| struct | **[model::NumericPrecision< double >](structmodel_1_1_numeric_precision_3_01double_01_4)**  |
+| struct | **[model::NumericPrecision< float >](structmodel_1_1_numeric_precision_3_01float_01_4)**  |
 
 
 
@@ -68,4 +68,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

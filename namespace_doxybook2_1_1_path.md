@@ -11,14 +11,14 @@ title: Doxybook2::Path
 
 | Name           |
 | -------------- |
-| **[Doxybook2::Path::Detail](Namespaces/namespace_doxybook2_1_1_path_1_1_detail.md)**  |
+| **[Doxybook2::Path::Detail](namespace_doxybook2_1_1_path_1_1_detail)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename... Args\> <br>[std::string](Files/triangle_8cpp.md#variable-string) | **[join](Namespaces/namespace_doxybook2_1_1_path.md#function-join)**(const Args &... args) |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[filename](Namespaces/namespace_doxybook2_1_1_path.md#function-filename)**(const [std::string](Files/triangle_8cpp.md#variable-string) & path) |
+| template <typename... Args\> <br>[std::string](triangle_8cpp#variable-string) | **[join](namespace_doxybook2_1_1_path#function-join)**(const Args &... args) |
+| [std::string](triangle_8cpp#variable-string) | **[filename](namespace_doxybook2_1_1_path#function-filename)**(const [std::string](triangle_8cpp#variable-string) & path) |
 
 
 ## Functions Documentation
@@ -48,4 +48,4 @@ inline std::string filename(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

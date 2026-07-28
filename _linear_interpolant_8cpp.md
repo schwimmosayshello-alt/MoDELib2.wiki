@@ -11,7 +11,7 @@ title: Math/LinearInterpolant.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -152,4 +152,4 @@ LinearInterpolant::LinearInterpolant(const InterpolantBase::MapType& data,const 
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

@@ -11,7 +11,7 @@ title: examples/diagrams_d.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[D](Classes/class_d.md)**  |
+| class | **[D](class_d)**  |
 
 
 
@@ -31,4 +31,4 @@ class D : virtual protected  A, private B { public: C m_c; };
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

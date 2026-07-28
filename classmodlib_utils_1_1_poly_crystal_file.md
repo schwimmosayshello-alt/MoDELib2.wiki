@@ -15,34 +15,34 @@ Inherits from dict
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[__init__](Classes/classmodlib_utils_1_1_poly_crystal_file.md#function---init--)**(self self, [materialFile](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-materialfile) materialFile) |
-| def | **[compute](Classes/classmodlib_utils_1_1_poly_crystal_file.md#function-compute)**(self self) |
-| def | **[write](Classes/classmodlib_utils_1_1_poly_crystal_file.md#function-write)**(self self, folderName folderName) |
+| def | **[__init__](classmodlib_utils_1_1_poly_crystal_file#function---init--)**(self self, [materialFile](classmodlib_utils_1_1_poly_crystal_file#variable-materialfile) materialFile) |
+| def | **[compute](classmodlib_utils_1_1_poly_crystal_file#function-compute)**(self self) |
+| def | **[write](classmodlib_utils_1_1_poly_crystal_file#function-write)**(self self, folderName folderName) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [string](Files/triangle_8cpp.md#variable-string) | **[materialFile](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-materialfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[crystalStructure](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-crystalstructure)**  |
-| float | **[absoluteTemperature](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-absolutetemperature)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[dislocationMobilityType](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-dislocationmobilitytype)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[meshFile](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-meshfile)**  |
-| | **[grain1globalX1](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-grain1globalx1)**  |
-| | **[grain1globalX3](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-grain1globalx3)**  |
-| | **[A](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-a)**  |
-| | **[invA](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-inva)**  |
-| int | **[alignToSlipSystem0](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-aligntoslipsystem0)**  |
-| | **[boxEdges](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-boxedges)**  |
-| | **[boxEdgesLatticeDirections](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-boxedgeslatticedirections)**  |
-| | **[boxEdgesLatticeLengths](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-boxedgeslatticelengths)**  |
-| | **[boxScaling](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-boxscaling)**  |
-| | **[C2G](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-c2g)**  |
-| | **[F](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-f)**  |
-| | **[X0](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-x0)**  |
-| | **[periodicFaceIDs](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-periodicfaceids)**  |
-| | **[materialFile](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-materialfile)**  |
-| | **[crystalStructure](Classes/classmodlib_utils_1_1_poly_crystal_file.md#variable-crystalstructure)**  |
+| [string](triangle_8cpp#variable-string) | **[materialFile](classmodlib_utils_1_1_poly_crystal_file#variable-materialfile)**  |
+| [string](triangle_8cpp#variable-string) | **[crystalStructure](classmodlib_utils_1_1_poly_crystal_file#variable-crystalstructure)**  |
+| float | **[absoluteTemperature](classmodlib_utils_1_1_poly_crystal_file#variable-absolutetemperature)**  |
+| [string](triangle_8cpp#variable-string) | **[dislocationMobilityType](classmodlib_utils_1_1_poly_crystal_file#variable-dislocationmobilitytype)**  |
+| [string](triangle_8cpp#variable-string) | **[meshFile](classmodlib_utils_1_1_poly_crystal_file#variable-meshfile)**  |
+| | **[grain1globalX1](classmodlib_utils_1_1_poly_crystal_file#variable-grain1globalx1)**  |
+| | **[grain1globalX3](classmodlib_utils_1_1_poly_crystal_file#variable-grain1globalx3)**  |
+| | **[A](classmodlib_utils_1_1_poly_crystal_file#variable-a)**  |
+| | **[invA](classmodlib_utils_1_1_poly_crystal_file#variable-inva)**  |
+| int | **[alignToSlipSystem0](classmodlib_utils_1_1_poly_crystal_file#variable-aligntoslipsystem0)**  |
+| | **[boxEdges](classmodlib_utils_1_1_poly_crystal_file#variable-boxedges)**  |
+| | **[boxEdgesLatticeDirections](classmodlib_utils_1_1_poly_crystal_file#variable-boxedgeslatticedirections)**  |
+| | **[boxEdgesLatticeLengths](classmodlib_utils_1_1_poly_crystal_file#variable-boxedgeslatticelengths)**  |
+| | **[boxScaling](classmodlib_utils_1_1_poly_crystal_file#variable-boxscaling)**  |
+| | **[C2G](classmodlib_utils_1_1_poly_crystal_file#variable-c2g)**  |
+| | **[F](classmodlib_utils_1_1_poly_crystal_file#variable-f)**  |
+| | **[X0](classmodlib_utils_1_1_poly_crystal_file#variable-x0)**  |
+| | **[periodicFaceIDs](classmodlib_utils_1_1_poly_crystal_file#variable-periodicfaceids)**  |
+| | **[materialFile](classmodlib_utils_1_1_poly_crystal_file#variable-materialfile)**  |
+| | **[crystalStructure](classmodlib_utils_1_1_poly_crystal_file#variable-crystalstructure)**  |
 
 ## Public Functions Documentation
 
@@ -219,4 +219,4 @@ crystalStructure;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

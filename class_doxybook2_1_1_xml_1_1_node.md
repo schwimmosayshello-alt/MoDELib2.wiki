@@ -16,16 +16,16 @@ title: Doxybook2::Xml::Node
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Node](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-node)**() =default |
-| | **[Node](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-node)**(tinyxml2::XMLNode * ptr) |
-| | **[~Node](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-~node)**() =default |
-| [Node](Classes/class_doxybook2_1_1_xml_1_1_node.md) | **[nextSibling](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-nextsibling)**() const |
-| [Node](Classes/class_doxybook2_1_1_xml_1_1_node.md) | **[firstChild](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-firstchild)**() const |
-| bool | **[hasText](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-hastext)**() const |
-| [std::string](Files/triangle_8cpp.md#variable-string) | **[getText](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-gettext)**() const |
-| bool | **[isElement](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-iselement)**() const |
-| [Element](Classes/class_doxybook2_1_1_xml_1_1_element.md) | **[asElement](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-aselement)**() const |
-| | **[operator bool](Classes/class_doxybook2_1_1_xml_1_1_node.md#function-operator-bool)**() const |
+| | **[Node](class_doxybook2_1_1_xml_1_1_node#function-node)**() =default |
+| | **[Node](class_doxybook2_1_1_xml_1_1_node#function-node)**(tinyxml2::XMLNode * ptr) |
+| | **[~Node](class_doxybook2_1_1_xml_1_1_node#function-~node)**() =default |
+| [Node](class_doxybook2_1_1_xml_1_1_node) | **[nextSibling](class_doxybook2_1_1_xml_1_1_node#function-nextsibling)**() const |
+| [Node](class_doxybook2_1_1_xml_1_1_node) | **[firstChild](class_doxybook2_1_1_xml_1_1_node#function-firstchild)**() const |
+| bool | **[hasText](class_doxybook2_1_1_xml_1_1_node#function-hastext)**() const |
+| [std::string](triangle_8cpp#variable-string) | **[getText](class_doxybook2_1_1_xml_1_1_node#function-gettext)**() const |
+| bool | **[isElement](class_doxybook2_1_1_xml_1_1_node#function-iselement)**() const |
+| [Element](class_doxybook2_1_1_xml_1_1_element) | **[asElement](class_doxybook2_1_1_xml_1_1_node#function-aselement)**() const |
+| | **[operator bool](class_doxybook2_1_1_xml_1_1_node#function-operator-bool)**() const |
 
 ## Public Functions Documentation
 
@@ -103,4 +103,4 @@ inline operator bool() const
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -16,7 +16,7 @@ title: model::SutherlandHodgman
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename PointType \> <br>constexpr static [std::vector](Files/infinite_displacement_8m.md#function-vector)< PointType > | **[clip](Classes/classmodel_1_1_sutherland_hodgman.md#function-clip)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< PointType > & subject_polygon, const [std::vector](Files/infinite_displacement_8m.md#function-vector)< PointType > & clip_polygon) |
+| template <typename PointType \> <br>constexpr static [std::vector](infinite_displacement_8m#function-vector)< PointType > | **[clip](classmodel_1_1_sutherland_hodgman#function-clip)**(const [std::vector](infinite_displacement_8m#function-vector)< PointType > & subject_polygon, const [std::vector](infinite_displacement_8m#function-vector)< PointType > & clip_polygon) |
 
 ## Public Functions Documentation
 
@@ -33,4 +33,4 @@ static inline constexpr static std::vector< PointType > clip(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

@@ -11,13 +11,13 @@ title: Lattices/CSL.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::CSL](Classes/classmodel_1_1_c_s_l.md)**  |
+| class | **[model::CSL](classmodel_1_1_c_s_l)**  |
 
 
 
@@ -85,4 +85,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

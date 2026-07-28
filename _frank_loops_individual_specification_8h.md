@@ -11,13 +11,13 @@ title: MicrostructureGeneration/FrankLoopsIndividualSpecification.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::FrankLoopsIndividualSpecification](Classes/structmodel_1_1_frank_loops_individual_specification.md)**  |
+| struct | **[model::FrankLoopsIndividualSpecification](structmodel_1_1_frank_loops_individual_specification)**  |
 
 
 
@@ -62,4 +62,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

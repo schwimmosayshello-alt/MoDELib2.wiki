@@ -11,109 +11,109 @@ title: test
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[plotMobility](Namespaces/namespacetest.md#function-plotmobility)**([m](Files/triangle_8cpp.md#function-m) m, [mat](Namespaces/namespacetest.md#variable-mat) mat, [singleCrystal](Namespaces/namespacetest.md#variable-singlecrystal) singleCrystal, slipSystem slipSystem, [ax1](Namespaces/namespacetest.md#variable-ax1) ax1, ax2 ax2) |
-| def | **[selectMobility](Namespaces/namespacetest.md#function-selectmobility)**([materialFile](Namespaces/namespacetest.md#variable-materialfile) materialFile, [Temps](Namespaces/namespacetest.md#variable-temps) Temps, [slipSystemID](Namespaces/namespacetest.md#variable-slipsystemid) slipSystemID, [theta_deg](Namespaces/namespacetest.md#variable-theta-deg) theta_deg, [phi_deg](Namespaces/namespacetest.md#variable-phi-deg) phi_deg) |
-| def | **[plotGammaSurface](Namespaces/namespacetest.md#function-plotgammasurface)**([mat](Namespaces/namespacetest.md#variable-mat) mat, gammaSurface gammaSurface, lab lab, [pts](Namespaces/namespacetest.md#variable-pts) pts, [nc](Namespaces/namespacetest.md#variable-nc) nc, [nR](Namespaces/namespacetest.md#variable-nr) nR, [C](Classes/class_c.md) C) |
+| def | **[plotMobility](namespacetest#function-plotmobility)**([m](triangle_8cpp#function-m) m, [mat](namespacetest#variable-mat) mat, [singleCrystal](namespacetest#variable-singlecrystal) singleCrystal, slipSystem slipSystem, [ax1](namespacetest#variable-ax1) ax1, ax2 ax2) |
+| def | **[selectMobility](namespacetest#function-selectmobility)**([materialFile](namespacetest#variable-materialfile) materialFile, [Temps](namespacetest#variable-temps) Temps, [slipSystemID](namespacetest#variable-slipsystemid) slipSystemID, [theta_deg](namespacetest#variable-theta-deg) theta_deg, [phi_deg](namespacetest#variable-phi-deg) phi_deg) |
+| def | **[plotGammaSurface](namespacetest#function-plotgammasurface)**([mat](namespacetest#variable-mat) mat, gammaSurface gammaSurface, lab lab, [pts](namespacetest#variable-pts) pts, [nc](namespacetest#variable-nc) nc, [nR](namespacetest#variable-nr) nR, [C](class_c) C) |
 
 ## Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| int | **[slipSystemID](Namespaces/namespacetest.md#variable-slipsystemid)** <br>main  |
-| | **[Temps](Namespaces/namespacetest.md#variable-temps)**  |
-| float | **[phi_deg](Namespaces/namespacetest.md#variable-phi-deg)**  |
-| int | **[theta_deg](Namespaces/namespacetest.md#variable-theta-deg)**  |
-| | **[materialFile](Namespaces/namespacetest.md#variable-materialfile)** <br>Main.  |
-| | **[Tm](Namespaces/namespacetest.md#variable-tm)**  |
-| | **[materialName](Namespaces/namespacetest.md#variable-materialname)**  |
-| float | **[absoluteTemperature](Namespaces/namespacetest.md#variable-absolutetemperature)**  |
-| | **[mat](Namespaces/namespacetest.md#variable-mat)**  |
-| | **[energyDensityScaling](Namespaces/namespacetest.md#variable-energydensityscaling)**  |
-| | **[C2G](Namespaces/namespacetest.md#variable-c2g)**  |
-| | **[singleCrystal](Namespaces/namespacetest.md#variable-singlecrystal)**  |
-| int | **[nR](Namespaces/namespacetest.md#variable-nr)**  |
-| int | **[pts](Namespaces/namespacetest.md#variable-pts)**  |
-| int | **[nc](Namespaces/namespacetest.md#variable-nc)**  |
-| | **[C](Namespaces/namespacetest.md#variable-c)**  |
-| | **[XiYi](Namespaces/namespacetest.md#variable-xiyi)**  |
-| | **[dX](Namespaces/namespacetest.md#variable-dx)**  |
-| | **[extrapolation](Namespaces/namespacetest.md#variable-extrapolation)**  |
-| | **[lagrangeInterp](Namespaces/namespacetest.md#variable-lagrangeinterp)**  |
-| | **[linearInterp](Namespaces/namespacetest.md#variable-linearinterp)**  |
-| | **[X](Namespaces/namespacetest.md#variable-x)**  |
-| | **[Y1](Namespaces/namespacetest.md#variable-y1)**  |
-| | **[Y2](Namespaces/namespacetest.md#variable-y2)**  |
-| | **[fig1](Namespaces/namespacetest.md#variable-fig1)**  |
-| | **[ax1](Namespaces/namespacetest.md#variable-ax1)**  |
-| | **[label](Namespaces/namespacetest.md#variable-label)**  |
-| | **[linestyle](Namespaces/namespacetest.md#variable-linestyle)**  |
-| bool | **[compute](Namespaces/namespacetest.md#variable-compute)**  |
-| | **[periodicImageMatrix](Namespaces/namespacetest.md#variable-periodicimagematrix)**  |
-| int | **[EwaldLengthDivisions](Namespaces/namespacetest.md#variable-ewaldlengthdivisions)**  |
-| | **[curDir](Namespaces/namespacetest.md#variable-curdir)**  |
-| | **[microstrucureFile](Namespaces/namespacetest.md#variable-microstrucurefile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[microstrucureFileName](Namespaces/namespacetest.md#variable-microstrucurefilename)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[ddFileName](Namespaces/namespacetest.md#variable-ddfilename)**  |
-| | **[periodicImageSize](Namespaces/namespacetest.md#variable-periodicimagesize)**  |
-| | **[EwaldLengthFactors](Namespaces/namespacetest.md#variable-ewaldlengthfactors)**  |
-| | **[EwaldLengthFactor](Namespaces/namespacetest.md#variable-ewaldlengthfactor)**  |
-| float | **[E](Namespaces/namespacetest.md#variable-e)**  |
-| float | **[S11](Namespaces/namespacetest.md#variable-s11)**  |
-| float | **[S12](Namespaces/namespacetest.md#variable-s12)**  |
-| float | **[S13](Namespaces/namespacetest.md#variable-s13)**  |
-| float | **[S22](Namespaces/namespacetest.md#variable-s22)**  |
-| float | **[S23](Namespaces/namespacetest.md#variable-s23)**  |
-| float | **[S33](Namespaces/namespacetest.md#variable-s33)**  |
-| | **[x](Namespaces/namespacetest.md#variable-x)**  |
-| | **[F](Namespaces/namespacetest.md#variable-f)**  |
-| | **[Flabels](Namespaces/namespacetest.md#variable-flabels)**  |
-| | **[aux](Namespaces/namespacetest.md#variable-aux)**  |
-| | **[data](Namespaces/namespacetest.md#variable-data)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[outFileName](Namespaces/namespacetest.md#variable-outfilename)**  |
-| | **[dataDict](Namespaces/namespacetest.md#variable-datadict)** <br>Load data into dictionary for plotting.  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[key](Namespaces/namespacetest.md#variable-key)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[FileName](Namespaces/namespacetest.md#variable-filename)**  |
-| list | **[fields](Namespaces/namespacetest.md#variable-fields)**  |
-| list | **[fieldLabels](Namespaces/namespacetest.md#variable-fieldlabels)**  |
-| | **[bbox_inches](Namespaces/namespacetest.md#variable-bbox-inches)**  |
-| | **[periodicImageCases](Namespaces/namespacetest.md#variable-periodicimagecases)**  |
-| list | **[folders](Namespaces/namespacetest.md#variable-folders)** <br>Preparing input files.  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[DDfile](Namespaces/namespacetest.md#variable-ddfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[DDfileTemplate](Namespaces/namespacetest.md#variable-ddfiletemplate)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[materialFileTemplate](Namespaces/namespacetest.md#variable-materialfiletemplate)**  |
-| | **[b_SI](Namespaces/namespacetest.md#variable-b-si)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[meshFile](Namespaces/namespacetest.md#variable-meshfile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[meshFileTemplate](Namespaces/namespacetest.md#variable-meshfiletemplate)**  |
-| | **[pf](Namespaces/namespacetest.md#variable-pf)**  |
-| | **[alignToSlipSystem0](Namespaces/namespacetest.md#variable-aligntoslipsystem0)**  |
-| | **[boxScaling](Namespaces/namespacetest.md#variable-boxscaling)**  |
-| | **[periodicFaceIDs](Namespaces/namespacetest.md#variable-periodicfaceids)**  |
-| | **[simulationDir](Namespaces/namespacetest.md#variable-simulationdir)** <br>Iterate over configurations and run one step.  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[fFile](Namespaces/namespacetest.md#variable-ffile)**  |
-| [string](Files/triangle_8cpp.md#variable-string) | **[fLabes](Namespaces/namespacetest.md#variable-flabes)**  |
-| | **[ddBase](Namespaces/namespacetest.md#variable-ddbase)**  |
-| | **[mesh](Namespaces/namespacetest.md#variable-mesh)**  |
-| | **[xMax](Namespaces/namespacetest.md#variable-xmax)**  |
-| | **[xMin](Namespaces/namespacetest.md#variable-xmin)**  |
-| | **[xCenter](Namespaces/namespacetest.md#variable-xcenter)**  |
-| | **[defectiveCrystal](Namespaces/namespacetest.md#variable-defectivecrystal)**  |
-| | **[spec](Namespaces/namespacetest.md#variable-spec)**  |
-| | **[slipSystemIDs](Namespaces/namespacetest.md#variable-slipsystemids)**  |
-| | **[exitFaceIDs](Namespaces/namespacetest.md#variable-exitfaceids)**  |
-| | **[dipoleCenters](Namespaces/namespacetest.md#variable-dipolecenters)**  |
-| | **[dipoleHeights](Namespaces/namespacetest.md#variable-dipoleheights)**  |
-| | **[nodesPerLine](Namespaces/namespacetest.md#variable-nodesperline)**  |
-| int | **[j](Namespaces/namespacetest.md#variable-j)**  |
-| | **[glideSteps](Namespaces/namespacetest.md#variable-glidesteps)**  |
-| | **[microstructureGenerator](Namespaces/namespacetest.md#variable-microstructuregenerator)**  |
-| | **[P0](Namespaces/namespacetest.md#variable-p0)**  |
-| | **[P1](Namespaces/namespacetest.md#variable-p1)**  |
-| | **[b](Namespaces/namespacetest.md#variable-b)**  |
-| | **[ss](Namespaces/namespacetest.md#variable-ss)**  |
-| | **[start_time](Namespaces/namespacetest.md#variable-start-time)**  |
-| | **[sigma](Namespaces/namespacetest.md#variable-sigma)**  |
-| | **[end_time](Namespaces/namespacetest.md#variable-end-time)**  |
-| | **[execution_time](Namespaces/namespacetest.md#variable-execution-time)**  |
+| int | **[slipSystemID](namespacetest#variable-slipsystemid)** <br>main  |
+| | **[Temps](namespacetest#variable-temps)**  |
+| float | **[phi_deg](namespacetest#variable-phi-deg)**  |
+| int | **[theta_deg](namespacetest#variable-theta-deg)**  |
+| | **[materialFile](namespacetest#variable-materialfile)** <br>Main.  |
+| | **[Tm](namespacetest#variable-tm)**  |
+| | **[materialName](namespacetest#variable-materialname)**  |
+| float | **[absoluteTemperature](namespacetest#variable-absolutetemperature)**  |
+| | **[mat](namespacetest#variable-mat)**  |
+| | **[energyDensityScaling](namespacetest#variable-energydensityscaling)**  |
+| | **[C2G](namespacetest#variable-c2g)**  |
+| | **[singleCrystal](namespacetest#variable-singlecrystal)**  |
+| int | **[nR](namespacetest#variable-nr)**  |
+| int | **[pts](namespacetest#variable-pts)**  |
+| int | **[nc](namespacetest#variable-nc)**  |
+| | **[C](namespacetest#variable-c)**  |
+| | **[XiYi](namespacetest#variable-xiyi)**  |
+| | **[dX](namespacetest#variable-dx)**  |
+| | **[extrapolation](namespacetest#variable-extrapolation)**  |
+| | **[lagrangeInterp](namespacetest#variable-lagrangeinterp)**  |
+| | **[linearInterp](namespacetest#variable-linearinterp)**  |
+| | **[X](namespacetest#variable-x)**  |
+| | **[Y1](namespacetest#variable-y1)**  |
+| | **[Y2](namespacetest#variable-y2)**  |
+| | **[fig1](namespacetest#variable-fig1)**  |
+| | **[ax1](namespacetest#variable-ax1)**  |
+| | **[label](namespacetest#variable-label)**  |
+| | **[linestyle](namespacetest#variable-linestyle)**  |
+| bool | **[compute](namespacetest#variable-compute)**  |
+| | **[periodicImageMatrix](namespacetest#variable-periodicimagematrix)**  |
+| int | **[EwaldLengthDivisions](namespacetest#variable-ewaldlengthdivisions)**  |
+| | **[curDir](namespacetest#variable-curdir)**  |
+| | **[microstrucureFile](namespacetest#variable-microstrucurefile)**  |
+| [string](triangle_8cpp#variable-string) | **[microstrucureFileName](namespacetest#variable-microstrucurefilename)**  |
+| [string](triangle_8cpp#variable-string) | **[ddFileName](namespacetest#variable-ddfilename)**  |
+| | **[periodicImageSize](namespacetest#variable-periodicimagesize)**  |
+| | **[EwaldLengthFactors](namespacetest#variable-ewaldlengthfactors)**  |
+| | **[EwaldLengthFactor](namespacetest#variable-ewaldlengthfactor)**  |
+| float | **[E](namespacetest#variable-e)**  |
+| float | **[S11](namespacetest#variable-s11)**  |
+| float | **[S12](namespacetest#variable-s12)**  |
+| float | **[S13](namespacetest#variable-s13)**  |
+| float | **[S22](namespacetest#variable-s22)**  |
+| float | **[S23](namespacetest#variable-s23)**  |
+| float | **[S33](namespacetest#variable-s33)**  |
+| | **[x](namespacetest#variable-x)**  |
+| | **[F](namespacetest#variable-f)**  |
+| | **[Flabels](namespacetest#variable-flabels)**  |
+| | **[aux](namespacetest#variable-aux)**  |
+| | **[data](namespacetest#variable-data)**  |
+| [string](triangle_8cpp#variable-string) | **[outFileName](namespacetest#variable-outfilename)**  |
+| | **[dataDict](namespacetest#variable-datadict)** <br>Load data into dictionary for plotting.  |
+| [string](triangle_8cpp#variable-string) | **[key](namespacetest#variable-key)**  |
+| [string](triangle_8cpp#variable-string) | **[FileName](namespacetest#variable-filename)**  |
+| list | **[fields](namespacetest#variable-fields)**  |
+| list | **[fieldLabels](namespacetest#variable-fieldlabels)**  |
+| | **[bbox_inches](namespacetest#variable-bbox-inches)**  |
+| | **[periodicImageCases](namespacetest#variable-periodicimagecases)**  |
+| list | **[folders](namespacetest#variable-folders)** <br>Preparing input files.  |
+| [string](triangle_8cpp#variable-string) | **[DDfile](namespacetest#variable-ddfile)**  |
+| [string](triangle_8cpp#variable-string) | **[DDfileTemplate](namespacetest#variable-ddfiletemplate)**  |
+| [string](triangle_8cpp#variable-string) | **[materialFileTemplate](namespacetest#variable-materialfiletemplate)**  |
+| | **[b_SI](namespacetest#variable-b-si)**  |
+| [string](triangle_8cpp#variable-string) | **[meshFile](namespacetest#variable-meshfile)**  |
+| [string](triangle_8cpp#variable-string) | **[meshFileTemplate](namespacetest#variable-meshfiletemplate)**  |
+| | **[pf](namespacetest#variable-pf)**  |
+| | **[alignToSlipSystem0](namespacetest#variable-aligntoslipsystem0)**  |
+| | **[boxScaling](namespacetest#variable-boxscaling)**  |
+| | **[periodicFaceIDs](namespacetest#variable-periodicfaceids)**  |
+| | **[simulationDir](namespacetest#variable-simulationdir)** <br>Iterate over configurations and run one step.  |
+| [string](triangle_8cpp#variable-string) | **[fFile](namespacetest#variable-ffile)**  |
+| [string](triangle_8cpp#variable-string) | **[fLabes](namespacetest#variable-flabes)**  |
+| | **[ddBase](namespacetest#variable-ddbase)**  |
+| | **[mesh](namespacetest#variable-mesh)**  |
+| | **[xMax](namespacetest#variable-xmax)**  |
+| | **[xMin](namespacetest#variable-xmin)**  |
+| | **[xCenter](namespacetest#variable-xcenter)**  |
+| | **[defectiveCrystal](namespacetest#variable-defectivecrystal)**  |
+| | **[spec](namespacetest#variable-spec)**  |
+| | **[slipSystemIDs](namespacetest#variable-slipsystemids)**  |
+| | **[exitFaceIDs](namespacetest#variable-exitfaceids)**  |
+| | **[dipoleCenters](namespacetest#variable-dipolecenters)**  |
+| | **[dipoleHeights](namespacetest#variable-dipoleheights)**  |
+| | **[nodesPerLine](namespacetest#variable-nodesperline)**  |
+| int | **[j](namespacetest#variable-j)**  |
+| | **[glideSteps](namespacetest#variable-glidesteps)**  |
+| | **[microstructureGenerator](namespacetest#variable-microstructuregenerator)**  |
+| | **[P0](namespacetest#variable-p0)**  |
+| | **[P1](namespacetest#variable-p1)**  |
+| | **[b](namespacetest#variable-b)**  |
+| | **[ss](namespacetest#variable-ss)**  |
+| | **[start_time](namespacetest#variable-start-time)**  |
+| | **[sigma](namespacetest#variable-sigma)**  |
+| | **[end_time](namespacetest#variable-end-time)**  |
+| | **[execution_time](namespacetest#variable-execution-time)**  |
 
 
 ## Functions Documentation
@@ -396,21 +396,21 @@ curDir = os.getcwd();
 ### variable microstrucureFile
 
 ```python
-microstrucureFile = getStringInFile('inputFiles/initialMicrostructure.txt','microstructureFile');
+microstrucureFile = getStringInFile('inputinitialMicrostructure.txt','microstructureFile');
 ```
 
 
 ### variable microstrucureFileName
 
 ```python
-string microstrucureFileName = curDir+'/inputFiles/'+microstrucureFile;
+string microstrucureFileName = curDir+'/input'+microstrucureFile;
 ```
 
 
 ### variable ddFileName
 
 ```python
-string ddFileName = curDir+'/inputFiles/DD.txt';
+string ddFileName = curDir+'/inputDD.txt';
 ```
 
 
@@ -608,7 +608,7 @@ string materialFileTemplate = '../../Library/Materials/'+materialFile;;
 ### variable b_SI
 
 ```python
-b_SI = getValueInFile('inputFiles/'+materialFile,'b_SI');
+b_SI = getValueInFile('input'+materialFile,'b_SI');
 ```
 
 
@@ -842,4 +842,4 @@ execution_time =  end_time - start_time;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:08 +0000

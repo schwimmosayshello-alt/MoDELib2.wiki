@@ -12,66 +12,66 @@ title: model::DislocationMobilityPy
 
 `#include <DislocationMobilityPy.h>`
 
-Inherits from [model::DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md), [model::StaticID< DislocationMobility >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::DislocationMobility](structmodel_1_1_dislocation_mobility), [model::StaticID< DislocationMobility >](classmodel_1_1_static_i_d)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](Classes/structmodel_1_1_dislocation_mobility_py.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Classes/structmodel_1_1_dislocation_mobility_py.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](structmodel_1_1_dislocation_mobility_py#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](structmodel_1_1_dislocation_mobility_py#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationMobilityPy](Classes/structmodel_1_1_dislocation_mobility_py.md#function-dislocationmobilitypy)**(const [PolycrystallineMaterialBase](Classes/structmodel_1_1_polycrystalline_material_base.md) & material, const [std::string](Files/triangle_8cpp.md#variable-string) & pyModuleName_in) |
-| virtual double | **[velocity](Classes/structmodel_1_1_dislocation_mobility_py.md#function-velocity)**(const [MatrixDim](Classes/structmodel_1_1_dislocation_mobility.md#typedef-matrixdim) & S, const [VectorDim](Classes/structmodel_1_1_dislocation_mobility.md#typedef-vectordim) & b, const [VectorDim](Classes/structmodel_1_1_dislocation_mobility.md#typedef-vectordim) & xi, const [VectorDim](Classes/structmodel_1_1_dislocation_mobility.md#typedef-vectordim) & n, const double & T, const double & dL, const double & dt, const std::shared_ptr< [StochasticForceGenerator](Classes/structmodel_1_1_stochastic_force_generator.md) > & sfg) const override |
+| | **[DislocationMobilityPy](structmodel_1_1_dislocation_mobility_py#function-dislocationmobilitypy)**(const [PolycrystallineMaterialBase](structmodel_1_1_polycrystalline_material_base) & material, const [std::string](triangle_8cpp#variable-string) & pyModuleName_in) |
+| virtual double | **[velocity](structmodel_1_1_dislocation_mobility_py#function-velocity)**(const [MatrixDim](structmodel_1_1_dislocation_mobility#typedef-matrixdim) & S, const [VectorDim](structmodel_1_1_dislocation_mobility#typedef-vectordim) & b, const [VectorDim](structmodel_1_1_dislocation_mobility#typedef-vectordim) & xi, const [VectorDim](structmodel_1_1_dislocation_mobility#typedef-vectordim) & n, const double & T, const double & dL, const double & dt, const std::shared_ptr< [StochasticForceGenerator](structmodel_1_1_stochastic_force_generator) > & sfg) const override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr double | **[kB_SI](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-kb-si)**  |
-| const double | **[kB](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-kb)**  |
-| const double | **[mu_SI](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-mu-si)**  |
-| const double | **[Tm](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-tm)**  |
-| const double | **[cs](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-cs)**  |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[pyModuleName](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-pymodulename)**  |
-| pybind11::module | **[pyModule](Classes/structmodel_1_1_dislocation_mobility_py.md#variable-pymodule)**  |
+| constexpr double | **[kB_SI](structmodel_1_1_dislocation_mobility_py#variable-kb-si)**  |
+| const double | **[kB](structmodel_1_1_dislocation_mobility_py#variable-kb)**  |
+| const double | **[mu_SI](structmodel_1_1_dislocation_mobility_py#variable-mu-si)**  |
+| const double | **[Tm](structmodel_1_1_dislocation_mobility_py#variable-tm)**  |
+| const double | **[cs](structmodel_1_1_dislocation_mobility_py#variable-cs)**  |
+| const [std::string](triangle_8cpp#variable-string) | **[pyModuleName](structmodel_1_1_dislocation_mobility_py#variable-pymodulename)**  |
+| pybind11::module | **[pyModule](structmodel_1_1_dislocation_mobility_py#variable-pymodule)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md)**
+**Public Functions inherited from [model::DislocationMobility](structmodel_1_1_dislocation_mobility)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md#function-dislocationmobility)**(const [std::string](Files/triangle_8cpp.md#variable-string) & name_in) |
-| virtual | **[~DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md#function-~dislocationmobility)**() |
+| | **[DislocationMobility](structmodel_1_1_dislocation_mobility#function-dislocationmobility)**(const [std::string](triangle_8cpp#variable-string) & name_in) |
+| virtual | **[~DislocationMobility](structmodel_1_1_dislocation_mobility#function-~dislocationmobility)**() |
 
-**Public Attributes inherited from [model::DislocationMobility](Classes/structmodel_1_1_dislocation_mobility.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const [std::string](Files/triangle_8cpp.md#variable-string) | **[name](Classes/structmodel_1_1_dislocation_mobility.md#variable-name)**  |
-
-**Public Functions inherited from [model::StaticID< DislocationMobility >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::DislocationMobility](structmodel_1_1_dislocation_mobility)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| const [std::string](triangle_8cpp#variable-string) | **[name](structmodel_1_1_dislocation_mobility#variable-name)**  |
 
-**Public Attributes inherited from [model::StaticID< DislocationMobility >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< DislocationMobility >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< DislocationMobility >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Public Types Documentation
@@ -118,7 +118,7 @@ virtual double velocity(
 ```
 
 
-**Reimplements**: [model::DislocationMobility::velocity](Classes/structmodel_1_1_dislocation_mobility.md#function-velocity)
+**Reimplements**: [model::DislocationMobility::velocity](structmodel_1_1_dislocation_mobility#function-velocity)
 
 
 ## Public Attributes Documentation
@@ -174,4 +174,4 @@ pybind11::module pyModule;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

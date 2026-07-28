@@ -11,13 +11,13 @@ title: DislocationDynamicsBase/InclusionMicrostructureBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::InclusionMicrostructureBase](Classes/structmodel_1_1_inclusion_microstructure_base.md)**  |
+| struct | **[model::InclusionMicrostructureBase](structmodel_1_1_inclusion_microstructure_base)**  |
 
 
 
@@ -74,4 +74,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

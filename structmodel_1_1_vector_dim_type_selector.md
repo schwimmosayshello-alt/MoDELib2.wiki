@@ -16,13 +16,13 @@ title: model::VectorDimTypeSelector
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_vector_dim_type_selector.md#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_vector_dim_type_selector#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| const [VectorDim](Classes/structmodel_1_1_vector_dim_type_selector.md#typedef-vectordim) | **[abscissa](Classes/structmodel_1_1_vector_dim_type_selector.md#function-abscissa)**(const short unsigned int & k, const Eigen::Matrix< double, dim, qOrder > & abscissas) |
+| const [VectorDim](structmodel_1_1_vector_dim_type_selector#typedef-vectordim) | **[abscissa](structmodel_1_1_vector_dim_type_selector#function-abscissa)**(const short unsigned int & k, const Eigen::Matrix< double, dim, qOrder > & abscissas) |
 
 ## Detailed Description
 
@@ -55,4 +55,4 @@ static inline const VectorDim abscissa(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

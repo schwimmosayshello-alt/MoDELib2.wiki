@@ -11,13 +11,13 @@ title: FEM/BilinearWeakExpression.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::BilinearWeakExpression](Classes/structmodel_1_1_bilinear_weak_expression.md)**  |
+| struct | **[model::BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)**  |
 
 
 
@@ -122,4 +122,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

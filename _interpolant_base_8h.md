@@ -11,14 +11,14 @@ title: Math/InterpolantBase.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md)**  |
-| class | **[model::InterpolantBase](Classes/classmodel_1_1_interpolant_base.md)**  |
+| struct | **[model::ExtrapolationMethod](structmodel_1_1_extrapolation_method)**  |
+| class | **[model::InterpolantBase](classmodel_1_1_interpolant_base)**  |
 
 
 
@@ -89,4 +89,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

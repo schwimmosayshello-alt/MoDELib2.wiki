@@ -11,14 +11,14 @@ title: PolycrystallineMaterials/CubicFluoriteCrystal.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::CubicFluoriteCrystal](Classes/structmodel_1_1_cubic_fluorite_crystal.md)**  |
-| struct | **[model::CubicFluoriteCrystal< 3 >](Classes/structmodel_1_1_cubic_fluorite_crystal_3_013_01_4.md)**  |
+| struct | **[model::CubicFluoriteCrystal](structmodel_1_1_cubic_fluorite_crystal)**  |
+| struct | **[model::CubicFluoriteCrystal< 3 >](structmodel_1_1_cubic_fluorite_crystal_3_013_01_4)**  |
 
 
 
@@ -82,4 +82,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

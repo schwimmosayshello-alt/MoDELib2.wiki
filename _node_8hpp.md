@@ -11,18 +11,18 @@ title: Doxybook/Node.hpp
 
 | Name           |
 | -------------- |
-| **[Doxybook2](Namespaces/namespace_doxybook2.md)**  |
+| **[Doxybook2](namespace_doxybook2)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[Doxybook2::Node](Classes/class_doxybook2_1_1_node.md)**  |
-| struct | **[Doxybook2::Node::ClassReference](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md)**  |
-| struct | **[Doxybook2::Node::Location](Classes/struct_doxybook2_1_1_node_1_1_location.md)**  |
-| struct | **[Doxybook2::Node::Param](Classes/struct_doxybook2_1_1_node_1_1_param.md)**  |
-| struct | **[Doxybook2::Node::ParameterListItem](Classes/struct_doxybook2_1_1_node_1_1_parameter_list_item.md)**  |
-| struct | **[Doxybook2::Node::Data](Classes/struct_doxybook2_1_1_node_1_1_data.md)**  |
+| class | **[Doxybook2::Node](class_doxybook2_1_1_node)**  |
+| struct | **[Doxybook2::Node::ClassReference](struct_doxybook2_1_1_node_1_1_class_reference)**  |
+| struct | **[Doxybook2::Node::Location](struct_doxybook2_1_1_node_1_1_location)**  |
+| struct | **[Doxybook2::Node::Param](struct_doxybook2_1_1_node_1_1_param)**  |
+| struct | **[Doxybook2::Node::ParameterListItem](struct_doxybook2_1_1_node_1_1_parameter_list_item)**  |
+| struct | **[Doxybook2::Node::Data](struct_doxybook2_1_1_node_1_1_data)**  |
 
 
 
@@ -302,4 +302,4 @@ namespace Doxybook2 {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

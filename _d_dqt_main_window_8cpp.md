@@ -11,7 +11,7 @@ title: src/DDqtMainWindow.cpp
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 
 
@@ -79,4 +79,4 @@ void DDqtMainWindow::closeTab(int tabID)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

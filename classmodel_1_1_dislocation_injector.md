@@ -16,9 +16,9 @@ title: model::DislocationInjector
 
 |                | Name           |
 | -------------- | -------------- |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDim > | **[straightLineBoundaryClosure](Classes/classmodel_1_1_dislocation_injector.md#function-straightlineboundaryclosure)**(const VectorDim & P0, const VectorDim & d, const VectorDim & n, const int & grainID, const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > & mesh) |
-| [std::vector](Files/infinite_displacement_8m.md#function-vector)< VectorDim > | **[straightLineBoundaryClosure](Classes/classmodel_1_1_dislocation_injector.md#function-straightlineboundaryclosure)**(const VectorDim & P0, const VectorDim & d, const [MeshPlane](Classes/structmodel_1_1_mesh_plane.md)< dim > & plane, const [SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > & mesh) |
-| template <typename DislocationNetworkType \> <br>void | **[insertRandomStraightDislocation](Classes/classmodel_1_1_dislocation_injector.md#function-insertrandomstraightdislocation)**([DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) & DN) |
+| [std::vector](infinite_displacement_8m#function-vector)< VectorDim > | **[straightLineBoundaryClosure](classmodel_1_1_dislocation_injector#function-straightlineboundaryclosure)**(const VectorDim & P0, const VectorDim & d, const VectorDim & n, const int & grainID, const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > & mesh) |
+| [std::vector](infinite_displacement_8m#function-vector)< VectorDim > | **[straightLineBoundaryClosure](classmodel_1_1_dislocation_injector#function-straightlineboundaryclosure)**(const VectorDim & P0, const VectorDim & d, const [MeshPlane](structmodel_1_1_mesh_plane)< dim > & plane, const [SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > & mesh) |
+| template <typename DislocationNetworkType \> <br>void | **[insertRandomStraightDislocation](classmodel_1_1_dislocation_injector#function-insertrandomstraightdislocation)**([DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) & DN) |
 
 ## Detailed Description
 
@@ -66,4 +66,4 @@ inline void insertRandomStraightDislocation(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

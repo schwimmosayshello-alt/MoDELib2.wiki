@@ -12,190 +12,190 @@ title: model::PeriodicPatchBoundary
 
 `#include <PeriodicGlidePlane.h>`
 
-Inherits from [model::StaticID< PeriodicPatchBoundary< dim > >](Classes/classmodel_1_1_static_i_d.md), [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md), std::set< const PeriodicPlaneEdge< dim > * >, [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md), [model::StaticID< PeriodicPatchBoundary< dim > >](Classes/classmodel_1_1_static_i_d.md), [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md), std::set< const PeriodicPlaneEdge< dim > * >, [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)
+Inherits from [model::StaticID< PeriodicPatchBoundary< dim > >](classmodel_1_1_static_i_d), [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory), std::set< const PeriodicPlaneEdge< dim > * >, [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory), [model::StaticID< PeriodicPatchBoundary< dim > >](classmodel_1_1_static_i_d), [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory), std::set< const PeriodicPlaneEdge< dim > * >, [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)
 
-Inherited by [model::PeriodicGlidePlane< dim >](Classes/classmodel_1_1_periodic_glide_plane.md), [model::PeriodicGlidePlane< dim >](Classes/classmodel_1_1_periodic_glide_plane.md)
+Inherited by [model::PeriodicGlidePlane< dim >](classmodel_1_1_periodic_glide_plane), [model::PeriodicGlidePlane< dim >](classmodel_1_1_periodic_glide_plane)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim)**  |
-| typedef [KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)< [PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)< dim >, [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >, typename [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >::CompareType > | **[NodeCointainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-nodecointainertype)**  |
-| typedef std::set< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > | **[UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > | **[BoundaryContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundarycontainertype)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [BoundaryContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundarycontainertype) > | **[BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype)**  |
-| typedef [KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)< [PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)< dim >, [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim >, typename [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim >::CompareType > | **[PatchContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-patchcontainertype)**  |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-matrixdim)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim)**  |
-| typedef [KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)< [PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)< dim >, [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >, typename [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim >::CompareType > | **[NodeCointainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-nodecointainertype)**  |
-| typedef std::set< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > | **[UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > | **[BoundaryContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundarycontainertype)**  |
-| typedef [std::vector](Files/infinite_displacement_8m.md#function-vector)< [BoundaryContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundarycontainertype) > | **[BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype)**  |
-| typedef [KeyConstructableWeakPtrFactory](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)< [PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md)< dim >, [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim >, typename [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim >::CompareType > | **[PatchContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-patchcontainertype)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_periodic_patch_boundary#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim)**  |
+| typedef [KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)< [PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)< dim >, [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >, typename [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >::CompareType > | **[NodeCointainerType](structmodel_1_1_periodic_patch_boundary#typedef-nodecointainertype)**  |
+| typedef std::set< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > | **[UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > | **[BoundaryContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundarycontainertype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [BoundaryContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundarycontainertype) > | **[BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype)**  |
+| typedef [KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)< [PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)< dim >, [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim >, typename [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim >::CompareType > | **[PatchContainerType](structmodel_1_1_periodic_patch_boundary#typedef-patchcontainertype)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDim](structmodel_1_1_periodic_patch_boundary#typedef-matrixdim)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, dim-1, 1 > | **[VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim)**  |
+| typedef [KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)< [PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)< dim >, [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >, typename [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim >::CompareType > | **[NodeCointainerType](structmodel_1_1_periodic_patch_boundary#typedef-nodecointainertype)**  |
+| typedef std::set< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > | **[UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > | **[BoundaryContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundarycontainertype)**  |
+| typedef [std::vector](infinite_displacement_8m#function-vector)< [BoundaryContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundarycontainertype) > | **[BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype)**  |
+| typedef [KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)< [PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary)< dim >, [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim >, typename [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim >::CompareType > | **[PatchContainerType](structmodel_1_1_periodic_patch_boundary#typedef-patchcontainertype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-periodicpatchboundary)**([GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim > & glidePlaneFactory_in, const std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim >> & referencePlane_in) |
-| void | **[createNewBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-createnewboundary)**(const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * currentEdge, [UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype) & untwinnedCopy) |
-| void | **[updateBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-updateboundaries)**() |
-| [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[outerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-outerboundaries)**() |
-| const [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[outerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-outerboundaries)**() const |
-| [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[innerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-innerboundaries)**() |
-| const [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[innerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-innerboundaries)**() const |
-| const [UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](Classes/structmodel_1_1_periodic_patch_boundary.md#function-untwinnededges)**() const |
-| [UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](Classes/structmodel_1_1_periodic_patch_boundary.md#function-untwinnededges)**() |
-| void | **[addUntwinnedEdge](Classes/structmodel_1_1_periodic_patch_boundary.md#function-adduntwinnededge)**(const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * link) |
-| void | **[removeUntwinnedEdge](Classes/structmodel_1_1_periodic_patch_boundary.md#function-removeuntwinnededge)**(const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * link) |
-| [NodeCointainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-nodecointainertype) & | **[nodes](Classes/structmodel_1_1_periodic_patch_boundary.md#function-nodes)**() |
-| const [NodeCointainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-nodecointainertype) & | **[nodes](Classes/structmodel_1_1_periodic_patch_boundary.md#function-nodes)**() const |
-| int | **[isInsideOuterBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-isinsideouterboundary)**(const [VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim) & test) |
-| bool | **[isCompact](Classes/structmodel_1_1_periodic_patch_boundary.md#function-iscompact)**() const |
-| double | **[rightHandedArea](Classes/structmodel_1_1_periodic_patch_boundary.md#function-righthandedarea)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > & bnd) |
-| bool | **[isRightHandedBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-isrighthandedboundary)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > & bnd) |
-| [VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim) | **[getLocalPosition](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getlocalposition)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & point, const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) const |
-| [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) | **[getGlobalPosition](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getglobalposition)**(const [VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim) & point) const |
-| std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim > > | **[getSharedNode](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getsharednode)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & pointDim, const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| std::shared_ptr< [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > > | **[getPatch](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getpatch)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| [GlidePlaneKey](Namespaces/namespacemodel.md#using-glideplanekey)< dim > | **[getGlidePlaneKey](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getglideplanekey)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim > > | **[getGlidePlane](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getglideplane)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| const [PatchContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-patchcontainertype) & | **[patches](Classes/structmodel_1_1_periodic_patch_boundary.md#function-patches)**() const |
-| [PatchContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-patchcontainertype) & | **[patches](Classes/structmodel_1_1_periodic_patch_boundary.md#function-patches)**() |
-| | **[PeriodicPatchBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-periodicpatchboundary)**([GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim > & glidePlaneFactory_in, const std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim >> & referencePlane_in) |
-| void | **[createNewBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-createnewboundary)**(const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * currentEdge, [UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype) & untwinnedCopy) |
-| void | **[updateBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-updateboundaries)**() |
-| [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[outerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-outerboundaries)**() |
-| const [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[outerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-outerboundaries)**() const |
-| [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[innerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-innerboundaries)**() |
-| const [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) & | **[innerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#function-innerboundaries)**() const |
-| const [UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](Classes/structmodel_1_1_periodic_patch_boundary.md#function-untwinnededges)**() const |
-| [UntwinnedEdgeContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](Classes/structmodel_1_1_periodic_patch_boundary.md#function-untwinnededges)**() |
-| void | **[addUntwinnedEdge](Classes/structmodel_1_1_periodic_patch_boundary.md#function-adduntwinnededge)**(const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * link) |
-| void | **[removeUntwinnedEdge](Classes/structmodel_1_1_periodic_patch_boundary.md#function-removeuntwinnededge)**(const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * link) |
-| [NodeCointainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-nodecointainertype) & | **[nodes](Classes/structmodel_1_1_periodic_patch_boundary.md#function-nodes)**() |
-| const [NodeCointainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-nodecointainertype) & | **[nodes](Classes/structmodel_1_1_periodic_patch_boundary.md#function-nodes)**() const |
-| int | **[isInsideOuterBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-isinsideouterboundary)**(const [VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim) & test) |
-| bool | **[isCompact](Classes/structmodel_1_1_periodic_patch_boundary.md#function-iscompact)**() const |
-| double | **[rightHandedArea](Classes/structmodel_1_1_periodic_patch_boundary.md#function-righthandedarea)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > & bnd) |
-| bool | **[isRightHandedBoundary](Classes/structmodel_1_1_periodic_patch_boundary.md#function-isrighthandedboundary)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > & bnd) |
-| [VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim) | **[getLocalPosition](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getlocalposition)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & point, const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) const |
-| [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) | **[getGlobalPosition](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getglobalposition)**(const [VectorLowerDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectorlowerdim) & point) const |
-| std::shared_ptr< [PeriodicPlaneNode](Classes/classmodel_1_1_periodic_plane_node.md)< dim > > | **[getSharedNode](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getsharednode)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & pointDim, const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| std::shared_ptr< [PeriodicPlanePatch](Classes/structmodel_1_1_periodic_plane_patch.md)< dim > > | **[getPatch](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getpatch)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| [GlidePlaneKey](Namespaces/namespacemodel.md#using-glideplanekey)< dim > | **[getGlidePlaneKey](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getglideplanekey)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim > > | **[getGlidePlane](Classes/structmodel_1_1_periodic_patch_boundary.md#function-getglideplane)**(const [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) & shift) |
-| const [PatchContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-patchcontainertype) & | **[patches](Classes/structmodel_1_1_periodic_patch_boundary.md#function-patches)**() const |
-| [PatchContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-patchcontainertype) & | **[patches](Classes/structmodel_1_1_periodic_patch_boundary.md#function-patches)**() |
-| [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) | **[rightHandedNormal](Classes/structmodel_1_1_periodic_patch_boundary.md#function-righthandednormal)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > & bnd) |
-| [VectorDim](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-vectordim) | **[rightHandedNormal](Classes/structmodel_1_1_periodic_patch_boundary.md#function-righthandednormal)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< const [PeriodicPlaneEdge](Classes/structmodel_1_1_periodic_plane_edge.md)< dim > * > & bnd) |
+| | **[PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary#function-periodicpatchboundary)**([GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim > & glidePlaneFactory_in, const std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< dim >> & referencePlane_in) |
+| void | **[createNewBoundary](structmodel_1_1_periodic_patch_boundary#function-createnewboundary)**(const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * currentEdge, [UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype) & untwinnedCopy) |
+| void | **[updateBoundaries](structmodel_1_1_periodic_patch_boundary#function-updateboundaries)**() |
+| [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[outerBoundaries](structmodel_1_1_periodic_patch_boundary#function-outerboundaries)**() |
+| const [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[outerBoundaries](structmodel_1_1_periodic_patch_boundary#function-outerboundaries)**() const |
+| [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[innerBoundaries](structmodel_1_1_periodic_patch_boundary#function-innerboundaries)**() |
+| const [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[innerBoundaries](structmodel_1_1_periodic_patch_boundary#function-innerboundaries)**() const |
+| const [UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](structmodel_1_1_periodic_patch_boundary#function-untwinnededges)**() const |
+| [UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](structmodel_1_1_periodic_patch_boundary#function-untwinnededges)**() |
+| void | **[addUntwinnedEdge](structmodel_1_1_periodic_patch_boundary#function-adduntwinnededge)**(const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * link) |
+| void | **[removeUntwinnedEdge](structmodel_1_1_periodic_patch_boundary#function-removeuntwinnededge)**(const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * link) |
+| [NodeCointainerType](structmodel_1_1_periodic_patch_boundary#typedef-nodecointainertype) & | **[nodes](structmodel_1_1_periodic_patch_boundary#function-nodes)**() |
+| const [NodeCointainerType](structmodel_1_1_periodic_patch_boundary#typedef-nodecointainertype) & | **[nodes](structmodel_1_1_periodic_patch_boundary#function-nodes)**() const |
+| int | **[isInsideOuterBoundary](structmodel_1_1_periodic_patch_boundary#function-isinsideouterboundary)**(const [VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim) & test) |
+| bool | **[isCompact](structmodel_1_1_periodic_patch_boundary#function-iscompact)**() const |
+| double | **[rightHandedArea](structmodel_1_1_periodic_patch_boundary#function-righthandedarea)**(const [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > & bnd) |
+| bool | **[isRightHandedBoundary](structmodel_1_1_periodic_patch_boundary#function-isrighthandedboundary)**(const [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > & bnd) |
+| [VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim) | **[getLocalPosition](structmodel_1_1_periodic_patch_boundary#function-getlocalposition)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & point, const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) const |
+| [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) | **[getGlobalPosition](structmodel_1_1_periodic_patch_boundary#function-getglobalposition)**(const [VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim) & point) const |
+| std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim > > | **[getSharedNode](structmodel_1_1_periodic_patch_boundary#function-getsharednode)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & pointDim, const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| std::shared_ptr< [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > > | **[getPatch](structmodel_1_1_periodic_patch_boundary#function-getpatch)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| [GlidePlaneKey](namespacemodel#using-glideplanekey)< dim > | **[getGlidePlaneKey](structmodel_1_1_periodic_patch_boundary#function-getglideplanekey)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< dim > > | **[getGlidePlane](structmodel_1_1_periodic_patch_boundary#function-getglideplane)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| const [PatchContainerType](structmodel_1_1_periodic_patch_boundary#typedef-patchcontainertype) & | **[patches](structmodel_1_1_periodic_patch_boundary#function-patches)**() const |
+| [PatchContainerType](structmodel_1_1_periodic_patch_boundary#typedef-patchcontainertype) & | **[patches](structmodel_1_1_periodic_patch_boundary#function-patches)**() |
+| | **[PeriodicPatchBoundary](structmodel_1_1_periodic_patch_boundary#function-periodicpatchboundary)**([GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim > & glidePlaneFactory_in, const std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< dim >> & referencePlane_in) |
+| void | **[createNewBoundary](structmodel_1_1_periodic_patch_boundary#function-createnewboundary)**(const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * currentEdge, [UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype) & untwinnedCopy) |
+| void | **[updateBoundaries](structmodel_1_1_periodic_patch_boundary#function-updateboundaries)**() |
+| [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[outerBoundaries](structmodel_1_1_periodic_patch_boundary#function-outerboundaries)**() |
+| const [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[outerBoundaries](structmodel_1_1_periodic_patch_boundary#function-outerboundaries)**() const |
+| [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[innerBoundaries](structmodel_1_1_periodic_patch_boundary#function-innerboundaries)**() |
+| const [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) & | **[innerBoundaries](structmodel_1_1_periodic_patch_boundary#function-innerboundaries)**() const |
+| const [UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](structmodel_1_1_periodic_patch_boundary#function-untwinnededges)**() const |
+| [UntwinnedEdgeContainerType](structmodel_1_1_periodic_patch_boundary#typedef-untwinnededgecontainertype) & | **[untwinnedEdges](structmodel_1_1_periodic_patch_boundary#function-untwinnededges)**() |
+| void | **[addUntwinnedEdge](structmodel_1_1_periodic_patch_boundary#function-adduntwinnededge)**(const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * link) |
+| void | **[removeUntwinnedEdge](structmodel_1_1_periodic_patch_boundary#function-removeuntwinnededge)**(const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * link) |
+| [NodeCointainerType](structmodel_1_1_periodic_patch_boundary#typedef-nodecointainertype) & | **[nodes](structmodel_1_1_periodic_patch_boundary#function-nodes)**() |
+| const [NodeCointainerType](structmodel_1_1_periodic_patch_boundary#typedef-nodecointainertype) & | **[nodes](structmodel_1_1_periodic_patch_boundary#function-nodes)**() const |
+| int | **[isInsideOuterBoundary](structmodel_1_1_periodic_patch_boundary#function-isinsideouterboundary)**(const [VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim) & test) |
+| bool | **[isCompact](structmodel_1_1_periodic_patch_boundary#function-iscompact)**() const |
+| double | **[rightHandedArea](structmodel_1_1_periodic_patch_boundary#function-righthandedarea)**(const [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > & bnd) |
+| bool | **[isRightHandedBoundary](structmodel_1_1_periodic_patch_boundary#function-isrighthandedboundary)**(const [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > & bnd) |
+| [VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim) | **[getLocalPosition](structmodel_1_1_periodic_patch_boundary#function-getlocalposition)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & point, const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) const |
+| [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) | **[getGlobalPosition](structmodel_1_1_periodic_patch_boundary#function-getglobalposition)**(const [VectorLowerDim](structmodel_1_1_periodic_patch_boundary#typedef-vectorlowerdim) & point) const |
+| std::shared_ptr< [PeriodicPlaneNode](classmodel_1_1_periodic_plane_node)< dim > > | **[getSharedNode](structmodel_1_1_periodic_patch_boundary#function-getsharednode)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & pointDim, const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| std::shared_ptr< [PeriodicPlanePatch](structmodel_1_1_periodic_plane_patch)< dim > > | **[getPatch](structmodel_1_1_periodic_patch_boundary#function-getpatch)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| [GlidePlaneKey](namespacemodel#using-glideplanekey)< dim > | **[getGlidePlaneKey](structmodel_1_1_periodic_patch_boundary#function-getglideplanekey)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< dim > > | **[getGlidePlane](structmodel_1_1_periodic_patch_boundary#function-getglideplane)**(const [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) & shift) |
+| const [PatchContainerType](structmodel_1_1_periodic_patch_boundary#typedef-patchcontainertype) & | **[patches](structmodel_1_1_periodic_patch_boundary#function-patches)**() const |
+| [PatchContainerType](structmodel_1_1_periodic_patch_boundary#typedef-patchcontainertype) & | **[patches](structmodel_1_1_periodic_patch_boundary#function-patches)**() |
+| [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) | **[rightHandedNormal](structmodel_1_1_periodic_patch_boundary#function-righthandednormal)**(const [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > & bnd) |
+| [VectorDim](structmodel_1_1_periodic_patch_boundary#typedef-vectordim) | **[rightHandedNormal](structmodel_1_1_periodic_patch_boundary#function-righthandednormal)**(const [std::vector](infinite_displacement_8m#function-vector)< const [PeriodicPlaneEdge](structmodel_1_1_periodic_plane_edge)< dim > * > & bnd) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) | **[_outerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#variable--outerboundaries)**  |
-| [BoundariesContainerType](Classes/structmodel_1_1_periodic_patch_boundary.md#typedef-boundariescontainertype) | **[_innerBoundaries](Classes/structmodel_1_1_periodic_patch_boundary.md#variable--innerboundaries)**  |
-| [GlidePlaneFactory](Classes/structmodel_1_1_glide_plane_factory.md)< dim > & | **[glidePlaneFactory](Classes/structmodel_1_1_periodic_patch_boundary.md#variable-glideplanefactory)**  |
-| const std::shared_ptr< [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< dim > > | **[referencePlane](Classes/structmodel_1_1_periodic_patch_boundary.md#variable-referenceplane)**  |
+| [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) | **[_outerBoundaries](structmodel_1_1_periodic_patch_boundary#variable--outerboundaries)**  |
+| [BoundariesContainerType](structmodel_1_1_periodic_patch_boundary#typedef-boundariescontainertype) | **[_innerBoundaries](structmodel_1_1_periodic_patch_boundary#variable--innerboundaries)**  |
+| [GlidePlaneFactory](structmodel_1_1_glide_plane_factory)< dim > & | **[glidePlaneFactory](structmodel_1_1_periodic_patch_boundary#variable-glideplanefactory)**  |
+| const std::shared_ptr< [GlidePlane](structmodel_1_1_glide_plane)< dim > > | **[referencePlane](structmodel_1_1_periodic_patch_boundary#variable-referenceplane)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
 
-**Public Attributes inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
-
-**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Attributes inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
-**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
 
-**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
-
-**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
 
-**Public Functions inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](Classes/classmodel_1_1_static_i_d.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
-
-**Public Attributes inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
 
-**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
-
-**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
 
-**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| typedef ValueType::KeyType | **[KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype)**  |
-| typedef std::weak_ptr< ValueType > | **[WeakPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-weakptrtype)**  |
-| typedef std::shared_ptr< ValueType > | **[SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype)**  |
-
-**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md)**
+**Public Functions inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| [SharedPtrType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-sharedptrtype) | **[getFromKey](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#function-getfromkey)**(const [KeyType](Classes/structmodel_1_1_key_constructable_weak_ptr_factory.md#typedef-keytype) & key) |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< PeriodicPatchBoundary< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
+
+**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
+
+**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlaneNode< dim >, PeriodicPlaneNode< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
+
+**Public Types inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| typedef ValueType::KeyType | **[KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype)**  |
+| typedef std::weak_ptr< ValueType > | **[WeakPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-weakptrtype)**  |
+| typedef std::shared_ptr< ValueType > | **[SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype)**  |
+
+**Public Functions inherited from [model::KeyConstructableWeakPtrFactory< PeriodicPatchBoundary< dim >, PeriodicPlanePatch< dim >, PeriodicPlanePatch< dim >::CompareType >](structmodel_1_1_key_constructable_weak_ptr_factory)**
+
+|                | Name           |
+| -------------- | -------------- |
+| [SharedPtrType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-sharedptrtype) | **[getFromKey](structmodel_1_1_key_constructable_weak_ptr_factory#function-getfromkey)**(const [KeyType](structmodel_1_1_key_constructable_weak_ptr_factory#typedef-keytype) & key) |
 
 
 ## Detailed Description
@@ -781,4 +781,4 @@ const std::shared_ptr< GlidePlane< dim > > referencePlane;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

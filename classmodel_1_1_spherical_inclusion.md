@@ -12,66 +12,66 @@ title: model::SphericalInclusion
 
 `#include <SphericalInclusion.h>`
 
-Inherits from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md), [model::StaticID< EshelbyInclusionBase< dim > >](Classes/classmodel_1_1_static_i_d.md)
+Inherits from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base), [model::StaticID< EshelbyInclusionBase< dim > >](classmodel_1_1_static_i_d)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SphericalInclusion](Classes/classmodel_1_1_spherical_inclusion.md#function-sphericalinclusion)**(const VectorDim & _C, const double & _a, const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim >> & sph) |
-| virtual bool | **[contains](Classes/classmodel_1_1_spherical_inclusion.md#function-contains)**(const VectorDim & x) const override |
-| virtual MatrixDim | **[stress](Classes/classmodel_1_1_spherical_inclusion.md#function-stress)**(const VectorDim & x) const override |
+| | **[SphericalInclusion](classmodel_1_1_spherical_inclusion#function-sphericalinclusion)**(const VectorDim & _C, const double & _a, const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim >> & sph) |
+| virtual bool | **[contains](classmodel_1_1_spherical_inclusion#function-contains)**(const VectorDim & x) const override |
+| virtual MatrixDim | **[stress](classmodel_1_1_spherical_inclusion#function-stress)**(const VectorDim & x) const override |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const double | **[L](Classes/classmodel_1_1_spherical_inclusion.md#variable-l)**  |
-| const double | **[M](Classes/classmodel_1_1_spherical_inclusion.md#variable-m)**  |
-| VectorDim | **[C](Classes/classmodel_1_1_spherical_inclusion.md#variable-c)**  |
-| double | **[a](Classes/classmodel_1_1_spherical_inclusion.md#variable-a)**  |
-| double | **[a2](Classes/classmodel_1_1_spherical_inclusion.md#variable-a2)**  |
+| const double | **[L](classmodel_1_1_spherical_inclusion#variable-l)**  |
+| const double | **[M](classmodel_1_1_spherical_inclusion#variable-m)**  |
+| VectorDim | **[C](classmodel_1_1_spherical_inclusion#variable-c)**  |
+| double | **[a](classmodel_1_1_spherical_inclusion#variable-a)**  |
+| double | **[a2](classmodel_1_1_spherical_inclusion#variable-a2)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md)**
+**Public Functions inherited from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-eshelbyinclusionbase)**(const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim >> & sph) |
-| virtual | **[~EshelbyInclusionBase](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-~eshelbyinclusionbase)**() |
+| | **[EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base#function-eshelbyinclusionbase)**(const MatrixDim & _eT, const double & _nu, const double & _mu, const double & _mobilityReduction, const int & _phaseID, const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim >> & sph) |
+| virtual | **[~EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base#function-~eshelbyinclusionbase)**() |
 
-**Public Attributes inherited from [model::EshelbyInclusionBase< dim >](Classes/classmodel_1_1_eshelby_inclusion_base.md)**
-
-|                | Name           |
-| -------------- | -------------- |
-| const double | **[nu](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-nu)**  |
-| const double | **[mu](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-mu)**  |
-| const double | **[lambda](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-lambda)**  |
-| const double | **[mobilityReduction](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-mobilityreduction)**  |
-| const int | **[phaseID](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-phaseid)**  |
-| const std::shared_ptr< [SecondPhase](Classes/structmodel_1_1_second_phase.md)< dim > > | **[secondPhase](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-secondphase)**  |
-| MatrixDim | **[eT](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-et)**  |
-| double | **[eTNorm](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-etnorm)**  |
-| MatrixDim | **[pT](Classes/classmodel_1_1_eshelby_inclusion_base.md#variable-pt)**  |
-
-**Public Functions inherited from [model::StaticID< EshelbyInclusionBase< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Attributes inherited from [model::EshelbyInclusionBase< dim >](classmodel_1_1_eshelby_inclusion_base)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**() |
-| | **[StaticID](Classes/classmodel_1_1_static_i_d.md#function-staticid)**(const [StaticID](Classes/classmodel_1_1_static_i_d.md) & ) |
-| size_t | **[nextID](Classes/classmodel_1_1_static_i_d.md#function-nextid)**() |
-| size_t & | **[get_count](Classes/classmodel_1_1_static_i_d.md#function-get-count)**() |
-| void | **[set_count](Classes/classmodel_1_1_static_i_d.md#function-set-count)**(const size_t & newCount) |
-| void | **[force_count](Classes/classmodel_1_1_static_i_d.md#function-force-count)**(const size_t & newCount) |
-| void | **[set_increment](Classes/classmodel_1_1_static_i_d.md#function-set-increment)**(const size_t & newIncrement) |
+| const double | **[nu](classmodel_1_1_eshelby_inclusion_base#variable-nu)**  |
+| const double | **[mu](classmodel_1_1_eshelby_inclusion_base#variable-mu)**  |
+| const double | **[lambda](classmodel_1_1_eshelby_inclusion_base#variable-lambda)**  |
+| const double | **[mobilityReduction](classmodel_1_1_eshelby_inclusion_base#variable-mobilityreduction)**  |
+| const int | **[phaseID](classmodel_1_1_eshelby_inclusion_base#variable-phaseid)**  |
+| const std::shared_ptr< [SecondPhase](structmodel_1_1_second_phase)< dim > > | **[secondPhase](classmodel_1_1_eshelby_inclusion_base#variable-secondphase)**  |
+| MatrixDim | **[eT](classmodel_1_1_eshelby_inclusion_base#variable-et)**  |
+| double | **[eTNorm](classmodel_1_1_eshelby_inclusion_base#variable-etnorm)**  |
+| MatrixDim | **[pT](classmodel_1_1_eshelby_inclusion_base#variable-pt)**  |
 
-**Public Attributes inherited from [model::StaticID< EshelbyInclusionBase< dim > >](Classes/classmodel_1_1_static_i_d.md)**
+**Public Functions inherited from [model::StaticID< EshelbyInclusionBase< dim > >](classmodel_1_1_static_i_d)**
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[sID](Classes/classmodel_1_1_static_i_d.md#variable-sid)** <br>The static ID of this.  |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**() |
+| | **[StaticID](classmodel_1_1_static_i_d#function-staticid)**(const [StaticID](classmodel_1_1_static_i_d) & ) |
+| size_t | **[nextID](classmodel_1_1_static_i_d#function-nextid)**() |
+| size_t & | **[get_count](classmodel_1_1_static_i_d#function-get-count)**() |
+| void | **[set_count](classmodel_1_1_static_i_d#function-set-count)**(const size_t & newCount) |
+| void | **[force_count](classmodel_1_1_static_i_d#function-force-count)**(const size_t & newCount) |
+| void | **[set_increment](classmodel_1_1_static_i_d#function-set-increment)**(const size_t & newIncrement) |
+
+**Public Attributes inherited from [model::StaticID< EshelbyInclusionBase< dim > >](classmodel_1_1_static_i_d)**
+
+|                | Name           |
+| -------------- | -------------- |
+| const size_t | **[sID](classmodel_1_1_static_i_d#variable-sid)** <br>The static ID of this.  |
 
 
 ## Detailed Description
@@ -108,7 +108,7 @@ virtual bool contains(
 ```
 
 
-**Reimplements**: [model::EshelbyInclusionBase::contains](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-contains)
+**Reimplements**: [model::EshelbyInclusionBase::contains](classmodel_1_1_eshelby_inclusion_base#function-contains)
 
 
 ### function stress
@@ -120,7 +120,7 @@ virtual MatrixDim stress(
 ```
 
 
-**Reimplements**: [model::EshelbyInclusionBase::stress](Classes/classmodel_1_1_eshelby_inclusion_base.md#function-stress)
+**Reimplements**: [model::EshelbyInclusionBase::stress](classmodel_1_1_eshelby_inclusion_base#function-stress)
 
 
 ## Public Attributes Documentation
@@ -162,4 +162,4 @@ double a2;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

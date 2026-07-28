@@ -11,28 +11,28 @@ title: pyMoDELib/pyMoDELib.cxx
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](Files/py_mo_d_e_lib_8cxx.md#typedef-vectordim)**  |
-| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](Files/py_mo_d_e_lib_8cxx.md#typedef-matrixdim)**  |
-| typedef [GlidePlane](Classes/structmodel_1_1_glide_plane.md)< 3 > | **[GlidePlaneType](Files/py_mo_d_e_lib_8cxx.md#typedef-glideplanetype)**  |
-| typedef [DislocationNetwork](Classes/classmodel_1_1_dislocation_network.md)< 3 > | **[DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) >::[LoopNodeType](Files/py_mo_d_e_lib_8cxx.md#typedef-loopnodetype) | **[LoopNodeType](Files/py_mo_d_e_lib_8cxx.md#typedef-loopnodetype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) >::[LoopType](Files/py_mo_d_e_lib_8cxx.md#typedef-looptype) | **[LoopType](Files/py_mo_d_e_lib_8cxx.md#typedef-looptype)**  |
-| typedef [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [DislocationNetworkType](Files/py_mo_d_e_lib_8cxx.md#typedef-dislocationnetworktype) >::[NetworkNodeType](Files/py_mo_d_e_lib_8cxx.md#typedef-networknodetype) | **[NetworkNodeType](Files/py_mo_d_e_lib_8cxx.md#typedef-networknodetype)**  |
+| typedef Eigen::Matrix< double, 3, 1 > | **[VectorDim](py_mo_d_e_lib_8cxx#typedef-vectordim)**  |
+| typedef Eigen::Matrix< double, 3, 3 > | **[MatrixDim](py_mo_d_e_lib_8cxx#typedef-matrixdim)**  |
+| typedef [GlidePlane](structmodel_1_1_glide_plane)< 3 > | **[GlidePlaneType](py_mo_d_e_lib_8cxx#typedef-glideplanetype)**  |
+| typedef [DislocationNetwork](classmodel_1_1_dislocation_network)< 3 > | **[DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) >::[LoopNodeType](py_mo_d_e_lib_8cxx#typedef-loopnodetype) | **[LoopNodeType](py_mo_d_e_lib_8cxx#typedef-loopnodetype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) >::[LoopType](py_mo_d_e_lib_8cxx#typedef-looptype) | **[LoopType](py_mo_d_e_lib_8cxx#typedef-looptype)**  |
+| typedef [TypeTraits](structmodel_1_1_type_traits)< [DislocationNetworkType](py_mo_d_e_lib_8cxx#typedef-dislocationnetworktype) >::[NetworkNodeType](py_mo_d_e_lib_8cxx#typedef-networknodetype) | **[NetworkNodeType](py_mo_d_e_lib_8cxx#typedef-networknodetype)**  |
 
 ## Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**(std::map< typename LoopNodeType::KeyType, const std::weak_ptr< [LoopNodeType](Files/py_mo_d_e_lib_8cxx.md#typedef-loopnodetype) >> ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**(std::map< typename LoopType::KeyType, const std::weak_ptr< [LoopType](Files/py_mo_d_e_lib_8cxx.md#typedef-looptype) >> ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**([std::vector](Files/infinite_displacement_8m.md#function-vector)< [MeshedDislocationLoop](Classes/structmodel_1_1_meshed_dislocation_loop.md) > ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**([GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md)< 1 > ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**([GlidePlaneNoiseBase](Classes/structmodel_1_1_glide_plane_noise_base.md)< 2 > ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**(typename [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< 3 >>::PlaneNormalContainerType ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**(typename [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< 3 >>::SlipSystemContainerType ) |
-| | **[PYBIND11_MAKE_OPAQUE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-make-opaque)**(typename [TypeTraits](Classes/structmodel_1_1_type_traits.md)< [SingleCrystalBase](Classes/structmodel_1_1_single_crystal_base.md)< 3 >>::SecondPhaseContainerType ) |
-| | **[PYBIND11_MODULE](Files/py_mo_d_e_lib_8cxx.md#function-pybind11-module)**(pyMoDELib , [m](Files/triangle_8cpp.md#function-m) ) |
-| int | **[main](Files/py_mo_d_e_lib_8cxx.md#function-main)**(int argc, char ** argv) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**(std::map< typename LoopNodeType::KeyType, const std::weak_ptr< [LoopNodeType](py_mo_d_e_lib_8cxx#typedef-loopnodetype) >> ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**(std::map< typename LoopType::KeyType, const std::weak_ptr< [LoopType](py_mo_d_e_lib_8cxx#typedef-looptype) >> ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**([std::vector](infinite_displacement_8m#function-vector)< [MeshedDislocationLoop](structmodel_1_1_meshed_dislocation_loop) > ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**([GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base)< 1 > ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**([GlidePlaneNoiseBase](structmodel_1_1_glide_plane_noise_base)< 2 > ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**(typename [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< 3 >>::PlaneNormalContainerType ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**(typename [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< 3 >>::SlipSystemContainerType ) |
+| | **[PYBIND11_MAKE_OPAQUE](py_mo_d_e_lib_8cxx#function-pybind11-make-opaque)**(typename [TypeTraits](structmodel_1_1_type_traits)< [SingleCrystalBase](structmodel_1_1_single_crystal_base)< 3 >>::SecondPhaseContainerType ) |
+| | **[PYBIND11_MODULE](py_mo_d_e_lib_8cxx#function-pybind11-module)**(pyMoDELib , [m](triangle_8cpp#function-m) ) |
+| int | **[main](py_mo_d_e_lib_8cxx#function-main)**(int argc, char ** argv) |
 
 ## Types Documentation
 
@@ -1000,4 +1000,4 @@ int main(int argc, char** argv)
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

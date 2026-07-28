@@ -16,8 +16,8 @@ title: model::ExternalAndInternalBoundary
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType \> <br>| **[ExternalAndInternalBoundary](Classes/structmodel_1_1_external_and_internal_boundary.md#function-externalandinternalboundary)**(const FiniteElementType & fe) |
-| template <typename NodeType \> <br>bool | **[operator()](Classes/structmodel_1_1_external_and_internal_boundary.md#function-operator())**(const NodeType & node) const |
+| template <typename FiniteElementType \> <br>| **[ExternalAndInternalBoundary](structmodel_1_1_external_and_internal_boundary#function-externalandinternalboundary)**(const FiniteElementType & fe) |
+| template <typename NodeType \> <br>bool | **[operator()](structmodel_1_1_external_and_internal_boundary#function-operator())**(const NodeType & node) const |
 
 ## Public Functions Documentation
 
@@ -43,4 +43,4 @@ inline bool operator()(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

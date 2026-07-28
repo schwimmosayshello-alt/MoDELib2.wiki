@@ -8,7 +8,7 @@ summary: A static class template for generating quadrature abcsissas and weights
 
 
 
-[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  [More...](#detailed-description)
+[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  [More...](#detailed-description)
 
 
 `#include <QuadratureRecursiveRelation.h>`
@@ -17,13 +17,13 @@ summary: A static class template for generating quadrature abcsissas and weights
 
 |                | Name           |
 | -------------- | -------------- |
-| enum| **[@33](Classes/structmodel_1_1_quadrature_recursive_relation.md#enum-@33)** { dim =1} |
+| enum| **[@33](structmodel_1_1_quadrature_recursive_relation#enum-@33)** { dim =1} |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename PolynomialType \> <br>Eigen::MatrixXd | **[abcsissasAndWeights](Classes/structmodel_1_1_quadrature_recursive_relation.md#function-abcsissasandweights)**(const int & qOrder) |
+| template <typename PolynomialType \> <br>Eigen::MatrixXd | **[abcsissasAndWeights](structmodel_1_1_quadrature_recursive_relation#function-abcsissasandweights)**(const int & qOrder) |
 
 ## Detailed Description
 
@@ -31,7 +31,7 @@ summary: A static class template for generating quadrature abcsissas and weights
 struct model::QuadratureRecursiveRelation;
 ```
 
-[A](Classes/class_a.md) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
+[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
 
 For a given quadrature rule (eg. Gauss-Legendre, Gauss-Chebyshev...), abscissas and weights can be coputed from the coefficients of the recursive relation that define the orthogonal polynomials of that rule. Recursive relations are in the form: \[ P_n(x) = (A_n*x+B_n) * P_{n-1} - C_n * P_{n-2} \] The actual coefficients \(A_n\), \(B_n\) and \(C_n\)
 
@@ -65,4 +65,4 @@ static inline Eigen::MatrixXd abcsissasAndWeights(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

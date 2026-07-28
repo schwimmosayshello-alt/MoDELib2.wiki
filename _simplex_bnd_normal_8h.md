@@ -11,13 +11,13 @@ title: DislocationDynamics/SimplexBndNormal.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SimplexBndNormal](Classes/classmodel_1_1_simplex_bnd_normal.md)**  |
+| class | **[model::SimplexBndNormal](classmodel_1_1_simplex_bnd_normal)**  |
 
 
 
@@ -68,4 +68,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:10 +0000

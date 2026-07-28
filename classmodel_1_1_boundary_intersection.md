@@ -16,8 +16,8 @@ title: model::BoundaryIntersection
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename FiniteElementType \> <br>| **[BoundaryIntersection](Classes/classmodel_1_1_boundary_intersection.md#function-boundaryintersection)**(const FiniteElementType & fe) |
-| template <typename NodeType \> <br>bool | **[operator()](Classes/classmodel_1_1_boundary_intersection.md#function-operator())**(const NodeType & node) const |
+| template <typename FiniteElementType \> <br>| **[BoundaryIntersection](classmodel_1_1_boundary_intersection#function-boundaryintersection)**(const FiniteElementType & fe) |
+| template <typename NodeType \> <br>bool | **[operator()](classmodel_1_1_boundary_intersection#function-operator())**(const NodeType & node) const |
 
 ## Detailed Description
 
@@ -51,4 +51,4 @@ inline bool operator()(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

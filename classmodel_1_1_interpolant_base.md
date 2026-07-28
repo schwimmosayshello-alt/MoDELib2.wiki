@@ -14,35 +14,35 @@ title: model::InterpolantBase
 
 Inherits from std::map< double, double >
 
-Inherited by [model::LagrangeInterpolant](Classes/classmodel_1_1_lagrange_interpolant.md), [model::LinearInterpolant](Classes/classmodel_1_1_linear_interpolant.md)
+Inherited by [model::LagrangeInterpolant](classmodel_1_1_lagrange_interpolant), [model::LinearInterpolant](classmodel_1_1_linear_interpolant)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef std::map< double, double > | **[MapType](Classes/classmodel_1_1_interpolant_base.md#typedef-maptype)**  |
-| typedef Eigen::Matrix< double, Eigen::Dynamic, 2 > | **[MatrixType](Classes/classmodel_1_1_interpolant_base.md#typedef-matrixtype)**  |
+| typedef std::map< double, double > | **[MapType](classmodel_1_1_interpolant_base#typedef-maptype)**  |
+| typedef Eigen::Matrix< double, Eigen::Dynamic, 2 > | **[MatrixType](classmodel_1_1_interpolant_base#typedef-matrixtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[InterpolantBase](Classes/classmodel_1_1_interpolant_base.md#function-interpolantbase)**(const [MapType](Classes/classmodel_1_1_interpolant_base.md#typedef-maptype) & data, const [ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md) & extrap) |
-| | **[InterpolantBase](Classes/classmodel_1_1_interpolant_base.md#function-interpolantbase)**(const [MatrixType](Classes/classmodel_1_1_interpolant_base.md#typedef-matrixtype) & data, const [ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md) & extrap) |
-| virtual | **[~InterpolantBase](Classes/classmodel_1_1_interpolant_base.md#function-~interpolantbase)**() |
-| double | **[xMin](Classes/classmodel_1_1_interpolant_base.md#function-xmin)**() const |
-| double | **[xMax](Classes/classmodel_1_1_interpolant_base.md#function-xmax)**() const |
-| double | **[operator()](Classes/classmodel_1_1_interpolant_base.md#function-operator())**(const double & x) const |
-| double | **[f](Classes/classmodel_1_1_interpolant_base.md#function-f)**(const double & x) const |
-| double | **[atPeriodic](Classes/classmodel_1_1_interpolant_base.md#function-atperiodic)**(const double & x, const double & xL, const double & xH) const |
-| [MapType](Classes/classmodel_1_1_interpolant_base.md#typedef-maptype) & | **[map](Classes/classmodel_1_1_interpolant_base.md#function-map)**() |
-| const [MapType](Classes/classmodel_1_1_interpolant_base.md#typedef-maptype) & | **[map](Classes/classmodel_1_1_interpolant_base.md#function-map)**() const |
+| | **[InterpolantBase](classmodel_1_1_interpolant_base#function-interpolantbase)**(const [MapType](classmodel_1_1_interpolant_base#typedef-maptype) & data, const [ExtrapolationMethod](structmodel_1_1_extrapolation_method) & extrap) |
+| | **[InterpolantBase](classmodel_1_1_interpolant_base#function-interpolantbase)**(const [MatrixType](classmodel_1_1_interpolant_base#typedef-matrixtype) & data, const [ExtrapolationMethod](structmodel_1_1_extrapolation_method) & extrap) |
+| virtual | **[~InterpolantBase](classmodel_1_1_interpolant_base#function-~interpolantbase)**() |
+| double | **[xMin](classmodel_1_1_interpolant_base#function-xmin)**() const |
+| double | **[xMax](classmodel_1_1_interpolant_base#function-xmax)**() const |
+| double | **[operator()](classmodel_1_1_interpolant_base#function-operator())**(const double & x) const |
+| double | **[f](classmodel_1_1_interpolant_base#function-f)**(const double & x) const |
+| double | **[atPeriodic](classmodel_1_1_interpolant_base#function-atperiodic)**(const double & x, const double & xL, const double & xH) const |
+| [MapType](classmodel_1_1_interpolant_base#typedef-maptype) & | **[map](classmodel_1_1_interpolant_base#function-map)**() |
+| const [MapType](classmodel_1_1_interpolant_base#typedef-maptype) & | **[map](classmodel_1_1_interpolant_base#function-map)**() const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [ExtrapolationMethod](Classes/structmodel_1_1_extrapolation_method.md) | **[extrapolation](Classes/classmodel_1_1_interpolant_base.md#variable-extrapolation)**  |
+| [ExtrapolationMethod](structmodel_1_1_extrapolation_method) | **[extrapolation](classmodel_1_1_interpolant_base#variable-extrapolation)**  |
 
 ## Public Types Documentation
 
@@ -160,4 +160,4 @@ ExtrapolationMethod extrapolation;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

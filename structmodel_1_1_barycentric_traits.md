@@ -16,30 +16,30 @@ title: model::BarycentricTraits
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixdimd)**  |
-| typedef Eigen::Matrix< double, dim+1, dim+1 > | **[MatrixHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixhigherdimd)**  |
-| typedef Eigen::Matrix< double, dim+1, dim > | **[MatrixHigherDimDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixhigherdimdimd)**  |
-| typedef Eigen::Matrix< double, dim, dim+1 > | **[MatrixDimHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixdimhigherdimd)**  |
-| typedef Eigen::Matrix< double, dim,1 > | **[VectorDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectordimd)**  |
-| typedef Eigen::Matrix< double, dim+1, 1 > | **[VectorHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectorhigherdimd)**  |
+| typedef Eigen::Matrix< double, dim, dim > | **[MatrixDimD](structmodel_1_1_barycentric_traits#typedef-matrixdimd)**  |
+| typedef Eigen::Matrix< double, dim+1, dim+1 > | **[MatrixHigherDimD](structmodel_1_1_barycentric_traits#typedef-matrixhigherdimd)**  |
+| typedef Eigen::Matrix< double, dim+1, dim > | **[MatrixHigherDimDimD](structmodel_1_1_barycentric_traits#typedef-matrixhigherdimdimd)**  |
+| typedef Eigen::Matrix< double, dim, dim+1 > | **[MatrixDimHigherDimD](structmodel_1_1_barycentric_traits#typedef-matrixdimhigherdimd)**  |
+| typedef Eigen::Matrix< double, dim,1 > | **[VectorDimD](structmodel_1_1_barycentric_traits#typedef-vectordimd)**  |
+| typedef Eigen::Matrix< double, dim+1, 1 > | **[VectorHigherDimD](structmodel_1_1_barycentric_traits#typedef-vectorhigherdimd)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| [VectorHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectorhigherdimd) | **[x2l](Classes/structmodel_1_1_barycentric_traits.md#function-x2l)**(const [VectorDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectordimd) & X) |
-| [VectorHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectorhigherdimd) | **[x2l](Classes/structmodel_1_1_barycentric_traits.md#function-x2l)**(const double & X) |
-| [VectorDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectordimd) | **[l2x](Classes/structmodel_1_1_barycentric_traits.md#function-l2x)**(const [VectorHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-vectorhigherdimd) & L) |
-| Eigen::Matrix< double, dim+1, 1 > | **[face2domainBary](Classes/structmodel_1_1_barycentric_traits.md#function-face2domainbary)**(const Eigen::Matrix< double, dim, 1 > & b1, const int & boundaryFace) |
+| [VectorHigherDimD](structmodel_1_1_barycentric_traits#typedef-vectorhigherdimd) | **[x2l](structmodel_1_1_barycentric_traits#function-x2l)**(const [VectorDimD](structmodel_1_1_barycentric_traits#typedef-vectordimd) & X) |
+| [VectorHigherDimD](structmodel_1_1_barycentric_traits#typedef-vectorhigherdimd) | **[x2l](structmodel_1_1_barycentric_traits#function-x2l)**(const double & X) |
+| [VectorDimD](structmodel_1_1_barycentric_traits#typedef-vectordimd) | **[l2x](structmodel_1_1_barycentric_traits#function-l2x)**(const [VectorHigherDimD](structmodel_1_1_barycentric_traits#typedef-vectorhigherdimd) & L) |
+| Eigen::Matrix< double, dim+1, 1 > | **[face2domainBary](structmodel_1_1_barycentric_traits#function-face2domainbary)**(const Eigen::Matrix< double, dim, 1 > & b1, const int & boundaryFace) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const [MatrixHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixhigherdimd) | **[L2X](Classes/structmodel_1_1_barycentric_traits.md#variable-l2x)**  |
-| const [MatrixHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixhigherdimd) | **[X2L](Classes/structmodel_1_1_barycentric_traits.md#variable-x2l)**  |
-| const [MatrixHigherDimDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixhigherdimdimd) | **[dLdX](Classes/structmodel_1_1_barycentric_traits.md#variable-dldx)**  |
-| const [MatrixDimHigherDimD](Classes/structmodel_1_1_barycentric_traits.md#typedef-matrixdimhigherdimd) | **[NdA](Classes/structmodel_1_1_barycentric_traits.md#variable-nda)**  |
+| const [MatrixHigherDimD](structmodel_1_1_barycentric_traits#typedef-matrixhigherdimd) | **[L2X](structmodel_1_1_barycentric_traits#variable-l2x)**  |
+| const [MatrixHigherDimD](structmodel_1_1_barycentric_traits#typedef-matrixhigherdimd) | **[X2L](structmodel_1_1_barycentric_traits#variable-x2l)**  |
+| const [MatrixHigherDimDimD](structmodel_1_1_barycentric_traits#typedef-matrixhigherdimdimd) | **[dLdX](structmodel_1_1_barycentric_traits#variable-dldx)**  |
+| const [MatrixDimHigherDimD](structmodel_1_1_barycentric_traits#typedef-matrixdimhigherdimd) | **[NdA](structmodel_1_1_barycentric_traits#variable-nda)**  |
 
 ## Detailed Description
 
@@ -49,7 +49,7 @@ struct model::BarycentricTraits;
 ```
 
 
-Class template that performs auxiliary barycentric-to-standard coordinate transformation in a [Simplex](Classes/classmodel_1_1_simplex.md). 
+Class template that performs auxiliary barycentric-to-standard coordinate transformation in a [Simplex](classmodel_1_1_simplex). 
 
 ## Public Types Documentation
 
@@ -181,4 +181,4 @@ static const MatrixDimHigherDimD NdA =get_NdA();
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

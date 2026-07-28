@@ -18,30 +18,30 @@ Inherits from std::set< const Simplex< dim, dim > * >, std::map< int, std::share
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, dim > | **[SimplexType](Classes/structmodel_1_1_mesh_region.md#typedef-simplextype)**  |
-| typedef [MeshRegion](Classes/structmodel_1_1_mesh_region.md)< dim > | **[MeshRegionType](Classes/structmodel_1_1_mesh_region.md#typedef-meshregiontype)**  |
-| typedef [MeshRegionObserver](Classes/structmodel_1_1_mesh_region_observer.md)< [MeshRegionType](Classes/structmodel_1_1_mesh_region.md#typedef-meshregiontype) > | **[MeshRegionObserverType](Classes/structmodel_1_1_mesh_region.md#typedef-meshregionobservertype)**  |
-| typedef std::map< int, std::shared_ptr< [PlanarMeshFace](Classes/structmodel_1_1_planar_mesh_face.md)< dim > > > | **[MeshFacesContainerType](Classes/structmodel_1_1_mesh_region.md#typedef-meshfacescontainertype)**  |
-| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](Classes/structmodel_1_1_mesh_region.md#typedef-vectordim)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, dim > | **[SimplexType](structmodel_1_1_mesh_region#typedef-simplextype)**  |
+| typedef [MeshRegion](structmodel_1_1_mesh_region)< dim > | **[MeshRegionType](structmodel_1_1_mesh_region#typedef-meshregiontype)**  |
+| typedef [MeshRegionObserver](structmodel_1_1_mesh_region_observer)< [MeshRegionType](structmodel_1_1_mesh_region#typedef-meshregiontype) > | **[MeshRegionObserverType](structmodel_1_1_mesh_region#typedef-meshregionobservertype)**  |
+| typedef std::map< int, std::shared_ptr< [PlanarMeshFace](structmodel_1_1_planar_mesh_face)< dim > > > | **[MeshFacesContainerType](structmodel_1_1_mesh_region#typedef-meshfacescontainertype)**  |
+| typedef Eigen::Matrix< double, dim, 1 > | **[VectorDim](structmodel_1_1_mesh_region#typedef-vectordim)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MeshRegion](Classes/structmodel_1_1_mesh_region.md#function-meshregion)**([MeshRegionObserverType](Classes/structmodel_1_1_mesh_region.md#typedef-meshregionobservertype) & ro, const size_t & rID) |
-| | **[~MeshRegion](Classes/structmodel_1_1_mesh_region.md#function-~meshregion)**() |
-| void | **[update](Classes/structmodel_1_1_mesh_region.md#function-update)**() |
-| const std::set< const [SimplexType](Classes/structmodel_1_1_mesh_region.md#typedef-simplextype) * > & | **[simplices](Classes/structmodel_1_1_mesh_region.md#function-simplices)**() const |
-| std::set< const [SimplexType](Classes/structmodel_1_1_mesh_region.md#typedef-simplextype) * > & | **[simplices](Classes/structmodel_1_1_mesh_region.md#function-simplices)**() |
-| const [MeshFacesContainerType](Classes/structmodel_1_1_mesh_region.md#typedef-meshfacescontainertype) & | **[faces](Classes/structmodel_1_1_mesh_region.md#function-faces)**() const |
-| [MeshFacesContainerType](Classes/structmodel_1_1_mesh_region.md#typedef-meshfacescontainertype) & | **[faces](Classes/structmodel_1_1_mesh_region.md#function-faces)**() |
-| [VectorDim](Classes/structmodel_1_1_mesh_region.md#typedef-vectordim) | **[outNormal](Classes/structmodel_1_1_mesh_region.md#function-outnormal)**(const std::set< size_t > & faceIDs) const |
+| | **[MeshRegion](structmodel_1_1_mesh_region#function-meshregion)**([MeshRegionObserverType](structmodel_1_1_mesh_region#typedef-meshregionobservertype) & ro, const size_t & rID) |
+| | **[~MeshRegion](structmodel_1_1_mesh_region#function-~meshregion)**() |
+| void | **[update](structmodel_1_1_mesh_region#function-update)**() |
+| const std::set< const [SimplexType](structmodel_1_1_mesh_region#typedef-simplextype) * > & | **[simplices](structmodel_1_1_mesh_region#function-simplices)**() const |
+| std::set< const [SimplexType](structmodel_1_1_mesh_region#typedef-simplextype) * > & | **[simplices](structmodel_1_1_mesh_region#function-simplices)**() |
+| const [MeshFacesContainerType](structmodel_1_1_mesh_region#typedef-meshfacescontainertype) & | **[faces](structmodel_1_1_mesh_region#function-faces)**() const |
+| [MeshFacesContainerType](structmodel_1_1_mesh_region#typedef-meshfacescontainertype) & | **[faces](structmodel_1_1_mesh_region#function-faces)**() |
+| [VectorDim](structmodel_1_1_mesh_region#typedef-vectordim) | **[outNormal](structmodel_1_1_mesh_region#function-outnormal)**(const std::set< size_t > & faceIDs) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| const size_t | **[regionID](Classes/structmodel_1_1_mesh_region.md#variable-regionid)**  |
+| const size_t | **[regionID](structmodel_1_1_mesh_region#variable-regionid)**  |
 
 ## Detailed Description
 
@@ -161,4 +161,4 @@ const size_t regionID;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

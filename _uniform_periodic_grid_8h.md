@@ -11,13 +11,13 @@ title: Math/UniformPeriodicGrid.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::UniformPeriodicGrid](Classes/structmodel_1_1_uniform_periodic_grid.md)**  |
+| struct | **[model::UniformPeriodicGrid](structmodel_1_1_uniform_periodic_grid)**  |
 
 
 
@@ -71,4 +71,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

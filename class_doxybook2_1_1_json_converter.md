@@ -16,17 +16,17 @@ title: Doxybook2::JsonConverter
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[JsonConverter](Classes/class_doxybook2_1_1_json_converter.md#function-jsonconverter)**(const [Config](Classes/struct_doxybook2_1_1_config.md) & config, const [Doxygen](Classes/class_doxybook2_1_1_doxygen.md) & doxygen, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & plainPrinter, const [TextPrinter](Classes/class_doxybook2_1_1_text_printer.md) & markdownPrinter) |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [std::vector](Files/infinite_displacement_8m.md#function-vector)< [std::string](Files/triangle_8cpp.md#variable-string) > & vec) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node::ClassReference](Classes/struct_doxybook2_1_1_node_1_1_class_reference.md) & klasse) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node::ClassReferences](Classes/class_doxybook2_1_1_node.md#typedef-classreferences) & klasses) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node::Location](Classes/struct_doxybook2_1_1_node_1_1_location.md) & location) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node::Param](Classes/struct_doxybook2_1_1_node_1_1_param.md) & param) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node::ParameterListItem](Classes/struct_doxybook2_1_1_node_1_1_parameter_list_item.md) & parameterItem) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node::ParameterList](Classes/class_doxybook2_1_1_node.md#typedef-parameterlist) & parameterList) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node](Classes/class_doxybook2_1_1_node.md) & node) const |
-| nlohmann::json | **[convert](Classes/class_doxybook2_1_1_json_converter.md#function-convert)**(const [Node](Classes/class_doxybook2_1_1_node.md) & node, const [Node::Data](Classes/struct_doxybook2_1_1_node_1_1_data.md) & data) const |
-| nlohmann::json | **[getAsJson](Classes/class_doxybook2_1_1_json_converter.md#function-getasjson)**(const [Node](Classes/class_doxybook2_1_1_node.md) & node) const |
+| | **[JsonConverter](class_doxybook2_1_1_json_converter#function-jsonconverter)**(const [Config](struct_doxybook2_1_1_config) & config, const [Doxygen](class_doxybook2_1_1_doxygen) & doxygen, const [TextPrinter](class_doxybook2_1_1_text_printer) & plainPrinter, const [TextPrinter](class_doxybook2_1_1_text_printer) & markdownPrinter) |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [std::vector](infinite_displacement_8m#function-vector)< [std::string](triangle_8cpp#variable-string) > & vec) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node::ClassReference](struct_doxybook2_1_1_node_1_1_class_reference) & klasse) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node::ClassReferences](class_doxybook2_1_1_node#typedef-classreferences) & klasses) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node::Location](struct_doxybook2_1_1_node_1_1_location) & location) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node::Param](struct_doxybook2_1_1_node_1_1_param) & param) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node::ParameterListItem](struct_doxybook2_1_1_node_1_1_parameter_list_item) & parameterItem) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node::ParameterList](class_doxybook2_1_1_node#typedef-parameterlist) & parameterList) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node](class_doxybook2_1_1_node) & node) const |
+| nlohmann::json | **[convert](class_doxybook2_1_1_json_converter#function-convert)**(const [Node](class_doxybook2_1_1_node) & node, const [Node::Data](struct_doxybook2_1_1_node_1_1_data) & data) const |
+| nlohmann::json | **[getAsJson](class_doxybook2_1_1_json_converter#function-getasjson)**(const [Node](class_doxybook2_1_1_node) & node) const |
 
 ## Public Functions Documentation
 
@@ -135,4 +135,4 @@ nlohmann::json getAsJson(
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

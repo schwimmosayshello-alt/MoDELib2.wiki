@@ -14,22 +14,22 @@ title: model::DislocationQuadraturePointContainer
 
 Inherits from std::deque< DislocationQuadraturePoint< dim > >
 
-Inherited by [model::DislocationSegment< dim >](Classes/classmodel_1_1_dislocation_segment.md)
+Inherited by [model::DislocationSegment< dim >](classmodel_1_1_dislocation_segment)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| void | **[update](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-update)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment, const bool & isClimbStep) |
-| void | **[create](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-create)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment, const double & quadPerLength, const bool & isClimbStep) |
-| const [DislocationQuadraturePointContainerType](Classes/classmodel_1_1_dislocation_quadrature_point_container.md) & | **[quadraturePoints](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-quadraturepoints)**() const |
-| [DislocationQuadraturePointContainerType](Classes/classmodel_1_1_dislocation_quadrature_point_container.md) & | **[quadraturePoints](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-quadraturepoints)**() |
-| const [DislocationQuadraturePointType](Classes/structmodel_1_1_dislocation_quadrature_point.md) & | **[quadraturePoint](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-quadraturepoint)**(const int & k) const |
-| VectorNdof | **[nodalVelocityVector](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-nodalvelocityvector)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment) const |
-| MatrixNdof | **[nodalVelocityMatrix](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-nodalvelocitymatrix)**(const [LinkType](Classes/classmodel_1_1_dislocation_segment.md) & parentSegment) const |
-| VectorDim | **[glideVelocityIntegral](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-glidevelocityintegral)**() const |
-| VectorDim | **[pkIntegral](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-pkintegral)**() const |
-| MatrixDim | **[stressIntegral](Classes/classmodel_1_1_dislocation_quadrature_point_container.md#function-stressintegral)**() const |
+| void | **[update](classmodel_1_1_dislocation_quadrature_point_container#function-update)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment, const bool & isClimbStep) |
+| void | **[create](classmodel_1_1_dislocation_quadrature_point_container#function-create)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment, const double & quadPerLength, const bool & isClimbStep) |
+| const [DislocationQuadraturePointContainerType](classmodel_1_1_dislocation_quadrature_point_container) & | **[quadraturePoints](classmodel_1_1_dislocation_quadrature_point_container#function-quadraturepoints)**() const |
+| [DislocationQuadraturePointContainerType](classmodel_1_1_dislocation_quadrature_point_container) & | **[quadraturePoints](classmodel_1_1_dislocation_quadrature_point_container#function-quadraturepoints)**() |
+| const [DislocationQuadraturePointType](structmodel_1_1_dislocation_quadrature_point) & | **[quadraturePoint](classmodel_1_1_dislocation_quadrature_point_container#function-quadraturepoint)**(const int & k) const |
+| VectorNdof | **[nodalVelocityVector](classmodel_1_1_dislocation_quadrature_point_container#function-nodalvelocityvector)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment) const |
+| MatrixNdof | **[nodalVelocityMatrix](classmodel_1_1_dislocation_quadrature_point_container#function-nodalvelocitymatrix)**(const [LinkType](classmodel_1_1_dislocation_segment) & parentSegment) const |
+| VectorDim | **[glideVelocityIntegral](classmodel_1_1_dislocation_quadrature_point_container#function-glidevelocityintegral)**() const |
+| VectorDim | **[pkIntegral](classmodel_1_1_dislocation_quadrature_point_container#function-pkintegral)**() const |
+| MatrixDim | **[stressIntegral](classmodel_1_1_dislocation_quadrature_point_container#function-stressintegral)**() const |
 
 ## Detailed Description
 
@@ -134,4 +134,4 @@ The integral of the stress over the segment.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:37 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

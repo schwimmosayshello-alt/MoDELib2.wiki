@@ -11,13 +11,13 @@ title: Math/SchurComplementSolver.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::SchurComplementSolver](Classes/classmodel_1_1_schur_complement_solver.md)** <br>Solves the system of equations in block-form:  |
+| class | **[model::SchurComplementSolver](classmodel_1_1_schur_complement_solver)** <br>Solves the system of equations in block-form:  |
 
 
 
@@ -135,4 +135,4 @@ namespace model {
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

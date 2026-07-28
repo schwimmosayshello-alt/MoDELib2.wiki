@@ -16,13 +16,13 @@ title: model::PermutationWithRepetition
 
 |                | Name           |
 | -------------- | -------------- |
-| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](Classes/structmodel_1_1_permutation_with_repetition.md#variable-k), [CTM::pow](Classes/structmodel_1_1_c_t_m.md#function-pow)([N](Files/test_straight_exp_8m.md#variable-n), [k](Classes/structmodel_1_1_permutation_with_repetition.md#variable-k))> | **[permute](Classes/structmodel_1_1_permutation_with_repetition.md#function-permute)**(const Eigen::Matrix< T, 1, [N](Files/test_straight_exp_8m.md#variable-n) > & pool) |
+| template <typename T ,int N\> <br>Eigen::Matrix< T, [k](structmodel_1_1_permutation_with_repetition#variable-k), [CTM::pow](structmodel_1_1_c_t_m#function-pow)([N](test_straight_exp_8m#variable-n), [k](structmodel_1_1_permutation_with_repetition#variable-k))> | **[permute](structmodel_1_1_permutation_with_repetition#function-permute)**(const Eigen::Matrix< T, 1, [N](test_straight_exp_8m#variable-n) > & pool) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[k](Classes/structmodel_1_1_permutation_with_repetition.md#variable-k)**  |
+| constexpr int | **[k](structmodel_1_1_permutation_with_repetition#variable-k)**  |
 
 ## Detailed Description
 
@@ -55,4 +55,4 @@ static constexpr int k =_k;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

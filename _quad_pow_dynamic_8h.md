@@ -11,14 +11,14 @@ title: Quadrature/QuadPowDynamic.h
 
 | Name           |
 | -------------- |
-| **[model](Namespaces/namespacemodel.md)**  |
+| **[model](namespacemodel)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder, otherOrders... >](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4.md)**  |
-| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >](Classes/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4.md)**  |
+| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder, otherOrders... >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4)**  |
+| struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4)**  |
 
 
 
@@ -130,4 +130,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

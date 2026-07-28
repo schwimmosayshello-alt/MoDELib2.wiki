@@ -14,38 +14,38 @@ title: model::SimplexParent
 
 Inherits from std::array< Simplex< dim, order-1 > >, nFaces >
 
-Inherited by [model::Simplex< _dim, _dim >](Classes/classmodel_1_1_simplex.md), [model::Simplex< dim, order+1 >](Classes/classmodel_1_1_simplex.md), [model::Simplex< dim, dim-1 >](Classes/classmodel_1_1_simplex.md), [model::Simplex< dim, order >](Classes/classmodel_1_1_simplex.md)
+Inherited by [model::Simplex< _dim, _dim >](classmodel_1_1_simplex), [model::Simplex< dim, order+1 >](classmodel_1_1_simplex), [model::Simplex< dim, dim-1 >](classmodel_1_1_simplex), [model::Simplex< dim, order >](classmodel_1_1_simplex)
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::[SimplexIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-simplexidtype) | **[SimplexIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-simplexidtype)**  |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::[BaseArrayType](Classes/structmodel_1_1_simplex_parent.md#typedef-basearraytype) | **[BaseArrayType](Classes/structmodel_1_1_simplex_parent.md#typedef-basearraytype)**  |
-| typedef [Simplex](Classes/classmodel_1_1_simplex.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 > | **[ChildSimplexType](Classes/structmodel_1_1_simplex_parent.md#typedef-childsimplextype)**  |
-| typedef [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order)-1 >::[SimplexIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-simplexidtype) | **[ChildIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-childidtype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::[SimplexIDType](structmodel_1_1_simplex_parent#typedef-simplexidtype) | **[SimplexIDType](structmodel_1_1_simplex_parent#typedef-simplexidtype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::[BaseArrayType](structmodel_1_1_simplex_parent#typedef-basearraytype) | **[BaseArrayType](structmodel_1_1_simplex_parent#typedef-basearraytype)**  |
+| typedef [Simplex](classmodel_1_1_simplex)< dim, [order](triangle_8cpp#variable-order)-1 > | **[ChildSimplexType](structmodel_1_1_simplex_parent#typedef-childsimplextype)**  |
+| typedef [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order)-1 >::[SimplexIDType](structmodel_1_1_simplex_parent#typedef-simplexidtype) | **[ChildIDType](structmodel_1_1_simplex_parent#typedef-childidtype)**  |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SimplexParent](Classes/structmodel_1_1_simplex_parent.md#function-simplexparent)**([SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > *const mesh, const [SimplexIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-simplexidtype) & xID) |
-| Eigen::Matrix< double, dim, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::nVertices > | **[vertexPositionMatrix](Classes/structmodel_1_1_simplex_parent.md#function-vertexpositionmatrix)**() const |
-| Eigen::Matrix< double, dim+1, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::nVertices > | **[get_b2p](Classes/structmodel_1_1_simplex_parent.md#function-get-b2p)**([SimplicialMesh](Classes/classmodel_1_1_simplicial_mesh.md)< dim > *const mesh, const [SimplexIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-simplexidtype) & xID) const |
-| Eigen::Matrix< double, dim, 1 > | **[bary2pos](Classes/structmodel_1_1_simplex_parent.md#function-bary2pos)**(const Eigen::Matrix< double, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::nVertices, 1 > & bary) const |
-| Eigen::Matrix< double, dim, 1 > | **[center](Classes/structmodel_1_1_simplex_parent.md#function-center)**() const |
-| [BaseArrayType](Classes/structmodel_1_1_simplex_parent.md#typedef-basearraytype) & | **[children](Classes/structmodel_1_1_simplex_parent.md#function-children)**() |
-| const [BaseArrayType](Classes/structmodel_1_1_simplex_parent.md#typedef-basearraytype) & | **[children](Classes/structmodel_1_1_simplex_parent.md#function-children)**() const |
-| [ChildSimplexType](Classes/structmodel_1_1_simplex_parent.md#typedef-childsimplextype) & | **[child](Classes/structmodel_1_1_simplex_parent.md#function-child)**(const int & n) |
-| const [ChildSimplexType](Classes/structmodel_1_1_simplex_parent.md#typedef-childsimplextype) & | **[child](Classes/structmodel_1_1_simplex_parent.md#function-child)**(const int & n) const |
-| const std::shared_ptr< [ChildSimplexType](Classes/structmodel_1_1_simplex_parent.md#typedef-childsimplextype) > & | **[child](Classes/structmodel_1_1_simplex_parent.md#function-child)**(const [ChildIDType](Classes/structmodel_1_1_simplex_parent.md#typedef-childidtype) & xID) const |
+| | **[SimplexParent](structmodel_1_1_simplex_parent#function-simplexparent)**([SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > *const mesh, const [SimplexIDType](structmodel_1_1_simplex_parent#typedef-simplexidtype) & xID) |
+| Eigen::Matrix< double, dim, [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::nVertices > | **[vertexPositionMatrix](structmodel_1_1_simplex_parent#function-vertexpositionmatrix)**() const |
+| Eigen::Matrix< double, dim+1, [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::nVertices > | **[get_b2p](structmodel_1_1_simplex_parent#function-get-b2p)**([SimplicialMesh](classmodel_1_1_simplicial_mesh)< dim > *const mesh, const [SimplexIDType](structmodel_1_1_simplex_parent#typedef-simplexidtype) & xID) const |
+| Eigen::Matrix< double, dim, 1 > | **[bary2pos](structmodel_1_1_simplex_parent#function-bary2pos)**(const Eigen::Matrix< double, [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::nVertices, 1 > & bary) const |
+| Eigen::Matrix< double, dim, 1 > | **[center](structmodel_1_1_simplex_parent#function-center)**() const |
+| [BaseArrayType](structmodel_1_1_simplex_parent#typedef-basearraytype) & | **[children](structmodel_1_1_simplex_parent#function-children)**() |
+| const [BaseArrayType](structmodel_1_1_simplex_parent#typedef-basearraytype) & | **[children](structmodel_1_1_simplex_parent#function-children)**() const |
+| [ChildSimplexType](structmodel_1_1_simplex_parent#typedef-childsimplextype) & | **[child](structmodel_1_1_simplex_parent#function-child)**(const int & n) |
+| const [ChildSimplexType](structmodel_1_1_simplex_parent#typedef-childsimplextype) & | **[child](structmodel_1_1_simplex_parent#function-child)**(const int & n) const |
+| const std::shared_ptr< [ChildSimplexType](structmodel_1_1_simplex_parent#typedef-childsimplextype) > & | **[child](structmodel_1_1_simplex_parent#function-child)**(const [ChildIDType](structmodel_1_1_simplex_parent#typedef-childidtype) & xID) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| constexpr int | **[nFaces](Classes/structmodel_1_1_simplex_parent.md#variable-nfaces)**  |
-| const Eigen::Matrix< double, dim+1, [SimplexTraits](Classes/structmodel_1_1_simplex_traits.md)< dim, [order](Files/triangle_8cpp.md#variable-order) >::nVertices > | **[b2p](Classes/structmodel_1_1_simplex_parent.md#variable-b2p)** <br>The barycentric-coordinate to position transformation matrix.  |
+| constexpr int | **[nFaces](structmodel_1_1_simplex_parent#variable-nfaces)**  |
+| const Eigen::Matrix< double, dim+1, [SimplexTraits](structmodel_1_1_simplex_traits)< dim, [order](triangle_8cpp#variable-order) >::nVertices > | **[b2p](structmodel_1_1_simplex_parent#variable-b2p)** <br>The barycentric-coordinate to position transformation matrix.  |
 
 ## Detailed Description
 
@@ -190,4 +190,4 @@ The barycentric-coordinate to position transformation matrix.
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

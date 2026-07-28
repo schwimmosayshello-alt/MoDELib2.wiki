@@ -11,7 +11,7 @@ title: examples/diagrams_e.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[E](Classes/class_e.md)**  |
+| class | **[E](class_e)**  |
 
 
 
@@ -29,4 +29,4 @@ class E : public D {};
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:39 +0000
+Updated on 2026-07-28 at 15:12:11 +0000

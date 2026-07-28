@@ -15,16 +15,16 @@ Inherits from nn.Module
 
 |                | Name           |
 | -------------- | -------------- |
-| def | **[__init__](Classes/class_m_lglide_solver_1_1_g_c_n.md#function---init--)**(self self, in_feats in_feats, h_feats h_feats, num_classes num_classes) |
-| def | **[forward](Classes/class_m_lglide_solver_1_1_g_c_n.md#function-forward)**(self self, g g, in_feat in_feat) |
-| def | **[passing](Classes/class_m_lglide_solver_1_1_g_c_n.md#function-passing)**(self self) |
+| def | **[__init__](class_m_lglide_solver_1_1_g_c_n#function---init--)**(self self, in_feats in_feats, h_feats h_feats, num_classes num_classes) |
+| def | **[forward](class_m_lglide_solver_1_1_g_c_n#function-forward)**(self self, g g, in_feat in_feat) |
+| def | **[passing](class_m_lglide_solver_1_1_g_c_n#function-passing)**(self self) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[conv1](Classes/class_m_lglide_solver_1_1_g_c_n.md#variable-conv1)**  |
-| | **[conv2](Classes/class_m_lglide_solver_1_1_g_c_n.md#variable-conv2)**  |
+| | **[conv1](class_m_lglide_solver_1_1_g_c_n#variable-conv1)**  |
+| | **[conv2](class_m_lglide_solver_1_1_g_c_n#variable-conv2)**  |
 
 ## Public Functions Documentation
 
@@ -78,4 +78,4 @@ conv2;
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000

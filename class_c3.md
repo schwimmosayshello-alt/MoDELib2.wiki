@@ -6,7 +6,7 @@ summary: class C3 in group 2
 
 # C3
 
-**Module:** **[The Second Group](Modules/group__group2.md)**
+**Module:** **[The Second Group](group__group2)**
 
 
 
@@ -14,4 +14,4 @@ class [C3]() in group 2
 
 -------------------------------
 
-Updated on 2026-07-28 at 15:02:38 +0000
+Updated on 2026-07-28 at 15:12:09 +0000
