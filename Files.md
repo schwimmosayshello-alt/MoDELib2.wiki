@@ -28,61 +28,6 @@
     * **dir [Quadrature](dir_b634d0fe501cae15bdcb744b638085a9#dir-quadrature)** 
     * **dir [Tools](dir_853e9cc866ada37d4aaa8e7e66319459#dir-tools)** 
     * **dir [dir_9f4cddc909819601728af6cdccdeb177](dir_9f4cddc909819601728af6cdccdeb177#dir-external)** 
-* **dir [doxybook2](dir_2e48ef47d4032b722dcfcc75c6aa310a#dir-doxybook2)** 
-    * **dir [dir_47d54e52c37f6418ca30f5c08b75d05e](dir_47d54e52c37f6418ca30f5c08b75d05e#dir-include)** 
-        * **dir [Doxybook](dir_369d85fde9dfd93fe9a0a8ef3208cf08#dir-doxybook)** 
-            * **file [_config_8hpp](_config_8hpp#file-config.hpp)** 
-            * **file [_default_templates_8hpp](_default_templates_8hpp#file-defaulttemplates.hpp)** 
-            * **file [_doxygen_8hpp](_doxygen_8hpp#file-doxygen.hpp)** 
-            * **file [_enums_8hpp](_enums_8hpp#file-enums.hpp)** 
-            * **file [_exception_8hpp](_exception_8hpp#file-exception.hpp)** 
-            * **file [_generator_8hpp](_generator_8hpp#file-generator.hpp)** 
-            * **file [_json_converter_8hpp](_json_converter_8hpp#file-jsonconverter.hpp)** 
-            * **file [_node_8hpp](_node_8hpp#file-node.hpp)** 
-            * **file [_path_8hpp](_path_8hpp#file-path.hpp)** 
-            * **file [_renderer_8hpp](_renderer_8hpp#file-renderer.hpp)** 
-            * **file [_text_markdown_printer_8hpp](_text_markdown_printer_8hpp#file-textmarkdownprinter.hpp)** 
-            * **file [_text_plain_printer_8hpp](_text_plain_printer_8hpp#file-textplainprinter.hpp)** 
-            * **file [_text_printer_8hpp](_text_printer_8hpp#file-textprinter.hpp)** 
-            * **file [_utils_8hpp](_utils_8hpp#file-utils.hpp)** 
-            * **file [_xml_8hpp](_xml_8hpp#file-xml.hpp)** 
-            * **file [_xml_text_parser_8hpp](_xml_text_parser_8hpp#file-xmltextparser.hpp)** 
-* **dir [doxygen-1.9.1](dir_2e1cc60b2a2ca6c30a5df4ccf86013f8#dir-doxygen-1.9.1)** 
-    * **dir [dir_cccaba234b6a985be535bcf29761b50a](dir_cccaba234b6a985be535bcf29761b50a#dir-examples)** 
-        * **file [afterdoc_8h](afterdoc_8h#file-afterdoc.h)** 
-        * **file [author_8cpp](author_8cpp#file-author.cpp)** 
-        * **file [autolink_8cpp](autolink_8cpp#file-autolink.cpp)** 
-        * **file [class_8h](class_8h#file-class.h)** 
-        * **file [define_8h](define_8h#file-define.h)** <br>testing defines 
-        * **file [diagrams__a_8h](diagrams__a_8h#file-diagrams-a.h)** 
-        * **file [diagrams__b_8h](diagrams__b_8h#file-diagrams-b.h)** 
-        * **file [diagrams__c_8h](diagrams__c_8h#file-diagrams-c.h)** 
-        * **file [diagrams__d_8h](diagrams__d_8h#file-diagrams-d.h)** 
-        * **file [diagrams__e_8h](diagrams__e_8h#file-diagrams-e.h)** 
-        * **file [docstring_8py](docstring_8py#file-docstring.py)** 
-        * **file [enum_8h](enum_8h#file-enum.h)** 
-        * **file [example_8cpp](example_8cpp#file-example.cpp)** 
-        * **file [example__test_8cpp](example__test_8cpp#file-example-test.cpp)** 
-        * **file [file_8h](file_8h#file-file.h)** 
-        * **file [func_8h](func_8h#file-func.h)** 
-        * **file [group_8cpp](group_8cpp#file-group.cpp)** <br>this file in group 3 
-        * **file [include_8cpp](include_8cpp#file-include.cpp)** 
-        * **file [include__test_8cpp](include__test_8cpp#file-include-test.cpp)** 
-        * **file [javadoc-banner_8h](javadoc-banner_8h#file-javadoc-banner.h)** 
-        * **file [jdstyle_8cpp](jdstyle_8cpp#file-jdstyle.cpp)** 
-        * **file [manual_8c](manual_8c#file-manual.c)** 
-        * **file [memgrp_8cpp](memgrp_8cpp#file-memgrp.cpp)** 
-        * **file [mux_8vhdl](mux_8vhdl#file-mux.vhdl)** <br>2:1 Mux using with-select 
-        * **file [overload_8cpp](overload_8cpp#file-overload.cpp)** 
-        * **file [par_8cpp](par_8cpp#file-par.cpp)** 
-        * **file [pyexample_8py](pyexample_8py#file-pyexample.py)** 
-        * **file [qtstyle_8cpp](qtstyle_8cpp#file-qtstyle.cpp)** 
-        * **file [relates_8cpp](relates_8cpp#file-relates.cpp)** 
-        * **file [restypedef_8cpp](restypedef_8cpp#file-restypedef.cpp)** 
-        * **file [strip__example_8py](strip__example_8py#file-strip-example.py)** 
-        * **file [structcmd_8h](structcmd_8h#file-structcmd.h)** <br>[A](class_a) Documented file. 
-        * **file [tag_8cpp](tag_8cpp#file-tag.cpp)** 
-        * **file [templ_8cpp](templ_8cpp#file-templ.cpp)** 
 * **file [gammaSurface.dox](gamma_surface_8dox#file-gammasurface.dox)** 
 * **file [generateInputFiles.dox](generate_input_files_8dox#file-generateinputfiles.dox)** 
 * **file [hoffman2.dox](hoffman2_8dox#file-hoffman2.dox)** 
@@ -794,4 +739,4 @@
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

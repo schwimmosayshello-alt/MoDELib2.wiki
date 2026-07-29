@@ -10,7 +10,7 @@ summary: A class template that provides the base for all the expressions involvi
 
 
 
-[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  [More...](#detailed-description)
+A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  [More...](#detailed-description)
 
 
 `#include <TrialExpressionBase.h>`
@@ -39,7 +39,7 @@ template <typename Derived >
 struct model::TrialExpressionBase;
 ```
 
-[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
+A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
 ## Public Functions Documentation
 
 ### function TrialExpressionBase
@@ -74,7 +74,7 @@ inline Derived & derived()
 ```
 
 
-[A](class_a) reference to the Derived object
+A reference to the Derived object
 
 
 ### function p_derived
@@ -84,7 +84,7 @@ inline Derived * p_derived()
 ```
 
 
-[A](class_a) pointer to the Derived object
+A pointer to the Derived object
 
 
 ### function derived
@@ -94,7 +94,7 @@ inline const Derived & derived() const
 ```
 
 
-[A](class_a) const reference to the Derived object
+A const reference to the Derived object
 
 
 ### function p_derived
@@ -104,7 +104,7 @@ inline const Derived * p_derived() const
 ```
 
 
-[A](class_a) pointer to the const Derived object
+A pointer to the const Derived object
 
 
 ### function operator const Derived &
@@ -133,4 +133,4 @@ inline TrialDomainView< Derived, 1 > onBoundary() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

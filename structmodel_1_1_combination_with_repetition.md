@@ -37,9 +37,9 @@ struct model::CombinationWithRepetition;
 ```
 
 
-Class template that computes [C(N,k)](class_c), the combination without repetition of k values taken from a pool of N values.
+Class template that computes C(N,k), the combination without repetition of k values taken from a pool of N values.
 
-[C(N,k)](class_c) represents the number of ways to form un-ordered sets of k objects taken from a pool of N objects if repetition is not allowed. 
+C(N,k) represents the number of ways to form un-ordered sets of k objects taken from a pool of N objects if repetition is not allowed. 
 
 ## Public Functions Documentation
 
@@ -83,4 +83,4 @@ static constexpr int value =CTM::binomial(N+k-1,k);
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

@@ -97,7 +97,7 @@ inline const SparseMatrixType & matrixZ() const
 ```
 
 
-the matrix Z which is used to compute to solution as x=Y*y+Z*z The matrix Z is the null-space of the constaint matrix [C](class_c)
+the matrix Z which is used to compute to solution as x=Y*y+Z*z The matrix Z is the null-space of the constaint matrix C
 
 
 ### function matrixY
@@ -112,4 +112,4 @@ the matrix Y which is used to compute to solution as x=Y*y+Z*z
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

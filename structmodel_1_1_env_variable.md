@@ -10,7 +10,7 @@ summary: A simple class used to extract environment variables.
 
 
 
-[A](class_a) simple class used to extract environment variables.  [More...](#detailed-description)
+A simple class used to extract environment variables.  [More...](#detailed-description)
 
 
 `#include <EnvVariable.h>`
@@ -30,7 +30,7 @@ Inherits from std::string
 struct model::EnvVariable;
 ```
 
-[A](class_a) simple class used to extract environment variables. 
+A simple class used to extract environment variables. 
 
 Sample usage: 
 
@@ -67,4 +67,4 @@ inline EnvVariable(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

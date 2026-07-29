@@ -10,7 +10,7 @@ summary: A class template that reads generic binary files containing arrays of D
 
 
 
-[A](class_a) class template that reads generic binary files containing arrays of DataType elements.  [More...](#detailed-description)
+A class template that reads generic binary files containing arrays of DataType elements.  [More...](#detailed-description)
 
 
 `#include <BinaryFileReader.h>`
@@ -32,7 +32,7 @@ template <typename DataType >
 class model::BinaryFileReader;
 ```
 
-[A](class_a) class template that reads generic binary files containing arrays of DataType elements. 
+A class template that reads generic binary files containing arrays of DataType elements. 
 
 remember that there are 8 bytes in a double so, for example, if double fnum[4] = {9.5, -3.4, 1.0, 2.1}; then sizeof(fnum) is 32 
 
@@ -72,4 +72,4 @@ The number of bytes in the file read
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

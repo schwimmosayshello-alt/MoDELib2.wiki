@@ -17,7 +17,7 @@ title: FEM/TrialExpressionBase.h
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
+| struct | **[model::TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
 
 
 
@@ -150,4 +150,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

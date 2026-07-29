@@ -19,7 +19,7 @@ title: IO/IDreader.h
 | -------------- | -------------- |
 | struct | **[model::IDreaderKeySelector](structmodel_1_1_i_dreader_key_selector)**  |
 | struct | **[model::IDreaderKeySelector< 1 >](structmodel_1_1_i_dreader_key_selector_3_011_01_4)**  |
-| class | **[model::IDreader](classmodel_1_1_i_dreader)** <br>[A](class_a) class template.  |
+| class | **[model::IDreader](classmodel_1_1_i_dreader)** <br>A class template.  |
 
 
 
@@ -325,4 +325,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

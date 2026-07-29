@@ -17,7 +17,7 @@ title: ParticleInteraction/FieldPointBase.h
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::FieldPointBase](structmodel_1_1_field_point_base)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  |
+| struct | **[model::FieldPointBase](structmodel_1_1_field_point_base)** <br>A class template that contains the underlying FieldType data of the Derived particle.  |
 
 
 
@@ -116,4 +116,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

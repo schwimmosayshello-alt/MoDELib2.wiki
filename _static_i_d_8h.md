@@ -17,7 +17,7 @@ title: Utilities/StaticID.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::StaticID](classmodel_1_1_static_i_d)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
+| class | **[model::StaticID](classmodel_1_1_static_i_d)** <br>A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
 
 
 
@@ -129,4 +129,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

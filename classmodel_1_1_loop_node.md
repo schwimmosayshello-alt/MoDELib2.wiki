@@ -81,10 +81,10 @@ Inherits from [model::StaticID< Derived >](classmodel_1_1_static_i_d), [model::C
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
-| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
-| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
-| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>A reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>A pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>A reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>A pointer to the const derived object.  |
 
 **Public Types inherited from [model::NetworkBase< Derived, size_t >](classmodel_1_1_network_base)**
 
@@ -285,4 +285,4 @@ static int verboseLevel =0;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

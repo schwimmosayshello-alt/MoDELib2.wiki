@@ -34,7 +34,7 @@ class model::RationalOrthogonalApproximation;
 ```
 
 
-[A](class_a) quaternion-based implementation of the rational approximations of an orthogonal matrix representing a rotation.
+A quaternion-based implementation of the rational approximations of an orthogonal matrix representing a rotation.
 
 Implementation from [1] [Rational](classmodel_1_1_rational) orthogonal approximations to orthogonal matrices Victor J. Milenkovic, Veljko Milenkovic Computational Geometry 7 (1997) 25-35 
 
@@ -69,4 +69,4 @@ const long int & den;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

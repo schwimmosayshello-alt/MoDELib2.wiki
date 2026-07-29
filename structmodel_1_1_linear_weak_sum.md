@@ -10,7 +10,7 @@ summary: A class template that performs the sum of two TrialExpressionBase.
 
 
 
-[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  [More...](#detailed-description)
+A class template that performs the sum of two [TrialExpressionBase]().  [More...](#detailed-description)
 
 
 `#include <LinearWeakSum.h>`
@@ -61,7 +61,7 @@ typename T2 >
 struct model::LinearWeakSum;
 ```
 
-[A](class_a) class template that performs the sum of two [TrialExpressionBase](). 
+A class template that performs the sum of two [TrialExpressionBase](). 
 ## Public Types Documentation
 
 ### typedef TrialFunctionType
@@ -140,4 +140,4 @@ second operand
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

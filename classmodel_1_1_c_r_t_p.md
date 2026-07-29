@@ -27,10 +27,10 @@ Inherited by [model::Loop< DislocationLoop< _dim > >](classmodel_1_1_loop), [mod
 
 |                | Name           |
 | -------------- | -------------- |
-| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>[A](class_a) reference to the derived object.  |
-| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>[A](class_a) pointer to the derived object.  |
-| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>[A](class_a) reference to the const derived object.  |
-| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>[A](class_a) pointer to the const derived object.  |
+| Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**()<br>A reference to the derived object.  |
+| Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**()<br>A pointer to the derived object.  |
+| const Derived & | **[derived](classmodel_1_1_c_r_t_p#function-derived)**() const<br>A reference to the const derived object.  |
+| const Derived * | **[p_derived](classmodel_1_1_c_r_t_p#function-p-derived)**() const<br>A pointer to the const derived object.  |
 
 ## Detailed Description
 
@@ -89,7 +89,7 @@ int main(){
 inline Derived & derived()
 ```
 
-[A](class_a) reference to the derived object. 
+A reference to the derived object. 
 
 ### function p_derived
 
@@ -97,7 +97,7 @@ inline Derived & derived()
 inline Derived * p_derived()
 ```
 
-[A](class_a) pointer to the derived object. 
+A pointer to the derived object. 
 
 ### function derived
 
@@ -105,7 +105,7 @@ inline Derived * p_derived()
 inline const Derived & derived() const
 ```
 
-[A](class_a) reference to the const derived object. 
+A reference to the const derived object. 
 
 ### function p_derived
 
@@ -113,8 +113,8 @@ inline const Derived & derived() const
 inline const Derived * p_derived() const
 ```
 
-[A](class_a) pointer to the const derived object. 
+A pointer to the const derived object. 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

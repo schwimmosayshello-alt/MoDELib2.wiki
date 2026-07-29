@@ -33,9 +33,9 @@ class model::SmithDecomposition;
 ```
 
 
-Class template which computes the Smith normal (or canonical) form of a square matrix of integers [A](class_a).
+Class template which computes the Smith normal (or canonical) form of a square matrix of integers A.
 
-The decomposition is: [A](class_a)=X*D*Y where X and Y are unimodular integers matrices [D](class_d) is a diagonal ingeter matrix such that [D(k,k)](class_d) divides [D](class_d)(k+1,k+1) The class also computes the matrices U and V such that [D](class_d)=U*A*V where U=inv(X) and V=inv(Y) are also unimodular integer matrices. 
+The decomposition is: A=X*D*Y where X and Y are unimodular integers matrices D is a diagonal ingeter matrix such that D(k,k) divides D(k+1,k+1) The class also computes the matrices U and V such that D=U*A*V where U=inv(X) and V=inv(Y) are also unimodular integer matrices. 
 
 ## Public Functions Documentation
 
@@ -88,4 +88,4 @@ inline const MatrixNi & matrixY() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

@@ -115,7 +115,7 @@ title: model
 | class | **[model::WeakProblem](classmodel_1_1_weak_problem)**  |
 | struct | **[model::BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)**  |
 | struct | **[model::BilinearWeakForm](structmodel_1_1_bilinear_weak_form)**  |
-| struct | **[model::BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  |
+| struct | **[model::BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>A class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  |
 | class | **[model::BoundaryIntersection](classmodel_1_1_boundary_intersection)**  |
 | struct | **[model::Constant](structmodel_1_1_constant)**  |
 | struct | **[model::DirichletCondition](structmodel_1_1_dirichlet_condition)**  |
@@ -149,11 +149,11 @@ title: model
 | struct | **[model::LinearWeakAssembler](structmodel_1_1_linear_weak_assembler)**  |
 | struct | **[model::LinearWeakAssembler< LinearWeakFormType, 0 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_010_01_4)**  |
 | struct | **[model::LinearWeakAssembler< LinearWeakFormType, 1 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4)**  |
-| struct | **[model::LinearWeakDiff](structmodel_1_1_linear_weak_diff)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  |
+| struct | **[model::LinearWeakDiff](structmodel_1_1_linear_weak_diff)** <br>A class template that performs the sum of two [TrialExpressionBase]().  |
 | struct | **[model::LinearWeakExpression](structmodel_1_1_linear_weak_expression)**  |
 | struct | **[model::LinearWeakForm](structmodel_1_1_linear_weak_form)**  |
 | class | **[model::LinearWeakList](classmodel_1_1_linear_weak_list)**  |
-| struct | **[model::LinearWeakSum](structmodel_1_1_linear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase]().  |
+| struct | **[model::LinearWeakSum](structmodel_1_1_linear_weak_sum)** <br>A class template that performs the sum of two [TrialExpressionBase]().  |
 | class | **[model::LowerCorner](classmodel_1_1_lower_corner)**  |
 | class | **[model::MidPlane](classmodel_1_1_mid_plane)**  |
 | struct | **[model::MulticomponentExpander](structmodel_1_1_multicomponent_expander)**  |
@@ -165,10 +165,10 @@ title: model
 | struct | **[model::SymTensorToVoigt](structmodel_1_1_sym_tensor_to_voigt)**  |
 | struct | **[model::TensorToVoigt](structmodel_1_1_tensor_to_voigt)**  |
 | struct | **[model::TestExpression](structmodel_1_1_test_expression)**  |
-| class | **[model::TrialBase](classmodel_1_1_trial_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
+| class | **[model::TrialBase](classmodel_1_1_trial_base)** <br>A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
 | struct | **[model::TrialDef](structmodel_1_1_trial_def)**  |
 | struct | **[model::TrialDomainView](structmodel_1_1_trial_domain_view)**  |
-| struct | **[model::TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
+| struct | **[model::TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  |
 | class | **[model::TrialFunction](classmodel_1_1_trial_function)**  |
 | struct | **[model::TypeTraits< TrialFunction< _name, _nComponents, _FiniteElementType > >](structmodel_1_1_type_traits_3_01_trial_function_3_01__name_00_01__n_components_00_01___finite_element_type_01_4_01_4)**  |
 | class | **[model::TrialGrad](classmodel_1_1_trial_grad)**  |
@@ -176,7 +176,7 @@ title: model
 | struct | **[model::TrialProdRows< 1, 1, rows2 >](structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4)**  |
 | struct | **[model::TrialProdRows< 1, 1, 1 >](structmodel_1_1_trial_prod_rows_3_011_00_011_00_011_01_4)**  |
 | struct | **[model::TrialProd](structmodel_1_1_trial_prod)**  |
-| class | **[model::TrialSum](classmodel_1_1_trial_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  |
+| class | **[model::TrialSum](classmodel_1_1_trial_sum)** <br>A class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  |
 | struct | **[model::CatmullRom](structmodel_1_1_catmull_rom)**  |
 | class | **[model::CatmullRomSplineSegment](classmodel_1_1_catmull_rom_spline_segment)**  |
 | struct | **[model::FillC2H0](structmodel_1_1_fill_c2_h0)**  |
@@ -239,10 +239,10 @@ title: model
 | struct | **[model::NodalConnectivity](structmodel_1_1_nodal_connectivity)**  |
 | struct | **[model::PeriodicPlanePatchIO](structmodel_1_1_periodic_plane_patch_i_o)**  |
 | struct | **[model::InclusionMicrostructure](structmodel_1_1_inclusion_microstructure)**  |
-| class | **[model::BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>[A](class_a) class template that reads generic binary files containing arrays of DataType elements.  |
+| class | **[model::BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>A class template that reads generic binary files containing arrays of DataType elements.  |
 | struct | **[model::IDreaderKeySelector](structmodel_1_1_i_dreader_key_selector)**  |
 | struct | **[model::IDreaderKeySelector< 1 >](structmodel_1_1_i_dreader_key_selector_3_011_01_4)**  |
-| class | **[model::IDreader](classmodel_1_1_i_dreader)** <br>[A](class_a) class template.  |
+| class | **[model::IDreader](classmodel_1_1_i_dreader)** <br>A class template.  |
 | struct | **[model::StrUtilities](structmodel_1_1_str_utilities)**  |
 | struct | **[model::StringToScalar](structmodel_1_1_string_to_scalar)**  |
 | struct | **[model::StringToScalar< int >](structmodel_1_1_string_to_scalar_3_01int_01_4)**  |
@@ -395,15 +395,15 @@ title: model
 | class | **[model::ModelMPIbase](classmodel_1_1_model_m_p_ibase)**  |
 | struct | **[model::MPIcout](structmodel_1_1_m_p_icout)**  |
 | struct | **[model::FieldBase](structmodel_1_1_field_base)**  |
-| struct | **[model::FieldPoint](structmodel_1_1_field_point)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  |
+| struct | **[model::FieldPoint](structmodel_1_1_field_point)** <br>A class template that contains the underlying FieldType data of the Derived particle.  |
 | struct | **[model::FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)**  |
 | struct | **[model::FieldPoint< Derived, _dim >](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4)**  |
-| struct | **[model::FieldPointBase](structmodel_1_1_field_point_base)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  |
+| struct | **[model::FieldPointBase](structmodel_1_1_field_point_base)** <br>A class template that contains the underlying FieldType data of the Derived particle.  |
 | struct | **[model::ParticleSystem](structmodel_1_1_particle_system)** <br>Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them.  |
 | class | **[model::ParticleSystemBase](classmodel_1_1_particle_system_base)**  |
 | class | **[model::ParticleSystemParallel](classmodel_1_1_particle_system_parallel)** <br>Parallel Version (openMPI + openMP)  |
 | class | **[model::ParticleSystemSerial](classmodel_1_1_particle_system_serial)** <br>Serial Version (openMP only)  |
-| struct | **[model::PointSource](structmodel_1_1_point_source)** <br>[A](class_a) class template that...  |
+| struct | **[model::PointSource](structmodel_1_1_point_source)** <br>A class template that...  |
 | struct | **[model::PointSource< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)**  |
 | struct | **[model::PointSource< Derived, _dim >](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4)**  |
 | struct | **[model::SingleFieldPoint](structmodel_1_1_single_field_point)**  |
@@ -489,25 +489,25 @@ title: model
 | struct | **[model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4)**  |
 | struct | **[model::VectorDimTypeSelector](structmodel_1_1_vector_dim_type_selector)**  |
 | struct | **[model::VectorDimTypeSelector< 1, qOrder >](structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4)**  |
-| struct | **[model::Quadrature](structmodel_1_1_quadrature)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  |
+| struct | **[model::Quadrature](structmodel_1_1_quadrature)** <br>A static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  |
 | struct | **[model::QuadratureDynamic](structmodel_1_1_quadrature_dynamic)**  |
 | struct | **[model::QuadratureDynamic< dim, QuadratureRule, order, otherOrders... >](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_00_01other_orders_8_8_8_01_4)**  |
 | struct | **[model::QuadratureDynamic< dim, QuadratureRule, order >](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4)**  |
-| struct | **[model::QuadratureRecursiveRelation](structmodel_1_1_quadrature_recursive_relation)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  |
+| struct | **[model::QuadratureRecursiveRelation](structmodel_1_1_quadrature_recursive_relation)** <br>A static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  |
 | struct | **[model::UniformOpen](structmodel_1_1_uniform_open)** <br>Class template defining the [GaussLegendre](structmodel_1_1_gauss_legendre) rules for determination of quadrature abscissas and weights.  |
 | struct | **[model::UniformOpen< 1, qOrder >](structmodel_1_1_uniform_open_3_011_00_01q_order_01_4)** <br>UniformOpen<1,N> places quadrature points at the barycenter of equal subdivisions of size 1/N of the unit interval, that is q_i = 0.5/N + i/N (1=0...N-1)  |
 | struct | **[model::UniformOpen< 2, qOrder >](structmodel_1_1_uniform_open_3_012_00_01q_order_01_4)** <br>UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar subdivisions of the unit triangle.  |
 | struct | **[model::CompareVectorsByComponent](structmodel_1_1_compare_vectors_by_component)**  |
 | struct | **[model::CompareVectorsByComponent< T, 1, PrecisionType >](structmodel_1_1_compare_vectors_by_component_3_01_t_00_011_00_01_precision_type_01_4)**  |
 | class | **[model::CRTP](classmodel_1_1_c_r_t_p)** <br>Implementation of the Curiously Recurring Template Pattern ([CRTP]()). [CRTP]() achieves static polyphormism by offerings access to the derived class within the base class.  |
-| struct | **[model::EnvVariable](structmodel_1_1_env_variable)** <br>[A](class_a) simple class used to extract environment variables.  |
+| struct | **[model::EnvVariable](structmodel_1_1_env_variable)** <br>A simple class used to extract environment variables.  |
 | struct | **[model::EqualIteratorRange](structmodel_1_1_equal_iterator_range)**  |
-| class | **[model::InstanceCount](classmodel_1_1_instance_count)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
+| class | **[model::InstanceCount](classmodel_1_1_instance_count)** <br>A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
 | struct | **[model::NumericPrecision](structmodel_1_1_numeric_precision)**  |
 | struct | **[model::NumericPrecision< double >](structmodel_1_1_numeric_precision_3_01double_01_4)**  |
 | struct | **[model::NumericPrecision< float >](structmodel_1_1_numeric_precision_3_01float_01_4)**  |
 | struct | **[model::KeyConstructableSharedPtrFactory](structmodel_1_1_key_constructable_shared_ptr_factory)**  |
-| class | **[model::StaticID](classmodel_1_1_static_i_d)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
+| class | **[model::StaticID](classmodel_1_1_static_i_d)** <br>A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance.  |
 | struct | **[model::TypeTraits](structmodel_1_1_type_traits)**  |
 | struct | **[model::WeakPtrFactory](structmodel_1_1_weak_ptr_factory)**  |
 | struct | **[model::KeyConstructableWeakPtrFactory](structmodel_1_1_key_constructable_weak_ptr_factory)**  |
@@ -545,10 +545,10 @@ title: model
 | template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testExp, const [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > & trialExp) |
 | template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**(const [TestExpression](structmodel_1_1_test_expression)< T1 > & testExp, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && trialExp) |
 | template <typename T1 ,typename T2 \> <br>[BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > | **[operator,](namespacemodel#function-operator,)**([TestExpression](structmodel_1_1_test_expression)< T1 > && testExp, [TrialExpressionBase](structmodel_1_1_trial_expression_base)< T2 > && trialExp) |
-| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > & bwe, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > & lwe) |
-| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > && bwe, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > & lwe) |
-| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > & bwe, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > && lwe) |
-| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](class_b), L > | **[operator==](namespacemodel#function-operator==)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](class_b) > && bwe, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > && lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](triangle_8cpp#variable-b), L > | **[operator==](namespacemodel#function-operator==)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](triangle_8cpp#variable-b) > & bwe, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > & lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](triangle_8cpp#variable-b), L > | **[operator==](namespacemodel#function-operator==)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](triangle_8cpp#variable-b) > && bwe, const [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > & lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](triangle_8cpp#variable-b), L > | **[operator==](namespacemodel#function-operator==)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](triangle_8cpp#variable-b) > & bwe, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > && lwe) |
+| template <typename B ,typename L \> <br>[WeakProblem](classmodel_1_1_weak_problem)< [B](triangle_8cpp#variable-b), L > | **[operator==](namespacemodel#function-operator==)**([BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< [B](triangle_8cpp#variable-b) > && bwe, [LinearWeakExpression](structmodel_1_1_linear_weak_expression)< L > && lwe) |
 | template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[BilinearWeakForm](structmodel_1_1_bilinear_weak_form)< [BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 >, [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](namespacemodel#function-operator*)**(const [BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > & biForm, const [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
 | template <typename T1 ,typename T2 ,typename FiniteElementType ,int qOrder,int dimMinusDomainDim,template< short unsigned int, size_t > class QuadratureRule\> <br>[BilinearWeakForm](structmodel_1_1_bilinear_weak_form)< [BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 >, [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > > | **[operator*](namespacemodel#function-operator*)**([BilinearForm](structmodel_1_1_bilinear_form)< T1, T2 > && biForm, const [IntegrationDomain](structmodel_1_1_integration_domain)< FiniteElementType, dimMinusDomainDim, qOrder, QuadratureRule > & domain) |
 | template <typename T1 ,typename T2 \> <br>[BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)< T1, T2 > | **[operator+](namespacemodel#function-operator+)**(const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T1 > & op1, const [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)< T2 > & op2) |
@@ -1762,4 +1762,4 @@ static std::string cyanBoldColor = "\033[1;36m";
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

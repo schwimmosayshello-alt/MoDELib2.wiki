@@ -18,7 +18,7 @@ title: model::GramSchmidt
 
 |                | Name           |
 | -------------- | -------------- |
-| template <int dim\> <br>void | **[orthoNormalize](structmodel_1_1_gram_schmidt#function-orthonormalize)**([std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & NV, const double & tol =Eigen::NumTraits< double >::dummy_precision())<br>[A](class_a) class template that performs a modified Gram-Schmidt (MGS) orthonormalization (with reorthogonalization) of a given set of vectors in dimension dim.  |
+| template <int dim\> <br>void | **[orthoNormalize](structmodel_1_1_gram_schmidt#function-orthonormalize)**([std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, dim, 1 >> & NV, const double & tol =Eigen::NumTraits< double >::dummy_precision())<br>A class template that performs a modified Gram-Schmidt (MGS) orthonormalization (with reorthogonalization) of a given set of vectors in dimension dim.  |
 
 ## Public Functions Documentation
 
@@ -32,8 +32,8 @@ static inline void orthoNormalize(
 )
 ```
 
-[A](class_a) class template that performs a modified Gram-Schmidt (MGS) orthonormalization (with reorthogonalization) of a given set of vectors in dimension dim. 
+A class template that performs a modified Gram-Schmidt (MGS) orthonormalization (with reorthogonalization) of a given set of vectors in dimension dim. 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

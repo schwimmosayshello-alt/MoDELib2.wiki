@@ -17,7 +17,7 @@ title: IO/BinaryFileReader.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>[A](class_a) class template that reads generic binary files containing arrays of DataType elements.  |
+| class | **[model::BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>A class template that reads generic binary files containing arrays of DataType elements.  |
 
 
 
@@ -118,4 +118,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

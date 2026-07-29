@@ -56,7 +56,7 @@ Inherits from std::vector< LagrangeNode< LagrangeElement< _dim, degree, Isoparam
 | const Eigen::Matrix< int,[CombinationWithRepetition](structmodel_1_1_combination_with_repetition)< _dim+1, degree >::value, _dim+1 > | **[baryStarsAndBars](classmodel_1_1_lagrange_element#variable-barystarsandbars)**  |
 | const Eigen::Matrix< double, [CombinationWithRepetition](structmodel_1_1_combination_with_repetition)< _dim+1, degree >::value, _dim+1 > | **[baryNodalCoordinates](classmodel_1_1_lagrange_element#variable-barynodalcoordinates)**  |
 | const [std::vector](infinite_displacement_8m#function-vector)< Eigen::Matrix< double, _dim+1, degree+1 > > | **[sfCoeffsVector](classmodel_1_1_lagrange_element#variable-sfcoeffsvector)**  |
-| const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_lagrange_element#variable-dim), [dim](classmodel_1_1_lagrange_element#variable-dim) > & | **[simplex](classmodel_1_1_lagrange_element#variable-simplex)** <br>[A](class_a) const reference to the [Simplex]() that this element refers to.  |
+| const [Simplex](classmodel_1_1_simplex)< [dim](classmodel_1_1_lagrange_element#variable-dim), [dim](classmodel_1_1_lagrange_element#variable-dim) > & | **[simplex](classmodel_1_1_lagrange_element#variable-simplex)** <br>A const reference to the [Simplex]() that this element refers to.  |
 | Eigen::Matrix< double, _dim, [nodesPerElement](classmodel_1_1_lagrange_element#variable-nodesperelement) > | **[Xe](classmodel_1_1_lagrange_element#variable-xe)** <br>The matrix of nodal coordinates.  |
 
 ## Detailed Description
@@ -170,7 +170,7 @@ inline LagrangeElement(
 ```
 
 
-s[A](class_a) const reference to a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4)
+sA const reference to a [Simplex<dim,dim>](classmodel_1_1_simplex_3_01dim_00_01dim_01_4)
 
 
 ### function sfmGrad
@@ -200,7 +200,7 @@ inline TypeTraits< TrialFunctionType >::ShapeFunctionDefMatrixType sfmDef(
 
 barythe vector of barycentric coordinates 
 
-[A](class_a) matrix of the symmetric gradient of the shape-functions, evaluated at bary. Symmetric gradients are interpreted in egineering sense.
+A matrix of the symmetric gradient of the shape-functions, evaluated at bary. Symmetric gradients are interpreted in egineering sense.
 
 
 ### function node
@@ -367,7 +367,7 @@ static const std::vector< Eigen::Matrix< double, _dim+1, degree+1 > > sfCoeffsVe
 const Simplex< dim, dim > & simplex;
 ```
 
-[A](class_a) const reference to the [Simplex]() that this element refers to. 
+A const reference to the [Simplex]() that this element refers to. 
 
 ### variable Xe
 
@@ -379,4 +379,4 @@ The matrix of nodal coordinates.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

@@ -10,7 +10,7 @@ summary: A class template that performs the sum of two TrialExpressionBase.
 
 
 
-[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  [More...](#detailed-description)
+A class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  [More...](#detailed-description)
 
 
 `#include <TrialSum.h>`
@@ -56,7 +56,7 @@ typename T2 >
 class model::TrialSum;
 ```
 
-[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base). 
+A class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base). 
 ## Public Functions Documentation
 
 ### function sfm
@@ -104,4 +104,4 @@ static constexpr static int rows =T1::rows;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

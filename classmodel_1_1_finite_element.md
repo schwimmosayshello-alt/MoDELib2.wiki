@@ -149,7 +149,7 @@ inline FiniteElement(
 ```
 
 
-s[A](class_a) const reference to a [SimplicialMesh](classmodel_1_1_simplicial_mesh) on which *this [FiniteElement](classmodel_1_1_finite_element) is constructed.
+sA const reference to a [SimplicialMesh](classmodel_1_1_simplicial_mesh) on which *this [FiniteElement](classmodel_1_1_finite_element) is constructed.
 
 
 ### function trial
@@ -381,4 +381,4 @@ const MeshType & mesh;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

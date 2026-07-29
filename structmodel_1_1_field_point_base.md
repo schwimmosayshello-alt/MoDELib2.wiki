@@ -10,7 +10,7 @@ summary: A class template that contains the underlying FieldType data of the Der
 
 
 
-[A](class_a) class template that contains the underlying FieldType data of the Derived particle.  [More...](#detailed-description)
+A class template that contains the underlying FieldType data of the Derived particle.  [More...](#detailed-description)
 
 
 `#include <FieldPointBase.h>`
@@ -57,7 +57,7 @@ typename FieldType >
 struct model::FieldPointBase;
 ```
 
-[A](class_a) class template that contains the underlying FieldType data of the Derived particle. 
+A class template that contains the underlying FieldType data of the Derived particle. 
 
 If MPI is not used, the data is stored locally in the base class Eigen::Matrix<scalar,rows,cols>.
 
@@ -194,4 +194,4 @@ static std::vector< Scalar > resultVector;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

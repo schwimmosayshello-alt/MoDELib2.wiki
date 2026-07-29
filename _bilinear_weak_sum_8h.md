@@ -17,7 +17,7 @@ title: FEM/BilinearWeakSum.h
 
 |                | Name           |
 | -------------- | -------------- |
-| struct | **[model::BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  |
+| struct | **[model::BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>A class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  |
 
 
 
@@ -140,4 +140,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

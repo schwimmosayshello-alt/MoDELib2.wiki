@@ -3,90 +3,25 @@
 
 
 
-* **class [A](class_a)** 
-* **class [Afterdoc_Test](class_afterdoc___test)** 
-* **class [Autolink_Test](class_autolink___test)** 
-* **class [B](class_b)** 
-* **class [C](class_c)** 
-* **class [C1](class_c1)** <br>class [C1]() in group 1 
-* **class [C2](class_c2)** <br>class [C2]() in group 1 
-* **class [C3](class_c3)** <br>class [C3]() in group 2 
-* **class [C4](class_c4)** <br>class [C4]() in group 2 
-* **class [C5](class_c5)** <br>class [C5]() in [the third group](). 
-* **struct [Car](struct_car)** 
-* **struct [CoordStruct](struct_coord_struct)** 
-* **class [D](class_d)** 
 * **namespace [DDMobilityPy](namespace_d_d_mobility_py)** 
-* **namespace [Doxybook2](namespace_doxybook2)** 
-    * **struct [Config](struct_doxybook2_1_1_config)** 
-    * **struct [DefaultTemplate](struct_doxybook2_1_1_default_template)** 
-    * **class [Doxygen](class_doxybook2_1_1_doxygen)** 
-    * **class [Exception](class_doxybook2_1_1_exception)** 
-    * **class [Generator](class_doxybook2_1_1_generator)** 
-        * **struct [SummarySection](struct_doxybook2_1_1_generator_1_1_summary_section)** 
-    * **class [JsonConverter](class_doxybook2_1_1_json_converter)** 
-    * **class [Node](class_doxybook2_1_1_node)** 
-        * **struct [ClassReference](struct_doxybook2_1_1_node_1_1_class_reference)** 
-        * **struct [Data](struct_doxybook2_1_1_node_1_1_data)** 
-        * **struct [Location](struct_doxybook2_1_1_node_1_1_location)** 
-        * **struct [Param](struct_doxybook2_1_1_node_1_1_param)** 
-        * **struct [ParameterListItem](struct_doxybook2_1_1_node_1_1_parameter_list_item)** 
-    * **namespace [Path](namespace_doxybook2_1_1_path)** 
-        * **namespace [Detail](namespace_doxybook2_1_1_path_1_1_detail)** 
-    * **class [Renderer](class_doxybook2_1_1_renderer)** 
-    * **class [TextMarkdownPrinter](class_doxybook2_1_1_text_markdown_printer)** 
-        * **struct [ListData](struct_doxybook2_1_1_text_markdown_printer_1_1_list_data)** 
-        * **struct [PrintData](struct_doxybook2_1_1_text_markdown_printer_1_1_print_data)** 
-    * **class [TextPlainPrinter](class_doxybook2_1_1_text_plain_printer)** 
-    * **class [TextPrinter](class_doxybook2_1_1_text_printer)** 
-    * **namespace [Utils](namespace_doxybook2_1_1_utils)** 
-        * **namespace [Detail](namespace_doxybook2_1_1_utils_1_1_detail)** 
-    * **class [Xml](class_doxybook2_1_1_xml)** 
-        * **class [Element](class_doxybook2_1_1_xml_1_1_element)** 
-        * **class [Node](class_doxybook2_1_1_xml_1_1_node)** 
-    * **class [XmlTextParser](class_doxybook2_1_1_xml_text_parser)** 
-        * **struct [Node](struct_doxybook2_1_1_xml_text_parser_1_1_node)** 
-* **class [E](class_e)** 
 * **namespace [Eigen](namespace_eigen)** 
     * **struct [NumTraits< model::Rational >](struct_eigen_1_1_num_traits_3_01model_1_1_rational_01_4)** 
     * **struct [NumTraits< model::Rational< IntScalarType > >](struct_eigen_1_1_num_traits_3_01model_1_1_rational_3_01_int_scalar_type_01_4_01_4)** 
-* **class [Enum_Test](class_enum___test)** 
-* **class [Example_Test](class_example___test)** 
-* **class [Fn_Test](class_fn___test)** <br>[Fn_Test]() class. 
-* **class [Include_Test](class_include___test)** 
-* **class [Javadoc_Test](class_javadoc___test)** 
 * **class [LoopLink](class_loop_link)** 
 * **class [LoopNode](class_loop_node)** 
 * **namespace [MLglideSolver](namespace_m_lglide_solver)** 
     * **class [GCN](class_m_lglide_solver_1_1_g_c_n)** 
-* **class [Memgrp_Test](class_memgrp___test)** 
-* **namespace [N1](namespace_n1)** 
 * **class [NetworkLink](class_network_link)** 
-* **struct [Object](struct_object)** 
-* **class [Overload_Test](class_overload___test)** <br>[A]() short description. 
-* **class [Par_Test](class_par___test)** 
-* **class [QTstyle_Test](class_q_tstyle___test)** <br>[A]() test class. 
-* **class [SomeNiceClass](class_some_nice_class)** <br>Pretty nice class. 
-* **class [String](class_string)** 
-* **class [Tag](class_tag)** 
-* **class [Test](class_test)** <br>This is a test class. 
-* **class [Test< T * >](class_test_3_01_t_01_5_01_4)** 
-* **class [Test< void *, 200 >](class_test_3_01void_01_5_00_01200_01_4)** 
-* **struct [Truck](struct_truck)** 
 * **namespace [TypeTraits](namespace_type_traits)** 
-* **struct [Vehicle](struct_vehicle)** 
 * **struct [badsubseg](structbadsubseg)** 
 * **struct [badtriang](structbadtriang)** 
 * **struct [behavior](structbehavior)** 
 * **namespace [defectFields](namespacedefect_fields)** 
-* **namespace [docstring](namespacedocstring)** 
-    * **class [PyClass](classdocstring_1_1_py_class)** 
 * **struct [event](structevent)** 
 * **struct [flipstacker](structflipstacker)** 
 * **namespace [generateInputFiles](namespacegenerate_input_files)** 
 * **namespace [ifdef _MODEL_MPI_ public Eigen](namespaceifdef_01___m_o_d_e_l___m_p_i___01public_01_eigen)** 
     * **namespace [Mapelse public Eigen](namespaceifdef_01___m_o_d_e_l___m_p_i___01public_01_eigen_1_1_mapelse_01public_01_eigen)** 
-* **namespace [inja](namespaceinja)** 
 * **namespace [main](namespacemain)** 
 * **struct [memorypool](structmemorypool)** 
 * **struct [mesh](structmesh)** 
@@ -106,8 +41,8 @@
     * **struct [BilinearForm](structmodel_1_1_bilinear_form)** 
     * **struct [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression)** 
     * **struct [BilinearWeakForm](structmodel_1_1_bilinear_weak_form)** 
-    * **struct [BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression). 
-    * **class [BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>[A](class_a) class template that reads generic binary files containing arrays of DataType elements. 
+    * **struct [BilinearWeakSum](structmodel_1_1_bilinear_weak_sum)** <br>A class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression). 
+    * **class [BinaryFileReader](classmodel_1_1_binary_file_reader)** <br>A class template that reads generic binary files containing arrays of DataType elements. 
     * **class [BoundaryIntersection](classmodel_1_1_boundary_intersection)** 
     * **struct [BoundarySimplex](structmodel_1_1_boundary_simplex)** 
     * **struct [BoundarySimplex< dim, 0 >](structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4)** 
@@ -203,7 +138,7 @@
     * **struct [ElasticDeformation](structmodel_1_1_elastic_deformation)** 
     * **struct [ElasticDeformationFEM](structmodel_1_1_elastic_deformation_f_e_m)** 
     * **struct [EntireDomain](structmodel_1_1_entire_domain)** 
-    * **struct [EnvVariable](structmodel_1_1_env_variable)** <br>[A](class_a) simple class used to extract environment variables. 
+    * **struct [EnvVariable](structmodel_1_1_env_variable)** <br>A simple class used to extract environment variables. 
     * **struct [EqualIteratorRange](structmodel_1_1_equal_iterator_range)** 
     * **struct [EscaigCrossSlipModelHEX](structmodel_1_1_escaig_cross_slip_model_h_e_x)** 
     * **class [EshelbyInclusionBase](classmodel_1_1_eshelby_inclusion_base)** 
@@ -221,10 +156,10 @@
     * **struct [FEMnodeEvaluation](structmodel_1_1_f_e_mnode_evaluation)** 
     * **struct [FieldBase](structmodel_1_1_field_base)** 
     * **struct [FieldDataPnt](structmodel_1_1_field_data_pnt)** 
-    * **struct [FieldPoint](structmodel_1_1_field_point)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle. 
+    * **struct [FieldPoint](structmodel_1_1_field_point)** <br>A class template that contains the underlying FieldType data of the Derived particle. 
     * **struct [FieldPoint< Derived, _dim >](structmodel_1_1_field_point_3_01_derived_00_01__dim_01_4)** 
     * **struct [FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)** 
-    * **struct [FieldPointBase](structmodel_1_1_field_point_base)** <br>[A](class_a) class template that contains the underlying FieldType data of the Derived particle. 
+    * **struct [FieldPointBase](structmodel_1_1_field_point_base)** <br>A class template that contains the underlying FieldType data of the Derived particle. 
     * **struct [FillC2H0](structmodel_1_1_fill_c2_h0)** 
     * **struct [FillC2H0< P, 0, 0 >](structmodel_1_1_fill_c2_h0_3_01_p_00_010_00_010_01_4)** 
     * **struct [FillC2H0< P, i, 0 >](structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_010_01_4)** 
@@ -320,13 +255,13 @@
     * **struct [HEXlattice< 3 >](structmodel_1_1_h_e_xlattice_3_013_01_4)** 
     * **struct [Hermite](structmodel_1_1_hermite)** 
     * **struct [HullPoint](structmodel_1_1_hull_point)** 
-    * **class [IDreader](classmodel_1_1_i_dreader)** <br>[A](class_a) class template. 
+    * **class [IDreader](classmodel_1_1_i_dreader)** <br>A class template. 
     * **struct [IDreaderKeySelector](structmodel_1_1_i_dreader_key_selector)** 
     * **struct [IDreaderKeySelector< 1 >](structmodel_1_1_i_dreader_key_selector_3_011_01_4)** 
     * **struct [InclusionActor](structmodel_1_1_inclusion_actor)** 
     * **struct [InclusionMicrostructure](structmodel_1_1_inclusion_microstructure)** 
     * **struct [InclusionMicrostructureBase](structmodel_1_1_inclusion_microstructure_base)** 
-    * **class [InstanceCount](classmodel_1_1_instance_count)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
+    * **class [InstanceCount](classmodel_1_1_instance_count)** <br>A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
     * **struct [IntegerMath](structmodel_1_1_integer_math)** 
     * **struct [IntegrationDomain](structmodel_1_1_integration_domain)** 
     * **struct [IntegrationDomain< FiniteElementType, 0, qOrder, QuadratureRule >](structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4)** 
@@ -370,11 +305,11 @@
     * **struct [LinearWeakAssembler](structmodel_1_1_linear_weak_assembler)** 
     * **struct [LinearWeakAssembler< LinearWeakFormType, 0 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_010_01_4)** 
     * **struct [LinearWeakAssembler< LinearWeakFormType, 1 >](structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4)** 
-    * **struct [LinearWeakDiff](structmodel_1_1_linear_weak_diff)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase](). 
+    * **struct [LinearWeakDiff](structmodel_1_1_linear_weak_diff)** <br>A class template that performs the sum of two [TrialExpressionBase](). 
     * **struct [LinearWeakExpression](structmodel_1_1_linear_weak_expression)** 
     * **struct [LinearWeakForm](structmodel_1_1_linear_weak_form)** 
     * **class [LinearWeakList](classmodel_1_1_linear_weak_list)** 
-    * **struct [LinearWeakSum](structmodel_1_1_linear_weak_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase](). 
+    * **struct [LinearWeakSum](structmodel_1_1_linear_weak_sum)** <br>A class template that performs the sum of two [TrialExpressionBase](). 
     * **struct [LinkingNumber](structmodel_1_1_linking_number)** 
     * **struct [LocalToGlobal](structmodel_1_1_local_to_global)** 
     * **struct [LocalToGlobal< 1 >](structmodel_1_1_local_to_global_3_011_01_4)** 
@@ -453,7 +388,7 @@
     * **struct [PlanePlaneIntersection](structmodel_1_1_plane_plane_intersection)** 
     * **struct [PlaneSegmentIntersection](structmodel_1_1_plane_segment_intersection)** 
     * **struct [PlanesIntersection](structmodel_1_1_planes_intersection)** 
-    * **struct [PointSource](structmodel_1_1_point_source)** <br>[A](class_a) class template that... 
+    * **struct [PointSource](structmodel_1_1_point_source)** <br>A class template that... 
     * **struct [PointSource< Derived, _dim >](structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4)** 
     * **struct [PointSource< Derived, _dim, FieldType, MoreFieldTypes... >](structmodel_1_1_point_source_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4)** 
     * **struct [PolyPoint](structmodel_1_1_poly_point)** 
@@ -475,12 +410,12 @@
     * **struct [QuadPowDynamic](structmodel_1_1_quad_pow_dynamic)** 
     * **struct [QuadPowDynamic< pOrder, QuadratureRule, qOrder >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4)** 
     * **struct [QuadPowDynamic< pOrder, QuadratureRule, qOrder, otherOrders... >](structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_00_01other_orders_8_8_8_01_4)** 
-    * **struct [Quadrature](structmodel_1_1_quadrature)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
+    * **struct [Quadrature](structmodel_1_1_quadrature)** <br>A static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
     * **struct [QuadratureActor](structmodel_1_1_quadrature_actor)** 
     * **struct [QuadratureDynamic](structmodel_1_1_quadrature_dynamic)** 
     * **struct [QuadratureDynamic< dim, QuadratureRule, order >](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_01_4)** 
     * **struct [QuadratureDynamic< dim, QuadratureRule, order, otherOrders... >](structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_00_01other_orders_8_8_8_01_4)** 
-    * **struct [QuadratureRecursiveRelation](structmodel_1_1_quadrature_recursive_relation)** <br>[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
+    * **struct [QuadratureRecursiveRelation](structmodel_1_1_quadrature_recursive_relation)** <br>A static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
     * **class [RLLL](classmodel_1_1_r_l_l_l)** 
     * **struct [Rational](classmodel_1_1_rational)** 
     * **struct [RationalLatticeDirection](structmodel_1_1_rational_lattice_direction)** 
@@ -550,7 +485,7 @@
     * **struct [StarsAndBars< 1, k, k >](structmodel_1_1_stars_and_bars_3_011_00_01k_00_01k_01_4)** 
     * **struct [StarsAndBars< N, 0, 0 >](structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4)** 
     * **struct [StarsAndBars< N, k, k >](structmodel_1_1_stars_and_bars_3_01_n_00_01k_00_01k_01_4)** 
-    * **class [StaticID](classmodel_1_1_static_i_d)** <br>[A](class_a) class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
+    * **class [StaticID](classmodel_1_1_static_i_d)** <br>A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
     * **struct [StochasticForceGenerator](structmodel_1_1_stochastic_force_generator)** 
     * **struct [StrUtilities](structmodel_1_1_str_utilities)** 
     * **class [StraightDislocationSegment](classmodel_1_1_straight_dislocation_segment)** 
@@ -575,17 +510,17 @@
     * **struct [TestExpression](structmodel_1_1_test_expression)** 
     * **class [TextFileParser](classmodel_1_1_text_file_parser)** 
     * **struct [TransmitSegment](structmodel_1_1_transmit_segment)** 
-    * **class [TrialBase](classmodel_1_1_trial_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
+    * **class [TrialBase](classmodel_1_1_trial_base)** <br>A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
     * **struct [TrialDef](structmodel_1_1_trial_def)** 
     * **struct [TrialDomainView](structmodel_1_1_trial_domain_view)** 
-    * **struct [TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
+    * **struct [TrialExpressionBase](structmodel_1_1_trial_expression_base)** <br>A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
     * **class [TrialFunction](classmodel_1_1_trial_function)** 
     * **class [TrialGrad](classmodel_1_1_trial_grad)** 
     * **struct [TrialProd](structmodel_1_1_trial_prod)** 
     * **struct [TrialProdRows](structmodel_1_1_trial_prod_rows)** 
     * **struct [TrialProdRows< 1, 1, 1 >](structmodel_1_1_trial_prod_rows_3_011_00_011_00_011_01_4)** 
     * **struct [TrialProdRows< 1, 1, rows2 >](structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4)** 
-    * **class [TrialSum](classmodel_1_1_trial_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base). 
+    * **class [TrialSum](classmodel_1_1_trial_sum)** <br>A class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base). 
     * **class [TriangularMesh](classmodel_1_1_triangular_mesh)** 
     * **struct [TypeTraits](structmodel_1_1_type_traits)** 
     * **struct [TypeTraits< DislocationLoop< dim > >](structmodel_1_1_type_traits_3_01_dislocation_loop_3_01dim_01_4_01_4)** 
@@ -615,23 +550,17 @@
     * **class [AUX](classmodlib_utils_1_1_a_u_x)** 
     * **class [EVL](classmodlib_utils_1_1_e_v_l)** 
     * **class [PolyCrystalFile](classmodlib_utils_1_1_poly_crystal_file)** 
-* **class [mux_using_with](classmux__using__with)** <br>Mux entity brief description Detailed description of this mux design element. 
-    * **class [behavior](classmux__using__with_1_1behavior)** <br>Architecture definition of the MUX. 
 * **namespace [nn](namespacenn)** 
 * **struct [osub](structosub)** 
 * **struct [otri](structotri)** 
 * **namespace [plotLoops](namespaceplot_loops)** 
-* **namespace [pyexample](namespacepyexample)** <br>Documentation for this module. 
-    * **class [PyClass](classpyexample_1_1_py_class)** <br>Documentation for a class. 
 * **struct [splaynode](structsplaynode)** 
 * **namespace [std](namespacestd)** <br>STL namespace. 
-* **namespace [strip_example](namespacestrip__example)** 
 * **namespace [test](namespacetest)** 
-* **namespace [tinyxml2](namespacetinyxml2)** 
 * **struct [triangulateio](structtriangulateio)** 
 
 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

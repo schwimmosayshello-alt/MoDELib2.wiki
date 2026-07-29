@@ -56,7 +56,7 @@ struct model::BilinearForm;
 ```
 
 
-[A](class_a) class template representing the product between a [TestExpression](structmodel_1_1_test_expression) and a TrialExpression. 
+A class template representing the product between a [TestExpression](structmodel_1_1_test_expression) and a TrialExpression. 
 
 ## Public Types Documentation
 
@@ -207,4 +207,4 @@ ExpressionRef< TrialExpressionType > trialExpr;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

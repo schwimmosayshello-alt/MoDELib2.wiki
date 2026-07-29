@@ -100,7 +100,7 @@ elemthe element
 
 barythe barycentric cooridinate 
 
-the current stiffness [C](class_c), which in general is a funciton of C0 and grad(u)
+the current stiffness C, which in general is a funciton of C0 and grad(u)
 
 
 ## Public Attributes Documentation
@@ -170,4 +170,4 @@ const Eigen::Matrix< double, rows, 1 > outFactors;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

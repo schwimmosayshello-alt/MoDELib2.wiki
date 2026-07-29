@@ -17,7 +17,7 @@ title: FEM/TrialSum.h
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[model::TrialSum](classmodel_1_1_trial_sum)** <br>[A](class_a) class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  |
+| class | **[model::TrialSum](classmodel_1_1_trial_sum)** <br>A class template that performs the sum of two [TrialExpressionBase](structmodel_1_1_trial_expression_base).  |
 
 
 
@@ -230,4 +230,4 @@ namespace model
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

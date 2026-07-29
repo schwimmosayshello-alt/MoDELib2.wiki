@@ -10,7 +10,7 @@ summary: A class template.
 
 
 
-[A](class_a) class template.  [More...](#detailed-description)
+A class template.  [More...](#detailed-description)
 
 
 `#include <IDreader.h>`
@@ -45,7 +45,7 @@ typename T >
 class model::IDreader;
 ```
 
-[A](class_a) class template. 
+A class template. 
 ## Public Functions Documentation
 
 ### function IDreader
@@ -148,4 +148,4 @@ const std::string fileNamePrefix;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

@@ -217,7 +217,7 @@ Suppose that the folder <JARRDIR> contains the Makefile and that DDomp is compil
 
 ## DDmpi
 
-**[A](class_a) dedicated script has been created to run DDmpi on the Hoffman2 cluster in batch mode. The script, named submit_DDmpi.sh, is listed at the bottom of this page.**
+** A dedicated script has been created to run DDmpi on the Hoffman2 cluster in batch mode. The script, named submit_DDmpi.sh, is listed at the bottom of this page.**
 
 **Before using the script, the following should be edited
 
@@ -250,7 +250,7 @@ qdel <jobID>
 
 **
 
-**Following is the submit_DDmpi.sh script (thanks Raffaella [D](class_d)'Auria): ```sh
+**Following is the submit_DDmpi.sh script (thanks Raffaella D'Auria): ```sh
 
 ```
 
@@ -260,4 +260,4 @@ _Filename: ./submit_DDmpi.sh_
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

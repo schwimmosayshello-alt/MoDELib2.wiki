@@ -18,7 +18,7 @@ title: MLglideSolver
 |                | Name           |
 | -------------- | -------------- |
 | def | **[dglgraph](namespace_m_lglide_solver#function-dglgraph)**() |
-| def | **[mult](namespace_m_lglide_solver#function-mult)**([A](class_a) A, [B](class_b) B) |
+| def | **[mult](namespace_m_lglide_solver#function-mult)**([A](infinite_displacement_8m#variable-a) A, [B](triangle_8cpp#variable-b) B) |
 
 
 ## Functions Documentation
@@ -46,4 +46,4 @@ def mult(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

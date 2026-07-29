@@ -10,7 +10,7 @@ summary: A static class template for generating quadrature abcsissas and weights
 
 
 
-[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  [More...](#detailed-description)
+A static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension.  [More...](#detailed-description)
 
 
 `#include <Quadrature.h>`
@@ -50,7 +50,7 @@ template< short unsigned int, size_t > class QuadratureRule =GaussLegendre>
 struct model::Quadrature;
 ```
 
-[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
+A static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
 ## Public Types Documentation
 
 ### typedef VectorDim
@@ -133,7 +133,7 @@ static inline void integrate(
 ```
 
 
-Integrates non-static member function of arbitrary class in range [0,1] [C](class_c)The pointer to the class instance 
+Integrates non-static member function of arbitrary class in range [0,1] CThe pointer to the class instance 
 
 intgrlthe returned integral (values are accumulated) 
 
@@ -195,7 +195,7 @@ Integrates non-static member function of arbitrary class in range [0,1] intgrlTh
 
 mfpThe member function pointer. 
 
-[C](class_c)The pointer to ...
+CThe pointer to ...
 
 
 Sample code:
@@ -295,4 +295,4 @@ The static const member data abscissas is initialized only once when Quadrature<
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

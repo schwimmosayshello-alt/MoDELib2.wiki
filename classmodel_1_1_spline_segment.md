@@ -98,7 +98,7 @@ class model::SplineSegment;
 ```
 
 
-[A](class_a)[SplineSegment](classmodel_1_1_spline_segment) is a special kind of parametric curve where the position vector can be written as: 
+A [SplineSegment](classmodel_1_1_spline_segment) is a special kind of parametric curve where the position vector can be written as: 
 
 ```
 r(u)=N(u)*q
@@ -283,7 +283,7 @@ inline Eigen::Matrix< double, dim, Ncoeff > polynomialCoeff() const
 ```
 
 
-The matrix of coefficients of the polynomial associated to this [SplineSegmentBase](classmodel_1_1_spline_segment_base). If [C](class_c)=[polynomialCoeff()](classmodel_1_1_spline_segment#function-polynomialcoeff) then the polynomial is: P(u)=C.col(0)+u*C.col(1)+u^2*C.col(2)+...
+The matrix of coefficients of the polynomial associated to this [SplineSegmentBase](classmodel_1_1_spline_segment_base). If C=[polynomialCoeff()](classmodel_1_1_spline_segment#function-polynomialcoeff) then the polynomial is: P(u)=C.col(0)+u*C.col(1)+u^2*C.col(2)+...
 
 
 ### function sfCoeffs
@@ -476,4 +476,4 @@ const VectorDim & sinkP;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

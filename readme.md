@@ -13,12 +13,12 @@ Introduction into MoDELib2
 
 # Installing MoDELib2 Dependencies
 
-In order to efficiently use MoDELib2, a text editor is necessary. One can use XCode, Visual Studios, TextEdit, Vim, etc. as detailed in Appendix [A](class_a) **(RENAME?)**. Details on the versions of needed software are shown in Appendix [B](class_b).
+In order to efficiently use MoDELib2, a text editor is necessary. One can use XCode, Visual Studios, TextEdit, Vim, etc. as detailed in Appendix A **(RENAME?)**. Details on the versions of needed software are shown in Appendix B.
 
 
 ## MacOS
 
-For MacOS, it is first necessary to download XCode from the Mac App Store. Once this has been installed, the command lines tools will be necessary. [A](class_a) terminal can be opened by simply typing ”Terminal” into the spotlight search. Once XCode has been downloaded, to install the command line tools, simply type the following lines into the terminal
+For MacOS, it is first necessary to download XCode from the Mac App Store. Once this has been installed, the command lines tools will be necessary. A terminal can be opened by simply typing ”Terminal” into the spotlight search. Once XCode has been downloaded, to install the command line tools, simply type the following lines into the terminal
 
 
 
@@ -26,7 +26,7 @@ For MacOS, it is first necessary to download XCode from the Mac App Store. Once 
 $ xcode-select --install 
 ```
 
-[A](class_a) prompt will then appear to accept the download of the command line tools. Now, to manage the installa tion of other MoDELib2 dependencies, it is recommended to install MacPorts as a package manager over other package managers like homebrew. Install MacPorts from the website: [https://www.macports.org/install.php](https://www.macports.org/install.php). Under the ”Installing MacPorts” tab, please install MacPorts for your version of the Mac operating system. Now other packages can be installed using MacPorts with the following line in the comman shell:
+A prompt will then appear to accept the download of the command line tools. Now, to manage the installa tion of other MoDELib2 dependencies, it is recommended to install MacPorts as a package manager over other package managers like homebrew. Install MacPorts from the website: [https://www.macports.org/install.php](https://www.macports.org/install.php). Under the ”Installing MacPorts” tab, please install MacPorts for your version of the Mac operating system. Now other packages can be installed using MacPorts with the following line in the comman shell:
 
 
 
@@ -110,7 +110,7 @@ Once the binaries have been installed, the boost directory is no longer needed.
 
 ### SuiteSparse
 
-SuiteSparse is a suite of sparse matrix algorithms authored or co-authored by Tim Davis, Texas [A](class_a)&M University. It accelerate the solution of sparse linear system of equations compared to built-in [Eigen](namespace_eigen) solvers. Download from [https://github.com/DrTimothyAldenDavis/SuiteSparse](https://github.com/DrTimothyAldenDavis/SuiteSparse). To install isse the following terminal commands:
+SuiteSparse is a suite of sparse matrix algorithms authored or co-authored by Tim Davis, Texas A&M University. It accelerate the solution of sparse linear system of equations compared to built-in [Eigen](namespace_eigen) solvers. Download from [https://github.com/DrTimothyAldenDavis/SuiteSparse](https://github.com/DrTimothyAldenDavis/SuiteSparse). To install isse the following terminal commands:
 
 
 
@@ -145,7 +145,7 @@ To download the necessary dependencies type in the terminal, for example:
 $ sudo apt install cmake 
 ```
 
-will install the cmake compiling package in the default directory as specified by your OS configuration. For standard Ubuntu Linux, the default directory is /usr/local. The same procedure can be used to download all of the dependencies of MoDELib. It is worth noting that the text editor Vim is also available on Linux OS, and the instructions provided in Sec. [A](class_a) are applicable to Linux users. For convenience, the following commands have been provided to install the MoDELib2 dependent libraries on Linux OS.
+will install the cmake compiling package in the default directory as specified by your OS configuration. For standard Ubuntu Linux, the default directory is /usr/local. The same procedure can be used to download all of the dependencies of MoDELib. It is worth noting that the text editor Vim is also available on Linux OS, and the instructions provided in Sec. A are applicable to Linux users. For convenience, the following commands have been provided to install the MoDELib2 dependent libraries on Linux OS.
 
 
 
@@ -184,7 +184,7 @@ Once the binaries have been installed, the boost directory is no longer needed.
 
 ### SuiteSparse
 
-SuiteSparse is a suite of sparse matrix algorithms authored or co-authored by Tim Davis, Texas [A](class_a)&M University. It accelerate the solution of sparse linear system of equations compared to built-in [Eigen](namespace_eigen) solvers. Download from [https://github.com/DrTimothyAldenDavis/SuiteSparse](https://github.com/DrTimothyAldenDavis/SuiteSparse). To install isse the following terminal commands:
+SuiteSparse is a suite of sparse matrix algorithms authored or co-authored by Tim Davis, Texas A&M University. It accelerate the solution of sparse linear system of equations compared to built-in [Eigen](namespace_eigen) solvers. Download from [https://github.com/DrTimothyAldenDavis/SuiteSparse](https://github.com/DrTimothyAldenDavis/SuiteSparse). To install isse the following terminal commands:
 
 
 
@@ -222,7 +222,7 @@ first step is to extract vtk files from VTK-9.3.0.tar using a powershell.
 
 • tar - xvzf vtk-9.3.tar.gz
 
-open cmake programm and browse to the vtk in downloads [C](class_c):/User/xxx/Downloads/vtk-9.3.0. Then, assign [C](class_c):/User/xxx/Downloads/vtk-9.3.0/build to browse build box and click the configure button. [A](class_a) dialog box will open asking to specify the generator for the project. In the present case specify visual studio 17 2022 and click finish.
+open cmake programm and browse to the vtk in downloads C:/User/xxx/Downloads/vtk-9.3.0. Then, assign C:/User/xxx/Downloads/vtk-9.3.0/build to browse build box and click the configure button. A dialog box will open asking to specify the generator for the project. In the present case specify visual studio 17 2022 and click finish.
 
 Use of MoDELIb2 with Windows currently limited.
 
@@ -282,7 +282,7 @@ $ mkdir build
 
 With the build folder created in VTK, return to the CMakeGUI, and for the prompt ”Where is the source code:” Use the menu in the upper right hand corner of the window labeled ”Browse Source..” Find the VTK-9.3.0 folder and use this as the source code. Next in the prompt for ”Where to build the binaries:” similarly select ”Browse Build..” and find the build folder created inside of VTK for this directory. Once the Source and Build directories have been specified select ”Configure” in the bottom left hand corner of the window. This will try and build the binaries but errors will occur at this step.
 
-Step 2: Once the CMake GUI has finished attempting to build the binaries, use the search bar to make the first necessary changes to the configuration. Please check the ”Grouped” and ”Advanced” options to the right of the search bar to make finding and visualizing the changes needed easier, as shown in Fig. 2.2b. Type ”Qt” into the search bar and select the drop down menu for VTK. In the drop down menu change the *V TK GROUP [E](class_e)NABLE Qt *to a value of Yes. This will let CMake know you would like to link the VTK library while creating Qt. Once finished, click configure again, and more errors will occur.
+Step 2: Once the CMake GUI has finished attempting to build the binaries, use the search bar to make the first necessary changes to the configuration. Please check the ”Grouped” and ”Advanced” options to the right of the search bar to make finding and visualizing the changes needed easier, as shown in Fig. 2.2b. Type ”Qt” into the search bar and select the drop down menu for VTK. In the drop down menu change the *V TK GROUP ENABLE Qt *to a value of Yes. This will let CMake know you would like to link the VTK library while creating Qt. Once finished, click configure again, and more errors will occur.
 
 
 |  |  |
@@ -299,7 +299,7 @@ Figure 2.2: Visual aids in linking VTK and QT with the CMake GUI discussed in Se
 
 Step 3: Following now Fig. 2.2c, keep ”Qt” inside the search bar and the ”Grouped” and ”Advanced” options checked. First open the ”Ungrouped Entries” drop down menu. Under this menu ”*Qt*6 *DIR*” will allow you to give CMake the correct path to the installed Qt. Please ensure this is to the Qt version inside the lib folder with CMake. For example, /Qt/6.6.2/macos/lib/cmake/Qt6/ would be a proper path to the Qt directory. Next in the VTK drop down menu, pass the version of Qt you are using in the *V TK QT V ERSION *section. For this example Qt6 is being used, so a value of 6 was chosen. Once finished, click configure again to be followed by some more errors when trying to build the binaries.
 
-Step 4: In this step, many entries should appear red as shown in Fig. 2.2d under the ”Ungrouped Entries” drop down tab. If any of the directories for tools shown in Fig. 2.2d are missing, this can be resolved by finding the directory inside Qt, and entering it into the value field. For example if the CoreToolsDir-NOTFOUND then: CoreToolsDir → /Qt/6.6.2/macos/lib/cmake/Qt6CoreT ools/ specifies where to find local files. Again this may need to repeat for other directories. QML and SQL are not needed which will be discussed in the next section, so their directories are not necessary. After checking the ”Ungrouped Entries” drop down menu, then go to the ”QT” drop down menu. In the *QT [A](class_a)DDIT IONAL HOST P ACKAGES* menu please place the location of the cmake dependencies inside the Qt directory. This is the same path as in step 3, without pointing to the Qt directory. For example, /Qt/6.6.2/macos/lib/cmake/ would be a proper path. For QT [A](class_a)DDIT IONAL P ACKAGES, please use the same path. Once finished click configure once more, and errors involving SQL or QML may now appear.
+Step 4: In this step, many entries should appear red as shown in Fig. 2.2d under the ”Ungrouped Entries” drop down tab. If any of the directories for tools shown in Fig. 2.2d are missing, this can be resolved by finding the directory inside Qt, and entering it into the value field. For example if the CoreToolsDir-NOTFOUND then: CoreToolsDir → /Qt/6.6.2/macos/lib/cmake/Qt6CoreT ools/ specifies where to find local files. Again this may need to repeat for other directories. QML and SQL are not needed which will be discussed in the next section, so their directories are not necessary. After checking the ”Ungrouped Entries” drop down menu, then go to the ”QT” drop down menu. In the *QT ADDIT IONAL HOST P ACKAGES* menu please place the location of the cmake dependencies inside the Qt directory. This is the same path as in step 3, without pointing to the Qt directory. For example, /Qt/6.6.2/macos/lib/cmake/ would be a proper path. For QT ADDIT IONAL P ACKAGES, please use the same path. Once finished click configure once more, and errors involving SQL or QML may now appear.
 
 Step 5: If errors involving SQL or QML appear when configuring in Step 4, please select the drop down menu for VTK as shown in Fig. 2.2e. The ”Enable Qt” section should already have a value of Yes, and the ”Qt ver sion” should already be specified following from Step 2. Please click on the *ENABLE V TK GUISupportQtQuick *and *ENABLE V TK GUISupportQtSQL *and set each of these values to No. Once finished please con figure one last time.
 
@@ -339,7 +339,7 @@ $ which llvm-ranlib-mp-18 *# => /opt/local/bin/llvm-ranlib-mp-18 *
 $ which clang-scan-deps-mp-18 *# => /opt/local/bin/clang-scan-deps-mp-18 *
 ```
 
-When using the CMake GUI, manually assign each of these variables. [A](class_a) visual example of where these entries must be corrected is shown in Figure 2.3.
+When using the CMake GUI, manually assign each of these variables. A visual example of where these entries must be corrected is shown in Figure 2.3.
 
 
 |  |
@@ -448,7 +448,7 @@ Within the simulation folder you have opened you will see a python script called
 # python3 generateInputFiles.py 
 ```
 
-This will create an “inputFiles” folder as well as an “evl” and “F” folder. The inputFiles folder will contain all inputs to the simulation, such as material, initial microstructure, and simulation parameters meanwhile the evl and F folders will contain the output data. For example, the F folder will contain data related to plastic strain, strain rates, glissile dislocation density, etc, for all time steps. The evl folders will contain specific information from each time step with nodal information such as node ID, velocities, positions and loop information such as burgers vector, area, etc. Within the “inputFiles” folder now, “Polycrystal.txt” was created is to select things such as domain size, crystal rotation, and mesh size. “DD.txt” is where one can control simulation parameters such as time step integration method, desired physics to include, as well as what data gets output to evl and F files. “ElasticDeformation.txt” is where the user can specify external displacement or loads to the simulation domain. The material files are where irradiation defect properties are stored as well as energetic information for dislocation motion. Once the simulation has been properly set up to the desired microstructure, dynamics parameters, and material parameters, simulations can now be run by creating the microstructure, running the dynamics, and finally visualizing the results with [MicrostructureGenerator](classmodel_1_1_microstructure_generator), DDomp, and DDqt, respectively. We direct you to choose one of the tutorials included in Chapter 5 to run a simulation. [A](class_a) more general use of the tools is outlined in the remainder of the section. If it is your first time running the newest version of MoDELib2 it is recommended to follow a tutorial. [A](class_a) general use of the tools is outlined below.
+This will create an “inputFiles” folder as well as an “evl” and “F” folder. The inputFiles folder will contain all inputs to the simulation, such as material, initial microstructure, and simulation parameters meanwhile the evl and F folders will contain the output data. For example, the F folder will contain data related to plastic strain, strain rates, glissile dislocation density, etc, for all time steps. The evl folders will contain specific information from each time step with nodal information such as node ID, velocities, positions and loop information such as burgers vector, area, etc. Within the “inputFiles” folder now, “Polycrystal.txt” was created is to select things such as domain size, crystal rotation, and mesh size. “DD.txt” is where one can control simulation parameters such as time step integration method, desired physics to include, as well as what data gets output to evl and F files. “ElasticDeformation.txt” is where the user can specify external displacement or loads to the simulation domain. The material files are where irradiation defect properties are stored as well as energetic information for dislocation motion. Once the simulation has been properly set up to the desired microstructure, dynamics parameters, and material parameters, simulations can now be run by creating the microstructure, running the dynamics, and finally visualizing the results with [MicrostructureGenerator](classmodel_1_1_microstructure_generator), DDomp, and DDqt, respectively. We direct you to choose one of the tutorials included in Chapter 5 to run a simulation. A more general use of the tools is outlined in the remainder of the section. If it is your first time running the newest version of MoDELib2 it is recommended to follow a tutorial. A general use of the tools is outlined below.
 
 
 ## MicrostructureGenerator
@@ -500,7 +500,7 @@ Step 1: Travel to the DDqt build directory. Call the executable with ./DDqt as f
 # ./DDqt 
 ```
 
-Step 2: [A](class_a) new window will appear. In the new window, click on the file tab, and direct the filepath to the tutorial folder containing the data you wish to visualize. Note that the evl directory must contain evl 0.txt in order to see a dislocation configuration.
+Step 2: A new window will appear. In the new window, click on the file tab, and direct the filepath to the tutorial folder containing the data you wish to visualize. Note that the evl directory must contain evl 0.txt in order to see a dislocation configuration.
 
 There are a number of tabs available for you to augment the visualization of the dislocation configuration. Current capabilities include visualization of Peach-Koehler forces, stacking fault forces, among other tools. To visualize sequential timesteps, utilize the arrows provided beside the step number over the tools seen on the left-hand side of the DDqt window. The number in the center indicates the timestep of the currently visualized file, while the number beside the double arrow indicates how many timesteps to jump forward/backward.
 
@@ -513,7 +513,7 @@ There are a number of tabs available for you to augment the visualization of the
 
 ### Dislocation Dipoles
 
-[A](class_a) dislocation dipole consists of two dislocations with opposite Burgers vectors, typically separated by a small distance in a glide plane. These dipoles form naturally in materials due to thermal fluctuations, applied stress, or interactions with obstacles. Dipole simulations provide controlled test cases for validating DDD models against theoretical predictions and experimental observations. As a first tutorial with MoDELib2, we will perform a simulation of dislocation dipoles in Tungsten. We will first look at the generateInputFiles.py script to understand the simulation inputs. The first section of the python script will copy the DD.txt from /MoDELib2/Library/ into the inputFiles folder. The first few lines of the python script contained in the Tungsten Dipoles tutorial folder look as such:
+A dislocation dipole consists of two dislocations with opposite Burgers vectors, typically separated by a small distance in a glide plane. These dipoles form naturally in materials due to thermal fluctuations, applied stress, or interactions with obstacles. Dipole simulations provide controlled test cases for validating DDD models against theoretical predictions and experimental observations. As a first tutorial with MoDELib2, we will perform a simulation of dislocation dipoles in Tungsten. We will first look at the generateInputFiles.py script to understand the simulation inputs. The first section of the python script will copy the DD.txt from /MoDELib2/Library/ into the inputFiles folder. The first few lines of the python script contained in the Tungsten Dipoles tutorial folder look as such:
 
 
 
@@ -556,7 +556,7 @@ Where we first can control the number of simulation steps with Nsteps, currently
 # setInputVariable('input'+DDfile,'outputQuadraturePoints','1') # output quadrature data 
 ```
 
-Where the glideSolverType and climbSolverType define the numerical methods used to solve for dislocation glide and climb motion. glideSolverType= “Galerkin” specifies that the Galerkin method will be used to solve for the glide motion of dislocations. climbSolverType=“none” indicates that no explicit climb mechanism is considered in this simulation. The climb solvers can be included if diffusion-driven dislocation motion is of interest, as outlined in the next tutorial. The “quadPerLength” parameter controls the quadrature resolution for segment interactions. [A](class_a) value of 0.1 means that quadrature points are spaced at 0.1 times the characteristic segment length. The length is expressed in Burgers vectors (b), meaning a value of 0.1 implies one quadrature point every 10 Burgers vectors. This affects the accuracy of force calculations along curved dislocation segments. The “alphaLineTension” is a dimensionless scale factor for line tension effects. [A](class_a) value of 1 means that default material-dependent line tension values are used, which influences the force balance and stability of dislocation segments. “remeshFrequency” controls how often the dislocation network is remeshed (i.e., how frequently segment sizes are adjusted for numerical stability and accuracy). [A](class_a) value of 0 means no re-meshing, so segment lengths remain fixed. If re-meshing is enabled, “Lmin” and “Lmax” define the minimum and maximum segment lengths (in units of Burgers vectors) for discretizing the dislocation network. Lmin = 10 means that dislocation segments will not be refined below 10 Burgers vectors in length. Lmax = 15 ensures that segments do not exceed 15 Burgers vectors, preventing overly coarse discretization. The “outputFrequency” defines how often the simulation outputs data. [A](class_a) value of 10 means that simulation outputs are written every 10 time steps in the evl folders. This balances storage efficiency and post-processing resolution. Finally “outputQuadraturePoints” ensures that quadrature data is included in the output files, which can be useful for post-processing stress fields, forces, and other detailed calculations. This information is stored in the “ddAux” files contained within the evl folder. The material properties required for the simulation are stored in a file named W.txt. This file is initially copied from the Library/Materials directory into the simulation’s inputFiles folder. If necessary, modifica tions can be made to this local copy. The python script contains the following lines:
+Where the glideSolverType and climbSolverType define the numerical methods used to solve for dislocation glide and climb motion. glideSolverType= “Galerkin” specifies that the Galerkin method will be used to solve for the glide motion of dislocations. climbSolverType=“none” indicates that no explicit climb mechanism is considered in this simulation. The climb solvers can be included if diffusion-driven dislocation motion is of interest, as outlined in the next tutorial. The “quadPerLength” parameter controls the quadrature resolution for segment interactions. A value of 0.1 means that quadrature points are spaced at 0.1 times the characteristic segment length. The length is expressed in Burgers vectors (b), meaning a value of 0.1 implies one quadrature point every 10 Burgers vectors. This affects the accuracy of force calculations along curved dislocation segments. The “alphaLineTension” is a dimensionless scale factor for line tension effects. A value of 1 means that default material-dependent line tension values are used, which influences the force balance and stability of dislocation segments. “remeshFrequency” controls how often the dislocation network is remeshed (i.e., how frequently segment sizes are adjusted for numerical stability and accuracy). A value of 0 means no re-meshing, so segment lengths remain fixed. If re-meshing is enabled, “Lmin” and “Lmax” define the minimum and maximum segment lengths (in units of Burgers vectors) for discretizing the dislocation network. Lmin = 10 means that dislocation segments will not be refined below 10 Burgers vectors in length. Lmax = 15 ensures that segments do not exceed 15 Burgers vectors, preventing overly coarse discretization. The “outputFrequency” defines how often the simulation outputs data. A value of 10 means that simulation outputs are written every 10 time steps in the evl folders. This balances storage efficiency and post-processing resolution. Finally “outputQuadraturePoints” ensures that quadrature data is included in the output files, which can be useful for post-processing stress fields, forces, and other detailed calculations. This information is stored in the “ddAux” files contained within the evl folder. The material properties required for the simulation are stored in a file named W.txt. This file is initially copied from the Library/Materials directory into the simulation’s inputFiles folder. If necessary, modifica tions can be made to this local copy. The python script contains the following lines:
 
 
 
@@ -759,4 +759,4 @@ $ :wq
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

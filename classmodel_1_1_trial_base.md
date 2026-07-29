@@ -10,7 +10,7 @@ summary: A class template that provides the base for all the expressions involvi
 
 
 
-[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  [More...](#detailed-description)
+A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern.  [More...](#detailed-description)
 
 
 `#include <TrialBase.h>`
@@ -66,7 +66,7 @@ template <typename _TrialFunctionType >
 class model::TrialBase;
 ```
 
-[A](class_a) class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
+A class template that provides the base for all the expressions involving a [TrialFunction](). The expression-template mechanism is based on the [CRTP]() pattern. 
 ## Public Types Documentation
 
 ### typedef Scalar
@@ -164,7 +164,7 @@ static inline Eigen::Matrix< double, Eigen::Dynamic, 1 > & dofVector()
 ```
 
 
-[A](class_a) column vector of the DOFs of *this.
+A column vector of the DOFs of *this.
 
 
 ### function dofs
@@ -178,7 +178,7 @@ static inline Eigen::Matrix< double, dofPerNode, 1 > dofs(
 
 nodethe FEM node 
 
-[A](class_a) vector of the degrees of freedom of the node
+A vector of the degrees of freedom of the node
 
 
 ### function dofs
@@ -192,7 +192,7 @@ static inline Eigen::Matrix< double, dofPerNode, 1 > dofs(
 
 nodethe FEM node 
 
-[A](class_a) vector of the degrees of freedom of the node
+A vector of the degrees of freedom of the node
 
 
 ### function dofs
@@ -206,7 +206,7 @@ static inline Eigen::Matrix< double, dofPerElement, 1 > dofs(
 
 elethe element 
 
-[A](class_a) vector of the degrees of freedom of *this on ele
+A vector of the degrees of freedom of *this on ele
 
 
 ### function element
@@ -270,7 +270,7 @@ static inline DirichletNodeMapType & dirichletNodeMap()
 ```
 
 
-[A](class_a) map of the nodes having a [DirichletCondition](structmodel_1_1_dirichlet_condition). The key is the global ID of the node (gID), and the value is an array of bool indicating which component is constrained.
+A map of the nodes having a [DirichletCondition](structmodel_1_1_dirichlet_condition). The key is the global ID of the node (gID), and the value is an array of bool indicating which component is constrained.
 
 
 ### function dirichletConditions
@@ -331,4 +331,4 @@ static constexpr static int dofPerElement =TypeTraits<TrialFunctionType>::dofPer
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

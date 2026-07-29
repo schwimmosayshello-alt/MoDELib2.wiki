@@ -10,7 +10,7 @@ summary: A static class template for generating quadrature abcsissas and weights
 
 
 
-[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  [More...](#detailed-description)
+A static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1.  [More...](#detailed-description)
 
 
 `#include <QuadratureRecursiveRelation.h>`
@@ -33,7 +33,7 @@ summary: A static class template for generating quadrature abcsissas and weights
 struct model::QuadratureRecursiveRelation;
 ```
 
-[A](class_a) static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
+A static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
 
 For a given quadrature rule (eg. Gauss-Legendre, Gauss-Chebyshev...), abscissas and weights can be coputed from the coefficients of the recursive relation that define the orthogonal polynomials of that rule. Recursive relations are in the form: \[ P_n(x) = (A_n*x+B_n) * P_{n-1} - C_n * P_{n-2} \] The actual coefficients \(A_n\), \(B_n\) and \(C_n\)
 
@@ -67,4 +67,4 @@ static inline Eigen::MatrixXd abcsissasAndWeights(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

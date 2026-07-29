@@ -10,7 +10,7 @@ summary: A class template that performs the sum of two BilinearWeakExpression.
 
 
 
-[A](class_a) class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  [More...](#detailed-description)
+A class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression).  [More...](#detailed-description)
 
 
 `#include <BilinearWeakSum.h>`
@@ -61,7 +61,7 @@ typename T2 >
 struct model::BilinearWeakSum;
 ```
 
-[A](class_a) class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression). 
+A class template that performs the sum of two [BilinearWeakExpression](structmodel_1_1_bilinear_weak_expression). 
 ## Public Types Documentation
 
 ### typedef TrialFunctionType
@@ -140,4 +140,4 @@ second operand
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

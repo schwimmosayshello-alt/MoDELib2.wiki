@@ -13,7 +13,7 @@ title: test
 | -------------- | -------------- |
 | def | **[plotMobility](namespacetest#function-plotmobility)**([m](triangle_8cpp#function-m) m, [mat](namespacetest#variable-mat) mat, [singleCrystal](namespacetest#variable-singlecrystal) singleCrystal, slipSystem slipSystem, [ax1](namespacetest#variable-ax1) ax1, ax2 ax2) |
 | def | **[selectMobility](namespacetest#function-selectmobility)**([materialFile](namespacetest#variable-materialfile) materialFile, [Temps](namespacetest#variable-temps) Temps, [slipSystemID](namespacetest#variable-slipsystemid) slipSystemID, [theta_deg](namespacetest#variable-theta-deg) theta_deg, [phi_deg](namespacetest#variable-phi-deg) phi_deg) |
-| def | **[plotGammaSurface](namespacetest#function-plotgammasurface)**([mat](namespacetest#variable-mat) mat, gammaSurface gammaSurface, lab lab, [pts](namespacetest#variable-pts) pts, [nc](namespacetest#variable-nc) nc, [nR](namespacetest#variable-nr) nR, [C](class_c) C) |
+| def | **[plotGammaSurface](namespacetest#function-plotgammasurface)**([mat](namespacetest#variable-mat) mat, gammaSurface gammaSurface, lab lab, [pts](namespacetest#variable-pts) pts, [nc](namespacetest#variable-nc) nc, [nR](namespacetest#variable-nr) nR, [C](namespacetest#variable-c) C) |
 
 ## Attributes
 
@@ -842,4 +842,4 @@ execution_time =  end_time - start_time;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

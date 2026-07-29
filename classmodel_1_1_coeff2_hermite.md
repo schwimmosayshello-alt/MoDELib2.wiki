@@ -54,7 +54,7 @@ static inline Eigen::Matrix< double, dim, polyCoeff > c2h(
 ```
 
 
-The [Hermite](structmodel_1_1_hermite) matrix corresponding to the polynomial coefficients [C](class_c) (coefficients in columns)
+The [Hermite](structmodel_1_1_hermite) matrix corresponding to the polynomial coefficients C (coefficients in columns)
 
 
 ### function h2c
@@ -67,7 +67,7 @@ static inline Eigen::Matrix< double, dim, polyCoeff > h2c(
 ```
 
 
-The [Hermite](structmodel_1_1_hermite) matrix corresponding to the polynomial coefficients [C](class_c) (coefficients in columns)
+The [Hermite](structmodel_1_1_hermite) matrix corresponding to the polynomial coefficients C (coefficients in columns)
 
 
 ## Public Attributes Documentation
@@ -102,4 +102,4 @@ static const Eigen::Matrix< double, polyDegree+1, polyDegree+1 > H2CT =Coeff2Her
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

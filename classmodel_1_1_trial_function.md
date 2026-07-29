@@ -36,7 +36,7 @@ Inherits from [model::TrialExpressionBase< TrialFunction< _name, _nComponents, _
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**([FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype) & fe)<br>[A](class_a) const reference of the [FiniteElement](classmodel_1_1_finite_element) over which *this is constructed.  |
+| | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**([FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype) & fe)<br>A const reference of the [FiniteElement](classmodel_1_1_finite_element) over which *this is constructed.  |
 | | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**(const [TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) & other) =delete |
 | | **[TrialFunction](classmodel_1_1_trial_function#function-trialfunction)**([TrialFunctionType](classmodel_1_1_trial_function#typedef-trialfunctiontype) && other) =default |
 | [FiniteElementType](classmodel_1_1_trial_function#typedef-finiteelementtype) & | **[fe](classmodel_1_1_trial_function#function-fe)**() const |
@@ -197,7 +197,7 @@ inline TrialFunction(
 )
 ```
 
-[A](class_a) const reference of the [FiniteElement](classmodel_1_1_finite_element) over which *this is constructed. 
+A const reference of the [FiniteElement](classmodel_1_1_finite_element) over which *this is constructed. 
 
 ### function TrialFunction
 
@@ -345,7 +345,7 @@ inline DirichletNodeMapType & dirichletNodeMap() const
 ```
 
 
-[A](class_a) map of the nodes having a [DirichletCondition](structmodel_1_1_dirichlet_condition). The key is the global ID of the node (gID), and the value is an array of bool indicating which component is constrained.
+A map of the nodes having a [DirichletCondition](structmodel_1_1_dirichlet_condition). The key is the global ID of the node (gID), and the value is an array of bool indicating which component is constrained.
 
 
 ### function dofVector
@@ -355,7 +355,7 @@ inline const Eigen::Matrix< double, Eigen::Dynamic, 1 > & dofVector() const
 ```
 
 
-[A](class_a) column vector of the DOFs of *this.
+A column vector of the DOFs of *this.
 
 
 ### function dofs
@@ -369,7 +369,7 @@ inline Eigen::Matrix< double, dofPerNode, 1 > dofs(
 
 nodethe FEM node 
 
-[A](class_a) vector of the degrees of freedom of the node
+A vector of the degrees of freedom of the node
 
 
 ### function dofs
@@ -383,7 +383,7 @@ inline Eigen::Matrix< double, dofPerNode, 1 > dofs(
 
 nodethe FEM node 
 
-[A](class_a) vector of the degrees of freedom of the node
+A vector of the degrees of freedom of the node
 
 
 ### function dofs
@@ -397,7 +397,7 @@ inline Eigen::Matrix< double, dofPerElement, 1 > dofs(
 
 elethe element 
 
-[A](class_a) vector of the degrees of freedom of *this on ele
+A vector of the degrees of freedom of *this on ele
 
 
 ### function sfm
@@ -497,4 +497,4 @@ static constexpr static int dofPerElement =TypeTraits<TrialFunctionType>::dofPer
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

@@ -40,7 +40,7 @@ inline Derived & derived()
 ```
 
 
-[A](class_a) reference to the Derived object
+A reference to the Derived object
 
 
 ### function p_derived
@@ -50,7 +50,7 @@ inline Derived * p_derived()
 ```
 
 
-[A](class_a) pointer to the Derived object
+A pointer to the Derived object
 
 
 ### function derived
@@ -60,7 +60,7 @@ inline const Derived & derived() const
 ```
 
 
-[A](class_a) const reference to the Derived object
+A const reference to the Derived object
 
 
 ### function p_derived
@@ -70,7 +70,7 @@ inline const Derived * p_derived() const
 ```
 
 
-[A](class_a) pointer to the const Derived object
+A pointer to the const Derived object
 
 
 ### function operator const Derived &
@@ -85,4 +85,4 @@ the const Derived object (cast operator)
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

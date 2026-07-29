@@ -8,7 +8,7 @@ summary: A collection of tools and utilities for use with MoDELib2.
 
 
 
-[A](class_a) collection of tools and utilities for use with MoDELib2.
+A collection of tools and utilities for use with MoDELib2.
 
 This section contains tools and utility scripts for working with MoDELib2.
 
@@ -63,4 +63,4 @@ python3 generateInputFiles.py
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:56 +0000

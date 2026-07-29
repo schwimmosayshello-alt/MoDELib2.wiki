@@ -53,10 +53,10 @@ title: Mesh/triangle.cpp
 | void | **[parsecommandline](triangle_8cpp#function-parsecommandline)**(int argc, const char ** argv, struct [behavior](structbehavior) * b) |
 | | **[for](triangle_8cpp#function-for)**() |
 | | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)-> innodefilename[0] =='\0') |
-| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".node" ) |
-| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".poly" ) |
-| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 4] , ".ele" ) |
-| | **[if](triangle_8cpp#function-if)**(![strcmp](relates_8cpp#function-strcmp)(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".area" ) |
+| | **[if](triangle_8cpp#function-if)**(!strcmp(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".node" ) |
+| | **[if](triangle_8cpp#function-if)**(!strcmp(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".poly" ) |
+| | **[if](triangle_8cpp#function-if)**(!strcmp(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 4] , ".ele" ) |
+| | **[if](triangle_8cpp#function-if)**(!strcmp(&->[->[innodefilename](triangle_8cpp#variable-innodefilename) - 5] , ".area" ) |
 | | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)-> goodangle ==1.0) |
 | [b](triangle_8cpp#variable-b)[goodangle](triangle_8cpp#variable-goodangle) * | **[if](triangle_8cpp#function-if)**([b](triangle_8cpp#variable-b)->refine &&[b](triangle_8cpp#variable-b)-> noiterationnum) |
 | | **[if](triangle_8cpp#function-if)**(![b](triangle_8cpp#variable-b)->refine &&![b](triangle_8cpp#variable-b)-> poly) |
@@ -131,7 +131,7 @@ title: Mesh/triangle.cpp
 | REAL | **[counterclockwiseadapt](triangle_8cpp#function-counterclockwiseadapt)**([vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc, REAL detsum) |
 | | **[Two_Product](triangle_8cpp#function-two-product)**([acx](triangle_8cpp#variable-acx) , [bcy](triangle_8cpp#variable-bcy) , [detleft](triangle_8cpp#variable-detleft) , [detlefttail](triangle_8cpp#variable-detlefttail) ) |
 | | **[Two_Product](triangle_8cpp#function-two-product)**([acy](triangle_8cpp#variable-acy) , [bcx](triangle_8cpp#variable-bcx) , [detright](triangle_8cpp#variable-detright) , [detrighttail](triangle_8cpp#variable-detrighttail) ) |
-| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([detleft](triangle_8cpp#variable-detleft) , [detlefttail](triangle_8cpp#variable-detlefttail) , [detright](triangle_8cpp#variable-detright) , [detrighttail](triangle_8cpp#variable-detrighttail) , [B3](triangle_8cpp#variable-b3) , [B](class_b) [2], [B](class_b) [1], [B](class_b) [0]) |
+| | **[Two_Two_Diff](triangle_8cpp#function-two-two-diff)**([detleft](triangle_8cpp#variable-detleft) , [detlefttail](triangle_8cpp#variable-detlefttail) , [detright](triangle_8cpp#variable-detright) , [detrighttail](triangle_8cpp#variable-detrighttail) , [B3](triangle_8cpp#variable-b3) , [B](triangle_8cpp#variable-b) [2], [B](triangle_8cpp#variable-b) [1], [B](triangle_8cpp#variable-b) [0]) |
 | | **[if](triangle_8cpp#function-if)**(([det](triangle_8cpp#variable-det) >=[errbound](triangle_8cpp#variable-errbound))||(-[det](triangle_8cpp#variable-det) >=[errbound](triangle_8cpp#variable-errbound)) ) |
 | | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pa](triangle_8cpp#variable-pa) [0], [pc](triangle_8cpp#function-pc) [0], [acx](triangle_8cpp#variable-acx) , [acxtail](triangle_8cpp#variable-acxtail) ) |
 | | **[Two_Diff_Tail](triangle_8cpp#function-two-diff-tail)**([pb](triangle_8cpp#variable-pb) [0], [pc](triangle_8cpp#function-pc) [0], [bcx](triangle_8cpp#variable-bcx) , [bcxtail](triangle_8cpp#variable-bcxtail) ) |
@@ -145,7 +145,7 @@ title: Mesh/triangle.cpp
 | | **[Two_Product](triangle_8cpp#function-two-product)**([acy](triangle_8cpp#variable-acy) , [bcxtail](triangle_8cpp#variable-bcxtail) , [t1](triangle_8cpp#variable-t1) , [t0](triangle_8cpp#variable-t0) ) |
 | | **[Two_Product](triangle_8cpp#function-two-product)**([acxtail](triangle_8cpp#variable-acxtail) , [bcytail](triangle_8cpp#variable-bcytail) , [s1](triangle_8cpp#variable-s1) , [s0](triangle_8cpp#variable-s0) ) |
 | | **[Two_Product](triangle_8cpp#function-two-product)**([acytail](triangle_8cpp#variable-acytail) , [bcxtail](triangle_8cpp#variable-bcxtail) , [t1](triangle_8cpp#variable-t1) , [t0](triangle_8cpp#variable-t0) ) |
-| | **[return](triangle_8cpp#function-return)**([D](class_d) [Dlength - 1]) |
+| | **[return](triangle_8cpp#function-return)**([D](triangle_8cpp#variable-d) [Dlength - 1]) |
 | REAL | **[counterclockwise](triangle_8cpp#function-counterclockwise)**(struct [mesh](structmesh) * m, struct [behavior](structbehavior) * b, [vertex](triangle_8cpp#typedef-vertex) pa, [vertex](triangle_8cpp#typedef-vertex) pb, [vertex](triangle_8cpp#typedef-vertex) pc) |
 | | **[if](triangle_8cpp#function-if)**([detleft](triangle_8cpp#variable-detleft) , 0. 0) |
 | [else](triangle_8cpp#variable-else) | **[if](triangle_8cpp#function-if)**() |
@@ -30043,4 +30043,4 @@ char **argv;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

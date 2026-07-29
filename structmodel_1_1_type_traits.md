@@ -18,7 +18,7 @@ title: model::TypeTraits
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TypeTraits](structmodel_1_1_type_traits#function-typetraits)**()<br>[A](class_a) helper struct for predefinition of types in model classes.  |
+| | **[TypeTraits](structmodel_1_1_type_traits#function-typetraits)**()<br>A helper struct for predefinition of types in model classes.  |
 
 ## Detailed Description
 
@@ -35,8 +35,8 @@ struct model::TypeTraits;
 inline TypeTraits()
 ```
 
-[A](class_a) helper struct for predefinition of types in model classes. 
+A helper struct for predefinition of types in model classes. 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

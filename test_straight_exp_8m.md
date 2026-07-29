@@ -19,7 +19,7 @@ title: manual_beta/testStraightExp.m
 
 |                | Name           |
 | -------------- | -------------- |
-| [close](structcmd_8h#function-close) all clear all clc | **[a](test_straight_exp_8m#variable-a)**  |
+| close all clear all clc | **[a](test_straight_exp_8m#variable-a)**  |
 | | **[t](test_straight_exp_8m#variable-t)**  |
 | | **[N](test_straight_exp_8m#variable-n)**  |
 | | **[Ax](test_straight_exp_8m#variable-ax)**  |
@@ -247,4 +247,4 @@ axis equal
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:50 +0000
+Updated on 2026-07-29 at 15:53:55 +0000

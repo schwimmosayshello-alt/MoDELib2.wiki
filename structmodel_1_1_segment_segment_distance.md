@@ -174,13 +174,13 @@ SegmentSegmentDistance(
 ```
 
 
-[A](class_a)start point of first segment 
+Astart point of first segment 
 
-[B](class_b)end point of first segment 
+Bend point of first segment 
 
-[C](class_c)start point of second segment 
+Cstart point of second segment 
 
-[D](class_d)end point of second segment
+Dend point of second segment
 
 
 ### function intersectionSegment
@@ -350,4 +350,4 @@ const VectorDim x1;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:48 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

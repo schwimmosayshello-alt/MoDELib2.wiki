@@ -30,7 +30,7 @@ class model::SparseNullSpace;
 ```
 
 
-Class template for the calculation of the null space of a sparse matrix based on the sparse QR decomposition. The input matrix [C](class_c) is decomposed as [C](class_c)=[Y Z], where Y is a full-rank matrix and Z is a ba
+Class template for the calculation of the null space of a sparse matrix based on the sparse QR decomposition. The input matrix C is decomposed as C=[Y Z], where Y is a full-rank matrix and Z is a ba
 
 The solution strategy for this 
 
@@ -65,4 +65,4 @@ inline const SparseMatrixType & matrixY() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000

@@ -21,7 +21,7 @@ title: model::CTM
 | constexpr int | **[binomial](structmodel_1_1_c_t_m#function-binomial)**(int N, int k) |
 | constexpr int | **[factorial](structmodel_1_1_c_t_m#function-factorial)**(int n) |
 | constexpr size_t | **[gcd](structmodel_1_1_c_t_m#function-gcd)**(size_t A, size_t B) |
-| constexpr int | **[pow](structmodel_1_1_c_t_m#function-pow)**(int x, int n)<br>[A](class_a) compile-time implementation of the power function.  |
+| constexpr int | **[pow](structmodel_1_1_c_t_m#function-pow)**(int x, int n)<br>A compile-time implementation of the power function.  |
 
 ## Public Functions Documentation
 
@@ -44,7 +44,7 @@ static inline constexpr int factorial(
 ```
 
 
-[A](class_a) compile-time implementation of the factorial function 
+A compile-time implementation of the factorial function 
 
 
 ### function gcd
@@ -57,7 +57,7 @@ static inline constexpr size_t gcd(
 ```
 
 
-\bief [A](class_a) compile-time calculation of the Greater Common Divisors (gcd).
+\bief A compile-time calculation of the Greater Common Divisors (gcd).
 
 
 ### function pow
@@ -69,8 +69,8 @@ static inline constexpr int pow(
 )
 ```
 
-[A](class_a) compile-time implementation of the power function. 
+A compile-time implementation of the power function. 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:48:49 +0000
+Updated on 2026-07-29 at 15:53:54 +0000
