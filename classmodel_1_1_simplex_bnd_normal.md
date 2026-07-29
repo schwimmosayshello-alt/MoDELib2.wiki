@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_simplex_bnd_normal__coll__graph.jpg)
 title: model::SimplexBndNormal
 
 ---
@@ -63,4 +65,4 @@ static constexpr static int dim =3;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

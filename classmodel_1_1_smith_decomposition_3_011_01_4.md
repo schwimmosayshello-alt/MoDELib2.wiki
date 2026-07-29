@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_smith_decomposition_3_011_01_4__coll__graph.jpg)
 title: model::SmithDecomposition< 1 >
 
 ---
@@ -71,4 +73,4 @@ inline const MatrixNi & matrixY() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_simplex_observer_recursion_3_01dim_00_010_01_4__inherit__graph.jpg)
 title: model::SimplexObserverRecursion< dim, 0 >
 
 ---
@@ -63,4 +65,4 @@ inline void info() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

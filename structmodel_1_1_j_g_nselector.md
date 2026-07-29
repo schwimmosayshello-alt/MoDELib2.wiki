@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_j_g_nselector__coll__graph.jpg)
 title: model::JGNselector
 
 ---
@@ -39,4 +41,4 @@ static inline Eigen::Matrix< double, dim, 1 > jGN(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

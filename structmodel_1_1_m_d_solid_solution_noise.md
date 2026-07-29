@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_m_d_solid_solution_noise__inherit__graph.jpg)
 title: model::MDSolidSolutionNoise
 
 ---
@@ -254,4 +256,4 @@ REAL_SCALAR fftScaleFactor;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

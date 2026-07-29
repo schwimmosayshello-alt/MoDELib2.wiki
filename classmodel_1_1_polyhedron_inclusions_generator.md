@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_polyhedron_inclusions_generator__coll__graph.jpg)
 title: model::PolyhedronInclusionsGenerator
 
 ---
@@ -47,4 +49,4 @@ const bool allowOverlap;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_j_g_nselector_3_011_01_4__coll__graph.jpg)
 title: model::JGNselector< 1 >
 
 ---
@@ -32,4 +34,4 @@ static inline double jGN(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

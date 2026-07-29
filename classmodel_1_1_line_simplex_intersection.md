@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_line_simplex_intersection__coll__graph.jpg)
 title: model::LineSimplexIntersection
 
 ---
@@ -42,4 +44,4 @@ static std::map< float, VectorDim > lineTriangleIntersection(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

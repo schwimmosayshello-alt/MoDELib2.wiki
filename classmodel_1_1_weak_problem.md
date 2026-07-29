@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_weak_problem__coll__graph.jpg)
 title: model::WeakProblem
 
 ---
@@ -196,4 +198,4 @@ Eigen::VectorXd x;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_single_glide_plane_actor__coll__graph.jpg)
 title: model::SingleGlidePlaneActor
 
 ---
@@ -103,4 +105,4 @@ std::shared_ptr< GlidePlaneBase > planeBase;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

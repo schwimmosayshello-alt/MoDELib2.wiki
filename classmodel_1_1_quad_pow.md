@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_quad_pow__coll__graph.jpg)
 title: model::QuadPow
 
 ---
@@ -54,4 +56,4 @@ static const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > dduPow =QuadPow<p
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

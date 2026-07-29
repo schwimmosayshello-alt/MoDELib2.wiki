@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_symmetric_voigt_traits__coll__graph.jpg)
 title: model::SymmetricVoigtTraits
 
 ---
@@ -122,4 +124,4 @@ const VoigtSizeMatrixType tensorIndex;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_sutherland_hodgman__coll__graph.jpg)
 title: model::SutherlandHodgman
 
 ---
@@ -33,4 +35,4 @@ static inline constexpr static std::vector< PointType > clip(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

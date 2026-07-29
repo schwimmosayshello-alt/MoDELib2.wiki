@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_fixed_dirichlet_solver__coll__graph.jpg)
 title: model::FixedDirichletSolver
 
 ---
@@ -97,4 +99,4 @@ const bool use_directSolver;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

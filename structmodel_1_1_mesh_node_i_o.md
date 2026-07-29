@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_mesh_node_i_o__coll__graph.jpg)
 title: model::MeshNodeIO
 
 ---
@@ -125,4 +127,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

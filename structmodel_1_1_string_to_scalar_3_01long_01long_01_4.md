@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_string_to_scalar_3_01long_01long_01_4__coll__graph.jpg)
 title: model::StringToScalar< long long >
 
 ---
@@ -31,4 +33,4 @@ static inline long long toScalar(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

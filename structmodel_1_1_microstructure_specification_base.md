@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_microstructure_specification_base__inherit__graph.jpg)
 title: model::MicrostructureSpecificationBase
 
 ---
@@ -108,4 +110,4 @@ const std::unique_ptr< TextFileParser > parser;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

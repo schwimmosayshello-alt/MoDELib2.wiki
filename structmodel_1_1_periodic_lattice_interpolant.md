@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_periodic_lattice_interpolant__coll__graph.jpg)
 title: model::PeriodicLatticeInterpolant
 
 ---
@@ -274,4 +276,4 @@ const Eigen::Matrix< double, Eigen::Dynamic, 2 > sinCosCoeffs;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

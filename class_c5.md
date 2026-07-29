@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/class_c5__coll__graph.jpg)
 title: C5
 summary: class C5 in the third group. 
 
@@ -14,4 +16,4 @@ class [C5]() in [the third group]().
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

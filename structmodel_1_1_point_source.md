@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_point_source__coll__graph.jpg)
 title: model::PointSource
 summary: A class template that... 
 
@@ -22,4 +24,4 @@ struct model::PointSource;
 [A](class_a) class template that... 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

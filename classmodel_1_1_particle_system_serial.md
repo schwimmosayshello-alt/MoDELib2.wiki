@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_particle_system_serial__inherit__graph.jpg)
 title: model::ParticleSystemSerial
 summary: Serial Version (openMP only) 
 
@@ -154,4 +156,4 @@ Operator<< use ParticleType-specific operator<<
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_particle_system__inherit__graph.jpg)
 title: model::ParticleSystem
 summary: Class template that stores _ParticleType objects organized in SpatialCell(s) and computes nearest-neighbor and far-field interactions among them. 
 
@@ -79,4 +81,4 @@ Dummy static function, does nothing
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

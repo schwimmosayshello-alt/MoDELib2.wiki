@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_stars_and_bars__coll__graph.jpg)
 title: model::StarsAndBars
 
 ---
@@ -69,4 +71,4 @@ static constexpr int r2 =CombinationWithRepetition<N-1,k-j>::value;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

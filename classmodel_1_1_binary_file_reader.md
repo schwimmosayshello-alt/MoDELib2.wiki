@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_binary_file_reader__inherit__graph.jpg)
 title: model::BinaryFileReader
 summary: A class template that reads generic binary files containing arrays of DataType elements. 
 
@@ -70,4 +72,4 @@ The number of bytes in the file read
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

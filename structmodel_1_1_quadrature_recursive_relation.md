@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_quadrature_recursive_relation__coll__graph.jpg)
 title: model::QuadratureRecursiveRelation
 summary: A static class template for generating quadrature abcsissas and weights for arbitrary-order and rule in dimension 1. 
 
@@ -65,4 +67,4 @@ static inline Eigen::MatrixXd abcsissasAndWeights(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

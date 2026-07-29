@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_model_m_p_ibase__inherit__graph.jpg)
 title: model::ModelMPIbase
 
 ---
@@ -99,4 +101,4 @@ static inline const std::string & processorName()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

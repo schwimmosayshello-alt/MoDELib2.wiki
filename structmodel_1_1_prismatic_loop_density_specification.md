@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_prismatic_loop_density_specification__inherit__graph.jpg)
 title: model::PrismaticLoopDensitySpecification
 
 ---
@@ -125,4 +127,4 @@ std::vector< int > allowedSlipSystemIDs;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

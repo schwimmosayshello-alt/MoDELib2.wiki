@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_gmsh_reader__inherit__graph.jpg)
 title: model::GmshReader
 
 ---
@@ -188,4 +190,4 @@ std::map< int, size_t > numberElementsByType;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

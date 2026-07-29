@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/class_enum___test__coll__graph.jpg)
 title: Enum_Test
 
 ---
@@ -58,4 +60,4 @@ Another enum, with inline docs
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

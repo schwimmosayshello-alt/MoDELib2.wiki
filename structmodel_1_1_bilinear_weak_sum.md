@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_bilinear_weak_sum__inherit__graph.jpg)
 title: model::BilinearWeakSum
 summary: A class template that performs the sum of two BilinearWeakExpression. 
 
@@ -138,4 +140,4 @@ second operand
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

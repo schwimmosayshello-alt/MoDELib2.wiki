@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_field_data_pnt__coll__graph.jpg)
 title: model::FieldDataPnt
 
 ---
@@ -148,4 +150,4 @@ std::vector< Eigen::Matrix< double, ClusterDynamicsParameters< 3 >::iSize, 1 > >
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

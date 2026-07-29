@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_h_e_xlattice_3_013_01_4__coll__graph.jpg)
 title: model::HEXlattice< 3 >
 
 ---
@@ -159,4 +161,4 @@ static constexpr int dim =3;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_mesh_boundary_segment__inherit__graph.jpg)
 title: model::MeshBoundarySegment
 summary: Class template representing a straight line at the intersection of PlanarMeshFaces. 
 
@@ -160,4 +162,4 @@ const VectorDim outNormal;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/class_doxybook2_1_1_renderer__coll__graph.jpg)
 title: Doxybook2::Renderer
 
 ---
@@ -65,4 +67,4 @@ std::string render(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

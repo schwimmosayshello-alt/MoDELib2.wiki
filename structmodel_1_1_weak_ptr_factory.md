@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_weak_ptr_factory__inherit__graph.jpg)
 title: model::WeakPtrFactory
 
 ---
@@ -108,4 +110,4 @@ inline SharedPtrType clone(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

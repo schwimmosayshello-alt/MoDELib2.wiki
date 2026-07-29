@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/class_fn___test__coll__graph.jpg)
 title: Fn_Test
 summary: Fn_Test class. 
 
@@ -57,4 +59,4 @@ const char * member(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

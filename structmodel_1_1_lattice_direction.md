@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_lattice_direction__inherit__graph.jpg)
 title: model::LatticeDirection
 
 ---
@@ -267,4 +269,4 @@ LatticeDirection(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

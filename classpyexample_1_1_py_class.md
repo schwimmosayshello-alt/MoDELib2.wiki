@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classpyexample_1_1_py_class__coll__graph.jpg)
 title: pyexample::PyClass
 summary: Documentation for a class. 
 
@@ -72,4 +74,4 @@ static int classVar =  0;;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

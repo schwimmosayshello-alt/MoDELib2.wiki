@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_fill_c2_h0_3_01_p_00_01i_00_01i_01_4__inherit__graph.jpg)
 title: model::FillC2H0< P, i, i >
 
 ---
@@ -58,4 +60,4 @@ inline FillC2H0(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

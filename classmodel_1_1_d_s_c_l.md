@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_d_s_c_l__inherit__graph.jpg)
 title: model::DSCL
 
 ---
@@ -134,4 +136,4 @@ DSCL(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

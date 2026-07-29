@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_d_d_field_widget__inherit__graph.jpg)
 title: model::DDFieldWidget
 
 ---
@@ -232,4 +234,4 @@ const DefectiveCrystal< 3 > & defectiveCrystal;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

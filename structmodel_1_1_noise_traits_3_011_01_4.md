@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_noise_traits_3_011_01_4__coll__graph.jpg)
 title: model::NoiseTraits< 1 >
 
 ---
@@ -96,4 +98,4 @@ static inline NoiseType squared(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

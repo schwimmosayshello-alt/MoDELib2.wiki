@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_r_l_l_l__coll__graph.jpg)
 title: model::RLLL
 
 ---
@@ -75,4 +77,4 @@ const Eigen::Matrix< long int, Eigen::Dynamic, Eigen::Dynamic > & unimodularMatr
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

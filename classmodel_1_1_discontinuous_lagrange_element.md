@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_discontinuous_lagrange_element__inherit__graph.jpg)
 title: model::DiscontinuousLagrangeElement
 summary: Class template for a Lagrange finite element of degree p on a d-dimensional Simplex. 
 
@@ -377,4 +379,4 @@ The matrix of nodal coordinates.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_planar_spline_implicitization__coll__graph.jpg)
 title: model::PlanarSplineImplicitization
 summary: Class template that determines the implicit equation det $\left(\mathbf{M}_xX+\mathbf{M}_yY+\mathbf{M}_c\right)=0$ of a planar spline of arbitrary degree and computes intersections with other splines of also arbitrary degree. 
 
@@ -132,4 +134,4 @@ static double physTol =DBL_MAX;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

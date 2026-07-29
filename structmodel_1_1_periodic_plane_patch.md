@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_periodic_plane_patch__inherit__graph.jpg)
 title: model::PeriodicPlanePatch
 
 ---
@@ -323,4 +325,4 @@ const std::shared_ptr< GlidePlane< dim > > glidePlane;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

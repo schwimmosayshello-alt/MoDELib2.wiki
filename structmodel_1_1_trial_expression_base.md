@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_trial_expression_base__inherit__graph.jpg)
 title: model::TrialExpressionBase
 summary: A class template that provides the base for all the expressions involving a TrialFunction. The expression-template mechanism is based on the CRTP pattern. 
 
@@ -131,4 +133,4 @@ inline TrialDomainView< Derived, 1 > onBoundary() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

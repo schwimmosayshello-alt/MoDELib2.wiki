@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_glide_plane_base__inherit__graph.jpg)
 title: model::GlidePlaneBase
 
 ---
@@ -299,4 +301,4 @@ const std::shared_ptr< GammaSurface > gammaSurface;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

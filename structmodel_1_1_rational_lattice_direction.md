@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_rational_lattice_direction__coll__graph.jpg)
 title: model::RationalLatticeDirection
 
 ---
@@ -386,4 +388,4 @@ const Rational< IntScalarType > rat;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_uniform_open_3_011_00_01q_order_01_4__coll__graph.jpg)
 title: model::UniformOpen< 1, qOrder >
 summary: UniformOpen<1,N> places quadrature points at the barycenter of equal subdivisions of size 1/N of the unit interval, that is q_i = 0.5/N + i/N (1=0...N-1) 
 
@@ -38,4 +40,4 @@ static inline Eigen::Matrix< double, 2, qOrder > abcsissasAndWeights()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

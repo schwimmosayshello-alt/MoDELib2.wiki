@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_compare_vectors_by_component_3_01_t_00_011_00_01_precision_type_01_4__coll__graph.jpg)
 title: model::CompareVectorsByComponent< T, 1, PrecisionType >
 
 ---
@@ -40,4 +42,4 @@ inline bool operator()(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

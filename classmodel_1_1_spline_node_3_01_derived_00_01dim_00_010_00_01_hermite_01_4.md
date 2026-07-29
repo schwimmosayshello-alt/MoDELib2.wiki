@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_spline_node_3_01_derived_00_01dim_00_010_00_01_hermite_01_4__coll__graph.jpg)
 title: model::SplineNode< Derived, dim, 0, Hermite >
 
 ---
@@ -127,4 +129,4 @@ static constexpr static int NdofXnode =dim;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

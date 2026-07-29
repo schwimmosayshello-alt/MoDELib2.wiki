@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_l_p_tpartitioner__inherit__graph.jpg)
 title: model::LPTpartitioner
 summary: Template implementation of the Longest Processing Time (LPT) algorithm for task partiotioning. 
 
@@ -159,4 +161,4 @@ static bool partitionIsValid =false;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

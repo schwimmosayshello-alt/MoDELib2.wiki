@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_type_traits_3_01_dislocation_segment_3_01dim_01_4_01_4__inherit__graph.jpg)
 title: model::TypeTraits< DislocationSegment< dim > >
 
 ---
@@ -55,4 +57,4 @@ struct model::TypeTraits< DislocationSegment< dim > >;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

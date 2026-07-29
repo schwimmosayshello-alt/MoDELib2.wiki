@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_grain_boundary_dissociation__inherit__graph.jpg)
 title: model::GrainBoundaryDissociation
 
 ---
@@ -63,4 +65,4 @@ static bool use_GBdissociation =false;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

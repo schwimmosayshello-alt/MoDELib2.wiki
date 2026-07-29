@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_hermite__coll__graph.jpg)
 title: model::Hermite
 
 ---
@@ -14,4 +16,4 @@ title: model::Hermite
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

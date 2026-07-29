@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_point_source_3_01_derived_00_01__dim_01_4__inherit__graph.jpg)
 title: model::PointSource< Derived, _dim >
 
 ---
@@ -67,4 +69,4 @@ Pinthe position of this [PointSource](structmodel_1_1_point_source) Constructor 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

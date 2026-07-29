@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_c_r_t_p__inherit__graph.jpg)
 title: model::CRTP
 summary: Implementation of the Curiously Recurring Template Pattern (CRTP). CRTP achieves static polyphormism by offerings access to the derived class within the base class. 
 
@@ -115,4 +117,4 @@ inline const Derived * p_derived() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

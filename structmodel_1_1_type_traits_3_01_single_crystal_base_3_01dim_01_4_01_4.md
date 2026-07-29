@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_type_traits_3_01_single_crystal_base_3_01dim_01_4_01_4__coll__graph.jpg)
 title: model::TypeTraits< SingleCrystalBase< dim > >
 
 ---
@@ -68,4 +70,4 @@ typedef std::map<size_t,std::shared_ptr<SecondPhase<dim> > > model::TypeTraits< 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

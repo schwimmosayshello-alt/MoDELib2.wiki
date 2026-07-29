@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_trial_sum__inherit__graph.jpg)
 title: model::TrialSum
 summary: A class template that performs the sum of two TrialExpressionBase. 
 
@@ -102,4 +104,4 @@ static constexpr static int rows =T1::rows;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

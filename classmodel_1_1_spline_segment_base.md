@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_spline_segment_base__coll__graph.jpg)
 title: model::SplineSegmentBase
 
 ---
@@ -22,4 +24,4 @@ class model::SplineSegmentBase;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

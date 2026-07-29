@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_null_space_solver__coll__graph.jpg)
 title: model::NullSpaceSolver
 
 ---
@@ -110,4 +112,4 @@ the matrix Y which is used to compute to solution as x=Y*y+Z*z
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

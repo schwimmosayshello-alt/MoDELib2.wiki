@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_second_order_reaction__inherit__graph.jpg)
 title: model::SecondOrderReaction
 
 ---
@@ -168,4 +170,4 @@ const Eigen::Matrix< double, rows, 1 > outFactors;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_tensor_to_voigt__coll__graph.jpg)
 title: model::TensorToVoigt
 
 ---
@@ -40,4 +42,4 @@ static inline int t2v(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

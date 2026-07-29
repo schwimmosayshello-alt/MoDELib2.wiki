@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_quadrature_dynamic_3_01dim_00_01_quadrature_rule_00_01order_00_01other_orders_8_8_8_01_4__coll__graph.jpg)
 title: model::QuadratureDynamic< dim, QuadratureRule, order, otherOrders... >
 
 ---
@@ -198,4 +200,4 @@ static const std::set< int > orderSet =QuadratureDynamic<dim,QuadratureRule,orde
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

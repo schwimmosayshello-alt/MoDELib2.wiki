@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_linear_weak_list__inherit__graph.jpg)
 title: model::LinearWeakList
 
 ---
@@ -120,4 +122,4 @@ const _IntegrationListType & list;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

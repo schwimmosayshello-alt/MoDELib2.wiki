@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_gauss_legendre_recursive_relation__coll__graph.jpg)
 title: model::GaussLegendreRecursiveRelation
 summary: The P_n(x) = (2n-1)/n * x * P_(n-1) - (n-1)/n * P_(n-2) 
 
@@ -72,4 +74,4 @@ The coefficient c.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

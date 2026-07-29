@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_instance_count__inherit__graph.jpg)
 title: model::InstanceCount
 summary: A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
 
@@ -79,4 +81,4 @@ static inline size_t & counter()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

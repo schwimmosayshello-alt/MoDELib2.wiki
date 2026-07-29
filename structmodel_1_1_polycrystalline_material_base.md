@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_polycrystalline_material_base__inherit__graph.jpg)
 title: model::PolycrystallineMaterialBase
 
 ---
@@ -279,4 +281,4 @@ const std::set< std::string > enabledSecondPhases;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

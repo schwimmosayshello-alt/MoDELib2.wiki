@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_uniform_open_3_012_00_01q_order_01_4__coll__graph.jpg)
 title: model::UniformOpen< 2, qOrder >
 summary: UniformOpen<2,N> places quadrature points at the barycenter N^2 self-similar subdivisions of the unit triangle. 
 
@@ -38,4 +40,4 @@ static inline Eigen::Matrix< double, 3, qOrder > abcsissasAndWeights()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

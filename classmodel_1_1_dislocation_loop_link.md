@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_dislocation_loop_link__inherit__graph.jpg)
 title: model::DislocationLoopLink
 
 ---
@@ -234,4 +236,4 @@ static int verboseDislocationLoopLink =0;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

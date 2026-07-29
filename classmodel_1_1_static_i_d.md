@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_static_i_d__inherit__graph.jpg)
 title: model::StaticID
 summary: A class template that implements a counter of the number of instances of Derived type that are created at runtime. It also provides a unique increasing static identifier (sID) for each instance. 
 
@@ -125,4 +127,4 @@ The static ID of this.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_combination_without_repetition_3_01k_00_01k_01_4__coll__graph.jpg)
 title: model::CombinationWithoutRepetition< k, k >
 
 ---
@@ -69,4 +71,4 @@ poola row vector of N values
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

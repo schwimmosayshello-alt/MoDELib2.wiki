@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_dislocation_network_remesh__coll__graph.jpg)
 title: model::DislocationNetworkRemesh
 summary: Class template that handles the nodal remesh of the DislocationNetwork. 
 
@@ -148,4 +150,4 @@ const short unsigned int remeshFrequency;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

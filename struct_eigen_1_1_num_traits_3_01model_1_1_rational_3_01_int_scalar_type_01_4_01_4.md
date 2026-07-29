@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/struct_eigen_1_1_num_traits_3_01model_1_1_rational_3_01_int_scalar_type_01_4_01_4__inherit__graph.jpg)
 title: Eigen::NumTraits< model::Rational< IntScalarType > >
 
 ---
@@ -70,4 +72,4 @@ typedef long int Eigen::NumTraits< model::Rational< IntScalarType > >::Nested;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

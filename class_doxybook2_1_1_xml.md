@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/class_doxybook2_1_1_xml__coll__graph.jpg)
 title: Doxybook2::Xml
 
 ---
@@ -79,4 +81,4 @@ inline const std::string & getPath() const
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

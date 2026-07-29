@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_integration_domain_3_01_finite_element_type_00_010_00_01q_order_00_01_quadrature_rule_01_4__inherit__graph.jpg)
 title: model::IntegrationDomain< FiniteElementType, 0, qOrder, QuadratureRule >
 
 ---
@@ -80,4 +82,4 @@ static constexpr static int domainDim =dim;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

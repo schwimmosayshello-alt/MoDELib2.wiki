@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_integer_math__coll__graph.jpg)
 title: model::IntegerMath
 
 ---
@@ -71,4 +73,4 @@ static inline IntScalarType lcm(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

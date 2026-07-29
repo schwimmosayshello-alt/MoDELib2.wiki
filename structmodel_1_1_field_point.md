@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_field_point__coll__graph.jpg)
 title: model::FieldPoint
 summary: A class template that contains the underlying FieldType data of the Derived particle. 
 
@@ -27,4 +29,4 @@ In case that MPI is used, the underlying data is not stored with the object but 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

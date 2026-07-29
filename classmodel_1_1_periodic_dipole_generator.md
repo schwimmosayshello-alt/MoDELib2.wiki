@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_periodic_dipole_generator__coll__graph.jpg)
 title: model::PeriodicDipoleGenerator
 
 ---
@@ -43,4 +45,4 @@ PeriodicDipoleGenerator(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

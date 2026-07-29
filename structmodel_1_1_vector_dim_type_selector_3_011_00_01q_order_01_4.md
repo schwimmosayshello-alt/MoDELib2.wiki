@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_vector_dim_type_selector_3_011_00_01q_order_01_4__coll__graph.jpg)
 title: model::VectorDimTypeSelector< 1, qOrder >
 
 ---
@@ -54,4 +56,4 @@ static inline const VectorDim & abscissa(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

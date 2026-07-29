@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_catmull_rom__coll__graph.jpg)
 title: model::CatmullRom
 
 ---
@@ -46,4 +48,4 @@ a map<snID,pair>, where snID is the NetworkComponent ID of a node, pair.second i
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

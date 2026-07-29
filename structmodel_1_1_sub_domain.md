@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_sub_domain__coll__graph.jpg)
 title: model::SubDomain
 
 ---
@@ -37,4 +39,4 @@ inline SubDomain()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

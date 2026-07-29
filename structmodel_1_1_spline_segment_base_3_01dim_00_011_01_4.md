@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_spline_segment_base_3_01dim_00_011_01_4__coll__graph.jpg)
 title: model::SplineSegmentBase< dim, 1 >
 
 ---
@@ -264,4 +266,4 @@ static constexpr int Ncoeff = 2*(corder+1);
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_d_d_plane_field__inherit__graph.jpg)
 title: model::DDPlaneField
 
 ---
@@ -245,4 +247,4 @@ std::shared_ptr< MeshPlane< 3 > > plane;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

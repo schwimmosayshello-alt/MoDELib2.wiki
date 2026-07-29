@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/class_doxybook2_1_1_exception__inherit__graph.jpg)
 title: Doxybook2::Exception
 
 ---
@@ -49,4 +51,4 @@ inline const char * what() const override
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

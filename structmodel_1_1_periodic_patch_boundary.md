@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_periodic_patch_boundary__inherit__graph.jpg)
 title: model::PeriodicPatchBoundary
 
 ---
@@ -781,4 +783,4 @@ const std::shared_ptr< GlidePlane< dim > > referencePlane;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_field_point_3_01_derived_00_01__dim_00_01_field_type_00_01_more_field_types_8_8_8_01_4__inherit__graph.jpg)
 title: model::FieldPoint< Derived, _dim, FieldType, MoreFieldTypes... >
 
 ---
@@ -136,4 +138,4 @@ inline void set_mpiID(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

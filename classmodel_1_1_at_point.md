@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_at_point__coll__graph.jpg)
 title: model::AtPoint
 
 ---
@@ -59,4 +61,4 @@ const Eigen::VectorXd P0;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

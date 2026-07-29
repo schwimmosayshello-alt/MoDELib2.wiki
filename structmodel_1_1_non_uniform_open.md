@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_non_uniform_open__coll__graph.jpg)
 title: model::NonUniformOpen
 summary: Class template defining the quadrature rules for determination of quadrature abscissas and weights implemented specifically for discretization of segments with QPs. 
 
@@ -39,4 +41,4 @@ inline NonUniformOpen()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/classmodel_1_1_defective_crystal__inherit__graph.jpg)
 title: model::DefectiveCrystal
 
 ---
@@ -239,4 +241,4 @@ static constexpr int dim =_dim;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

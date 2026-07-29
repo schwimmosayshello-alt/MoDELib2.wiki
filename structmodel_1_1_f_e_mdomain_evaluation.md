@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_f_e_mdomain_evaluation__inherit__graph.jpg)
 title: model::FEMdomainEvaluation
 
 ---
@@ -115,4 +117,4 @@ const double & weight;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

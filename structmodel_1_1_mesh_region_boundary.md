@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_mesh_region_boundary__inherit__graph.jpg)
 title: model::MeshRegionBoundary
 
 ---
@@ -126,4 +128,4 @@ const std::pair< int, int > regionBndID;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000

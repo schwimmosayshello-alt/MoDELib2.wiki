@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/structmodel_1_1_integration_list_3_011_00_01_point_type_01_4__inherit__graph.jpg)
 title: model::IntegrationList< 1, PointType >
 
 ---
@@ -41,4 +43,4 @@ inline IntegrationList(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:43 +0000
+Updated on 2026-07-29 at 15:38:55 +0000

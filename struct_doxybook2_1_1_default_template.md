@@ -1,4 +1,6 @@
 ---
+
+![Diagram](images/struct_doxybook2_1_1_default_template__coll__graph.jpg)
 title: Doxybook2::DefaultTemplate
 
 ---
@@ -37,4 +39,4 @@ std::vector< std::string > dependencies;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:35:44 +0000
+Updated on 2026-07-29 at 15:38:56 +0000
