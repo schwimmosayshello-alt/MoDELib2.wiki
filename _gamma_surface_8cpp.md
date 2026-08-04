@@ -62,4 +62,4 @@ double GammaSurface::misfitEnergy(const VectorLowerDim& b) const
 
 -------------------------------
 
-Updated on 2026-08-04 at 20:08:54 +0000
+Updated on 2026-08-04 at 20:14:34 +0000

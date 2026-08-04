@@ -28,9 +28,8 @@
 - [Tools](tools_page)
 
 - [Classes (full page)](Classes)
-<details>
-
 - [Files (full page)](Files)
+
 <details>
 <summary>Classes</summary>
 
@@ -621,6 +620,8 @@
 - **struct [triangulateio](structtriangulateio)**
 
 </details>
+
+<details>
 <summary>Files</summary>
 
 - **file [DD_converter.dox](_d_d__converter_8dox#file-dd-converter.dox)**
