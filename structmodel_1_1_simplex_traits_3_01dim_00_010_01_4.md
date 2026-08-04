@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_simplex_traits_3_01dim_00_010_01_4__coll__graph.jpg)
 title: model::SimplexTraits< dim, 0 >
 
 ---
@@ -119,4 +117,4 @@ static inline SimplexIDType sortID(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

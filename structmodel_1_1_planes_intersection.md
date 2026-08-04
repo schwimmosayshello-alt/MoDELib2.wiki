@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_planes_intersection__coll__graph.jpg)
 title: model::PlanesIntersection
 
 ---
@@ -114,4 +112,4 @@ const SVDsolverType svd;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

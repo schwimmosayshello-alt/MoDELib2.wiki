@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_trial_prod_rows_3_011_00_011_00_01rows2_01_4__coll__graph.jpg)
 title: model::TrialProdRows< 1, 1, rows2 >
 
 ---
@@ -38,4 +36,4 @@ static constexpr static int rows =rows2;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_numeric_precision_3_01float_01_4__coll__graph.jpg)
 title: model::NumericPrecision< float >
 
 ---
@@ -31,4 +29,4 @@ static constexpr double epsilon =FLT_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

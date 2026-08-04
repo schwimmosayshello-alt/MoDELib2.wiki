@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/classmodel_1_1_parametric_curve__coll__graph.jpg)
 title: model::ParametricCurve
 summary: Class template that computes tangent, curvature and torsion of a parametric curve $\mathbf{r}(u)$ in arbitrary dimension. 
 
@@ -143,4 +141,4 @@ inline VectorDim rm_integrand(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

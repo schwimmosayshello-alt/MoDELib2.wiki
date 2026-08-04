@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_permutation_with_repetition_3_011_01_4__coll__graph.jpg)
 title: model::PermutationWithRepetition< 1 >
 
 ---
@@ -50,4 +48,4 @@ static constexpr int k =1;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

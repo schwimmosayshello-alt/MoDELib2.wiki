@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_dislocation_field_base__coll__graph.jpg)
 title: model::DislocationFieldBase
 
 ---
@@ -66,4 +64,4 @@ Dislocation core size squared.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

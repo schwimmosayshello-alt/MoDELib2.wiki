@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_quad_pow_dynamic_3_01p_order_00_01_quadrature_rule_00_01q_order_01_4__coll__graph.jpg)
 title: model::QuadPowDynamic< pOrder, QuadratureRule, qOrder >
 
 ---
@@ -62,4 +60,4 @@ static inline const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > & dduPow(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

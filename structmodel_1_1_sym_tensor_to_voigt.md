@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_sym_tensor_to_voigt__coll__graph.jpg)
 title: model::SymTensorToVoigt
 
 ---
@@ -44,4 +42,4 @@ Lower diagonals have equation i=j+k. The k-th diagaonl has dim-k elements. So, l
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

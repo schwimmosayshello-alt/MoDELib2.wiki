@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/classmodlib_utils_1_1_a_u_x__coll__graph.jpg)
 title: modlibUtils::AUX
 
 ---
@@ -44,4 +42,4 @@ static periodicPatches = np.empty([0,0]);
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:18 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

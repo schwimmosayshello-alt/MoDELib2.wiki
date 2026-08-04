@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_boundary_simplex_3_01dim_00_010_01_4__coll__graph.jpg)
 title: model::BoundarySimplex< dim, 0 >
 
 ---
@@ -50,4 +48,4 @@ static inline bool isRegionBoundarySimplex(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

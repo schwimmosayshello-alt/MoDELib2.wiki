@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_polyhedron_inclusion_edge_i_o__coll__graph.jpg)
 title: model::PolyhedronInclusionEdgeIO
 
 ---
@@ -112,4 +110,4 @@ friend T & operator<<(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

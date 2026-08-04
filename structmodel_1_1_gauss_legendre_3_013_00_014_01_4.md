@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_gauss_legendre_3_013_00_014_01_4__coll__graph.jpg)
 title: model::GaussLegendre< 3, 4 >
 
 ---
@@ -31,4 +29,4 @@ static inline Eigen::Matrix< double, 4, 4 > abcsissasAndWeights()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

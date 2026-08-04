@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_psi___i1__coll__graph.jpg)
 title: model::Psi_I1
 
 ---
@@ -103,4 +101,4 @@ double I1_a_b_le;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

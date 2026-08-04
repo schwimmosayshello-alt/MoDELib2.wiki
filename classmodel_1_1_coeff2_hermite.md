@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/classmodel_1_1_coeff2_hermite__coll__graph.jpg)
 title: model::Coeff2Hermite
 summary: Class template that performs the transformation between the polynomial coefficient matrix $ \mathbf{C}=\left[\mathbf{c}_0\ \mathbf{c}_1\ \ldots \ \mathbf{c}_P\right]$ and the Hermite coefficient matrix $ \mathbf{H}=\left[\mathbf{r}(0),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(0),\ \mathbf{r}(1),\ \ldots \frac{d^\frac{P-1}{2}\mathbf{r}}{dt^\frac{P-1}{2}}(1)\right]$ of a spline $\mathbf{r}(u)=\sum_{i=0}^P\mathbf{c}_it^i$ of odd degree $P$, parametrized in $[0\ 1]$. 
 
@@ -102,4 +100,4 @@ static const Eigen::Matrix< double, polyDegree+1, polyDegree+1 > H2CT =Coeff2Her
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

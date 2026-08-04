@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/classmodel_1_1_dislocation_injector__coll__graph.jpg)
 title: model::DislocationInjector
 
 ---
@@ -68,4 +66,4 @@ inline void insertRandomStraightDislocation(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

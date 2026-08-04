@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_permutation_without_repetition__coll__graph.jpg)
 title: model::PermutationWithoutRepetition
 
 ---
@@ -101,4 +99,4 @@ static inline Eigen::Matrix< T, k, value(N) *CTM::pow(2, k)> permuteWithPlusMinu
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

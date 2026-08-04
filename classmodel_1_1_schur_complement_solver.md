@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/classmodel_1_1_schur_complement_solver__coll__graph.jpg)
 title: model::SchurComplementSolver
 summary: Solves the system of equations in block-form: 
 
@@ -113,4 +111,4 @@ The solution vector.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

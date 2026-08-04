@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_string_to_scalar_3_01float_01_4__coll__graph.jpg)
 title: model::StringToScalar< float >
 
 ---
@@ -33,4 +31,4 @@ static inline float toScalar(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_c_t_m__coll__graph.jpg)
 title: model::CTM
 
 ---
@@ -73,4 +71,4 @@ A compile-time implementation of the power function.
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

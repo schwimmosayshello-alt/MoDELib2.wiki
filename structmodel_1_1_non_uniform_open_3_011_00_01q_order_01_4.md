@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_non_uniform_open_3_011_00_01q_order_01_4__coll__graph.jpg)
 title: model::NonUniformOpen< 1, qOrder >
 summary: NonUniformOpen<1,N> places quadrature points at the segments such that their density is high near the end points low away from the end points. 
 
@@ -40,4 +38,4 @@ static inline Eigen::Matrix< double, 2, qOrder > abcsissasAndWeights()
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

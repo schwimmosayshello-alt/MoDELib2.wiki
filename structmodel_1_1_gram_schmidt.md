@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_gram_schmidt__coll__graph.jpg)
 title: model::GramSchmidt
 
 ---
@@ -36,4 +34,4 @@ A class template that performs a modified Gram-Schmidt (MGS) orthonormalization 
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

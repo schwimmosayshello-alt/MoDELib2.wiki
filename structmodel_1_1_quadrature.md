@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_quadrature__coll__graph.jpg)
 title: model::Quadrature
 summary: A static class template for generating quadrature abcsissas and weights for arbitrary-order and QuadratureRule and dimension. 
 
@@ -295,4 +293,4 @@ The static const member data abscissas is initialized only once when Quadrature<
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_grain_boundary_transmission_energy_model_3_011_01_4__coll__graph.jpg)
 title: model::GrainBoundaryTransmissionEnergyModel< 1 >
 
 ---
@@ -74,4 +72,4 @@ static constexpr double lambda =5.0;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/classmodel_1_1_isoparametric_mapping__coll__graph.jpg)
 title: model::IsoparametricMapping
 summary: Class template that defines the isoparametric coordinate transformation between actual and standared domain. 
 
@@ -128,4 +126,4 @@ inline Eigen::Matrix< double, dim, 1 > jGN(
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_linear_weak_assembler_3_01_linear_weak_form_type_00_011_01_4__coll__graph.jpg)
 title: model::LinearWeakAssembler< LinearWeakFormType, 1 >
 
 ---
@@ -178,4 +176,4 @@ const LinearWeakFormType & lwf;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:26 +0000

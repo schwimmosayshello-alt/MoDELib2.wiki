@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_stars_and_bars_3_01_n_00_010_00_010_01_4__coll__graph.jpg)
 title: model::StarsAndBars< N, 0, 0 >
 
 ---
@@ -53,4 +51,4 @@ static constexpr int r =CombinationWithRepetition<N,0>::value;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

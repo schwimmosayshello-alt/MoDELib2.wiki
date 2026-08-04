@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_numeric_precision__coll__graph.jpg)
 title: model::NumericPrecision
 
 ---
@@ -38,4 +36,4 @@ static constexpr T epsilon =DBL_EPSILON;
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000

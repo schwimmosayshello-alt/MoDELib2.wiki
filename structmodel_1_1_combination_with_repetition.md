@@ -1,6 +1,4 @@
 ---
-
-![Diagram](images/structmodel_1_1_combination_with_repetition__coll__graph.jpg)
 title: model::CombinationWithRepetition
 
 ---
@@ -83,4 +81,4 @@ static constexpr int value =CTM::binomial(N+k-1,k);
 
 -------------------------------
 
-Updated on 2026-07-29 at 15:56:19 +0000
+Updated on 2026-08-04 at 19:20:27 +0000
