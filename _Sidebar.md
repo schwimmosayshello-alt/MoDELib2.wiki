@@ -29,6 +29,9 @@
 
 - [Classes (full page)](Classes)
 <details>
+
+- [Files (full page)](Files)
+<details>
 <summary>Classes</summary>
 
 - **namespace [DDMobilityPy](namespace_d_d_mobility_py)**
@@ -618,9 +621,6 @@
 - **struct [triangulateio](structtriangulateio)**
 
 </details>
-
-- [Files (full page)](Files)
-<details>
 <summary>Files</summary>
 
 - **file [DD_converter.dox](_d_d__converter_8dox#file-dd-converter.dox)**
