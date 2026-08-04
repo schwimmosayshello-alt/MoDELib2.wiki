@@ -52,4 +52,4 @@ static constexpr int r =CombinationWithRepetition<N-1,k-k>::value;
 
 -------------------------------
 
-Updated on 2026-08-04 at 19:20:27 +0000
+Updated on 2026-08-04 at 19:38:12 +0000
