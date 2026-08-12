@@ -71,4 +71,4 @@ title: Quadrature/includeGaussLegendre1D.h
 
 -------------------------------
 
-Updated on 2026-08-12 at 15:50:57 +0000
+Updated on 2026-08-12 at 15:55:22 +0000
