@@ -40,4 +40,4 @@ title: Quadrature/includeGaussLegendre3D.h
 
 -------------------------------
 
-Updated on 2026-08-12 at 16:21:12 +0000
+Updated on 2026-08-12 at 16:23:41 +0000

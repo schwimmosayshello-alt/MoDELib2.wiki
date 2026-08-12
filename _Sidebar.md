@@ -63,7 +63,6 @@
 <details>
 <summary>Classes</summary>
 
-
 **namespace [DDMobilityPy](namespace_d_d_mobility_py)**
 
 <details>
@@ -652,9 +651,9 @@
 
 </details>
 
+
 <details>
 <summary>Files</summary>
-
 
 **file [DD_converter.dox](_d_d__converter_8dox#file-dd-converter.dox)**
 **file [DD_dipoleGenerator.dox](_d_d__dipole_generator_8dox#file-dd-dipolegenerator.dox)**
@@ -1827,3 +1826,4 @@
 
 
 </details>
+
