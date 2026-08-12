@@ -100,4 +100,4 @@ static const Eigen::Matrix< double, polyDegree+1, polyDegree+1 > H2CT =Coeff2Her
 
 -------------------------------
 
-Updated on 2026-08-12 at 15:55:21 +0000
+Updated on 2026-08-12 at 15:59:17 +0000
