@@ -649,7 +649,8 @@
 **namespace [test](namespacetest)**
 **struct [triangulateio](structtriangulateio)**
 
-</details>
+- </details>
+
 
 <details>
 <summary>Files</summary>
@@ -1825,3 +1826,4 @@
 
 
 </details>
+
