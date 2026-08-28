@@ -10,6 +10,7 @@
 * **file [DD_intro.dox](_d_d__intro_8dox#file-dd-intro.dox)** 
 * **file [DD_vertex.dox](_d_d__vertex_8dox#file-dd-vertex.dox)** 
 * **file [DD_visualization.dox](_d_d__visualization_8dox#file-dd-visualization.dox)** 
+* **file [Demonstration.dox](_demonstration_8dox#file-demonstration.dox)** 
 * **file [FEM_intro.dox](_f_e_m__intro_8dox#file-fem-intro.dox)** 
 * **file [Home.dox](_home_8dox#file-home.dox)** 
 * **file [Installation.dox](_installation_8dox#file-installation.dox)** 
@@ -739,4 +740,4 @@
 
 -------------------------------
 
-Updated on 2026-08-28 at 15:30:39 +0000
+Updated on 2026-08-28 at 17:54:02 +0000
