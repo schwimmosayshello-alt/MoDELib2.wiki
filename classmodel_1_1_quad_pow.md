@@ -54,4 +54,4 @@ static const Eigen::Matrix< double, Eigen::Dynamic, pOrder-1 > dduPow =QuadPow<p
 
 -------------------------------
 
-Updated on 2026-08-28 at 17:54:00 +0000
+Updated on 2026-08-28 at 17:55:27 +0000
