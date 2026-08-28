@@ -198,4 +198,4 @@ bool ShearLoopGenerator::generateSingle(MicrostructureGenerator& mg,const int& r
 
 -------------------------------
 
-Updated on 2026-08-20 at 20:47:04 +0000
+Updated on 2026-08-28 at 15:28:57 +0000
