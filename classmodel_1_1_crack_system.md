@@ -95,4 +95,4 @@ The stress field in the [DefectiveCrystal](classmodel_1_1_defective_crystal) at 
 
 -------------------------------
 
-Updated on 2026-08-28 at 17:55:26 +0000
+Updated on 2026-09-04 at 15:28:05 +0000

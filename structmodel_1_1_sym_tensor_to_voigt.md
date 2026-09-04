@@ -42,4 +42,4 @@ Lower diagonals have equation i=j+k. The k-th diagaonl has dim-k elements. So, l
 
 -------------------------------
 
-Updated on 2026-08-28 at 17:55:27 +0000
+Updated on 2026-09-04 at 15:28:05 +0000

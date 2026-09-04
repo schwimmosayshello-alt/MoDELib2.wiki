@@ -12,6 +12,8 @@
 
 [The Dislocation Dynamics Viewer](_d_d_visualization)
 
+[Demonstration](_demo)
+
 [Finite Element Method (FEM)](_f_e_m_intro)
 
 [Simplicial Mesh module](_mesh_intro)
@@ -1218,6 +1220,8 @@
 **file [DD_vertex.dox](_d_d__vertex_8dox#file-dd-vertex.dox)**
 
 **file [DD_visualization.dox](_d_d__visualization_8dox#file-dd-visualization.dox)**
+
+**file [Demonstration.dox](_demonstration_8dox#file-demonstration.dox)**
 
 **file [FEM_intro.dox](_f_e_m__intro_8dox#file-fem-intro.dox)**
 
